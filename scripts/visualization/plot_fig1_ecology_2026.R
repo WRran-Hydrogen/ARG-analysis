@@ -7,8 +7,8 @@
 #      size = number of positive samples at the site; a black outline marks a verified hydrolytic SBL
 #   B  log2 habitat enrichment of Uroviricota UViGs per protein-architecture state (all SBL carriers on top) against
 #      the IMG/VR high-confidence background; stars need significance also with one UViG per metagenome
-#   C  Protein architecture of the curated viral SBLs: share of six architecture states per family (the states of the
-#      ancestral state reconstruction) and representative domain architectures drawn to scale
+#      (rows: the five main-text architecture classes; family composition and representative domain architectures;
+#      the phylogenetic, active-site and genomic-context evidence for the classes is in Fig. 2)
 # Supplementary figure (figures/supplementary_2026/FigS_Climate_Zone_Prevalence_and_Habitat_Flows):
 #   A  Prevalence by climate zone (positive sites / total sites, Wilson 95 % CI, BH-adjusted Fisher tests)
 #   B  Habitat -> viral phylum -> host phylum flows of SBL-carrying UViGs (minor categories pooled)
@@ -158,9 +158,9 @@ pZone <- pZone + geom_text(data = zone_labels, aes(x = climate_zone, y = 0, labe
 # ---- C: protein architecture - six states per family, plus representative domain architectures --------------
 # The eight classes of classify_sbl_architecture_2026.py are collapsed to the six states used for the ancestral
 # state reconstruction (asr_architecture_tips_2026.py), so the figure and the reconstruction share one coding.
-STATE_LAB <- c("Hydrolytic" = "Verified hydrolytic SBL", "Virion_fusion" = "Virion-structure fusion",
-               "Surface_lysis_fusion" = "Cell-surface / lysis fusion", "Complete_PBP" = "Complete PBP",
-               "Other" = "Other fusion", "SBL_only" = "No fusion detected")
+STATE_LAB <- c("Hydrolytic" = "Hydrolytic SBL", "Virion_fusion" = "Virion fusion",
+               "Surface_lysis_fusion" = "Envelope-binding / lytic fusion", "Complete_PBP" = "Complete PBP",
+               "Other" = "Other fusion", "SBL_only" = "SBL domain only")
 STATE_COL <- c("Hydrolytic" = "#B2182B", "Virion_fusion" = "#2166AC", "Surface_lysis_fusion" = "#4DAF4A",
                "Complete_PBP" = "#762A83", "Other" = "#969696", "SBL_only" = "#DDDDDD")
 COLLAPSE <- c("Verified hydrolytic SBL" = "Hydrolytic", "Virion structure" = "Virion_fusion",

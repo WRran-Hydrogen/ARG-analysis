@@ -1,0 +1,31 @@
+--- PF13354: 1563 tips (63 viral); 200 stochastic maps ---
+                      
+                       Bacterial Viral
+  Hydrolytic                 325    21
+  Other                       83     1
+  SBL_only                  1089    27
+  Surface_lysis_fusion         3     5
+  Virion_fusion                0     9
+Model fit (AIC): ER 891.7, SYM 832.4; best = SYM
+Gains of fused states (primary run; mean [95%] total / mean within viral clades):
+  -> Virion_fusion             2.1 [0-4],   2.0 within viral clades (share 0.97); losses   2.6 (  2.5 within viral clades)
+  -> Surface_lysis_fusion      5.5 [4-8],   2.4 within viral clades (share 0.45); losses   1.9 (  1.8 within viral clades)
+  -> Other                    33.6 [30-38],   1.2 within viral clades (share 0.03); losses   8.7 (  0.2 within viral clades)
+Maximal all-viral clades with fused tips (stem = bacterial-viral junction):
+   clade_node n_viral_tips
+         2375           20
+         2561            2
+                                                  tip_states stem_top_state
+   Other:1;SBL_only:6;Surface_lysis_fusion:4;Virion_fusion:9       SBL_only
+                           SBL_only:1;Surface_lysis_fusion:1       SBL_only
+   stem_P_SBL_only stem_P_fused_tipstate      crown_top_state
+                 1                     0 Surface_lysis_fusion
+                 1                     0             SBL_only
+   crown_P_fused_tipstate
+                     0.76
+                     0.00
+Sensitivity (contig-edge SBL_only viral tips uncertain): gains of fused states
+  -> Virion_fusion             1.3 total,   1.2 within viral clades
+  -> Surface_lysis_fusion      5.5 total,   2.5 within viral clades
+  -> Other                    33.7 total,   1.5 within viral clades
+Run time: 45.9 min

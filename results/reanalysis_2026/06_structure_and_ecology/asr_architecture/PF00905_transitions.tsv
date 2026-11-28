@@ -1,0 +1,17 @@
+run	from	to	mean	lo95	hi95	mean_within_viral_clades	share_within_viral_clades
+primary	Complete_PBP	SBL_only	38.08	37	40.025	18.02	0.473
+primary	SBL_only	Complete_PBP	2.76	2	5	1.1	0.4
+primary	Hydrolytic	SBL_only	2.15	2	3	0.01	0.007
+primary	Complete_PBP	Other	1.39	1	2	0	0
+primary	SBL_only	Hydrolytic	0.6	0	1	0.01	0.025
+primary	Hydrolytic	Other	0.6	0	1	0	0
+primary	Other	Hydrolytic	0.44	0	1	0	0
+primary	Other	Complete_PBP	0.04	0	1	0	0
+edge_tips_uncertain	Complete_PBP	SBL_only	24.74	23	27.525	4.46	0.18
+edge_tips_uncertain	Hydrolytic	SBL_only	2.17	2	3	0	0
+edge_tips_uncertain	SBL_only	Complete_PBP	1.82	1	3.52499999999999	0.19	0.104
+edge_tips_uncertain	Complete_PBP	Other	1.47	1	2	0.01	0.007
+edge_tips_uncertain	SBL_only	Hydrolytic	0.59	0	1	0	0
+edge_tips_uncertain	Hydrolytic	Other	0.56	0	1	0	0
+edge_tips_uncertain	Other	Hydrolytic	0.5	0	1	0	0
+edge_tips_uncertain	Other	Complete_PBP	0.02	0	0	0	0

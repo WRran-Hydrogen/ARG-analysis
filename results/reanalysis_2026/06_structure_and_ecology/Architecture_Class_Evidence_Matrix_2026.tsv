@@ -1,0 +1,6 @@
+class5	path	n_viral_sequences	n_viral_nr85	asr_gains	asr_gains_within_viral_clades	asr_share_gains_within_viral_clades	asr_losses	asr_losses_within_viral_clades	tips_viral	tips_bacterial	pct_SxxK_viral	pct_SxxK_bacterial_same_class	n_KTG_informative_viral	pct_KTG_viral	pct_KTG_bacterial_same_families	pct_virion_structure_neighbour	pct_virion_structure_neighbour_rest	OR_virion_structure_neighbour	BH_q_virion_structure_neighbour	pct_lysis_neighbour	pct_lysis_neighbour_rest	OR_lysis_neighbour	BH_q_lysis_neighbour
+Hydrolytic SBL	A_Hitchhiking	154	26	7.4	0.0	0.0	25.2	3.0	26	426	100.0	100.0	25	100.0	95.4	50.0	16.6	5.038	0.0004588876573741188	19.2	11.0	1.918	0.39287240672850215
+Virion fusion	B_Co-option	674	31	8.1	8.0	0.99	2.6	2.5	31	0	96.8		9	0.0	95.4	80.6	14.8	24.014	3.208883755266868e-14	29.0	10.5	3.49	0.013628535884306877
+Envelope-binding / lytic fusion	B_Co-option	182	9	13.5	6.4	0.48	1.9	1.8	9	13	88.9	97.0	5	0.0	95.4	25.0	17.8	1.54	0.8908054313346772	37.5	11.0	4.833	0.11741720053155251
+Complete PBP	B_Co-option	798	162	2.8	1.1	0.39	39.5	18.0	162	1404	98.8	99.2	162	100.0	95.4	1.2	23.2	0.042	1.198062236644355e-12	6.9	12.8	0.503	0.10351788583346647
+SBL domain only	Unresolved	1518	445	105.2	30.2	0.29	160.9	27.3	445	2326	87.0	96.7	74	45.9	95.4	17.3	18.9	0.901	0.919028095405487	10.8	12.3	0.865	0.868738396381603
