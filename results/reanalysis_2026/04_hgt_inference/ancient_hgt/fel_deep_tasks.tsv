@@ -1,0 +1,9 @@
+set_id	family	set_group	track	n_seqs	n_codons	median_dS	iss	iss_c_sym	iss_c_asym	set_dir
+BB-PF00144-VC004	PF00144	deep_clade	hmm	55	326	1.4263	0.9151	0.8665	0.919	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00144-VC004
+BB-PF00144-VC007	PF00144	deep_clade	hmm	13	297	1.1998	0.8545	0.8636	0.9286	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00144-VC007
+BB-PF00144-VC009	PF00144	deep_clade	hmm	37	309	3.0	0.9011	0.8673	0.9051	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00144-VC009
+BB-PF00905-VC002	PF00905	deep_clade	hmm	28	299	2.8514	0.8907	0.8652	0.9254	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00905-VC002
+BB-PF00905-VC006	PF00905	deep_clade	hmm	51	300	2.5323	0.8902	0.8698	0.9181	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00905-VC006
+BB-PF13354-VC001	PF13354	deep_clade	hmm	19	254	2.2813	0.9079	0.8298	0.9208	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF13354-VC001
+BB-PF00768-VC001	PF00768	deep_clade	hmm	55	236	3.0	0.8727	0.8563	0.9017	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00768-VC001
+BB-PF00768-VC004	PF00768	deep_clade	hmm	48	234	3.0	0.8598	0.8564	0.9096	$SBL_HPC_BASE/04_hgt_inference/ancient_hgt/fel_deep/BB-PF00768-VC004
