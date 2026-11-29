@@ -56,7 +56,11 @@ load_family <- function(fam) {
   tr <- read.tree(file.path(ASR_DIR, paste0(fam, "_asr_tree.nwk")))
   ns <- fread(file.path(ASR_DIR, paste0(fam, "_node_states.tsv")))
   ts <- fread(file.path(ASR_DIR, paste0(fam, "_tip_states.tsv")))
-  list(tree = tr, ns = ns, ts = ts, cod = read_codon(fam))
+  cod <- read_codon(fam)
+  # viral SBL_only proteins encoded by partial ORFs have an unknown architecture (missing data in the ASR): every set
+  # keeps only tips with a codon sequence, so dropping them here leaves them out of all sets
+  if ("asr_exclude" %in% names(ts)) cod <- cod[!names(cod) %in% ts[as.character(asr_exclude) %in% c("TRUE", "True"), tip]]
+  list(tree = tr, ns = ns, ts = ts, cod = cod)
 }
 
 clade_tips <- function(tr, node_label) extract.clade(tr, match(node_label, tr$node.label) + Ntip(tr))$tip.label
@@ -112,22 +116,15 @@ label_branches <- function(pt, F, test_states = NULL, viral_only = FALSE, ref_ru
              is_tip = child <= n, p_test = round(p_test, 3), group = group)
 }
 
-write_set <- function(set_id, fam, F, tips, test_states = NULL, viral_only = FALSE, note = "", ref_rule = "not_test") {
-  tips <- unique(tips[tips %in% names(F$cod)])
-  pt <- keep.tip(F$tree, tips)  # keeps node labels of the retained nodes; merged branches take the child's label
-  pt <- ladderize(pt)
-  lab <- label_branches(pt, F, test_states, viral_only, ref_rule)
-
+# codon.fna (tips renamed SEQ0001...), id_map.tsv and col_map.tsv for the tips of a pruned tree
+write_codon_files <- function(sdir, pt, F) {
   seqs <- F$cod[pt$tip.label]
   n_cod <- nchar(seqs[1]) / 3
   cods <- t(vapply(seqs, function(s) substring(s, seq(1, 3 * n_cod, 3), seq(3, 3 * n_cod, 3)), character(n_cod)))
   occ <- colMeans(cods != "---")
   keep <- which(occ >= 0.2)  # codon columns present in >= 20 % of the set's sequences
   cods[!grepl("^[ACGT]{3}$", cods) & cods != "---"] <- "NNN"
-  stopc <- cods %in% c("TAA", "TAG", "TGA")
-  cods[stopc] <- "NNN"
-
-  sdir <- file.path(OUT_DIR, set_id)
+  cods[cods %in% c("TAA", "TAG", "TGA")] <- "NNN"
   dir.create(sdir, showWarnings = FALSE, recursive = TRUE)
   hid <- sprintf("SEQ%04d", seq_len(Ntip(pt)))
   map <- data.table(hyphy_id = hid, orig_uid = pt$tip.label,
@@ -136,6 +133,20 @@ write_set <- function(set_id, fam, F, tips, test_states = NULL, viral_only = FAL
   fwrite(map, file.path(sdir, "id_map.tsv"), sep = "\t")
   writeLines(paste0(">", hid, "\n", apply(cods[, keep, drop = FALSE], 1, paste, collapse = "")), file.path(sdir, "codon.fna"))
   fwrite(data.table(hyphy_site_1based = seq_along(keep), hmm_col = keep), file.path(sdir, "col_map.tsv"), sep = "\t")
+  list(hid = hid, keep = keep, map = map)
+}
+
+write_set <- function(set_id, fam, F, tips, test_states = NULL, viral_only = FALSE, note = "", ref_rule = "not_test") {
+  tips <- unique(tips[tips %in% names(F$cod)])
+  pt <- keep.tip(F$tree, tips)  # keeps node labels of the retained nodes; merged branches take the child's label
+  pt <- ladderize(pt)
+  lab <- label_branches(pt, F, test_states, viral_only, ref_rule)
+
+  sdir <- file.path(OUT_DIR, set_id)
+  cf <- write_codon_files(sdir, pt, F)
+  hid <- cf$hid
+  keep <- cf$keep
+  map <- cf$map
 
   # HyPhy tree: tips renamed, internal nodes named N<k>, branches tagged {Test} or {Reference} (Nuisance: no tag)
   ht <- pt
@@ -180,57 +191,60 @@ shallow_tips <- function(F, tips, test_states, viral_only, min_each = 4) {
   best
 }
 
-tasks <- list()
-tasks_shallow <- list()
-add_set <- function(set_id, fam, F, tips, test_states = NULL, viral_only = FALSE, note = "") {
-  tasks[[length(tasks) + 1]] <<- write_set(set_id, fam, F, tips, test_states, viral_only, note)
-  st <- shallow_tips(F, tips, test_states, viral_only)
-  if (!is.null(st) && length(st) < length(unique(tips)))
-    tasks_shallow[[length(tasks_shallow) + 1]] <<- write_set(paste0(set_id, "_shallow"), fam, F, st, test_states,
-      viral_only, paste0("shallow subset of ", set_id, ": clade with >= 4 Test and >= 4 Reference tips, smallest median patristic distance"))
-}
+# ---- main (skipped when another script sources this file for its functions: set SBL_SOURCE_ONLY <- TRUE) ----
+if (!isTRUE(get0("SBL_SOURCE_ONLY"))) {
+  tasks <- list()
+  tasks_shallow <- list()
+  add_set <- function(set_id, fam, F, tips, test_states = NULL, viral_only = FALSE, note = "") {
+    tasks[[length(tasks) + 1]] <<- write_set(set_id, fam, F, tips, test_states, viral_only, note)
+    st <- shallow_tips(F, tips, test_states, viral_only)
+    if (!is.null(st) && length(st) < length(unique(tips)))
+      tasks_shallow[[length(tasks_shallow) + 1]] <<- write_set(paste0(set_id, "_shallow"), fam, F, st, test_states,
+        viral_only, paste0("shallow subset of ", set_id, ": clade with >= 4 Test and >= 4 Reference tips, smallest median patristic distance"))
+  }
 
-F <- load_family("PF00144")
-add_set("PF00144_VirionFusion", "PF00144", F, c(clade_tips(F$tree, "n3035"), sister_tips(F$tree, "n3035")),
-  test_states = "Virion_fusion",
-  note = "co-option: virion-fusion branches vs SBL-only branches of the same all-viral clade (n3035)")
+  F <- load_family("PF00144")
+  add_set("PF00144_VirionFusion", "PF00144", F, c(clade_tips(F$tree, "n3035"), sister_tips(F$tree, "n3035")),
+    test_states = "Virion_fusion",
+    note = "co-option: virion-fusion branches vs SBL-only branches of the same all-viral clade (n3035)")
 
-F <- load_family("PF13354")
-add_set("PF13354_Fused", "PF13354", F, c(clade_tips(F$tree, "n2375"), sister_tips(F$tree, "n2375")),
-  test_states = c("Virion_fusion", "Surface_lysis_fusion"),
-  note = "co-option: fused (virion / envelope-lytic) branches vs SBL-only branches; viral clade n2375 + bacterial sister")
-vh <- F$ts[domain == "Viral" & state == "Hydrolytic", tip]
-bh <- F$ts[domain == "Bacterial" & state == "Hydrolytic", tip]
-add_set("PF13354_Hydrolytic", "PF13354", F, c(vh, nearest_tips(F$tree, vh, bh, k = 3)), viral_only = TRUE,
-  note = "hitchhiking: viral hydrolytic branches vs nearest bacterial hydrolytic branches")
+  F <- load_family("PF13354")
+  add_set("PF13354_Fused", "PF13354", F, c(clade_tips(F$tree, "n2375"), sister_tips(F$tree, "n2375")),
+    test_states = c("Virion_fusion", "Surface_lysis_fusion"),
+    note = "co-option: fused (virion / envelope-lytic) branches vs SBL-only branches; viral clade n2375 + bacterial sister")
+  vh <- F$ts[domain == "Viral" & state == "Hydrolytic", tip]
+  bh <- F$ts[domain == "Bacterial" & state == "Hydrolytic", tip]
+  add_set("PF13354_Hydrolytic", "PF13354", F, c(vh, nearest_tips(F$tree, vh, bh, k = 3)), viral_only = TRUE,
+    note = "hitchhiking: viral hydrolytic branches vs nearest bacterial hydrolytic branches")
 
-F <- load_family("PF00905")
-vc <- clade_tips(F$tree, "n3337")
-bp <- F$ts[domain == "Bacterial" & state == "Complete_PBP", tip]
-add_set("PF00905_CompletePBP", "PF00905", F, c(vc, nearest_tips(F$tree, vc, bp, k = 30, per_query = FALSE)),
-  viral_only = TRUE, note = "co-option of the complete PBP: viral clade n3337 vs nearest bacterial Complete-PBP tips")
+  F <- load_family("PF00905")
+  vc <- clade_tips(F$tree, "n3337")
+  bp <- F$ts[domain == "Bacterial" & state == "Complete_PBP", tip]
+  add_set("PF00905_CompletePBP", "PF00905", F, c(vc, nearest_tips(F$tree, vc, bp, k = 30, per_query = FALSE)),
+    viral_only = TRUE, note = "co-option of the complete PBP: viral clade n3337 vs nearest bacterial Complete-PBP tips")
 
-# Contrast sets separating the two effects mixed in PF13354_Fused (viral fused vs a mostly bacterial reference):
-#   PF13354_Fused_viral       fused vs SBL-only branches inside the all-viral clade n2375 only (viral vs viral)
-#   PF00144_VirionFusion_bact virion-fusion branches vs the 30 bacterial SBL-only tips nearest to them (viral vs
-#                             bacterial); viral non-fusion branches are unlabelled nuisance branches
-tasks_contrast <- list()
-F <- load_family("PF13354")
-tasks_contrast[[1]] <- write_set("PF13354_Fused_viral", "PF13354", F, clade_tips(F$tree, "n2375"),
-  test_states = c("Virion_fusion", "Surface_lysis_fusion"),
-  note = "contrast: fused vs SBL-only branches inside all-viral clade n2375 (viral reference only)")
-F <- load_family("PF00144")
-vf <- F$ts[domain == "Viral" & state == "Virion_fusion", tip]
-bs <- F$ts[domain == "Bacterial" & state == "SBL_only", tip]
-tasks_contrast[[2]] <- write_set("PF00144_VirionFusion_bact", "PF00144", F,
-  c(vf, nearest_tips(F$tree, vf, bs, k = 30, per_query = FALSE)), test_states = "Virion_fusion", ref_rule = "bacterial",
-  note = "contrast: virion-fusion branches vs nearest bacterial SBL-only branches (bacterial reference only)")
+  # Contrast sets separating the two effects mixed in PF13354_Fused (viral fused vs a mostly bacterial reference):
+  #   PF13354_Fused_viral       fused vs SBL-only branches inside the all-viral clade n2375 only (viral vs viral)
+  #   PF00144_VirionFusion_bact virion-fusion branches vs the 30 bacterial SBL-only tips nearest to them (viral vs
+  #                             bacterial); viral non-fusion branches are unlabelled nuisance branches
+  tasks_contrast <- list()
+  F <- load_family("PF13354")
+  tasks_contrast[[1]] <- write_set("PF13354_Fused_viral", "PF13354", F, clade_tips(F$tree, "n2375"),
+    test_states = c("Virion_fusion", "Surface_lysis_fusion"),
+    note = "contrast: fused vs SBL-only branches inside all-viral clade n2375 (viral reference only)")
+  F <- load_family("PF00144")
+  vf <- F$ts[domain == "Viral" & state == "Virion_fusion", tip]
+  bs <- F$ts[domain == "Bacterial" & state == "SBL_only", tip]
+  tasks_contrast[[2]] <- write_set("PF00144_VirionFusion_bact", "PF00144", F,
+    c(vf, nearest_tips(F$tree, vf, bs, k = 30, per_query = FALSE)), test_states = "Virion_fusion", ref_rule = "bacterial",
+    note = "contrast: virion-fusion branches vs nearest bacterial SBL-only branches (bacterial reference only)")
 
-for (x in list(list(tasks, "architecture_selection_tasks.tsv"), list(tasks_shallow, "architecture_selection_tasks_shallow.tsv"),
-               list(tasks_contrast, "architecture_selection_tasks_contrast.tsv"))) {
-  tt <- rbindlist(x[[1]])
-  tt[, set_dir := sub(paste0("^", root, "/?"), "", set_dir)]
-  fwrite(tt, file.path(OUT_DIR, x[[2]]), sep = "\t")
-  print(tt[, .(set_id, n_seqs, n_codons, n_viral, n_bacterial, n_test_branches, n_reference_branches,
-               n_nuisance_branches, tree_length)])
+  for (x in list(list(tasks, "architecture_selection_tasks.tsv"), list(tasks_shallow, "architecture_selection_tasks_shallow.tsv"),
+                 list(tasks_contrast, "architecture_selection_tasks_contrast.tsv"))) {
+    tt <- rbindlist(x[[1]])
+    tt[, set_dir := sub(paste0("^", root, "/?"), "", set_dir)]
+    fwrite(tt, file.path(OUT_DIR, x[[2]]), sep = "\t")
+    print(tt[, .(set_id, n_seqs, n_codons, n_viral, n_bacterial, n_test_branches, n_reference_branches,
+                 n_nuisance_branches, tree_length)])
+  }
 }

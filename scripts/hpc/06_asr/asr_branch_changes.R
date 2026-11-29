@@ -8,6 +8,7 @@
 #         <out_dir>/<family>_branch_changes.tsv   per branch and target state: share of maps with a change into the
 #                                                 state on the branch (>= 0.05 only), the most frequent source
 #                                                 state, and whether all tips below the branch are viral
+#                                                 (terminal branches of tips treated as missing data are skipped)
 #         <out_dir>/<family>_node_states.tsv      posterior state frequencies at every internal node
 # ==============================================================================
 suppressPackageStartupMessages({ library(ape); library(phytools) })
@@ -27,11 +28,13 @@ viral <- logical(nN); viral[seq_len(nT)] <- tips$domain[match(tr$tip.label, tips
 viral[(nT + 1):nN] <- TRUE
 po <- reorder(tr, "postorder")$edge
 for (i in seq_len(nrow(po))) viral[po[i, 1]] <- viral[po[i, 1]] && viral[po[i, 2]]
+# terminal branches of partial-ORF tips treated as missing data (asr_architecture.R): no change counted
+excl_edge <- which(tr$edge[, 2] %in% match(obj$excluded, tr$tip.label))
 
 rows <- list()
 for (s in seq_along(maps)) {
   mp <- maps[[s]]$maps
-  idx <- which(lengths(mp) > 1)
+  idx <- setdiff(which(lengths(mp) > 1), excl_edge)
   for (i in idx) {
     st <- names(mp[[i]]); k <- which(st[-1] != st[-length(st)])
     rows[[length(rows) + 1]] <- data.frame(edge = i, from = st[k], to = st[k + 1], sim = s)

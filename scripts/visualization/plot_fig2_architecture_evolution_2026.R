@@ -8,6 +8,9 @@
 #        grey thick = all-viral clade, light grey thin = bacterial/mixed. Maximal
 #        all-bacterial clades >= 2 tips collapsed into grey wedges. Rings (inner to
 #        outer): architecture state, habitat (HABG_COL), virus type (VT_COL).
+#        Viral SBL-only tips encoded by partial ORFs (gene runs off the contig, so a
+#        fusion partner may be missing) are blank in the architecture ring: the ASR
+#        treats them as missing data (asr_exclude in <family>_tip_states.tsv).
 #        Outer event markers distinguish evidence tiers:
 #          - Amber diamond: Tier-1 recent B->V HGT (star in label if AU-rejected)
 #          - Triangle:      Tier-2 recent B->V HGT (filled if SH-aLRT>=80 & UFBoot>=95)
@@ -46,7 +49,8 @@ GAIN_LAB <- c("Hydrolytic" = "Hydrolytic SBL", "Virion_fusion" = "Virion fusion"
 FAM_TITLE <- c("PF00144" = "PF00144 (β-lactamase)", "PF00905" = "PF00905 (Transpeptidase)",
                "PF13354" = "PF13354 (β-lactamase2)")
 PAINT_COL <- c(STATE_COL[c("Hydrolytic", "Virion_fusion", "Surface_lysis_fusion", "Complete_PBP")],
-               "Other" = "#6B6B6B", "SBL_only" = "#7B8D9E", "background" = "#DCDCDC")
+               "Other" = "#6B6B6B", "SBL_only" = "#7B8D9E", "background" = "#DCDCDC", "Partial_ORF" = "#C4C4C4")
+STATE_COL <- c(STATE_COL, "Partial_ORF" = "#FFFFFF")  # architecture unknown: partial ORF, missing data in the ASR
 POST_SURE <- 0.8
 node_robust <- function(lab) {
   v <- suppressWarnings(as.numeric(strsplit(lab, "/")[[1]]))
@@ -223,7 +227,8 @@ hgt_events <- function(fam) {
 }
 
 load_family <- function(fam) {
-  tips <- read_tsv(file.path(ASR, paste0(fam, "_tip_states.tsv")), show_col_types = FALSE)
+  tips <- read_tsv(file.path(ASR, paste0(fam, "_tip_states.tsv")), show_col_types = FALSE) %>%
+    mutate(state = ifelse(as.character(asr_exclude) %in% c("TRUE", "True"), "Partial_ORF", state))
   tr <- reorder(read.tree(file.path(ASR, paste0(fam, "_asr_tree.nwk"))), "cladewise")
   nT <- Ntip(tr); nN <- nT + tr$Nnode
   parts <- prop.part(tr)
@@ -684,8 +689,10 @@ pKey <- ggplot() +
   geom_tile(aes(x = sbl_row$x - 0.045, y = sbl_row$y), fill = STATE_COL[["SBL_only"]], width = 0.09, height = 0.25) +
   geom_tile(aes(x = sbl_row$x + 0.045, y = sbl_row$y), fill = PAINT_COL[["SBL_only"]], width = 0.09, height = 0.25) +
   geom_text(data = bind_rows(ksw, sbl_row), aes(x + 0.18, y, label = lab), hjust = 0, size = 1.65) +
-  annotate("polygon", x = c(0.03, 0.24, 0.24), y = c(1.88, 1.77, 1.99), fill = "#DCDCDC", colour = "#B8B8B8", linewidth = 0.2) +
-  annotate("text", x = 0.30, y = 1.88, label = "Collapsed bacterial clade", hjust = 0, size = 1.65) +
+  annotate("tile", x = 0.12, y = 1.90, width = 0.18, height = 0.25, fill = "white", colour = "grey55", linewidth = 0.2) +
+  annotate("text", x = 0.30, y = 1.90, label = "Partial ORF (not coded)", hjust = 0, size = 1.65) +
+  annotate("polygon", x = c(2.48, 2.69, 2.69), y = c(1.90, 1.79, 2.01), fill = "#DCDCDC", colour = "#B8B8B8", linewidth = 0.2) +
+  annotate("text", x = 2.75, y = 1.90, label = "Collapsed bacterial clade", hjust = 0, size = 1.65) +
   # Column 4: Branches & node support (charcoal solid vs dashed for ASR P >= 0.8 vs < 0.8)
   annotate("segment", x = 13.08, xend = 13.38, y = 3.28, yend = 3.28, colour = BR_COL[["Viral"]], linewidth = 0.78) +
   annotate("text", x = 13.48, y = 3.28, label = "Viral clade", hjust = 0, size = 1.65) +
@@ -748,7 +755,7 @@ ORIGIN <- c("Hydrolytic" = "Acquired intact from host;\nno gain inside viral cla
             "Virion_fusion" = "Fused after capture; virus-only,\nrarely lost",
             "Surface_lysis_fusion" = "Independent fusions in bacteria\nand viruses",
             "Complete_PBP" = "Captured intact; modules lost\ninside viral clades",
-            "SBL_only" = "Mixed: stand-alone, trimmed PBPs,\ngenes cut by contig ends")
+            "SBL_only" = "Mixed: stand-alone and trimmed PBPs\n(partial ORFs not coded)")
 PATHS <- tibble(lab = c("Path A\nhitchhiking", "Path B\nco-option", "Unresolved"),
                 y1 = c(NC, NC - 3, 1), y2 = c(NC, NC - 1, 1))
 OX <- CX[8] + CW[8] / 2 + 0.35

@@ -12,8 +12,13 @@ only in viral tips):
   Complete_PBP           fused to cell-wall-synthesis modules (transglycosylase, PASTA, PBP domains)
   SBL_only          no co-domain detected
   Other             signalling / sensor modules and other fusions
-Viral SBL_only tips whose gene ends within EDGE_BP of a contig end may have lost a fusion partner to the contig
-break; they are flagged (edge_truncated) and coded as SBL_only-or-fused in the sensitivity run.
+Partial ORFs: a viral gene that ends within PARTIAL_BP of a contig end has no start (N-terminal end) or stop codon
+(C-terminal end) inside the contig, so its protein is incomplete (partial_orf = N / C / NC). The QC of the curated
+catalog checks only the coverage of the SBL domain, so such genes pass it. A partial SBL_only tip may have lost its
+fusion partner to the contig break and its architecture is unknown: it is flagged asr_exclude and treated as missing
+data by scripts/hpc/06_asr/asr_architecture.R (equal tip likelihood for every state, no state change counted on its
+terminal branch) and left out of the architecture-labelled HyPhy sets. Partial tips with a detected fusion partner keep
+their state. edge_truncated (gene ends within EDGE_BP of a contig end) is kept for reference only.
 
 Output: results/reanalysis_2026/06_structure_and_ecology/asr_architecture/<family>_tip_states.tsv
 """
@@ -47,6 +52,7 @@ TREES = RES / "03_primary_trees"
 OUT = RES / "06_structure_and_ecology" / "asr_architecture"
 FAMILIES = ["PF00144", "PF00905", "PF13354"]
 EDGE_BP = 1000
+PARTIAL_BP = 3
 COLLAPSE = {"Verified hydrolytic SBL": "Hydrolytic", "Virion structure": "Virion_fusion",
             "Lysis / peptidoglycan hydrolysis": "Surface_lysis_fusion", "Cell-surface binding": "Surface_lysis_fusion",
             "Cell-wall synthesis (PBP)": "Complete_PBP", "SBL domain only": "SBL_only",
@@ -58,7 +64,7 @@ def main() -> None:
     vir = pd.read_csv(CUR / "Final_Viral_SBL_Catalog.tsv", sep="\t", low_memory=False).drop_duplicates("uid").set_index("uid")
     bac = pd.read_csv(CUR / "Final_Bacterial_TripleSource_Catalog.tsv", sep="\t", low_memory=False).drop_duplicates("uid").set_index("uid")
     nb = pd.read_csv(CUR / "Phase2_Viral_Genomic_Neighborhoods_Full.tsv", sep="\t", low_memory=False,
-                     usecols=["uid", "contig_length_bp", "sbl_start_bp", "sbl_end_bp"]).drop_duplicates("uid").set_index("uid")
+                     usecols=["uid", "contig_length_bp", "sbl_start_bp", "sbl_end_bp", "sbl_strand"]).drop_duplicates("uid").set_index("uid")
     OUT.mkdir(parents=True, exist_ok=True)
     for fam in FAMILIES:
         tips = re.findall(r"[(,]([^(),:]+):", (TREES / f"{fam}.primary.rooted.treefile").read_text())
@@ -68,21 +74,28 @@ def main() -> None:
             rec = vir.loc[t] if viral else bac.loc[t]
             cls, codom = classify(fam, str(rec.get("domain_architecture") or ""), str(rec.get("enzymatic_validation_class") or ""), modules)
             state = COLLAPSE[cls]
-            edge = False
-            if viral and state == "SBL_only" and t in nb.index:
+            edge, partial = False, ""
+            if viral and t in nb.index:
                 r = nb.loc[t]
                 try:
-                    dist = min(float(r["sbl_start_bp"]), float(r["contig_length_bp"]) - float(r["sbl_end_bp"]))
-                    edge = dist < EDGE_BP
+                    d5 = float(r["sbl_start_bp"]) - 1
+                    d3 = float(r["contig_length_bp"]) - float(r["sbl_end_bp"])
+                    plus = str(r["sbl_strand"]).strip() in ("1", "1.0", "+")
+                    dn, dc = (d5, d3) if plus else (d3, d5)
+                    partial = ("N" if dn <= PARTIAL_BP else "") + ("C" if dc <= PARTIAL_BP else "")
+                    edge = state == "SBL_only" and min(d5, d3) < EDGE_BP
                 except (TypeError, ValueError):
-                    edge = False
+                    pass
             rows.append({"tip": t, "domain": "Viral" if viral else "Bacterial", "state": state,
-                         "architecture_class": cls, "co_domains": codom, "edge_truncated": edge})
+                         "architecture_class": cls, "co_domains": codom, "edge_truncated": edge,
+                         "partial_orf": partial, "asr_exclude": viral and state == "SBL_only" and partial != ""})
         df = pd.DataFrame(rows)
         df.to_csv(OUT / f"{fam}_tip_states.tsv", sep="\t", index=False)
         print(fam, len(df), "tips")
         print(pd.crosstab(df["state"], df["domain"]).to_string())
-        print("  viral SBL_only near a contig end:", int(df["edge_truncated"].sum()))
+        print("  viral SBL_only near a contig end:", int(df["edge_truncated"].sum()),
+              "| partial ORFs (all states):", int((df["partial_orf"] != "").sum()),
+              "| excluded from ASR (partial SBL_only):", int(df["asr_exclude"].sum()))
 
 
 if __name__ == "__main__":

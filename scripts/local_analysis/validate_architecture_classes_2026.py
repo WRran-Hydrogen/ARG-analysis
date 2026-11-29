@@ -190,6 +190,8 @@ def evidence_table(vir: pd.DataFrame, bac: pd.DataFrame, ct: pd.DataFrame) -> pd
     tr = pd.concat([pd.read_csv(ASR_DIR / f"{f}_transitions.tsv", sep="\t").assign(family=f) for f in FAMILIES])
     tr = tr[tr["run"] == "primary"]
     tips = pd.concat([pd.read_csv(ASR_DIR / f"{f}_tip_states.tsv", sep="\t") for f in FAMILIES])
+    if "asr_exclude" in tips.columns:  # partial-ORF SBL_only tips are missing data in the ASR
+        tips = tips[~tips["asr_exclude"].astype(str).isin(["True", "TRUE", "1"])]
     v85, b85 = vir[vir["rep"]], bac[bac["rep"]]
     ctx = ct[(ct["unit"] == "nr85_rep") & (ct["family"] == "All_main")].set_index(["class5", "context"])
     rows = []
