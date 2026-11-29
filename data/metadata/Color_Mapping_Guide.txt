@@ -1,20 +1,24 @@
 # COLOR MAPPING GUIDE (ARG_research)
 
-## 1. ENVIRONMENTAL HABITATS (14 Categories: Fig 1, Fig 2A Ring 1)
+## 1. ENVIRONMENTAL HABITATS (15 Categories: Fig 1, Fig 2 habitat ring)
+## Revised 2026-11: hues kept apart from the architecture classes (crimson, blue, green, purple, greys);
+## the R source of truth is scripts/visualization/sbl_palette_2026.R (HAB_COL; pooled classes in HABG_COL)
 Digestive                  #F16913  Warm Orange
+Respiratory                #F768A1  Pink
 Other Host-associated      #FDBE85  Soft Apricot
-Marine                     #08519C  Deep Navy
-Freshwater                 #41B6C4  Cyan Blue
-Wastewater                 #756BB1  Slate Purple
-Soil                       #8C510A  Umber Brown
-Plants                     #31A354  Leaf Green
-Thermal                    #800026  Deep Burgundy
-Solid                      #BA68C8  Medium Orchid
-Microbial                  #BF812D  Golden Amber
-Bioreactor                 #525252  Dark Slate
-Other engineered           #808080  Cool Gray
-Other enviroment           #A6BDDB  Silver Blue
-Unclassfied                #D9D9D9  Light Gray
+Marine                     #2A8C82  Deep Teal       (was #08519C Deep Navy)
+Freshwater                 #7CCBDD  Light Cyan      (was #41B6C4)
+Wastewater                 #94877B  Warm Gray       (was #756BB1 Slate Purple)
+Soil                       #A6611A  Umber Brown     (was #8C510A)
+Plants                     #C2B04A  Olive           (was #31A354 Leaf Green)
+Thermal                    #C3B1D6  Pale Lavender   (was #800026 Deep Burgundy)
+Solid waste                #B9AC9D  Taupe           (was #BA68C8 Medium Orchid)
+Microbial                  #C98B4E  Light Ochre     (was #BF812D)
+Bioreactor                 #6E6259  Dark Taupe      (was #525252)
+Other engineered           #D6CDC2  Pale Taupe      (was #808080)
+Other environment          #CDDAC0  Pale Sage       (was #A6BDDB Silver Blue)
+Unclassified               #F2F2F2  Near White      (was #D9D9D9)
+Engineered (pooled)        #7E7066  Taupe
 
 ## 2. VIRAL PHYLA (5 Phyla: Fig 1C, 1D, Fig 2A Ring 3)
 Uroviricota                #B3CDE3  Pastel Ice Blue
