@@ -1,0 +1,5 @@
+set_id	gard_status	n_breakpoints	breakpoints_codon	delta_cAIC_total
+PF00144_Branch	complete	0	""	0
+PF13354_Branch	complete	1	194	731.984496314733
+PF13354_HydroBranch	complete	0	""	0
+PF00905_Branch	complete	1	227	34.4287660650734
