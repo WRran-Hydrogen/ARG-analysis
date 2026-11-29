@@ -6,6 +6,8 @@
 #                                             for RELAX's flat-likelihood warning (unreliable_K), omega distributions
 #                                             of Test and Reference branches (alternative model), saturation flags
 #                                             (Architecture_Sets_Saturation_2026.tsv)
+#   Architecture_RELAX_Omega_Classes_2026.tsv one row per set x RELAX omega class (alternative model): share of sites,
+#                                             omega on Reference and Test branches (Test = Reference ^ K)
 #   Architecture_ContrastFEL_Sites_2026.tsv   one row per set x codon site: HMM column, motif role, omega of Test and
 #                                             Reference branches (beta / alpha), p and q of the Test-vs-Reference
 #                                             contrast, distance to the catalytic serine and RSA
@@ -44,11 +46,12 @@ rate_dist <- function(rd) {
   # list of {"omega", "proportion"} -> "omega:pct;..." and the mean omega
   om <- vapply(rd, function(x) as.numeric(x$omega), 0)
   pr <- vapply(rd, function(x) as.numeric(x$proportion), 0)
-  list(txt = paste(sprintf("%.3f:%.1f", om, 100 * pr), collapse = ";"), mean = sum(om * pr),
-       pos_omega = om[length(om)], pos_prop = pr[length(pr)])
+  list(txt = paste(sprintf("%.4g:%.1f", om, 100 * pr), collapse = ";"), mean = sum(om * pr),
+       pos_omega = om[length(om)], pos_prop = pr[length(pr)], omega = om, prop = pr)
 }
 
 relax_rows <- list()
+class_rows <- list()
 site_rows <- list()
 for (i in seq_len(nrow(tasks))) {
   t <- tasks[i]
@@ -60,6 +63,15 @@ for (i in seq_len(nrow(tasks))) {
     rd <- alt[["Rate Distributions"]]
     rt <- rate_dist(rd[["Test"]])
     rr <- rate_dist(rd[["Reference"]])
+    # single-omega MG94 fit per branch set: gene-wide dN/dS of Test and Reference branches
+    mg <- rx$fits[["MG94xREV with separate rates for branch sets"]][["Rate Distributions"]]
+    mg_om <- function(g) {
+      v <- mg[[sprintf("non-synonymous/synonymous rate ratio for *%s*", g)]]
+      if (is.null(v)) NA_real_ else as.numeric(v[[1]][[1]])
+    }
+    class_rows[[length(class_rows) + 1]] <- data.table(
+      set_id = t$set_id, tier = t$tier, rate_class = seq_along(rr$omega), proportion = rr$prop,
+      omega_reference = rr$omega, omega_test = rt$omega)
     relax_rows[[length(relax_rows) + 1]] <- data.table(
       set_id = t$set_id, tier = t$tier, family = t$family, n_seqs = t$n_seqs, n_codons = t$n_codons,
       n_test_branches = t$n_test_branches, n_reference_branches = t$n_reference_branches,
@@ -67,6 +79,7 @@ for (i in seq_len(nrow(tasks))) {
       K = as.numeric(tr[["relaxation or intensification parameter"]]), LRT = as.numeric(tr$LRT),
       p = as.numeric(tr[["p-value"]]),
       omega_test = rt$txt, omega_reference = rr$txt, mean_omega_test = rt$mean, mean_omega_reference = rr$mean,
+      omega_mg94_test = mg_om("Test"), omega_mg94_reference = mg_om("Reference"),
       logL_alt = as.numeric(alt[["Log Likelihood"]]), logL_null = as.numeric(rx$fits[["RELAX null"]][["Log Likelihood"]]),
       reference_rule = if ("reference_rule" %in% names(t)) t$reference_rule else NA_character_,
       # RELAX prints this when the likelihood surface is flat and K could go either way
@@ -103,6 +116,11 @@ if (length(relax_rows)) {
   rel[, (num) := lapply(.SD, signif, 4), .SDcols = num]
   fwrite(rel, file.path(SETS, "Architecture_RELAX_Summary_2026.tsv"), sep = "\t")
   print(rel[, .(set_id, tier, K, p, q_BH, direction, unreliable_K, pos3_unsaturated_sym)])
+  # RELAX alternative model: Test omega of each class = Reference omega ^ K, proportions shared by both branch sets
+  cls <- rbindlist(class_rows)
+  cls[, (c("proportion", "omega_reference", "omega_test")) := lapply(.SD, signif, 5),
+      .SDcols = c("proportion", "omega_reference", "omega_test")]
+  fwrite(cls, file.path(SETS, "Architecture_RELAX_Omega_Classes_2026.tsv"), sep = "\t")
 }
 if (length(site_rows)) {
   st <- rbindlist(site_rows)

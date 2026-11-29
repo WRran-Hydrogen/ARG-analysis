@@ -9,26 +9,34 @@
 #      sites coloured by class (catalytic core / high diversification: MEME p < 0.05 and omega >= 0.5 / background);
 #      the three families pooled, LOESS fit.
 #   C  RELAX on branches labelled by the reconstructed architecture (posterior mode of the 200 stochastic maps,
-#      Fig. 2): K of Test against Reference branches (K < 1 relaxed, K > 1 intensified). Large points: primary sets,
-#      filled when BH q < 0.05; small open points: shallow sensitivity subsets. Grey label: third-position dS saturated
-#      (Xia I_SS >= I_SS.c).
+#      Fig. 2): K of the viral Test branches of each class against their bacterial relatives (K < 1 relaxed, K > 1
+#      intensified); text K and BH q over the six RELAX tests (the four shown plus the two comparisons within viral
+#      clades of the supplementary figure). Subtitle: third-position dS saturated in every set (Xia I_SS >= I_SS.c),
+#      and the share of sites in the omega < 1 classes of the alternative model.
+#      Legend sentence: "K > 1 denotes intensified selection. In every comparison 88-95 % of sites fall in omega < 1
+#      classes, and Contrast-FEL finds at most three sites with omega > 1 on Test branches; the shifts therefore reflect
+#      changes in purifying selection (Supplementary Fig. Sx)." Omega classes, within-viral comparisons and shallow
+#      subsets: scripts/visualization/plot_figS_relax_omega_sensitivity_2026.R.
 #   D  Catalytic-site constraint at the protein level (independent of synonymous saturation): amino-acid entropy of
 #      the motif core relative to the rest of the domain, per reconstructed architecture state and domain, rarefied to
 #      8 sequences (500 draws; point = mean, bar = 95 % of draws).
-#   E  Residues at the motif core per architecture state (most frequent residue; shading = its frequency); residues that
-#      differ from the bacterial reference class of the family (hydrolytic SBL; PF00905: complete PBP) in colour.
-#   F  Contrast-FEL: number of sites whose dN differs between Test and Reference branches (p < 0.05), left = lower on
-#      Test branches, right = higher; dark = within 10 Å of the catalytic serine (reference crystal structure).
+#   E  Residues at the motif core per architecture state: sequence logo per class, letter height = residue frequency
+#      (glyphs from ggseqlogo); residues that differ from the most frequent residue of the bacterial reference class of
+#      the family (hydrolytic SBL; PF00905: complete PBP) in the class colour.
+#   F  Contrast-FEL for the four comparisons of C: number of sites whose dN differs between Test and Reference
+#      branches (p < 0.05), left = lower on Test branches, right = higher; dark = within 10 Å of the catalytic serine
+#      (reference crystal structure).
 #
 # Inputs (results/reanalysis_2026/):
 #   05_selection_pressure/PerSite_Domain_Selection_Metrics_2026.tsv, Catalytic_Motif_Purifying_Proof_2026.tsv
 #   06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv
-#   05_selection_pressure/architecture_sets/Architecture_RELAX_Summary_2026.tsv,
+#   05_selection_pressure/architecture_sets/Architecture_RELAX_Summary_2026.tsv, Architecture_RELAX_Omega_Classes_2026.tsv,
 #     Architecture_ContrastFEL_Sites_2026.tsv (scripts/local_analysis/summarize_architecture_hyphy_2026.R),
 #     Architecture_Class_Site_Constraint_2026.tsv, Architecture_Class_Motif_Residues_2026.tsv
 #     (scripts/local_analysis/architecture_class_site_conservation_2026.R)
 # Output: figures/main_2026/Fig3_Selection_And_Architecture.{pdf,png,tiff}
 # Usage:  Rscript scripts/visualization/plot_fig3_selection_architecture_2026.R
+# Needs:  R packages ggplot2, dplyr, tidyr, readr, patchwork, scales, ggh4x, ggseqlogo (CRAN)
 # ==============================================================================
 
 suppressPackageStartupMessages({
@@ -100,6 +108,7 @@ proof <- read_tsv(file.path(SEL, "Catalytic_Motif_Purifying_Proof_2026.tsv"), sh
   filter(family %in% FAMS)
 
 relax <- read_opt(file.path(ARCH, "Architecture_RELAX_Summary_2026.tsv"))
+omc <- read_opt(file.path(ARCH, "Architecture_RELAX_Omega_Classes_2026.tsv"))
 cfel <- read_opt(file.path(ARCH, "Architecture_ContrastFEL_Sites_2026.tsv"))
 cons <- read_tsv(file.path(ARCH, "Architecture_Class_Site_Constraint_2026.tsv"), show_col_types = FALSE)
 resid <- read_tsv(file.path(ARCH, "Architecture_Class_Motif_Residues_2026.tsv"), show_col_types = FALSE)
@@ -146,50 +155,57 @@ pB <- ggplot(dB, aes(ref_dist_ser_A, codon_omega_ng)) +
                     legend.key = element_blank(), legend.text = element_text(size = 5.6))
 
 # ---- C: RELAX --------------------------------------------------------------------------------------------------
+# The four comparisons of a viral architecture class with its bacterial relatives (bacterial-to-viral step plus any
+# fusion). PF13354_Fused: bacterial sister clade (26 tips) plus 5 viral SBL-only tips. The comparisons within viral
+# clades (fusion gain alone), the shallow subsets and the omega classes behind K are in the supplementary figure
+# (scripts/visualization/plot_figS_relax_omega_sensitivity_2026.R). Same rows in F.
 SET_INFO <- tribble(
-  ~set_id,                 ~set_lab,                                        ~state,          ~path,
-  "PF13354_Hydrolytic",    "Hydrolytic SBL
-viral vs bact. (PF13354)",        "Hydrolytic",    "Hitchhiking",
-  "PF00905_CompletePBP",   "Complete PBP
-viral vs bact. (PF00905)",          "Complete_PBP",  "Co-option",
-  "PF00144_VirionFusion",  "Virion fusion
-vs SBL only (PF00144)",           "Virion_fusion", "Co-option",
-  "PF13354_Fused",         "Virion / envelope fusion
-vs SBL only (PF13354)", "Virion_fusion", "Co-option")
+  ~set_id,                     ~set_lab,                                                    ~state,          ~y,
+  "PF13354_Hydrolytic",        "Hydrolytic SBL (PF13354)\nhitchhiking",                     "Hydrolytic",    4,
+  "PF00905_CompletePBP",       "Complete PBP (PF00905)",                                    "Complete_PBP",  3,
+  "PF00144_VirionFusion_bact", "Virion fusion (PF00144)",                                   "Virion_fusion", 2,
+  "PF13354_Fused",             "Virion / envelope fusion (PF13354)\nref. mostly bacterial", "Virion_fusion", 1)
+ROW_LIM <- c(0.45, 4.85)
+fmt_q <- function(q) sub("^p", "q", fmt_p(q))
+
 if (!is.null(relax) && nrow(relax)) {
-  dC <- relax %>% mutate(base = sub("_shallow$", "", set_id)) %>%
-    inner_join(SET_INFO, by = c("base" = "set_id")) %>%
-    mutate(set_lab = factor(set_lab, rev(SET_INFO$set_lab)), lk = log2(pmax(K, 1 / 64)),
-           sig = !is.na(q_BH) & q_BH < 0.05,
-           sat = ifelse(!is.na(pos3_unsaturated_sym) & !pos3_unsaturated_sym, "dS saturated", ""))
-  prim <- filter(dC, tier == "primary")
-  shal <- filter(dC, tier == "shallow")
-  lim <- max(3, ceiling(max(abs(dC$lk), na.rm = TRUE)))
-  pC <- ggplot(prim, aes(lk, set_lab)) +
+  dC <- relax %>% filter(tier %in% c("primary", "contrast")) %>% inner_join(SET_INFO, by = "set_id") %>%
+    mutate(lk = log2(K), sig = !is.na(q_BH) & q_BH < 0.05,
+           saturated = !is.na(pos3_unsaturated_sym) & !pos3_unsaturated_sym)
+  # share of sites in the omega < 1 classes of the RELAX alternative model: K > 1 then mostly means stronger purifying
+  # selection (the omega > 1 class moves with K by construction and is not credible under saturated dS)
+  pur <- if (!is.null(omc)) omc %>% filter(set_id %in% dC$set_id, omega_reference < 1) %>%
+    group_by(set_id) %>% summarise(share = 100 * sum(proportion), .groups = "drop") else NULL
+  sub_lines <- c(paste0("viral class vs its bacterial relatives",
+                        if (all(dC$saturated)) "; dS saturated" else "",
+                        if (all(dC$sig)) "" else "; open: BH q ≥ 0.05"),
+                 if (!is.null(pur) && nrow(pur))
+                   sprintf("%d–%d %% of sites ω < 1: shifts in purifying selection",
+                           floor(min(pur$share)), ceiling(max(pur$share))))
+  lim <- max(1, ceiling(2 * max(abs(dC$lk), na.rm = TRUE)) / 2)
+  K_BREAKS <- c(0.25, 0.5, 0.75, 1, 1.5, 2, 4)
+  K_BREAKS <- K_BREAKS[abs(log2(K_BREAKS)) <= lim + 1e-9]
+  pC <- ggplot(dC, aes(lk, y)) +
     annotate("rect", xmin = -Inf, xmax = 0, ymin = -Inf, ymax = Inf, fill = "grey96") +
     geom_vline(xintercept = 0, linewidth = 0.35, colour = "grey40") +
-    geom_segment(aes(x = 0, xend = lk, yend = set_lab, colour = state), linewidth = 0.6) +
-    geom_point(data = shal, aes(colour = state), shape = 21, fill = "white", size = 1.5, stroke = 0.5,
-               position = position_nudge(y = -0.22)) +
-    geom_point(aes(colour = state, fill = ifelse(sig, state, "none")), shape = 21, size = 2.6, stroke = 0.7) +
-    geom_text(aes(x = lim + 0.5, label = sprintf("K = %.2f, %s", K, fmt_p(p))), hjust = 0, size = 1.85,
+    geom_segment(aes(x = 0, xend = lk, yend = y, colour = state), linewidth = 0.6) +
+    geom_point(aes(colour = state, fill = ifelse(sig, state, "none")), shape = 21, size = 2.5, stroke = 0.7) +
+    geom_text(aes(x = lim * 1.1, label = sprintf("K = %.2f, %s", K, fmt_q(q_BH))), hjust = 0, size = 1.8,
               colour = "grey15") +
-    geom_text(aes(x = lim + 0.5, label = sat), hjust = 0, vjust = 2.2, size = 1.6, colour = "grey55") +
-    annotate("text", x = -lim * 0.97, y = nrow(prim) + 0.85, label = "← relaxed", hjust = 0, size = 1.9,
+    annotate("text", x = -lim * 0.97, y = ROW_LIM[2] - 0.05, label = "← relaxed", hjust = 0, vjust = 1, size = 1.8,
              colour = "grey35") +
-    annotate("text", x = lim * 0.97, y = nrow(prim) + 0.85, label = "intensified →", hjust = 1, size = 1.9,
+    annotate("text", x = lim * 0.97, y = ROW_LIM[2] - 0.05, label = "intensified →", hjust = 1, vjust = 1, size = 1.8,
              colour = "grey35") +
     scale_colour_manual(values = PT_COL, guide = "none") +
     scale_fill_manual(values = c(PT_COL, "none" = "white"), guide = "none") +
-    scale_y_discrete(expand = expansion(add = c(0.5, 1.1))) +
-    scale_x_continuous(breaks = seq(-lim, lim, 1),
-                       labels = function(x) ifelse(x == 0, "1", ifelse(x > 0, as.character(2^x), paste0("1/", 2^-x)))) +
-    coord_cartesian(xlim = c(-lim, lim), clip = "off") +
+    scale_y_continuous(breaks = SET_INFO$y, labels = SET_INFO$set_lab, expand = c(0, 0)) +
+    scale_x_continuous(breaks = log2(K_BREAKS), labels = format(K_BREAKS, drop0trailing = TRUE, trim = TRUE),
+                       expand = c(0, 0)) +
+    coord_cartesian(xlim = c(-lim, lim), ylim = ROW_LIM, clip = "off") +
     labs(x = "RELAX selection-intensity parameter K", y = NULL,
-         title = "Selection intensity after an architecture change",
-         subtitle = "RELAX; branches labelled by ancestral architecture") +
+         title = "Selection intensity after an architecture change", subtitle = paste(sub_lines, collapse = "\n")) +
     theme_fig + theme(plot.margin = margin(4, 62, 4, 4), panel.grid.major.y = element_blank(),
-                      axis.text.y = element_text(size = 5.8, lineheight = 0.9))
+                      panel.grid.minor = element_blank(), axis.text.y = element_text(size = 5.6, lineheight = 0.88))
 } else {
   pC <- placeholder("Selection intensity after an architecture change", "RELAX results pending")
 }
@@ -240,56 +256,88 @@ dE <- resid %>% filter(family %in% FAMS, motif_block != "OmegaLoop_E166") %>%
 blocks <- dE %>% distinct(fam_lab, motif_block, pos) %>% group_by(fam_lab, motif_block) %>%
   summarise(x0 = min(pos) - 0.5, x1 = max(pos) + 0.5, .groups = "drop") %>%
   mutate(lab = BLOCK_LAB[motif_block])
-pE <- ggplot(dE, aes(pos, row)) +
-  geom_tile(aes(fill = top_freq), colour = "white", linewidth = 0.5) +
-  geom_text(aes(label = top_residue, colour = ifelse(differs, state, "same")), size = 2.1, fontface = "bold") +
-  geom_vline(data = blocks %>% filter(x0 > 0.5), aes(xintercept = x0), colour = "grey30", linewidth = 0.35) +
+# one sequence logo per class row, letter height = residue frequency (information content in bits would let classes
+# with few sequences look conserved: n = 5 cannot fall below 2 of 4.3 bits; constraint is compared, rarefied, in D);
+# glyph polygons from ggseqlogo, stacked by hand so that rows share the family strips of panel D
+AA <- strsplit("ACDEFGHIKLMNPQRSTVWY", "")[[1]]
+LOGO_H <- 1
+ROW_STEP <- LOGO_H * 1.3
+rows_E <- dE %>% distinct(family, fam_lab, row, state, domain) %>%
+  mutate(key = paste(family, row, sep = "|")) %>%
+  group_by(family) %>% mutate(idx = dense_rank(as.integer(row))) %>% ungroup() %>%
+  mutate(y0 = (idx - 1) * ROW_STEP)
+logo_mats <- lapply(split(dE, paste(dE$family, dE$row, sep = "|")), function(d) {
+  d <- d[order(d$pos), ]
+  m <- matrix(0, length(AA), nrow(d), dimnames = list(AA, NULL))
+  for (j in seq_len(nrow(d))) {
+    for (kv in strsplit(strsplit(d$composition[j], ";")[[1]], ":")) if (kv[1] %in% AA) m[kv[1], j] <- as.numeric(kv[2])
+    m[, j] <- m[, j] / sum(m[, j])
+  }
+  m
+})
+logo <- suppressWarnings(ggseqlogo::geom_logo(logo_mats, method = "prob", seq_type = "aa"))[[1]]$data %>%
+  mutate(key = as.character(seq_group)) %>%
+  inner_join(rows_E, by = "key") %>%
+  left_join(dE %>% distinct(family, position = pos, ref_res), by = c("family", "position")) %>%
+  mutate(y = y + y0, col = ifelse(domain == "Viral" & letter != ref_res, state, "same"))
+yscales_E <- lapply(levels(droplevels(rows_E$fam_lab)), function(f) {
+  r <- rows_E %>% filter(fam_lab == f) %>% arrange(idx)
+  scale_y_continuous(breaks = r$y0 + LOGO_H / 2, labels = as.character(r$row), expand = expansion(add = 0.5))
+})
+pE <- ggplot(logo) +
+  annotate("rect", xmin = 0.5, xmax = 10.5, ymin = -Inf, ymax = Inf, fill = NA) +
+  geom_segment(data = rows_E, aes(x = 0.5, xend = 10.5, y = y0, yend = y0), colour = "grey75", linewidth = 0.25) +
+  geom_rect(data = rows_E, aes(xmin = 0.08, xmax = 0.36, ymin = y0 + 0.25, ymax = y0 + LOGO_H - 0.25,
+                               fill = ifelse(domain == "Viral", state, "none"), colour = state), linewidth = 0.3) +
+  geom_polygon(aes(x, y, group = interaction(key, group_by), fill = col), colour = NA) +
+  geom_vline(data = blocks %>% filter(x0 > 0.5), aes(xintercept = x0), colour = "grey55", linewidth = 0.3,
+             linetype = "22") +
   facet_grid(fam_lab ~ ., scales = "free_y", space = "free_y") +
-  scale_fill_gradient(low = "grey97", high = "grey62", limits = c(0, 1), name = "Frequency of\ntop residue",
-                      breaks = c(0, 0.5, 1)) +
-  scale_colour_manual(values = c(PT_COL, "same" = "grey15"), guide = "none") +
-  scale_x_continuous(breaks = NULL, expand = c(0, 0)) +
-  labs(x = "SxxK   |   SDN / YAN / SxN   |   KTG", y = NULL, title = "Motif-core residues by architecture",
-       subtitle = "coloured: differs from bacterial reference class") +
-  theme_fig + theme(panel.grid = element_blank(), strip.text.y = element_text(angle = 0, size = 5.8),
-                    axis.text.y = element_text(size = 5.6), axis.title.x = element_text(size = 5.8),
-                    legend.position = "bottom", legend.key.width = unit(5, "mm"), legend.key.height = unit(1.8, "mm"),
-                    legend.title = element_text(size = 5.6), legend.margin = margin(0, 0, 0, 0),
-                    legend.box.spacing = unit(0.5, "mm"))
+  ggh4x::facetted_pos_scales(y = yscales_E) +
+  scale_fill_manual(values = c(PT_COL, "same" = "grey20", "none" = "white"), guide = "none") +
+  scale_colour_manual(values = PT_COL, guide = "none") +
+  scale_x_continuous(breaks = c(2.5, 6, 9), labels = BLOCK_LAB[c("Motif1_SXXK", "Motif2_SDN_YAN_SXN", "Motif3_KTG")],
+                     limits = c(0, 10.5), expand = c(0, 0.1)) +
+  labs(x = NULL, y = NULL, title = "Motif-core residues by architecture",
+       subtitle = "letter height = residue frequency\ncoloured: residue differs from the bacterial reference") +
+  theme_fig + theme(panel.grid.major.x = element_blank(), panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(), strip.text.y = element_text(angle = 0, size = 5.8),
+                    axis.text.y = element_text(size = 5.6), axis.text.x = element_text(size = 5.8, colour = "grey15"),
+                    axis.ticks.x = element_blank())
 
 # ---- F: Contrast-FEL --------------------------------------------------------------------------------------------
 if (!is.null(cfel) && nrow(cfel)) {
-  # sites with p < 0.05, split by direction (left: lower dN on Test branches) and distance to the catalytic serine
-  dF <- cfel %>% filter(tier == "primary", p < 0.05) %>% inner_join(SET_INFO, by = "set_id") %>%
-    mutate(set_lab = factor(set_lab, rev(SET_INFO$set_lab)),
-           zone = ifelse(!is.na(ref_dist_ser_A) & ref_dist_ser_A < 10, "< 10 Å from Ser", "≥ 10 Å"),
+  # sites with p < 0.05, split by direction (left: lower dN on Test branches) and distance to the catalytic serine;
+  # same rows as C
+  dF <- cfel %>% filter(tier %in% c("primary", "contrast"), p < 0.05) %>% inner_join(SET_INFO, by = "set_id") %>%
+    mutate(zone = ifelse(!is.na(ref_dist_ser_A) & ref_dist_ser_A < 10, "< 10 Å from Ser", "≥ 10 Å"),
            zone = factor(zone, c("< 10 Å from Ser", "≥ 10 Å"))) %>%
-    count(set_lab, state, shift, zone) %>%
+    count(set_id, y, state, shift, zone) %>%
     mutate(x = ifelse(shift == "lower_in_test", -n, n))
-  tot <- cfel %>% filter(tier == "primary") %>% inner_join(SET_INFO, by = "set_id") %>%
-    group_by(set_lab = factor(set_lab, rev(SET_INFO$set_lab))) %>%
+  tot <- cfel %>% filter(tier %in% c("primary", "contrast")) %>% inner_join(SET_INFO, by = "set_id") %>%
+    group_by(set_id, y) %>%
     summarise(lo = sum(p < 0.05 & shift == "lower_in_test"), hi = sum(p < 0.05 & shift == "higher_in_test"),
               n = n(), .groups = "drop")
-  xm <- max(c(tot$lo, tot$hi)) * 1.25
-  pF <- ggplot(dF, aes(x, set_lab)) +
-    geom_col(aes(fill = state, alpha = zone), width = 0.62, colour = "white", linewidth = 0.2) +
+  xm <- max(c(tot$lo, tot$hi)) * 1.3
+  pF <- ggplot(dF, aes(x, y)) +
+    geom_col(aes(fill = state, alpha = zone), width = 0.62, colour = "white", linewidth = 0.2, orientation = "y") +
     geom_vline(xintercept = 0, linewidth = 0.35, colour = "grey40") +
-    geom_text(data = tot, aes(x = -lo, label = lo), hjust = 1.25, size = 1.9, colour = "grey15") +
-    geom_text(data = tot, aes(x = hi, label = hi), hjust = -0.35, size = 1.9, colour = "grey15") +
-    geom_text(data = tot, aes(x = xm, label = sprintf("of %d", n)), hjust = 1, size = 1.6, colour = "grey50") +
-    annotate("text", x = -xm * 0.98, y = nrow(tot) + 0.85, label = "← lower dN on Test", hjust = 0, size = 1.9,
-             colour = "grey35") +
-    annotate("text", x = xm * 0.98, y = nrow(tot) + 0.85, label = "higher →", hjust = 1, size = 1.9,
+    geom_text(data = tot, aes(x = -lo, label = lo), hjust = 1.25, size = 1.8, colour = "grey15") +
+    geom_text(data = tot, aes(x = hi, label = hi), hjust = -0.35, size = 1.8, colour = "grey15") +
+    geom_text(data = tot, aes(x = xm, label = sprintf("of %d", n)), hjust = 1, size = 1.55, colour = "grey50") +
+    annotate("text", x = -xm * 0.98, y = ROW_LIM[2] - 0.05, label = "← lower dN on Test", hjust = 0, vjust = 1,
+             size = 1.8, colour = "grey35") +
+    annotate("text", x = xm * 0.98, y = ROW_LIM[2] - 0.05, label = "higher →", hjust = 1, vjust = 1, size = 1.8,
              colour = "grey35") +
     scale_fill_manual(values = PT_COL, guide = "none") +
     scale_alpha_manual(values = c("< 10 Å from Ser" = 1, "≥ 10 Å" = 0.45), name = NULL) +
-    scale_x_continuous(limits = c(-xm, xm), labels = abs) +
-    scale_y_discrete(expand = expansion(add = c(0.5, 1.1))) +
-    coord_cartesian(clip = "off") +
+    scale_x_continuous(labels = abs) +
+    scale_y_continuous(breaks = SET_INFO$y, labels = SET_INFO$set_lab, expand = c(0, 0)) +
+    coord_cartesian(xlim = c(-xm, xm), ylim = ROW_LIM, clip = "off") +
     labs(x = "Sites with shifted selection (Contrast-FEL p < 0.05)", y = NULL, title = "Where selection shifted",
-         subtitle = "Test vs Reference branches; same sets as C") +
+         subtitle = "Test vs Reference branches; same comparisons as C") +
     guides(alpha = guide_legend(override.aes = list(fill = "grey30"))) +
-    theme_fig + theme(panel.grid.major.y = element_blank(), axis.text.y = element_text(size = 5.8, lineheight = 0.9),
+    theme_fig + theme(panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
+                      axis.text.y = element_text(size = 5.6, lineheight = 0.88),
                       legend.position = "bottom", legend.margin = margin(0, 0, 0, 0),
                       legend.box.spacing = unit(0.5, "mm"))
 } else {
@@ -307,6 +355,6 @@ save_fig <- function(fig, stem, h) {
 tag <- function(p, l) p + labs(tag = l) + theme(plot.tag.position = c(0, 1), plot.tag = element_text(hjust = 0, vjust = 1))
 row <- function(a, b, w) wrap_elements(full = (a | b) + plot_layout(widths = w))
 fig3 <- wrap_plots(row(tag(pA, "A"), tag(pB, "B"), c(1.25, 1)),
-                   row(tag(pC, "C"), tag(pD, "D"), c(1.15, 1)),
+                   row(tag(pC, "C"), tag(pD, "D"), c(1.3, 1)),
                    row(tag(pE, "E"), tag(pF, "F"), c(1, 1.1)), ncol = 1, heights = c(0.85, 1, 1.25))
 save_fig(fig3, file.path(OUT, "Fig3_Selection_And_Architecture"), 225)
