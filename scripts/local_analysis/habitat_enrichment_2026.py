@@ -238,10 +238,12 @@ def main() -> None:
     u["confidence"] = rec["Confidence"].fillna("").values
     u["habitat"] = [habitat_category(x) if ok else "Unclassified" for x, ok in zip(rec["Ecosystem classification"].values, u["in_imgvr_record"])]
     u["viral_phylum"] = [rank(x, "p") or "Unassigned" for x in rec["Taxonomic classification"].values]
+    u["viral_class"] = [rank(x, "c") or "Unassigned" for x in rec["Taxonomic classification"].values]
+    u["topology"] = rec["Topology"].fillna("").values
     u["host_phylum"] = [host_phylum(x) for x in rec["Host taxonomy prediction"].values]
     u["host_method"] = rec["Host prediction method"].fillna("").values
     # MOSAiC vMAGs have no IMG/VR record: habitat from the GOLD biosample ecosystem of their metagenome,
-    # viral phylum from the geNomad taxonomy of the genomic-context table
+    # viral phylum/class from the geNomad taxonomy of the genomic-context table
     mos = u["source"] == "MOSAiC"
     if mos.any():
         oid = u.loc[mos, "uvig"].str.split("_").str[1]
@@ -251,6 +253,21 @@ def main() -> None:
         nb["uvig"] = nb["uid"].str.split("|").str[0]
         tax = nb.drop_duplicates("uvig").set_index("uvig")["genomad_taxonomy"]
         u.loc[mos, "viral_phylum"] = [genomad_phylum(tax.get(x, "")) for x in u.loc[mos, "uvig"]]
+        u.loc[mos, "viral_class"] = [
+            (str(tax.get(x, "")).split(";")[4] if len(str(tax.get(x, "")).split(";")) > 4 and str(tax.get(x, "")).split(";")[4]
+             else ("Caudoviricetes" if str(tax.get(x, "")).lower().endswith("caudoviricetes") else "Unassigned"))
+            for x in u.loc[mos, "uvig"]
+        ]
+        u.loc[mos, "topology"] = "Linear"
+
+    def viral_lineage_label(phylum: str, vclass: str, topo: str) -> str:
+        if phylum == "Uroviricota" or vclass == "Caudoviricetes":
+            return "Caudoviricetes, provirus" if topo == "Provirus" else "Caudoviricetes, free"
+        if phylum == "Nucleocytoviricota" or vclass == "Megaviricetes":
+            return "Megaviricetes"
+        return "Hofneiviricota / other"
+
+    u["viral_lineage"] = [viral_lineage_label(p, c, t) for p, c, t in zip(u["viral_phylum"], u["viral_class"], u["topology"])]
     for f in FAMILIES:
         u[f] = u["families"].map(lambda s, f=f: f in s)
     u["carries_main_family"] = u[MAIN_FAMILIES].any(axis=1)
@@ -259,7 +276,7 @@ def main() -> None:
 
     # ---- Fig 1D flows: every curated SBL-carrying UViG (all confidence levels); the figure keeps carries_main_family
     flows = (u.assign(n_families=u["families"].map(len))
-               .groupby(["habitat", "viral_phylum", "host_phylum", "confidence", "carries_main_family"], dropna=False)
+               .groupby(["habitat", "viral_phylum", "viral_lineage", "host_phylum", "confidence", "carries_main_family"], dropna=False)
                .agg(n_uvig=("uvig", "size"), **{f"n_{f}": (f, "sum") for f in FAMILIES})
                .reset_index().sort_values("n_uvig", ascending=False))
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -306,6 +323,62 @@ def main() -> None:
                                   False)
     senr = pd.DataFrame(srows)
     senr.to_csv(OUT_DIR / "Habitat_Enrichment_By_Architecture_State_2026.tsv", sep="\t", index=False)
+
+    # ---- Fig 1C stratification: sequence and UViG viral-lineage breakdown per architecture state x phylum scope
+    u_idx = u.set_index("uvig")
+    arch["viral_phylum"] = arch["uvig"].map(u_idx["viral_phylum"]).fillna("Unassigned")
+    arch["viral_lineage"] = arch["uvig"].map(u_idx["viral_lineage"]).fillna("Hofneiviricota / other")
+    u_main = u[u["carries_main_family"]].copy()
+    u_main["states"] = u_main["uvig"].map(states_by_uvig).map(lambda s: s if isinstance(s, set) else set())
+    strat_specs = [
+        ("All_SBL", "Uroviricota"),
+        ("All_SBL", "Nucleocytoviricota"),
+        ("Hydrolytic", "Uroviricota"),
+        ("Virion_fusion", "Uroviricota"),
+        ("Surface_lysis_fusion", "Uroviricota"),
+        ("Complete_PBP", "Uroviricota"),
+        ("SBL_only", "Uroviricota"),
+        ("SBL_only", "Nucleocytoviricota"),
+        ("All_SBL", "All"),
+        ("Hydrolytic", "All"),
+        ("Complete_PBP", "All"),
+        ("SBL_only", "All"),
+        ("All_SBL", "Hofneiviricota"),
+    ]
+    strat_rows = []
+    for grp, pscope in strat_specs:
+        aseq = arch if grp == "All_SBL" else arch[arch["state"] == grp]
+        auvig = u_main[u_main["states"].map(lambda s, g=grp: g == "All_SBL" or g in s)]
+        if pscope != "All":
+            aseq = aseq[aseq["viral_phylum"] == pscope]
+            auvig = auvig[auvig["viral_phylum"] == pscope]
+        ahc = auvig[auvig["confidence"] == "High-confidence"]
+        vc_all = auvig["viral_lineage"].value_counts()
+        vc_hc = ahc["viral_lineage"].value_counts()
+        strat_rows.append({
+            "row_id": f"{grp}__{pscope}",
+            "group": grp,
+            "phylum_scope": pscope,
+            "n_seq_PF00144": int((aseq["family"] == "PF00144").sum()),
+            "n_seq_PF00905": int((aseq["family"] == "PF00905").sum()),
+            "n_seq_PF13354": int((aseq["family"] == "PF13354").sum()),
+            "n_seq_total": int(len(aseq)),
+            "n_uvig_all": int(len(auvig)),
+            "n_uvig_hc": int(len(ahc)),
+            "n_all_free": int(vc_all.get("Caudoviricetes, free", 0)),
+            "n_all_provirus": int(vc_all.get("Caudoviricetes, provirus", 0)),
+            "n_all_megaviricetes": int(vc_all.get("Megaviricetes", 0)),
+            "n_all_hofneiviricota": int((auvig["viral_phylum"] == "Hofneiviricota").sum()),
+            "n_all_other": int((~auvig["viral_phylum"].isin(["Uroviricota", "Nucleocytoviricota", "Hofneiviricota"])).sum()),
+            "n_hc_free": int(vc_hc.get("Caudoviricetes, free", 0)),
+            "n_hc_provirus": int(vc_hc.get("Caudoviricetes, provirus", 0)),
+            "n_hc_megaviricetes": int(vc_hc.get("Megaviricetes", 0)),
+            "n_hc_hofneiviricota": int((ahc["viral_phylum"] == "Hofneiviricota").sum()),
+            "n_hc_other": int((~ahc["viral_phylum"].isin(["Uroviricota", "Nucleocytoviricota", "Hofneiviricota"])).sum()),
+        })
+    pd.DataFrame(strat_rows).to_csv(OUT_DIR / "Architecture_Viral_Lineage_Stratification_2026.tsv", sep="\t", index=False)
+    u[["uvig", "viral_phylum", "viral_class", "viral_lineage"]].to_csv(
+        OUT_DIR / "UViG_Viral_Lineage_Map_2026.tsv", sep="\t", index=False)
 
     # ---- Fig 1C composition: functional class of the curated rows and host phylum of the UViGs, per family
     comp = []
