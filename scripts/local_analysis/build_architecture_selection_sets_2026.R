@@ -8,7 +8,7 @@
 #
 # Sets (tips taken from the primary ASR tree; codon sequences from the verified HMM-anchored codon alignments, whose
 # columns are the Pfam HMM match states, so col_map gives the HMM column directly):
-#   PF00144_VirionFusion     maximal all-viral clade n3035 (44 SBL-only, 22 virion-fusion tips; all six virion-fusion
+#   PF00144_VirionFusion     maximal all-viral clade n3035 (41 coded SBL-only, 22 virion-fusion tips; all six virion-fusion
 #                            gains of PF00144 fall inside it) plus its two-tip sister.
 #                            Test = branches leading to a virion-fusion node / tip; Reference = all other branches.
 #   PF13354_Fused            maximal all-viral clade n2375 (virion fusion, envelope-binding / lytic fusion, SBL only)

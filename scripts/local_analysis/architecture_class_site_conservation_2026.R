@@ -5,7 +5,8 @@
 # For every family x domain (viral / bacterial) x reconstructed architecture state with >= 8 tips on the primary ASR
 # tree, amino-acid Shannon entropy is computed per Pfam HMM column from the verified codon alignment (translated;
 # columns are HMM match states). Entropy depends on sample size, so each group is rarefied to 8 sequences (500 draws)
-# and every statistic is the mean over draws, with the 2.5 / 97.5 % quantiles across draws as interval.
+# and every statistic is the mean over draws, with the 2.5 / 97.5 % quantiles across draws as interval. Viral SBL_only
+# tips encoded by partial ORFs (asr_exclude in the tip states) have an unknown architecture and are left out.
 #   H_motif      mean entropy over the catalytic motif core columns (PerSite_Domain_Selection_Metrics_2026.tsv,
 #                in_catalytic_motif_core: SxxK, SDN / YAN / SxN, KTG; PF13354 also the omega-loop E166 block)
 #   H_background mean entropy over all other columns with >= 50 % occupancy in the group
@@ -75,6 +76,8 @@ for (fam in c("PF00144", "PF00905", "PF13354")) {
   motif_cols <- ps[in_catalytic_motif_core == TRUE, hmm_col]
   motif_block <- setNames(ps[in_catalytic_motif_core == TRUE, motif_role], motif_cols)
   ts <- ts[tip %in% rownames(aa)]
+  # viral SBL_only tips encoded by partial ORFs have an unknown architecture (missing data in the ASR): left out
+  if ("asr_exclude" %in% names(ts)) ts <- ts[!as.character(asr_exclude) %in% c("TRUE", "True")]
   for (g in split(ts, by = c("domain", "state"))) {
     if (nrow(g) >= 5) {  # residue composition at every motif column (groups of >= 5 tips, not rarefied)
       for (j in motif_cols) {

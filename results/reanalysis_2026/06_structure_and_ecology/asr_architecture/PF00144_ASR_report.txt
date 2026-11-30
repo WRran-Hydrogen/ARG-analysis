@@ -6,67 +6,68 @@
   SBL_only                  1184   371
   Surface_lysis_fusion        10     4
   Virion_fusion                0    22
-Model fit (AIC): ER 1458.6, SYM 1221.6; best = SYM
+Partial-ORF SBL_only tips treated as missing data: 33
+Model fit (AIC): ER 1530.4, SYM 1292.5; best = SYM
 Gains of fused states (primary run; mean [95%] total / mean within viral clades):
-  -> Virion_fusion             6.0 [6-6],   6.0 within viral clades (share 1.00); losses   0.0 (  0.0 within viral clades)
-  -> Surface_lysis_fusion      8.1 [8-9],   4.0 within viral clades (share 0.50); losses   0.1 (  0.0 within viral clades)
-  -> Other                    98.6 [91-105.025],  13.0 within viral clades (share 0.13); losses  31.9 (  7.1 within viral clades)
+  -> Virion_fusion             6.0 [5-6],   6.0 within viral clades (share 1.00); losses   0.1 (  0.1 within viral clades)
+  -> Surface_lysis_fusion      8.0 [8-9],   4.0 within viral clades (share 0.50); losses   0.1 (  0.0 within viral clades)
+  -> Other                    97.4 [89.975-104],  12.7 within viral clades (share 0.13); losses  30.9 (  5.5 within viral clades)
 Maximal all-viral clades with fused tips (stem = bacterial-viral junction):
-   clade_node n_viral_tips                   tip_states stem_top_state
-         3035           66 SBL_only:44;Virion_fusion:22       SBL_only
-         2331           18          Other:1;SBL_only:17       SBL_only
-         3710           14          Other:1;SBL_only:13       SBL_only
-         1939            3           Other:2;SBL_only:1       SBL_only
-         2528            3           Other:1;SBL_only:2       SBL_only
-         2612            2           Other:1;SBL_only:1          Other
-         3119            2           Other:1;SBL_only:1       SBL_only
-         3429            2           Other:1;SBL_only:1       SBL_only
-           63            1                      Other:1       SBL_only
-           69            1                      Other:1       SBL_only
-           85            1                      Other:1          Other
-          206            1                      Other:1       SBL_only
-          208            1       Surface_lysis_fusion:1       SBL_only
-          602            1                      Other:1       SBL_only
-          707            1                      Other:1          Other
-         1350            1                      Other:1       SBL_only
-         1535            1       Surface_lysis_fusion:1       SBL_only
-         1593            1                      Other:1          Other
-         1595            1                      Other:1          Other
-         1657            1                      Other:1       SBL_only
-         1682            1       Surface_lysis_fusion:1       SBL_only
-         1695            1       Surface_lysis_fusion:1       SBL_only
-   stem_P_SBL_only stem_P_fused_tipstate      crown_top_state
-             1.000                 0.000             SBL_only
-             1.000                 0.000             SBL_only
-             1.000                 0.000             SBL_only
-             1.000                 0.000             SBL_only
-             1.000                 0.000             SBL_only
-             0.035                 0.965                Other
-             0.995                 0.005             SBL_only
-             1.000                 0.000             SBL_only
-             0.990                 0.010                Other
-             0.805                 0.195                Other
-             0.050                 0.950                Other
-             0.830                 0.170                Other
-             1.000                 0.000 Surface_lysis_fusion
-             1.000                 0.000                Other
-             0.000                 1.000                Other
-             0.990                 0.010                Other
-             1.000                 0.000 Surface_lysis_fusion
-             0.000                 1.000                Other
-             0.000                 1.000                Other
-             0.975                 0.025                Other
-             1.000                 0.000 Surface_lysis_fusion
-             1.000                 0.000 Surface_lysis_fusion
+   clade_node n_viral_tips                                         tip_states
+         3035           66 Partial_ORF_missing:3;SBL_only:41;Virion_fusion:22
+         2331           18                                Other:1;SBL_only:17
+         3710           14                                Other:1;SBL_only:13
+         1939            3                      Other:2;Partial_ORF_missing:1
+         2528            3                                 Other:1;SBL_only:2
+         2612            2                      Other:1;Partial_ORF_missing:1
+         3119            2                                 Other:1;SBL_only:1
+         3429            2                                 Other:1;SBL_only:1
+           63            1                                            Other:1
+           69            1                                            Other:1
+           85            1                                            Other:1
+          206            1                                            Other:1
+          208            1                             Surface_lysis_fusion:1
+          602            1                                            Other:1
+          707            1                                            Other:1
+         1350            1                                            Other:1
+         1535            1                             Surface_lysis_fusion:1
+         1593            1                                            Other:1
+         1595            1                                            Other:1
+         1657            1                                            Other:1
+         1682            1                             Surface_lysis_fusion:1
+         1695            1                             Surface_lysis_fusion:1
+   stem_top_state stem_P_SBL_only stem_P_fused_tipstate      crown_top_state
+         SBL_only           1.000                 0.000             SBL_only
+         SBL_only           1.000                 0.000             SBL_only
+         SBL_only           1.000                 0.000             SBL_only
+         SBL_only           0.995                 0.005                Other
+         SBL_only           1.000                 0.000             SBL_only
+            Other           0.005                 0.995                Other
+         SBL_only           0.990                 0.010             SBL_only
+         SBL_only           1.000                 0.000             SBL_only
+         SBL_only           1.000                 0.000                Other
+         SBL_only           0.785                 0.215                Other
+            Other           0.050                 0.950                Other
+         SBL_only           0.765                 0.235                Other
+         SBL_only           1.000                 0.000 Surface_lysis_fusion
+         SBL_only           1.000                 0.000                Other
+            Other           0.000                 1.000                Other
+         SBL_only           1.000                 0.000                Other
+         SBL_only           1.000                 0.000 Surface_lysis_fusion
+            Other           0.000                 1.000                Other
+            Other           0.000                 1.000                Other
+         SBL_only           0.980                 0.020                Other
+         SBL_only           1.000                 0.000 Surface_lysis_fusion
+         SBL_only           1.000                 0.000 Surface_lysis_fusion
    crown_P_fused_tipstate
                     0.000
                     0.000
                     0.000
-                    0.090
+                    0.930
                     0.000
-                    0.955
+                    1.000
+                    0.010
                     0.015
-                    0.025
                     1.000
                     1.000
                     1.000
@@ -81,8 +82,4 @@ Maximal all-viral clades with fused tips (stem = bacterial-viral junction):
                     1.000
                     1.000
                     1.000
-Sensitivity (contig-edge SBL_only viral tips uncertain): gains of fused states
-  -> Virion_fusion             6.3 total,   6.3 within viral clades
-  -> Surface_lysis_fusion      8.4 total,   4.4 within viral clades
-  -> Other                   102.5 total,  18.4 within viral clades
-Run time: 6.1 min
+Run time: 10.2 min
