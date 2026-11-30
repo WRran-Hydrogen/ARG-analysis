@@ -1,0 +1,12 @@
+test	frozen	model_group	n_models	partner_definition	models_with_interface	set_id	direction	n_tested_mapped	n_sig	n_sig_ever_interface	mean_freq_sig	mean_freq_null	mean_freq_all_tested	ratio	p_enriched	p_depleted	sig_cols_interface
+P1	True	PF00144_VF_all	21	frozen	13	PF00144_VirionFusion_bact	lower_in_test	289	52	6	0.0213	0.017	0.0145	1.25	0.28217178282171784	0.7212278772122788	22,26,71,72,74,162
+P1_Clayout	True	PF00144_VF_Clayout	16	frozen	12	PF00144_VirionFusion_bact	lower_in_test	289	52	4	0.0252	0.0206	0.0175	1.22	0.32996700329967005	0.7001299870012999	71,72,74,162
+P2	True	PF00144_VF_all	21	frozen	13	PF00144_VirionFusion_bact	higher_in_test	289	20	1	0.0026	0.0141	0.0145	0.19	0.7854214578542146	0.28347165283471654	83
+P2_Clayout	True	PF00144_VF_Clayout	16	frozen	12	PF00144_VirionFusion_bact	higher_in_test	289	20	1	0.0033	0.017	0.0175	0.2	0.6623337666233376	0.36566343365663434	83
+S1_withinviral	False	PF00144_VF_all	21	frozen	13	PF00144_VirionFusion	lower_in_test	289	8	1	0.0476	0.0153	0.0145	3.11	0.1456854314568543	0.9255074492550744	72
+S2_PF13354_lower	False	PF13354_VF_TMPwindow	9	frozen	0	PF13354_Fused	lower_in_test	238	20	0	0.0	0.0	0.0		1.0	1.0	
+S3_PF13354_higher	False	PF13354_VF_TMPwindow	9	frozen	0	PF13354_Fused	higher_in_test	238	8	0	0.0	0.0	0.0		1.0	1.0	
+S4_P1_loosePartner	False	PF00144_VF_all	21	loose	21	PF00144_VirionFusion_bact	lower_in_test	289	52	22	0.2017	0.1233	0.116	1.64	0.0065993400659934	0.9935006499350065	11,22,26,28,31,71,72,74,140,142,280,282,286,291,293,297,300,301,302,308,312,313
+S5_P2_loosePartner	False	PF00144_VF_all	21	loose	21	PF00144_VirionFusion_bact	higher_in_test	289	20	6	0.0889	0.1152	0.116	0.77	0.6657334266573343	0.3344665533446655	34,83,251,253,267,268
+S6_P1_loose_beyond10	False	PF00144_VF_all	21	loose_beyond10	18	PF00144_VirionFusion_bact	lower_in_test	289	52	15	0.0892	0.0702	0.0665	1.27	0.1586841315868413	0.8414158584141586	22,26,28,31,71,72,74,140,142,280,282,297,300,301,302
+S7_P1_loose_beyond20	False	PF00144_VF_all	21	loose_beyond20	14	PF00144_VirionFusion_bact	lower_in_test	289	52	4	0.0204	0.0318	0.0294	0.64	0.8635136486351365	0.13688631136886312	71,72,74,280

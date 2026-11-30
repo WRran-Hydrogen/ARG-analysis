@@ -34,3 +34,9 @@ scratch/
 *.pjs
 *.pdb.bak
 Rplots.pdf
+
+# Raw AlphaFold Server downloads (MSAs + PAE matrices, ~0.5 GB; archived with the structure models on Figshare)
+results/reanalysis_2026/07_structure_fig4/af3_server_results/*.zip
+# Per-model full_data JSON (PAE + contact matrices, ~0.3 GB) from the extracted downloads; same Figshare archive.
+# model_0.cif, summary_confidences and job_request stay tracked.
+results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted/*/*_full_data_*.json
