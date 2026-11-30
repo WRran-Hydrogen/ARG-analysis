@@ -11,10 +11,13 @@
 #   Architecture_ContrastFEL_Sites_2026.tsv   one row per set x codon site: HMM column, motif role, omega of Test and
 #                                             Reference branches (beta / alpha), p and q of the Test-vs-Reference
 #                                             contrast, distance to the catalytic serine and RSA
-#                                             (PerSite_3D_Biophysics_2026.tsv, reference crystal structure)
+#                                             (PerSite_3D_Biophysics_2026.tsv, reference crystal structure), residue
+#                                             composition of Test and Reference tips, and ser_codon_box_switch: Ser in
+#                                             every sequence but coded by both TCN and AGY, so beta > 0 can arise
+#                                             without any amino-acid change (MG94 routes AGY <-> TCN via Thr / Cys)
 #
 # Inputs : results/reanalysis_2026/05_selection_pressure/architecture_sets/<set_id>/{relax.json, contrast_fel.json,
-#          col_map.tsv}, architecture_selection_tasks{,_shallow,_contrast}.tsv, Architecture_Sets_Saturation_2026.tsv;
+#          col_map.tsv, codon.fna, branch_labels.tsv}, architecture_selection_tasks{,_shallow,_contrast}.tsv, Architecture_Sets_Saturation_2026.tsv;
 #          results/reanalysis_2026/06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv
 # Run    : Rscript scripts/local_analysis/summarize_architecture_hyphy_2026.R
 # ==============================================================================
@@ -41,6 +44,54 @@ sat <- if (file.exists(sat_file)) fread(sat_file)[, .(set_id = dataset, median_d
                                                       pos3_unsaturated_sym)] else NULL
 
 read_json_safe <- function(f) if (file.exists(f) && file.size(f) > 0) fromJSON(f, simplifyVector = FALSE) else NULL
+
+# ---- amino-acid states behind each Contrast-FEL site ------------------------------------------------------------
+# Serine has two codon boxes (TCN and AGY) that no single-nucleotide change connects. Under MG94 an AGY <-> TCN switch
+# passes through a Thr or Cys intermediate, so a site that is Ser in every sequence can still get beta > 0 and a
+# Contrast-FEL call. Such sites are flagged (ser_codon_box_switch) together with the per-group residue composition.
+nt <- c("T", "C", "A", "G")
+gc <- expand.grid(n3 = nt, n2 = nt, n1 = nt, stringsAsFactors = FALSE)
+GENETIC <- setNames(strsplit("FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG", "")[[1]],
+                    paste0(gc$n1, gc$n2, gc$n3))
+stopifnot(GENETIC[["ATG"]] == "M", GENETIC[["TGG"]] == "W", GENETIC[["AGC"]] == "S", GENETIC[["TCA"]] == "S")
+GENETIC[c("TAA", "TAG", "TGA")] <- NA  # stop codons count as missing
+read_fasta <- function(f) {
+  l <- readLines(f, warn = FALSE)
+  h <- grep("^>", l)
+  setNames(vapply(seq_along(h), function(i) {
+    e <- if (i < length(h)) h[i + 1] - 1 else length(l)
+    if (e > h[i]) toupper(paste(trimws(l[(h[i] + 1):e]), collapse = "")) else ""
+  }, ""), sub("^>(\\S+).*", "\\1", l[h]))
+}
+comp <- function(x) {
+  x <- x[!is.na(x)]
+  if (!length(x)) return("")
+  tb <- sort(table(x), decreasing = TRUE)
+  paste(sprintf("%s:%d", names(tb), as.integer(tb)), collapse = ";")
+}
+site_states <- function(d, n_sites) {
+  f <- file.path(d, "codon.fna")
+  bl_f <- file.path(d, "branch_labels.tsv")
+  if (!file.exists(f) || !file.exists(bl_f)) return(NULL)
+  s <- read_fasta(f)
+  if (any(nchar(s) != 3 * n_sites)) stop(d, ": codon alignment width differs from the Contrast-FEL site count")
+  bl <- fread(bl_f)
+  bl <- bl[as.logical(is_tip)]
+  grp <- setNames(bl$group, bl$hyphy_name)[names(s)]
+  starts <- seq(1, 3 * n_sites, 3)
+  cod <- t(vapply(s, function(x) substring(x, starts, starts + 2), character(n_sites)))
+  aa <- matrix(GENETIC[cod], nrow = nrow(cod))
+  box <- ifelse(!is.na(aa) & aa == "S", ifelse(substr(cod, 1, 2) == "AG", "AGY", "TCN"), NA_character_)
+  rbindlist(lapply(seq_len(n_sites), function(j) {
+    a <- aa[, j]
+    inv_ser <- length(unique(na.omit(a))) == 1 && identical(unique(na.omit(a)), "S")
+    data.table(aa_test = comp(a[grp %in% "Test"]), aa_reference = comp(a[grp %in% "Reference"]),
+               aa_invariant = length(unique(na.omit(a))) == 1,
+               ser_codon_box_switch = inv_ser && all(c("AGY", "TCN") %in% box[, j]),
+               ser_box_test = if (inv_ser) comp(box[grp %in% "Test", j]) else "",
+               ser_box_reference = if (inv_ser) comp(box[grp %in% "Reference", j]) else "")
+  }))
+}
 
 rate_dist <- function(rd) {
   # list of {"omega", "proportion"} -> "omega:pct;..." and the mean omega
@@ -103,6 +154,8 @@ for (i in seq_len(nrow(tasks))) {
     out[, omega_test := ifelse(alpha > 0, beta_test / alpha, NA_real_)]
     out[, omega_reference := ifelse(alpha > 0, beta_reference / alpha, NA_real_)]
     out[, shift := fifelse(beta_test > beta_reference, "higher_in_test", "lower_in_test")]
+    ss <- site_states(d, nrow(m))
+    if (!is.null(ss)) out <- cbind(out, ss)
     site_rows[[length(site_rows) + 1]] <- out
   }
 }

@@ -17,6 +17,9 @@
 #   D  Contrast-FEL sites whose dN differs between Test and Reference branches: dark = q < 0.2, light = p < 0.05 only;
 #      left = lower on Test. Labels: sites at q < 0.2 (at p < 0.05). Right: sites among the p < 0.05 shifts with
 #      omega > 1 on Test branches.
+#      Sites flagged ser_codon_box_switch are left out (Ser in every sequence, coded by both TCN and AGY: MG94 scores
+#      the switch as beta > 0 through a Thr / Cys intermediate although no residue changes; 4 sites at p < 0.05,
+#      all catalytic serines).
 #
 # Inputs : results/reanalysis_2026/05_selection_pressure/architecture_sets/{Architecture_RELAX_Summary_2026.tsv,
 #          Architecture_RELAX_Omega_Classes_2026.tsv, Architecture_ContrastFEL_Sites_2026.tsv}
@@ -68,6 +71,7 @@ fmt_q <- function(q) sub("^p", "q", fmt_p(q))
 relax <- read_tsv(file.path(ARCH, "Architecture_RELAX_Summary_2026.tsv"), show_col_types = FALSE)
 omc <- read_tsv(file.path(ARCH, "Architecture_RELAX_Omega_Classes_2026.tsv"), show_col_types = FALSE)
 cfel <- read_tsv(file.path(ARCH, "Architecture_ContrastFEL_Sites_2026.tsv"), show_col_types = FALSE)
+cfel <- cfel %>% filter(!coalesce(as.logical(ser_codon_box_switch), FALSE))  # serine codon-box artefacts (header)
 shal_tasks <- read_tsv(file.path(ARCH, "architecture_selection_tasks_shallow.tsv"), show_col_types = FALSE)
 
 SET_INFO <- tribble(

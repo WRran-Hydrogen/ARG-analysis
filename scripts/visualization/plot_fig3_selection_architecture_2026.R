@@ -26,6 +26,9 @@
 #   F  Contrast-FEL for the four comparisons of C: number of sites whose dN differs between Test and Reference
 #      branches (p < 0.05), left = lower on Test branches, right = higher; dark = within 10 Å of the catalytic serine
 #      (reference crystal structure).
+#      Sites flagged ser_codon_box_switch are left out (Ser in every sequence, coded by both TCN and AGY: MG94 scores
+#      the switch as beta > 0 through a Thr / Cys intermediate although no residue changes; 4 sites at p < 0.05,
+#      all catalytic serines).
 #
 # Inputs (results/reanalysis_2026/):
 #   05_selection_pressure/PerSite_Domain_Selection_Metrics_2026.tsv, Catalytic_Motif_Purifying_Proof_2026.tsv
@@ -110,6 +113,7 @@ proof <- read_tsv(file.path(SEL, "Catalytic_Motif_Purifying_Proof_2026.tsv"), sh
 relax <- read_opt(file.path(ARCH, "Architecture_RELAX_Summary_2026.tsv"))
 omc <- read_opt(file.path(ARCH, "Architecture_RELAX_Omega_Classes_2026.tsv"))
 cfel <- read_opt(file.path(ARCH, "Architecture_ContrastFEL_Sites_2026.tsv"))
+if (!is.null(cfel)) cfel <- cfel %>% filter(!coalesce(as.logical(ser_codon_box_switch), FALSE))  # serine codon-box artefacts (header)
 cons <- read_tsv(file.path(ARCH, "Architecture_Class_Site_Constraint_2026.tsv"), show_col_types = FALSE)
 resid <- read_tsv(file.path(ARCH, "Architecture_Class_Motif_Residues_2026.tsv"), show_col_types = FALSE)
 
