@@ -119,11 +119,14 @@ CL0013_HMM_LENS = {
     "PF27310": 188,
 }
 
-# Calibrated 1-based HMM match-state windows from CARD Class A/C/D prototypes
+# Calibrated 1-based HMM match-state windows from CARD Class A/C/D prototypes.
+# PF00905 m2 is the PBP SxN at match states 102-104 (consensus "Ssn"); the earlier (119, 140)
+# window missed it and caught the downstream Class D region instead. Class D YGN is still
+# read from omega_w.
 MOTIF_WINDOWS = {
     "PF00144": {"m1": (49, 62), "m2": (137, 154), "omega_e": None, "omega_w": None, "m3": (269, 300)},
     "PF13354": {"m1": (37, 49), "m2": (98, 110), "omega_e": (126, 149), "omega_w": None, "m3": (198, 214)},
-    "PF00905": {"m1": (37, 52), "m2": (119, 140), "omega_e": None, "omega_w": (119, 175), "m3": (229, 252)},
+    "PF00905": {"m1": (37, 52), "m2": (102, 104), "omega_e": None, "omega_w": (119, 175), "m3": (229, 252)},
 }
 
 TIER_PRIORITY = {

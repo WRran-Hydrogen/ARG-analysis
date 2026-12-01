@@ -16,6 +16,7 @@ from __future__ import annotations
 import math
 import os
 import re
+import shutil
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -55,6 +56,15 @@ OUT_DIR = RES_DIR / "06_structure_and_ecology"
 
 PDB_DIR = DATA_DIR / "structures" / "ProteinStructure"
 REF_PDB_DIR = DATA_DIR / "structures" / "ref_pdbs"
+HMM_DIR = DATA_DIR / "hmm_models"
+HMMALIGN_BIN = (
+    shutil.which("hmmalign")
+    or shutil.which("hmmalign", path=str(Path(sys.executable).parent))
+    or "/usr/bin/hmmalign"
+)
+# Consecutive CA atoms further apart than this are a chain break (unresolved residues)
+CA_BREAK_A = 4.2
+MAX_BREAK_PAD = 300
 MAXCC_NWK = DATA_DIR / "phylogeny" / "maxcc.nwk"
 MOTIF_NODE = DATA_DIR / "motifs" / "motif_node.csv"
 MOTIF_EDGE = DATA_DIR / "motifs" / "motif_edge.csv"
@@ -328,44 +338,89 @@ def _align_pdb_to_hmm_msa(pdb_seq: str, msa_aa: str) -> tuple[dict[int, int], fl
     return mapping, pident
 
 
+def _break_padded_seq(records: list[dict]) -> tuple[str, list[int | None]]:
+    """Residue string with 'X' placeholders where the chain breaks, plus padded index -> record index.
+
+    Residues with no coordinates are absent from the ATOM records, so the observed residues on
+    either side of a gap would otherwise be aligned as if they were adjacent. One 'X' is inserted per
+    missing residue number (at least one when CA-CA exceeds CA_BREAK_A), so the aligner can place the
+    unresolved stretch on the HMM columns it belongs to and those columns stay unmapped.
+    """
+    chars: list[str] = []
+    owner: list[int | None] = []
+    for i, rec in enumerate(records):
+        if i:
+            prev = records[i - 1]
+            if float(np.linalg.norm(rec["ca_coord"] - prev["ca_coord"])) > CA_BREAK_A:
+                n_pad = min(max(rec["resseq"] - prev["resseq"] - 1, 1), MAX_BREAK_PAD)
+                chars.extend("X" * n_pad)
+                owner.extend([None] * n_pad)
+        chars.append(rec["aa1"])
+        owner.append(i)
+    return "".join(chars), owner
+
+
+def hmmalign_pdb_to_hmm_cols(fam: str, records: list[dict], cons_seq: str) -> tuple[dict[int, int], float]:
+    """Align a structure's residues to {fam}_official.hmm with hmmalign; return {record idx: 1-based HMM col}.
+
+    The codon alignments behind hmm_col are HMM match states, so the match-state index from hmmalign
+    is the hmm_col directly. The second value is the identity to the codon-alignment consensus over
+    mapped columns (reported only).
+    """
+    hmm_path = HMM_DIR / f"{fam}_official.hmm"
+    if not hmm_path.is_file():
+        raise FileNotFoundError(f"Missing official HMM: {hmm_path}")
+    seq, owner = _break_padded_seq(records)
+    proc = subprocess.run(
+        [HMMALIGN_BIN, "--outformat", "A2M", str(hmm_path), "-"],
+        input=f">query\n{seq}\n",
+        text=True,
+        capture_output=True,
+        check=True,
+    )
+    row = "".join(ln.strip() for ln in proc.stdout.splitlines() if ln.strip() and not ln.startswith(">"))
+    mapping: dict[int, int] = {}
+    col = 0
+    pos = 0
+    for ch in row:
+        if ch == ".":
+            continue
+        if ch == "-":
+            col += 1
+        elif ch.isupper():
+            col += 1
+            if owner[pos] is not None:
+                mapping[owner[pos]] = col
+            pos += 1
+        elif ch.islower():
+            pos += 1
+    if pos != len(seq):
+        raise RuntimeError(f"{fam}: hmmalign A2M row covers {pos} of {len(seq)} residues")
+    ident = sum(1 for i, c in mapping.items() if c <= len(cons_seq) and cons_seq[c - 1] == records[i]["aa1"])
+    return mapping, ident / max(len(mapping), 1)
+
+
 def map_pdb_seq_to_hmm_cols(
+    fam: str,
     pdb_seq: str,
+    records: list[dict],
     seq_keys: list[str],
     by_id: dict[str, str],
-    seqs_all: list[tuple[str, str]],
     cons_seq: str,
-) -> tuple[dict[int, int], float]:
-    """Map PDB sequence positions to 1-based HMM columns cleanly."""
+) -> tuple[dict[int, int], float, str]:
+    """Map structure residues (record indices) to 1-based HMM columns.
+
+    A structure whose own protein is in the codon alignment is aligned to that row, which reproduces
+    the column assignment the selection statistics used. Anything else (reference crystals, models
+    whose row is missing or does not match) goes through hmmalign against the family HMM.
+    """
     for sk in seq_keys:
         if sk and sk in by_id:
             m, pid = _align_pdb_to_hmm_msa(pdb_seq, by_id[sk])
-            if pid >= 0.70 or len(m) >= 50:
-                return m, pid
-
-    # Crystal / missing IDs: screen top 5-mer matches across alignment + consensus
-    kmers = {pdb_seq[i:i + 5] for i in range(0, max(0, len(pdb_seq) - 4), 3)}
-    candidates = [("", cons_seq)]
-    if seqs_all and kmers:
-        scored: list[tuple[int, str, str]] = []
-        for hdr, msa_aa in seqs_all[::2]:
-            ung = msa_aa.replace("-", "")
-            hits = sum(1 for k in kmers if k in ung)
-            if hits > 0:
-                scored.append((hits, hdr, msa_aa))
-        scored.sort(key=lambda x: -x[0])
-        for _, hdr, msa_aa in scored[:4]:
-            candidates.append((hdr, msa_aa))
-
-    best_map: dict[int, int] = {}
-    best_score = -1.0
-    for _, msa_aa in candidates:
-        m, pid = _align_pdb_to_hmm_msa(pdb_seq, msa_aa)
-        score = len(m) * pid
-        if score > best_score:
-            best_score = score
-            best_map = m
-    best_pid = best_score / max(len(best_map), 1) if best_map else 0.0
-    return best_map, float(best_pid)
+            if pid >= 0.90 and len(m) >= 50:
+                return m, pid, "own_row"
+    m, pid = hmmalign_pdb_to_hmm_cols(fam, records, cons_seq)
+    return m, pid, "hmmalign"
 
 
 # ---------------------------------------------------------------------------
@@ -430,6 +485,7 @@ def extract_pdb_biophysics(pdb_path: Path) -> tuple[str, list[dict]] | None:
             "pdb_idx": len(records),
             "aa1": aa1,
             "resname_resseq": f"{aa1}{res.id[1]}",
+            "resseq": int(res.id[1]),
             "rsa": rsa,
             "ss": ss,
             "is_loop": int(ss == "Loop_Coil"),
@@ -474,7 +530,12 @@ def find_catalytic_ser_idx(
 
 
 def _match_viral_pdbs_to_catalog(v26: pd.DataFrame) -> dict[str, Path]:
-    """Map exact curated 2026 protein uid -> PDB path (uid_key prefix match, uvig fallback)."""
+    """Map exact curated 2026 protein uid -> PDB path (uid_key prefix match only).
+
+    A UViG's only model is not used for a gene it was not built from: the former single-candidate
+    fallback attached models of other proteins (all three PF00768 picks; hmmalign placed 22-52 of 239
+    HMM columns on them).
+    """
     by_uvig: dict[str, list[Path]] = defaultdict(list)
     for p in PDB_DIR.glob("IMGVR*.pdb"):
         by_uvig[p.stem.split("__")[0]].append(p)
@@ -488,8 +549,6 @@ def _match_viral_pdbs_to_catalog(v26: pd.DataFrame) -> dict[str, Path]:
         exact = [p for p in cands if p.stem.startswith(uk + "_") or p.stem == uk]
         if exact:
             matched[r["uid"]] = exact[0]
-        elif len(cands) == 1:
-            matched[r["uid"]] = cands[0]
     return matched
 
 
@@ -563,8 +622,8 @@ def run_part1_3d_biophysics(v26: pd.DataFrame, metrics_df: pd.DataFrame) -> tupl
         if parsed is None:
             continue
         pdb_seq, res_recs = parsed
-        by_id, seqs_all, cons_seq = fam_alns[fam]
-        mapping, pid = map_pdb_seq_to_hmm_cols(pdb_seq, [], by_id, seqs_all, cons_seq)
+        by_id, _, cons_seq = fam_alns[fam]
+        mapping, pid, how = map_pdb_seq_to_hmm_cols(fam, pdb_seq, res_recs, [], by_id, cons_seq)
         ser_idx = find_catalytic_ser_idx(pdb_seq, mapping, sxxk_col_map[fam])
         if ser_idx is None:
             print(f"  WARN: could not locate SXXK Ser in crystal {fname}")
@@ -585,7 +644,13 @@ def run_part1_3d_biophysics(v26: pd.DataFrame, metrics_df: pd.DataFrame) -> tupl
                 "ref_is_loop": rec["is_loop"],
             }
             mapped_cols += 1
-        print(f"  [Crystal {fam}] {label}: mapped {mapped_cols} HMM cols (id={pid:.2f}, ser={res_recs[ser_idx]['resname_resseq']})")
+        print(f"  [Crystal {fam}] {label}: mapped {mapped_cols} HMM cols via {how} "
+              f"(consensus id={pid:.2f}, ser={res_recs[ser_idx]['resname_resseq']})")
+        motif_cols = metrics_df.loc[
+            (metrics_df["family"] == fam) & metrics_df["in_catalytic_motif_core"].astype(bool), "hmm_col"
+        ].astype(int).tolist()
+        col_to_res = {c: res_recs[i]["resname_resseq"] for i, c in mapping.items()}
+        print("    catalytic motif cols: " + ", ".join(f"{c}={col_to_res.get(c, 'unmapped')}" for c in sorted(motif_cols)))
 
     # 1B. Viral ESMFold ensemble mapping (up to 40 curated PDBs per family)
     rep_viral = select_representative_viral_pdbs(v26, max_per_fam=40)
@@ -594,16 +659,18 @@ def run_part1_3d_biophysics(v26: pd.DataFrame, metrics_df: pd.DataFrame) -> tupl
     viral_col_loop: dict[tuple[str, int], list[int]] = defaultdict(list)
 
     for fam in FAMILIES:
-        by_id, seqs_all, cons_seq = fam_alns[fam]
+        by_id, _, cons_seq = fam_alns[fam]
         n_ok = 0
+        how_counts: Counter = Counter()
         for item in rep_viral.get(fam, []):
             parsed = extract_pdb_biophysics(item["pdb_path"])
             if parsed is None:
                 continue
             pdb_seq, res_recs = parsed
-            mapping, pid = map_pdb_seq_to_hmm_cols(
-                pdb_seq, [item["uid"], item["uvig"]], by_id, seqs_all, cons_seq
+            mapping, pid, how = map_pdb_seq_to_hmm_cols(
+                fam, pdb_seq, res_recs, [item["uid"], item["uvig"]], by_id, cons_seq
             )
+            how_counts[how] += 1
             if len(mapping) < 50:
                 continue
             ser_idx = find_catalytic_ser_idx(pdb_seq, mapping, sxxk_col_map[fam])
@@ -619,7 +686,8 @@ def run_part1_3d_biophysics(v26: pd.DataFrame, metrics_df: pd.DataFrame) -> tupl
                 viral_col_dist[key].append(float(np.linalg.norm(rec["ca_coord"] - ser_coord)))
                 viral_col_loop[key].append(rec["is_loop"])
             n_ok += 1
-        print(f"  [Viral ESMFold {fam}] mapped {n_ok}/{len(rep_viral.get(fam, []))} representative curated 2026 PDBs")
+        print(f"  [Viral ESMFold {fam}] mapped {n_ok}/{len(rep_viral.get(fam, []))} representative curated 2026 PDBs "
+              f"(column mapping: {dict(how_counts)})")
 
     # Merge onto PerSite_Domain_Selection_Metrics_2026.tsv
     merged = metrics_df.copy()

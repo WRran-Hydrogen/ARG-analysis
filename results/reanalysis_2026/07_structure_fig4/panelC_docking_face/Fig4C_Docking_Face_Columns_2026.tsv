@@ -270,14 +270,14 @@ hmm_col	n_models_interface	face	motif_role	ref_dist_ser_A	ser_codon_box_switch	s
 269	0	False	Background	18.33	False		
 270	0	False	Background	21.91	False		
 271	0	False	Background	23.17	False		
-272	0	False	Background	21.42	False		
-273	0	False	Background	22.9	False		
-274	0	False	Background		False		
-275	0	False	Background		False		
-276	0	False	Background		False		
-277	0	False	Background		False		
-278	0	False	Background		False		
-279	0	False	Background	23.6	False		
+272	0	False	Background	24.94	False		
+273	0	False	Background	23.05	False		
+274	0	False	Background	24.01	False		
+275	0	False	Background	21.89	False		
+276	0	False	Background	22.33	False		
+277	0	False	Background	20.76	False		
+278	0	False	Background	17.43	False		
+279	0	False	Background	17.4	False		
 280	0	False	Background	23.99	False	lower_in_test	0.01539
 281	0	False	Background	20.36	False		
 282	0	False	Background	17.82	False	lower_in_test	0.006427

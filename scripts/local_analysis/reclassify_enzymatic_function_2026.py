@@ -59,10 +59,12 @@ CL0013_HMM_LENS = {
     "PF02113": 445,
 }
 
+# 1-based HMM match-state windows; kept identical to 09_build_curated_datasets.py.
+# PF00905 m2 is the PBP SxN at match states 102-104 (consensus "Ssn").
 MOTIF_WINDOWS = {
     "PF00144": {"m1": (49, 62), "m2": (137, 154), "omega_e": None, "omega_w": None, "m3": (269, 300)},
     "PF13354": {"m1": (37, 49), "m2": (98, 110), "omega_e": (126, 149), "omega_w": None, "m3": (198, 214)},
-    "PF00905": {"m1": (37, 52), "m2": (119, 140), "omega_e": None, "omega_w": (119, 175), "m3": (229, 252)},
+    "PF00905": {"m1": (37, 52), "m2": (102, 104), "omega_e": None, "omega_w": (119, 175), "m3": (229, 252)},
 }
 
 CARD_PBP_RE = re.compile(
