@@ -34,6 +34,7 @@ This repository reconstructs and extends the complete serine-β-lactamase (SBL) 
 ```text
 SBL_research/
 ├── README.md
+├── pixi.toml, pixi.lock                    # Pixi workspace: local Python/CLI tools, locked versions
 ├── environment.yml                         # Conda environment (local tools, R figure packages)
 ├── envs/hpc.yml                            # HPC environment specification
 ├── config/
@@ -87,9 +88,23 @@ SBL_research/
 
 ### 1. Environment & Tool Setup
 
+With [pixi](https://pixi.sh) (locked versions from `pixi.lock`; Python and CLI tools only, no MEME or R):
+
+```bash
+pixi install
+pixi shell                                     # or: pixi run python scripts/...
+```
+
+Or with conda (also includes MEME and the R figure packages):
+
 ```bash
 conda env create -f environment.yml
 conda activate sbl_virome_evolution
+```
+
+Then:
+
+```bash
 cp config/local.env.example config/local.env   # Set SBL_WSL_PYTHON on Windows/WSL
 cp config/hpc.env.example config/hpc.env       # Set SBL_HPC_BASE for Slurm runs
 ```
