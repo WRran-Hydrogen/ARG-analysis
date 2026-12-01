@@ -9,7 +9,11 @@
 #      count; black outline marks sites with a verified hydrolytic SBL.
 #   B  Climate-zone site prevalence (positive / total sites, Wilson 95% CI,
 #      BH-adjusted Fisher exact tests).
-#   C  Protein-architecture classes stratified by viral phylum where testable:
+#   C  Two-step classification of curated viral SBLs. Step 1 (function screen, bottom bar):
+#        verified hydrolytic = CARD identity >= 40 %, coverage >= 70 % and an intact catalytic
+#        triad; no verified hydrolytic SBL carries a non-SBL co-domain, so the steps do not overlap.
+#        Step 2: architecture classes of the non-hydrolytic SBLs (bracketed rows), stratified by
+#        viral phylum where testable. "Tier" is reserved for viral-origin confidence (rows use HC UViGs).
 #        left   curated sequences per Pfam family + 100%-stacked viral lineage
 #               (Caudoviricetes free/provirus, Megaviricetes, Hofneiviricota/other)
 #        middle log2 habitat enrichment of HC UViGs against phylum background;
@@ -174,12 +178,12 @@ ROW_SPEC <- tribble(
   ~row_id,                           ~state_group,           ~heat_phylum,        ~state_key,             ~label_main,                                  ~label_sub,
   "All_SBL__Uroviricota",            "All_SBL",              "Uroviricota",       "All_SBL",              "All SBL — Uroviricota",                      "1,383 HC UViGs",
   "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               "46 HC UViGs (Megaviricetes)",
-  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Hydrolytic SBL",                             "129 HC UViGs (127 Uro. + 2 Hof.)",
+  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Verified hydrolytic (CARD-anchored)",        "129 HC UViGs (127 Uro. + 2 Hof.)",
   "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Virion fusion",                              "632 HC UViGs (100% Uro.)",
   "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "Envelope-binding / lytic fusion",            "70 HC UViGs (100% Uro.)",
   "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Complete PBP",                               "106 HC UViGs (102 Uro. + 4 Hof.)",
-  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "SBL domain only — Uroviricota",              "437 HC UViGs",
-  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "SBL domain only — Nucleocytoviricota",       "44 HC UViGs (Megaviricetes)"
+  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain, unverified — Uroviricota",    "437 HC UViGs",
+  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", "44 HC UViGs (Megaviricetes)"
 )
 NR <- nrow(ROW_SPEC)
 ROW_SPEC <- ROW_SPEC %>% mutate(y = NR + 1 - row_number()) %>%
@@ -203,7 +207,7 @@ COLLAPSE <- c("Verified hydrolytic SBL" = "Hydrolytic", "Virion structure" = "Vi
 
 flows_phylum <- read_tsv(file.path(ECO, "Habitat_ViralPhylum_Host_Flows_2026.tsv"), show_col_types = FALSE)
 info_cat <- read_tsv(file.path(BASE, "results", "reanalysis_2026", "01_curation_and_context", "Final_Viral_SBL_Catalog.tsv"),
-                     show_col_types = FALSE, col_select = c(uid, seq_len)) %>% distinct(uid, .keep_all = TRUE)
+                     show_col_types = FALSE, col_select = c(uid, seq_len, card_pident)) %>% distinct(uid, .keep_all = TRUE)
 vt_map <- read_tsv(file.path(ECO, "asr_architecture", "Viral_Tip_Annotation_2026.tsv"), show_col_types = FALSE) %>%
   select(tip, virus_type) %>% distinct()
 
@@ -222,6 +226,15 @@ arch_seq <- read_tsv(file.path(ECO, "Viral_SBL_Architecture_Classes_2026.tsv"), 
          is_uro = viral_phylum == "Uroviricota",
          sig = vapply(strsplit(domain_architecture, "+", fixed = TRUE), function(p)
            paste(sub("\\(.*", "", sub("^PF\\d+:", "", p)), collapse = "+"), ""))
+
+# Step 1 function screen across all curated main-text SBLs
+screen <- arch_seq %>%
+  mutate(cat = case_when(architecture_class == "Verified hydrolytic SBL" ~ "verified",
+                         coalesce(card_pident, 0) > 0 ~ "card_similar", TRUE ~ "no_card")) %>%
+  count(cat) %>% { setNames(.$n, .$cat) }
+screen <- screen[c("verified", "card_similar", "no_card")]; screen[is.na(screen)] <- 0L
+stopifnot(sum(screen) == nrow(arch_seq),
+          !any(arch_seq$architecture_class == "Verified hydrolytic SBL" & !is.na(arch_seq$co_domains)))
 
 REPS <- tribble(
   ~row_id,                           ~family,   ~class,                             ~sig,                                        ~phylum_filter, ~title,
@@ -376,6 +389,12 @@ seg_brk <- bind_rows(lapply(names(sq), function(r) if (length(sq[[r]]$breaks))
 CB_X <- HX0 + 0.35 + seq(0, 3.5, length.out = 49); CB_V <- seq(-6, 6, length.out = 49)
 cbar <- tibble(x = CB_X, val = CB_V)
 KEY_Y1 <- -0.14; KEY_Y2 <- -0.46
+SCR_Y <- -0.86; SCR_H <- 0.11; SCR_X0 <- 2.35; SCR_X1 <- HX0 + length(SHOWN) - 0.5
+scr <- tibble(cat = names(screen), n = as.numeric(screen)) %>%
+  mutate(x2 = SCR_X0 + cumsum(n) / sum(n) * (SCR_X1 - SCR_X0), x1 = lag(x2, default = SCR_X0),
+         fill = c(STATE_COL[["Hydrolytic"]], "grey55", "grey86"), txt = c("white", "white", "grey15"),
+         lab = c(comma(n[1]), sprintf("CARD-similar, not verified: %s", comma(n[2])),
+                 sprintf("No CARD hit: %s", comma(n[3]))))
 vlin_sw <- tibble(
   lineage = names(VLIN_COL), col = unname(VLIN_COL),
   lab = c("Caudov., free", "Caudov., provirus", "Megaviricetes", "Hofneivir. / other"),
@@ -389,6 +408,22 @@ pC <- ggplot() +
   annotate("rect", xmin = -Inf, xmax = Inf, ymin = 0.5, ymax = 2.5, fill = "#FDF8E8") +
   annotate("segment", x = -Inf, xend = Inf, y = c(NR - 1.5, 2.5), yend = c(NR - 1.5, 2.5),
            colour = "grey75", linewidth = 0.35) +
+  # step 1 / step 2 separation: hydrolytic reference row above, non-hydrolytic architecture classes bracketed below
+  annotate("segment", x = -Inf, xend = Inf, y = NR - 2.5, yend = NR - 2.5, colour = "grey35", linewidth = 0.45) +
+  annotate("segment", x = -0.36, xend = -0.36, y = 0.62, yend = NR - 2.62, colour = "grey30", linewidth = 0.3) +
+  annotate("segment", x = -0.36, xend = -0.28, y = c(0.62, NR - 2.62), yend = c(0.62, NR - 2.62),
+           colour = "grey30", linewidth = 0.3) +
+  annotate("text", x = -0.18, y = (0.62 + NR - 2.62) / 2, angle = 90, size = 1.55, fontface = "italic",
+           colour = "grey20", label = "Non-hydrolytic: architecture classes") +
+  # step 1 function screen bar
+  annotate("text", x = -0.30, y = SCR_Y, hjust = 0, size = 1.6, lineheight = 0.9, fontface = "bold", colour = "grey15",
+           label = sprintf("Function screen\n(%s curated SBLs)", comma(sum(screen)))) +
+  geom_rect(data = scr, aes(xmin = x1, xmax = x2, ymin = SCR_Y - SCR_H, ymax = SCR_Y + SCR_H),
+            fill = scr$fill, colour = "white", linewidth = 0.2) +
+  geom_text(data = scr, aes(x = (x1 + x2) / 2, y = SCR_Y, label = lab), colour = scr$txt, size = 1.45,
+            fontface = "bold") +
+  annotate("text", x = SCR_X1 + 0.15, y = SCR_Y, hjust = 0, size = 1.5, lineheight = 0.9, colour = "grey20",
+           label = sprintf("%s verified hydrolytic: CARD \u2265 40%% identity, \u2265 70%% coverage, intact catalytic triad;\nnone carries a non-SBL co-domain, so step 1 and step 2 do not overlap", comma(screen[["verified"]]))) +
   geom_point(data = row_key, aes(x = 0.15, y = y), shape = 22, size = 2.5, stroke = 0.3,
              fill = row_key$col, colour = "grey30") +
   # family sequence bubbles
@@ -443,7 +478,7 @@ pC <- ggplot() +
                                 sub("Other host-associated", "Other host-assoc.", SHOWN)),
                      position = "top", expand = expansion(add = 0)) +
   scale_y_continuous(breaks = row_key$y, labels = row_key$lab, expand = expansion(add = 0)) +
-  coord_cartesian(xlim = c(-0.45, X0 + X_W + 4.55), ylim = c(-0.72, NR + 0.55), clip = "off") +
+  coord_cartesian(xlim = c(-0.45, X0 + X_W + 4.55), ylim = c(-1.08, NR + 0.55), clip = "off") +
   labs(x = NULL, y = NULL) + theme_void(base_size = 8.5) +
   theme(axis.text.x.top = element_text(angle = 45, hjust = 0, vjust = 0, size = 6.2, margin = margin(b = 1)),
         axis.text.y = element_text(size = 6.0, hjust = 1, lineheight = 0.88, margin = margin(r = 1.5)),
