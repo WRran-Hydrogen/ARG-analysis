@@ -55,6 +55,7 @@ if sys.platform.startswith("win"):
         sys.exit(subprocess.run(_cfg.linux_cmd(_cfg.WSL_PY, _cfg.to_wsl_path(Path(__file__).resolve()),
                                                *sys.argv[1:])).returncode)
 
+import shutil
 import tempfile
 
 import numpy as np
@@ -114,8 +115,34 @@ def chain_residues(pdb: Path) -> tuple[str, pd.DataFrame]:
     return chain.id, df
 
 
+def _hmm_columns_pyhmmer(seq: str, fam: str) -> list[int | None]:
+    """Same mapping as hmmalign (default options, all consensus columns) through pyhmmer, for machines without HMMER."""
+    import pyhmmer
+
+    with pyhmmer.plan7.HMMFile(str(HMM_DIR / f"{fam}_official.hmm")) as fh:
+        hmm = fh.read()
+    dseq = pyhmmer.easel.TextSequence(name=b"q", sequence=seq).digitize(hmm.alphabet)
+    msa = pyhmmer.hmmer.hmmalign(hmm, [dseq], trim=False, all_consensus_cols=True)
+    row, rf = msa.alignment[0], msa.reference
+    rf = rf.decode() if isinstance(rf, bytes) else rf
+    cols, col = [], 0
+    for ch, r in zip(row, rf):
+        is_match = r not in ".-~"
+        if is_match:
+            col += 1
+        if ch.isalpha():
+            cols.append(col if is_match else None)
+    if len(cols) != len(seq):
+        raise RuntimeError(f"pyhmmer hmmalign residue count mismatch for {fam}")
+    return cols
+
+
 def hmm_columns(seq: str, fam: str) -> list[int | None]:
-    """hmmalign the reference sequence to the family HMM; match-state index (1-based) per residue, None = insert."""
+    """hmmalign the reference sequence to the family HMM; match-state index (1-based) per residue, None = insert.
+
+    Uses the hmmalign binary when it is on PATH, otherwise pyhmmer (same algorithm and defaults)."""
+    if shutil.which("hmmalign") is None:
+        return _hmm_columns_pyhmmer(seq, fam)
     with tempfile.TemporaryDirectory() as td:
         fa = Path(td) / "q.fa"
         fa.write_text(f">q\n{seq}\n")

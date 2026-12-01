@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Fig. 4D: test the predictions of Fig4B_Frozen_Predictions_2026.md on the full-length AlphaFold 3 models.
 
+SUPERSEDED (2026-12-01) by fig4_panelD_af3_interface_test_2026.py (outputs in panelD_af3_interface/), which Fig. 4,
+FigS_Structure_Tests and the docking-face analysis now read. Kept with its outputs (panelD_interfaces/) as the first
+run of the frozen test; its interface residues agree with the new run on every mapped SBL residue. The loose-partner
+sensitivity tests (S4-S7) exist only here.
+
 Inputs: the top-ranked model (model_0) and its PAE (full_data_0) of every AlphaFold Server job listed in
 AF3_Server_Job_Manifest_2026.tsv, extracted to 07_structure_fig4/af3_server_results/extracted/<job>/.
 
