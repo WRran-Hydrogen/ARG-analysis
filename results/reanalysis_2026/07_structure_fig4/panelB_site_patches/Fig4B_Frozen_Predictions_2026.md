@@ -60,3 +60,7 @@ AF3 catalytic geometry (model_0, SBL domain mapped by HMM column): PF13354 virio
 Ser OG-Lys NZ (median 3.34 A), Ser OG-S130 OG (3.08 A), Ser pLDDT 91.9; PF00144 virion-fusion likewise (2.91 A,
 Ser OG-Tyr OH 2.98 A, pLDDT 95.2). Predicted geometry follows the fold and templates, so it shows the machinery is
 compatible with the sequence, not that the enzyme is active.
+
+## Addendum 2 (2026-12-01; everything above is unchanged)
+
+Superseding run: `../panelD_af3_interface/` (`fig4_panelD_af3_interface_test_2026.py`; same frozen interface definition, identical interface residues). Wording for reporting: P1 is **not supported** (no evidence of enrichment, rather than evidence against it): all PF00144 virion-fusion models, observed / null interface hits 1.28, 95% CI 0.23-2.31 (two-level bootstrap of models and sites), permutation p = 0.29; C-terminal layout 1.24 (0.08-2.39), p = 0.32. P2 holds (0.17, 0.00-0.99, p = 0.84).

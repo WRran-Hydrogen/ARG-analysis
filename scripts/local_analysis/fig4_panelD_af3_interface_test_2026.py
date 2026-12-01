@@ -32,7 +32,9 @@ Outputs (results/reanalysis_2026/07_structure_fig4/panelD_af3_interface/):
   Fig4D_AF3_Model_Summary_2026.tsv       one row per job: top model, confidences, interface size, SBL mapping check,
                                          median SBL x partner pair PAE (inter_domain_pae_median)
   Fig4D_AF3_Interface_Residues_2026.tsv  every mapped SBL residue of every top model (interface flags, RSA, pLDDT)
-  Fig4D_P1_P2_Interface_Tests_2026.tsv   one row per direction x subset x variant x null
+  Fig4D_P1_P2_Interface_Tests_2026.tsv   one row per direction x subset x variant x null; ratio = observed / null mean
+                                         hits, ratio_ci95_lo/hi = 95% CI, two-level bootstrap of models and sites
+                                         (stratified nulls only)
   Fig4D_P3_Active_Site_2026.tsv          one row per PF13354 / PF00144 job: catalytic residues vs the partner
   Fig4D_Interface_Test_Summary_2026.txt
 """
@@ -77,6 +79,7 @@ PAE_MAX = 10.0
 CLEFT_A = 10.0
 CONSENSUS = 3
 N_PERM = 20000
+N_BOOT = 5000  # two-level (models x sites) bootstrap for the ratio CI (separate generator, seed SEED + 1)
 SEED = 20261201
 P12_SET = "PF00144_VirionFusion_bact"
 SEC_SET = {"PF13354": "PF13354_Fused"}
@@ -180,24 +183,55 @@ def active_site(model: dict, sbl, partners, ser_resnum: int | None) -> tuple[flo
 
 
 # ---------------------------------------------------------------- permutation test
-def perm_test(H: np.ndarray, sig: np.ndarray, st: np.ndarray, rng, null: str) -> dict:
-    """H: models x sites boolean interface matrix (sites ordered by hmm_col); sig: site mask; st: strata."""
+def ratio_ci(H: np.ndarray, sig: np.ndarray, groups: dict, need: dict, boot_rng) -> tuple[float, float]:
+    """95% percentile CI of observed / expected hits by a two-level bootstrap (N_BOOT draws): models resampled with
+    replacement, and the tested sites resampled with replacement within each stratum (keeping their significance
+    labels), so that both the model set and the site set vary. The expectation under the stratified null is exact
+    (each significant site of stratum s contributes the stratum's mean interface count), so no permutations are
+    nested inside the bootstrap. A model-only bootstrap would ignore which sites happen to be significant, the
+    main source of uncertainty here, and give an interval far narrower than the permutation test implies."""
+    n_mod = H.shape[0]
+    w = boot_rng.multinomial(n_mod, np.full(n_mod, 1 / n_mod), size=N_BOOT)
+    cs_all = w @ H.astype(float)  # N_BOOT x sites
+    r = np.empty(N_BOOT)
+    for b in range(N_BOOT):
+        cs = cs_all[b]
+        obs = exp = 0.0
+        for s, g in groups.items():
+            gb = boot_rng.choice(g, len(g), replace=True)
+            sb = sig[gb]
+            obs += cs[gb][sb].sum()
+            exp += sb.sum() * cs[gb].mean()
+        r[b] = obs / exp if exp > 0 else np.nan
+    lo, hi = np.nanpercentile(r, [2.5, 97.5])
+    return round(float(lo), 2), round(float(hi), 2)
+
+
+def perm_test(H: np.ndarray, sig: np.ndarray, st: np.ndarray, rng, null: str, boot_rng=None) -> dict:
+    """H: models x sites boolean interface matrix (sites ordered by hmm_col); sig: site mask; st: strata.
+
+    boot_rng (stratified null only): separate generator for the bootstrap CI of the ratio, so the permutation
+    stream, and hence every p value, is the same with or without the CI."""
     obs = int(H[:, sig].sum())
     colsum = H.sum(axis=0)
     sims = np.empty(N_PERM)
+    ci = (np.nan, np.nan)
     if null == "stratified":
         groups = {s: np.flatnonzero(st == s) for s in np.unique(st)}
         need = {s: int(sig[g].sum()) for s, g in groups.items()}
         for i in range(N_PERM):
             idx = np.concatenate([rng.choice(g, need[s], replace=False) for s, g in groups.items() if need[s]])
             sims[i] = colsum[idx].sum()
+        if boot_rng is not None:
+            ci = ratio_ci(H, sig, groups, need, boot_rng)
     else:
         n = len(sig)
         for i in range(N_PERM):
             sims[i] = colsum[np.roll(sig, int(rng.integers(1, n)))].sum()
     return {"hits_obs": obs, "hits_null_mean": round(float(sims.mean()), 2),
             "ratio": round(obs / sims.mean(), 2) if sims.mean() > 0 else np.nan,
-            "p_enrich": (1 + np.sum(sims >= obs)) / (N_PERM + 1)}
+            "p_enrich": (1 + np.sum(sims >= obs)) / (N_PERM + 1),
+            "ratio_ci95_lo": ci[0], "ratio_ci95_hi": ci[1]}
 
 
 def strata_from(rsa: pd.Series, df: pd.DataFrame) -> np.ndarray:
@@ -211,6 +245,7 @@ def strata_from(rsa: pd.Series, df: pd.DataFrame) -> np.ndarray:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(SEED)
+    boot_rng = np.random.default_rng(SEED + 1)
     man = pd.read_csv(MANIFEST, sep="\t")
     idx = job_index()
     missing = [j for j in man["job_name"].str.lower() if j not in idx]
@@ -319,7 +354,7 @@ def main() -> None:
                         for null_name, st in nulls:
                             if sig.sum() < 3:
                                 continue
-                            res = perm_test(H, sig, st, rng, "circular" if st is None else "stratified")
+                            res = perm_test(H, sig, st, rng, "circular" if st is None else "stratified", boot_rng)
                             primary = (fam == "PF00144" and sub_name in ("all", "C_layout") and variant == "primary"
                                        and thr_name == "q<0.1" and null_name == "stratified_ref_rsa")
                             tests.append({"family": fam, "set_id": set_id, "test": {"lower_in_test": "P1",
@@ -337,7 +372,7 @@ def main() -> None:
     P3.to_csv(OUT / "Fig4D_P3_Active_Site_2026.tsv", sep="\t", index=False)
 
     tc = ["test", "subset", "n_models", "n_models_with_interface", "n_sig", "hits_obs", "hits_null_mean",
-          "ratio", "p_enrich"]
+          "ratio", "ratio_ci95_lo", "ratio_ci95_hi", "p_enrich"]
     lines = [f"Fig. 4D interface tests of the frozen predictions ({dt.date.today()})",
              f"Interface: SBL heavy atom <= {CONTACT_A} A from a partner-domain heavy atom with pair PAE < {PAE_MAX} A "
              f"(top-ranked model); {N_PERM} permutations; seed {SEED}", "",
