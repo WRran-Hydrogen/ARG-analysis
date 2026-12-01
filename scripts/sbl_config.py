@@ -84,7 +84,9 @@ MEME = _in_dir(MEME_BIN_DIR, "meme")
 FIMO = _in_dir(MEME_BIN_DIR, "fimo")
 MUSCLE = setting("SBL_MUSCLE", "muscle")
 # Set SBL_USE_WSL=0 to run tool commands directly with bash (Linux/macOS hosts).
-USE_WSL = setting("SBL_USE_WSL", "1" if sys.platform.startswith("win") else "0") == "1"
+# Only a Windows host can call `wsl`; on Linux/macOS tools always run directly, so a config/local.env shared
+# with a Windows machine (SBL_USE_WSL=1) also works here.
+USE_WSL = sys.platform.startswith("win") and setting("SBL_USE_WSL", "1") == "1"
 
 
 def to_wsl_path(p: Path) -> str:

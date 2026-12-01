@@ -141,12 +141,14 @@ def hmm_columns(seq: str, fam: str) -> list[int | None]:
     """hmmalign the reference sequence to the family HMM; match-state index (1-based) per residue, None = insert.
 
     Uses the hmmalign binary when it is on PATH, otherwise pyhmmer (same algorithm and defaults)."""
-    if shutil.which("hmmalign") is None:
+    # hmmalign on PATH, or next to the running interpreter (a conda env used without `conda activate`)
+    hmmalign = shutil.which("hmmalign") or shutil.which("hmmalign", path=str(Path(sys.executable).parent))
+    if hmmalign is None:
         return _hmm_columns_pyhmmer(seq, fam)
     with tempfile.TemporaryDirectory() as td:
         fa = Path(td) / "q.fa"
         fa.write_text(f">q\n{seq}\n")
-        out = subprocess.run(["hmmalign", "--outformat", "A2M", str(HMM_DIR / f"{fam}_official.hmm"), str(fa)],
+        out = subprocess.run([hmmalign, "--outformat", "A2M", str(HMM_DIR / f"{fam}_official.hmm"), str(fa)],
                              capture_output=True, text=True, check=True).stdout
     a2m = "".join(l.strip() for l in out.splitlines() if not l.startswith(">"))
     cols, col = [], 0
