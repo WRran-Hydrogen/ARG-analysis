@@ -1,0 +1,5 @@
+set_id	parent	hmm_from	hmm_to	n_tips	n_viral	model	viral_monophyletic_ml	viral_clade_ufboot	pAU_own_ml	pAU_viral_constrained	deltaL_viral_constrained	other_segment	pAU_other_segment_ml	deltaL_other_segment_ml
+PF13354_Branch_seg1	PF13354_Branch	6	157	54	18	WAG+R5	TRUE	74	0.651	0.349	6.7468	PF13354_Branch_seg3	2.17e-05	201.31
+PF13354_Branch_seg3	PF13354_Branch	197	255	54	18	Q.pfam+G4	FALSE		0.582	0.418	1.5605	PF13354_Branch_seg1	4.7e-07	99.08
+PF00905_Branch_seg1	PF00905_Branch	1	234	77	49	Blosum62+F+I+R5	TRUE	100	0.488	0.512	0	PF00905_Branch_seg2	1.74e-09	2201.8
+PF00905_Branch_seg2	PF00905_Branch	235	299	77	49	Q.pfam+G4	FALSE		0.746	0.254	19.097	PF00905_Branch_seg1	3.29e-52	483.61

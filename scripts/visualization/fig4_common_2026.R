@@ -61,7 +61,8 @@ save_fig <- function(fig, stem, h, w = 183) {
 
 # ---- residue composition bars (Fig. 4B) ----------------------------------------
 CHEM_COLS <- c("Basic" = "#2166AC", "Hydroxyl" = "#4DAF4A", "Glycine" = "#7CCBDD", "Hydrophobic" = "#C26A1B",
-               "Acidic" = "#B2182B", "Amide" = "#762A83", "Proline" = "#E6AB02", "Other" = "#969696")
+               "Acidic" = "#B2182B", "Amide" = "#762A83", "Proline" = "#E6AB02", "Other" = "#969696",
+               "Gap" = "#E3E3E3")
 
 parse_comp <- function(comp) {
   parts <- strsplit(comp, ";")[[1]]
@@ -71,7 +72,10 @@ parse_comp <- function(comp) {
 top2_label <- function(comp) {
   v <- parse_comp(comp)
   v <- sort(v, decreasing = TRUE)
-  paste(sprintf("%s%d", names(v), v)[seq_len(min(2, length(v)))], collapse = "/")
+  names(v)[names(v) == "-"] <- "gap"
+  lab <- paste(sprintf("%s%d", names(v), v)[seq_len(min(2, length(v)))], collapse = "/")
+  if (nchar(lab) > 7) lab <- sprintf("%s%d", names(v)[1], v[1])  # large groups: top residue only
+  lab
 }
 
 # pool tip states into groups: per group x column, summed residue counts and chemistry proportions

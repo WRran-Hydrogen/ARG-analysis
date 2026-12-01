@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Figure 4 - structure of the co-opted SBL domains (PF00144 & PF13354).
+# Figure 4 - structure of the co-opted SBL domains (PF00144, PF13354, PF00905 motifs).
 #
 #   A  Active-site geometry in AF3 fusion models. PyMOL superpositions (VF_06 on
 #      1cef; VF_24 on 1bue) and triad / oxyanion-hole distances for the 37/39
@@ -19,7 +19,17 @@
 #      T/S, E233 and Q214 are lost in every viral tip of the set, fused or not;
 #      Ile at 235 (KIG) and Gly at 233 are fixed only in the virion fusions
 #      (9 tips, about one gain event).
-#      Column labels give the CA distance to the catalytic Ser in 1cef / 1bue.
+#      PF00905 (ASR tree tips grouped by lineage, partial-ORF tips excluded;
+#      pf00905_pseudo_pbp_lineage_2026.py): the core residues of SxxK, SxN and
+#      KTG are kept in every viral complete-PBP tip (S/K 160/160, S/N 162/162,
+#      K 162/162), as in bacterial PBPs. The single-domain viral clade from gut
+#      Bacteroidota (Ancient_HGT_Clades P-PF00905-VC001, UFBoot 100, B->V;
+#      406 sequences, 99 % Digestive) has lost the SxxK Lys (H/Q/R) and the KTG
+#      Lys/Thr (MQG, KQG), and often the motif-1 loop (gap); SxN is kept. Grouped
+#      by clade, not by motif state, so the panel is not circular. Complete PBPs
+#      arrived whole by HGT, so there is no new fusion interface to model.
+#      Column labels give the CA distance to the catalytic Ser in 1cef / 1bue
+#      (not for PF00905: the 1k25 mapping of the SxN Ser column is off).
 #   C  Where the fused partner sits. The 8 PF00144 SBL -> C-terminal
 #      Phage_tail_CBM models with >= 4 confident interface columns, superposed
 #      on the VF_06 SBL, and the per-model interface map along the SBL HMM
@@ -181,6 +191,41 @@ b2_cols <- setNames(sprintf("%s\n%s", c("N214", "D233", "K234", "A235", "G236"),
                             vapply(c(185, 203:206), function(c) dist_lab("PF13354", c), "")),
                     c(185, 203:206))
 
+# PF00905: grouped by lineage on the ASR tree, not by motif state (pf00905_pseudo_pbp_lineage_2026.py).
+# The clade is the single-domain viral lineage from gut Bacteroidota (Ancient_HGT_Clades P-PF00905-VC001,
+# UFBoot 100, B->V); partial-ORF tips excluded; gaps kept, because the motif-1 loop is often deleted.
+AA_CHEM <- c(S = "Hydroxyl", T = "Hydroxyl", H = "Basic", K = "Basic", R = "Basic", D = "Acidic", E = "Acidic",
+             N = "Amide", Q = "Amide", I = "Hydrophobic", V = "Hydrophobic", L = "Hydrophobic", F = "Hydrophobic",
+             W = "Hydrophobic", A = "Hydrophobic", M = "Hydrophobic", G = "Glycine", P = "Proline", `-` = "Gap")
+b3_rows <- tribble(
+  ~lineage,                 ~row_lab,
+  "Bacterial_Complete_PBP", "Bacterial complete PBP",
+  "Bacterial_SBL_only",     "Bacterial TP domain only",
+  "Viral_Complete_PBP",     "Viral complete PBP",
+  "Viral_VC001_lineage",    "Viral gut-Bacteroidota clade"
+)
+b3_cols <- c(`44` = "S\nSxxK", `47` = "K\nSxxK", `102` = "S\nSxN", `104` = "N\nSxN",
+             `238` = "K\nKTG", `239` = "T\nKTG")
+lin_res <- read_tsv(file.path(S4, "pf00905_pseudo_pbp", "PF00905_Motif_Residues_By_Lineage_2026.tsv"),
+                    show_col_types = FALSE)
+dB3 <- lin_res %>%
+  filter(hmm_col %in% as.integer(names(b3_cols))) %>%
+  inner_join(b3_rows, by = "lineage") %>%
+  rowwise() %>%
+  mutate(chem = list({
+    v <- parse_comp(composition)
+    tapply(v, ifelse(names(v) %in% names(AA_CHEM), AA_CHEM[names(v)], "Other"), sum)
+  })) %>%
+  ungroup() %>%
+  mutate(chem_class = lapply(chem, names), count = lapply(chem, as.integer)) %>%
+  select(-chem) %>%
+  unnest(c(chem_class, count)) %>%
+  group_by(lineage, hmm_col) %>%
+  mutate(proportion = count / sum(count)) %>%
+  ungroup() %>%
+  mutate(row_lab = sprintf("%s (%d)", row_lab, n_tips))
+b3_levels <- rev(unique(dB3$row_lab[order(match(dB3$lineage, b3_rows$lineage))]))
+
 pB1 <- composition_plot(dB1, b1_levels, b1_cols,
                         title = "PF00144 motif 3: HxG is inherited",
                         subtitle = "KTG only in hydrolytic bacteria
@@ -190,11 +235,17 @@ pB2 <- composition_plot(dB2, b2_levels, b2_cols,
                         subtitle = "KIG and G233 only in virion fusions (9 tips ≈ one gain)
 Tips of the Fig. 3 PF13354_Fused set")
 
-pB_full <- wrap_tagged(((pB1 + theme(legend.position = "none")) |
-                          (pB2 + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0),
-                                       legend.box.spacing = unit(0.5, "mm"),
-                                       legend.justification = "right"))) +
-                         plot_layout(widths = c(0.86, 1.30)), "B")
+pB3 <- composition_plot(dB3, b3_levels, b3_cols,
+                        title = "PF00905: motifs eroded in one gut-phage clade",
+                        subtitle = "Single-domain viral clade from gut Bacteroidota (UFBoot 100, 406 seqs)\nSxxK Lys and KTG lost, motif-1 loop often deleted (gap); SxN kept")
+
+pB_top <- ((pB1 + theme(legend.position = "none")) | (pB3 + theme(legend.position = "none"))) +
+  plot_layout(widths = c(0.78, 1.32))
+pB_bot <- (pB2 + theme(legend.position = "right", legend.margin = margin(0, 0, 0, 2),
+                       legend.box.spacing = unit(1, "mm")) +
+             guides(fill = guide_legend(ncol = 1)))
+pB_full <- wrap_tagged((wrap_elements(full = pB_top) / wrap_elements(full = pB_bot)) +
+                         plot_layout(heights = c(1, 0.95)), "B")
 
 # ==============================================================================
 # PANEL C: where the C-terminal Phage_tail_CBM docks
@@ -279,5 +330,5 @@ pC_full <- wrap_tagged((pC_img | wrap_elements(full = pC_track)) + plot_layout(w
 # ==============================================================================
 # Assemble and export (183 mm wide)
 # ==============================================================================
-fig4 <- wrap_plots(pA_full, pB_full, pC_full, ncol = 1, heights = c(1.0, 0.95, 1.18))
-save_fig(fig4, file.path(OUT, "Fig4_Structure_And_Cooption"), 212)
+fig4 <- wrap_plots(pA_full, pB_full, pC_full, ncol = 1, heights = c(0.92, 1.62, 1.08))
+save_fig(fig4, file.path(OUT, "Fig4_Structure_And_Cooption"), 240)

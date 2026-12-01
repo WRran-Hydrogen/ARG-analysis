@@ -7,7 +7,9 @@
 #      serine codon-box switches dropped, as in Fig. 3F): 1cef map and observed
 #      vs stratified-null 95% intervals for non-local 3D contacts, distance to
 #      the SBL termini and distance to the catalytic Ser. No robust 3D patch
-#      (all BH q >= 0.097; unstable across references and nulls).
+#      (all BH q >= 0.097; unstable across references and nulls). PF00905
+#      complete PBP (on 1k25; not in the BH family of primary tests, so p only)
+#      is null as well.
 #   B  Ser - partner distance across all 39 AF3 fusion models against median
 #      inter-domain PAE. Only 2/39 models have PAE < 10 A, so for most models
 #      the partner's position relative to the SBL is not resolved; no model
@@ -15,7 +17,8 @@
 #   C  Interface predictions fixed in advance (Fig4B_Frozen_Predictions_2026.md),
 #      from fig4_panelD_af3_interface_test_2026.py (panelD_af3_interface/; it
 #      supersedes the 11-30 run in panelD_interfaces/): P1 (lower-omega sites
-#      enriched at the partner interface) fails, P2 holds; P1 stays
+#      enriched at the partner interface) is not supported (ratio and 95% CI
+#      read from ratio_ci95_lo/hi), P2 holds; P1 stays
 #      non-significant with the AF3-RSA strata, the circular-shift null, the
 #      3-of-5-model consensus interface and the geometry-only interface.
 #   D  Example of an unresolved placement: VF_24 (PF13354 TMP window, PAE 26.7 A).
@@ -75,15 +78,18 @@ a_sets <- tribble(
   "PF00144_VirionFusion",      "lower_in_test",  "1cef_STREPTOMYCES_PF00144", "PF00144 within viral, lower (8)",      "low",    4,
   "PF00144_VirionFusion",      "higher_in_test", "1cef_STREPTOMYCES_PF00144", "PF00144 within viral, higher (3)",     "high",   3,
   "PF13354_Fused",             "lower_in_test",  "1bue_ENTEROBACTER_PF13354", "PF13354 fused, lower (20)",            "low",    2,
-  "PF13354_Fused",             "higher_in_test", "1bue_ENTEROBACTER_PF13354", "PF13354 fused, higher (6)",            "high",   1
+  "PF13354_Fused",             "higher_in_test", "1bue_ENTEROBACTER_PF13354", "PF13354 fused, higher (6)",            "high",   1,
+  "PF00905_CompletePBP",       "lower_in_test",  "1k25_pneumoniae_PF00905",   "PF00905 complete PBP, lower (111)",    "low",    0,
+  "PF00905_CompletePBP",       "higher_in_test", "1k25_pneumoniae_PF00905",   "PF00905 complete PBP, higher (5)",     "high",  -1
 )
 dA <- pat_df %>% filter(threshold == "q<0.1", null == "stratified") %>%
   inner_join(a_sets, by = c("set_id", "direction", "reference"))
 p_fmt <- function(p, q) ifelse(is.na(q), sprintf("p = %.2f", p), sprintf("p = %.3f, q = %.2f", p, q))
 dA_long <- bind_rows(
-  dA %>% transmute(row_lab, ord, col_key, metric = "Non-local 3D contacts",
-                   obs = contacts_obs, q025 = contacts_null_q025, q500 = contacts_null_q500,
-                   q975 = contacts_null_q975, p_txt = p_fmt(p_cluster, q_cluster_BH8)),
+  # contacts divided by the number of sites, so sets of 3 and 111 sites share one axis (same test, rescaled)
+  dA %>% transmute(row_lab, ord, col_key, metric = "Non-local 3D contacts per site",
+                   obs = contacts_obs / n_sig, q025 = contacts_null_q025 / n_sig, q500 = contacts_null_q500 / n_sig,
+                   q975 = contacts_null_q975 / n_sig, p_txt = p_fmt(p_cluster, q_cluster_BH8)),
   dA %>% transmute(row_lab, ord, col_key, metric = "Distance to SBL termini (Å)",
                    obs = median_dist_terminus_obs, q025 = median_dist_terminus_null_q025,
                    q500 = median_dist_terminus_null_q500, q975 = median_dist_terminus_null_q975,
@@ -93,7 +99,7 @@ dA_long <- bind_rows(
                    q500 = median_dist_ser_null_q500, q975 = median_dist_ser_null_q975,
                    p_txt = sprintf("p = %.2f", p_ser_two_sided))
 ) %>%
-  mutate(metric = factor(metric, levels = c("Non-local 3D contacts", "Distance to SBL termini (Å)",
+  mutate(metric = factor(metric, levels = c("Non-local 3D contacts per site", "Distance to SBL termini (Å)",
                                             "Distance to catalytic Ser (Å)")),
          row_lab = factor(row_lab, levels = a_sets$row_lab[order(a_sets$ord)]),
          pt_col = ifelse(col_key == "high", ENR_HIGH, VF_COL))
@@ -164,6 +170,9 @@ dC <- test_df %>% filter(threshold == "q<0.1") %>%
          col_val = case_when(key %in% c("P1", "P1_Clayout") ~ VF_COL, key == "P2" ~ ENR_HIGH, TRUE ~ "grey40"),
          p_lbl = sprintf("p = %s", formatC(p_enrich, format = "fg", digits = 2)))
 stopifnot(nrow(dC) == nrow(c_rows))
+p1 <- dC %>% filter(key == "P1")
+c_sub <- sprintf("P1 not supported (ratio %.2f, 95%% CI %.2f–%.2f); P2 holds;\nP1 is not significant under any sensitivity variant",
+                 p1$ratio, p1$ratio_ci95_lo, p1$ratio_ci95_hi)
 
 pC <- ggplot(dC, aes(y = lab)) +
   geom_vline(xintercept = 1, linetype = "dashed", linewidth = 0.35, colour = "grey45") +
@@ -175,7 +184,7 @@ pC <- ggplot(dC, aes(y = lab)) +
   scale_x_continuous(limits = c(0, 2.5), breaks = seq(0, 2, 0.5)) +
   labs(x = "Observed / null interface frequency", y = NULL,
        title = "Predictions fixed in advance",
-       subtitle = "P1 fails, P2 holds; P1 is not significant\nunder any sensitivity variant") +
+       subtitle = c_sub) +
   theme_fig4 + theme(panel.grid.major.y = element_blank(), legend.position = "bottom",
                      legend.margin = margin(0, 0, 0, 0))
 
@@ -233,5 +242,5 @@ pE2 <- ggplot(dE2, aes(hmm_col, med)) +
 
 row2 <- (wrap_tagged(pB, "B") | wrap_tagged(pC, "C") | wrap_tagged(pD, "D")) + plot_layout(widths = c(1, 1.15, 0.8))
 row3 <- wrap_tagged((pE1 | pE2) + plot_layout(widths = c(1.15, 1)), "E")
-figS <- wrap_plots(pA_full, row2, row3, ncol = 1, heights = c(0.9, 1, 0.95))
-save_fig(figS, file.path(OUT, "FigS_Structure_Tests"), 215)
+figS <- wrap_plots(pA_full, row2, row3, ncol = 1, heights = c(1.05, 1, 0.95))
+save_fig(figS, file.path(OUT, "FigS_Structure_Tests"), 228)

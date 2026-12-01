@@ -1,16 +1,22 @@
 row_lab	metric	obs	q025	q500	q975	p_txt
-PF13354 fused, higher (6)	Non-local 3D contacts	1	0	1	3	p = 0.654, q = 0.75
-PF13354 fused, lower (20)	Non-local 3D contacts	11	4	9	15	p = 0.308, q = 0.49
-PF00144 within viral, higher (3)	Non-local 3D contacts	0	0	0	1	p = 1.00
-PF00144 within viral, lower (8)	Non-local 3D contacts	3	0	1	4	p = 0.11
-PF00144 vs bacteria, higher (19)	Non-local 3D contacts	17	4	9	15	p = 0.012, q = 0.10
-PF00144 vs bacteria, lower (52)	Non-local 3D contacts	70	44	56	71	p = 0.043, q = 0.16
+PF00905 complete PBP, higher (5)	Non-local 3D contacts per site	0.2	0	0	0.4	p = 0.41
+PF00905 complete PBP, lower (111)	Non-local 3D contacts per site	3.2162162162162162	2.7387387387387387	3.0720720720720722	3.4594594594594597	p = 0.23
+PF13354 fused, higher (6)	Non-local 3D contacts per site	0.16666666666666666	0	0.16666666666666666	0.5	p = 0.654, q = 0.75
+PF13354 fused, lower (20)	Non-local 3D contacts per site	0.55	0.2	0.45	0.75	p = 0.308, q = 0.49
+PF00144 within viral, higher (3)	Non-local 3D contacts per site	0	0	0	0.3333333333333333	p = 1.00
+PF00144 within viral, lower (8)	Non-local 3D contacts per site	0.375	0	0.125	0.5	p = 0.11
+PF00144 vs bacteria, higher (19)	Non-local 3D contacts per site	0.8947368421052632	0.21052631578947367	0.47368421052631576	0.7894736842105263	p = 0.012, q = 0.10
+PF00144 vs bacteria, lower (52)	Non-local 3D contacts per site	1.3461538461538463	0.8461538461538461	1.0769230769230769	1.3653846153846154	p = 0.043, q = 0.16
+PF00905 complete PBP, higher (5)	Distance to SBL termini (Å)	19.67	12.05	20.42	29.53	p = 0.46
+PF00905 complete PBP, lower (111)	Distance to SBL termini (Å)	20.62	18.41	19.91	21.38	p = 0.75
 PF13354 fused, higher (6)	Distance to SBL termini (Å)	25.56	14.4	23.86	36.01	p = 0.608, q = 0.75
 PF13354 fused, lower (20)	Distance to SBL termini (Å)	23.38	19.28	26.72	33.52	p = 0.177, q = 0.35
 PF00144 within viral, higher (3)	Distance to SBL termini (Å)	17.41	13.47	24.8	34.34	p = 0.11
 PF00144 within viral, lower (8)	Distance to SBL termini (Å)	19.5	17.07	26.21	32.55	p = 0.07
 PF00144 vs bacteria, higher (19)	Distance to SBL termini (Å)	29.29	19.68	24.8	29.67	p = 0.972, q = 0.97
 PF00144 vs bacteria, lower (52)	Distance to SBL termini (Å)	23.39	22.61	25.97	28.4	p = 0.061, q = 0.16
+PF00905 complete PBP, higher (5)	Distance to catalytic Ser (Å)	20.27	14.49	19.32	24.65	p = 0.80
+PF00905 complete PBP, lower (111)	Distance to catalytic Ser (Å)	19.16	18.03	18.81	19.46	p = 0.33
 PF13354 fused, higher (6)	Distance to catalytic Ser (Å)	14.57	12.49	16.74	22	p = 0.31
 PF13354 fused, lower (20)	Distance to catalytic Ser (Å)	18.1	15.92	18.63	21.78	p = 0.64
 PF00144 within viral, higher (3)	Distance to catalytic Ser (Å)	17.48	10.29	16.55	21.35	p = 0.74

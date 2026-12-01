@@ -10,13 +10,17 @@
 #      branches with a defined omega. aBSREL with synonymous rate variation and double + triple hits.
 #   B  BUSTED per branch class (synonymous rate variation, error-sink class): p value of episodic diversifying
 #      selection on that class; full alignments and the recombination-free GARD segments. Filled: p < 0.05.
+#      Subtitle: AU tests of the segments (Segment_Topology_Tests_2026.tsv): every segment accepts the tree with the viral
+#      tips monophyletic (smallest p) and rejects the ML tree of the other segment of its set (largest p), so the segments
+#      share the recruitment clade on which the branch classes are defined but differ elsewhere in their histories.
 #   C  GARD (nucleotide GTR + GDD, Faster): recombination breakpoints on the Pfam HMM columns of each set, with the
 #      catalytic motif core (SxxK, SDN / YAN / SxN, KTG) marked.
 #
 # Inputs (results/reanalysis_2026/05_selection_pressure/):
 #   branch_sets/Branch_aBSREL_Tests_2026.tsv, Branch_BUSTED_Tests_2026.tsv, Branch_GARD_2026.tsv, branch_segments.tsv,
 #   branch_sets/<set_id>/col_map.tsv (scripts/local_analysis/summarize_branch_selection_2026.R and
-#   split_branch_sets_by_gard_2026.R); PerSite_Domain_Selection_Metrics_2026.tsv (motif columns, HMM lengths)
+#   split_branch_sets_by_gard_2026.R); branch_sets/Segment_Topology_Tests_2026.tsv
+#   (scripts/local_analysis/summarize_segment_topology_2026.R; optional, subtitle of B); PerSite_Domain_Selection_Metrics_2026.tsv (motif columns, HMM lengths)
 # Output: figures/supplementary_2026/FigS_Branch_Selection.{pdf,png,tiff}
 # Usage:  Rscript scripts/visualization/plot_figS_branch_selection_2026.R
 # ==============================================================================
@@ -112,6 +116,14 @@ grid <- expand_grid(set_id = rows$set_id, branch_class = c("recruitment", "gain"
          row_lab = factor(row_lab, rows$row_lab[order(-rows$order)]),
          state = case_when(is.na(p) ~ "none", p < 0.05 ~ "sig", TRUE ~ "ns"),
          lab = ifelse(is.na(p), "–", fmt_p(p)))
+topo_f <- file.path(BR, "Segment_Topology_Tests_2026.tsv")
+topo_note <- ""
+if (file.exists(topo_f)) {
+  topo <- read_tsv(topo_f, show_col_types = FALSE)
+  topo_note <- sprintf("\nAU, every segment: viral clade kept (p \u2265 %.2f),\nother segment's tree rejected (p \u2264 %s)",
+                       floor(min(topo$pAU_viral_constrained) * 100) / 100,
+                       format(signif(max(topo$pAU_other_segment_ml), 1), scientific = TRUE))
+}
 pB <- ggplot(grid, aes(cls, row_lab)) +
   geom_tile(aes(fill = state), colour = "white", linewidth = 0.6) +
   geom_text(aes(label = lab, colour = state), size = 1.9) +
@@ -119,8 +131,8 @@ pB <- ggplot(grid, aes(cls, row_lab)) +
   scale_colour_manual(values = c("sig" = "white", "ns" = "grey20", "none" = "grey60"), guide = "none") +
   scale_x_discrete(position = "top") +
   labs(x = NULL, y = NULL, title = "BUSTED per branch class",
-       subtitle = "p value; coloured: p < 0.05
-segments: GARD recombination-free parts") +
+       subtitle = paste0("p value; coloured: p < 0.05
+segments: GARD recombination-free parts", topo_note)) +
   theme_fig + theme(panel.grid = element_blank(), panel.border = element_blank(), axis.ticks = element_blank(),
                     axis.text.y = element_text(size = 5.8, hjust = 0), axis.text.x.top = element_text(size = 6.2))
 
@@ -133,7 +145,7 @@ motifs <- ps %>% filter(in_catalytic_motif_core) %>% group_by(family, motif_role
                       "OmegaLoop_E166" = "Ω"))
 gd <- read_tsv(file.path(BR, "Branch_GARD_2026.tsv"), show_col_types = FALSE) %>% inner_join(SETS, by = "set_id")
 bp <- gd %>% filter(n_breakpoints > 0) %>%
-  mutate(codon = as.integer(strsplit(as.character(breakpoints_codon), ";"))) %>% unnest(codon) %>%
+  mutate(codon = lapply(strsplit(as.character(breakpoints_codon), ";"), as.integer)) %>% unnest(codon) %>%
   rowwise() %>%
   mutate(hmm = {
     cm <- read_tsv(file.path(BR, set_id, "col_map.tsv"), show_col_types = FALSE)
@@ -141,7 +153,7 @@ bp <- gd %>% filter(n_breakpoints > 0) %>%
 dC <- gd %>% left_join(hmm_len, by = "family") %>%
   mutate(y = rev(seq_len(n()))[match(set_id, SETS$set_id)],
          row_lab = gsub("\n", " ", set_lab),
-         note = ifelse(n_breakpoints == 0, "no breakpoint", sprintf("1 breakpoint, ΔcAIC = %.0f", delta_cAIC_total)))
+         note = ifelse(n_breakpoints == 0, "no breakpoint", sprintf("%d breakpoint%s, ΔcAIC = %.0f", n_breakpoints, ifelse(n_breakpoints > 1, "s", ""), delta_cAIC_total)))
 mC <- motifs %>% inner_join(dC %>% select(family, y), by = "family", relationship = "many-to-many")
 bpC <- bp %>% left_join(dC %>% select(set_id, y), by = "set_id")
 pC <- ggplot(dC) +
@@ -155,7 +167,7 @@ pC <- ggplot(dC) +
   scale_y_continuous(breaks = dC$y, labels = dC$row_lab, limits = c(0.5, nrow(dC) + 0.6)) +
   scale_x_continuous(breaks = seq(0, 300, 50), expand = c(0, 0)) +
   coord_cartesian(xlim = c(0, 335), clip = "off") +
-  labs(x = "Pfam HMM column", y = NULL, title = "GARD breakpoints sit just before KTG",
+  labs(x = "Pfam HMM column", y = NULL, title = "GARD: one breakpoint just before KTG in each fused set",
        subtitle = "dark: catalytic motif core; orange: breakpoint
 (branch tests rerun on each segment, B)") +
   theme_fig + theme(panel.grid.major.y = element_blank(), plot.margin = margin(4, 62, 4, 4),
