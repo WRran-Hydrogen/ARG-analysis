@@ -1,0 +1,7 @@
+job_name	role	source	res_from	res_to	chain_len	tokens	domains
+F4T_PF00144_VF_01_2706795407_000001_x3	test	F4_PF00144_VF_01_2706795407_000001	1	626	626	1878	Beta-lactamase(83-410);Phage_tail_CBM(435-624)
+F4T_PF00144_VF_06_2974703886_000001_x3	test	F4_PF00144_VF_06_2974703886_000001	1	657	657	1971	Beta-lactamase(83-422);Phage_tail_CBM(463-656)
+F4T_PF00144_VF_09_2974527575_000001_x3	test	F4_PF00144_VF_09_2974527575_000001	1	940	940	2820	Beta-lactamase(80-406);Phage_tail_CBM(449-639);Gly_rich_2(714-933)
+F4T_PF00144_VF_15_3300017540_000031_x3	test	F4_PF00144_VF_15_3300017540_000031	1	1222	1222	3666	Phage_spike_CBM(415-601);Gly_rich_2(617-782);Beta-lactamase(832-1163)
+F4T_CTRL_R61_1cef_x3	control_monomeric_enzyme	1cef chain A (Streptomyces R61 DD-peptidase)	1	347	347	1041	Beta-lactamase(whole chain, motif 3 HTG)
+F4T_CTRL_VF_06_SBLonly_x3	control_sbl_domain_alone	F4_PF00144_VF_06_2974703886_000001	73	432	360	1080	Beta-lactamase(11-350)
