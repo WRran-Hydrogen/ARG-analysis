@@ -70,9 +70,12 @@ SBL_research/
 │       ├── 03_primary_trees/               # Primary trees, rooted trees, IQ-TREE reports, CL0013 superfamily trees & tip annotations
 │       ├── 04_hgt_inference/               # HGT event catalogs, rooting decisions, OAT matrix & summary report
 │       ├── 05_selection_pressure/          # Codon saturation/Xia tests, motif constraint & HyPhy selection
-│       └── 06_structure_and_ecology/       # 3D crystal/ESMFold biophysics, diversity & CMH ecology tables
+│       ├── 06_structure_and_ecology/       # 3D crystal/ESMFold biophysics, diversity & CMH ecology tables
+│       └── 07_structure_fig4/              # Fig. 4: AF3 fusion/trimer models, active-site geometry, pocket lDDT, site & interface tests, PyMOL renders
 ├── figures/
-│   └── trees_2026_R/                       # Phylogenetic, domain-context, CL0013 and HGT robustness figures
+│   ├── trees_2026_R/                       # Phylogenetic, domain-context, CL0013 and HGT robustness figures
+│   ├── main_2026/                          # Main figures of the 2026 revision (e.g. Fig4_Structure_And_Cooption)
+│   └── supplementary_2026/                 # Supplementary figures (e.g. FigS_Structure_Tests)
 └── archive/
     ├── v0_original_submission/             # First-release R/Python/docking code (provenance only)
     └── v1_baseline_5701_audit/             # Baseline 5,701-cohort audit (run_pipeline.py, scripts 01-09, Table_S01-S13, Fig_S01-S05)
@@ -117,6 +120,19 @@ Submit each driver from its own folder (Slurm uses the submit directory to locat
   ```bash
   python scripts/local_analysis/phase6_structure_and_ecology_2026.py
   ```
+- **Fig. 4, structure of the co-opted SBL domains** (`results/reanalysis_2026/07_structure_fig4/`; needs `ProteinStructure/` and the AlphaFold Server downloads from Figshare in `07_structure_fig4/af3_server_results/`; methods and numbers in `docs/METHODS_AND_PIPELINE.md`, Section 4.4):
+  ```bash
+  python scripts/local_analysis/fig4_panelABC_metrics_2026.py          # A geometry, B composition, 3D site-patch tests
+  python scripts/local_analysis/fig4_panelB_tipstate_composition_2026.py
+  python scripts/local_analysis/fig4_panelD_af3_interface_test_2026.py # frozen interface predictions P1-P3 (supersedes fig4_panelD_interface_test_2026.py)
+  python scripts/local_analysis/fig4_panelC_docking_face_2026.py
+  python scripts/local_analysis/fig4_pocket_scaffold_lddt_2026.py      # pocket vs scaffold lDDT against the crystals
+  python scripts/local_analysis/fig4_panelD_trimer_test_2026.py        # homotrimer test (frozen predictions)
+  python scripts/visualization/render_fig4_structures_2026.py          # PyMOL renders
+  Rscript scripts/visualization/plot_fig4_structure_cooption_2026.R
+  Rscript scripts/visualization/plot_figS_structure_tests_2026.R
+  ```
+  Main results: in the `37/39` AF3 models with triad pLDDT `>= 80` the Ser–Lys, Ser–motif 2 and oxyanion-hole distances match the bacterial crystals; the pocket (`<= 10 Å` of the Ser Oγ) is the best-preserved part of the fold (CA-lDDT vs 1cef `0.73` vs scaffold `0.65`, `25/25` models; vs 1bue `0.60` vs `0.54`, `12/12`); the C-terminal tail CBM docks on one SBL face `~25 Å` from the Ser in every PF00144 model, a face without catalytic-motif columns and not enriched for Contrast-FEL shift sites; Contrast-FEL shift sites form no robust 3D patch; the frozen interface prediction P1 fails (`p = 0.29`) and no test protein forms a supported AF3 homotrimer (`0/4`).
 - **Tree & HGT figures (R)**:
   ```bash
   Rscript scripts/visualization/plot_phylogenetic_trees_2026.R
