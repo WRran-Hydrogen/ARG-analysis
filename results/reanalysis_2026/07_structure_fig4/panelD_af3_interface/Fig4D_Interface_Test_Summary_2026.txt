@@ -1,0 +1,159 @@
+Fig. 4D interface tests of the frozen predictions (2026-12-01)
+Interface: SBL heavy atom <= 5.0 A from a partner-domain heavy atom with pair PAE < 10.0 A (top-ranked model); 20000 permutations; seed 20261201
+
+Models:
+                          job_name  family class layout  top_model  ranking_score  ptm  sbl_plddt  low_confidence_sbl  n_mapped_cols catalytic_ser  n_interface_top  n_interface_geometry_only  n_interface_consensus  inter_domain_pae_median
+F4_PF00144_VF_01_2706795407_000001 PF00144    VF      C          0           0.71 0.71       91.4               False            300          S135                1                          5                      0                    18.25
+F4_PF00144_VF_02_2974525060_000001 PF00144    VF      C          0           0.64 0.64       90.4               False            301          S135                0                          8                      0                    22.70
+F4_PF00144_VF_03_2706796056_000001 PF00144    VF      C          0           0.67 0.67       89.4               False            300          S135                0                          9                      0                    21.50
+F4_PF00144_VF_04_2711768806_000001 PF00144    VF      C          0           0.71 0.71       90.5               False            298          S135                1                         12                      0                    15.55
+F4_PF00144_VF_05_2595698335_000001 PF00144    VF      C          0           0.73 0.73       91.4               False            295          S135                1                          9                      1                    16.85
+F4_PF00144_VF_06_2974703886_000001 PF00144    VF      C          0           0.82 0.82       93.7               False            314          S136               14                         14                     12                     8.20
+ F4_PF00144_VF_07_638276472_000001 PF00144    VF      C          0           0.78 0.78       91.1               False            290          S135               14                         14                     12                    12.20
+F4_PF00144_VF_08_2974685955_000001 PF00144    VF      C          0           0.61 0.57       90.9               False            295          S128               10                         17                      7                    15.15
+F4_PF00144_VF_09_2974527575_000001 PF00144    VF      C          0           0.63 0.59       91.4               False            298          S129               12                         12                      9                    29.15
+F4_PF00144_VF_10_2974683194_000001 PF00144    VF      C          0           0.61 0.57       91.0               False            299          S128                7                         10                      5                    27.50
+F4_PF00144_VF_11_2595698602_000001 PF00144    VF      C          0           0.62 0.58       90.6               False            303          S130               14                         15                     13                    29.35
+F4_PF00144_VF_12_2706796526_000001 PF00144    VF      C          0           0.64 0.60       90.9               False            303          S128               11                         11                     10                    29.80
+F4_PF00144_VF_13_2974521769_000001 PF00144    VF      C          0           0.57 0.53       89.3               False            301          S131                1                         11                      0                    30.90
+F4_PF00144_VF_14_2706795773_000001 PF00144    VF      C          0           0.62 0.58       89.7               False            296          S130               12                         16                     10                    28.00
+F4_PF00144_VF_15_3300017540_000031 PF00144    VF      N          0           0.46 0.39       86.7               False            305          S884                0                          0                      0                    30.30
+F4_PF00144_VF_16_2675903334_000004 PF00144    VF      N          0           0.44 0.40       88.0               False            293          S975                0                          0                      0                    30.70
+F4_PF00144_VF_17_2974520941_000001 PF00144    VF      N          0           0.42 0.40       87.0               False            299         S1002                0                          0                      0                    30.35
+F4_PF00144_VF_18_2862108073_000001 PF00144    VF      N          0           0.41 0.37       86.3               False            303          S862                0                          0                      0                    30.50
+F4_PF00144_VF_19_2548877036_000005 PF00144    VF   both          0           0.42 0.38       85.0               False            290          S879                6                         12                      6                    30.20
+F4_PF00144_VF_20_2862873970_000001 PF00144    VF      C          0           0.38 0.35       80.5               False            262          S530                0                          0                      0                    31.10
+F4_PF00144_VF_21_3300036856_000037 PF00144    VF      C          0           0.42 0.35       81.4               False            249          S554                0                          0                      0                    31.40
+F4_PF13354_VF_22_3300038558_000079 PF13354    VF      N          0           0.62 0.49       94.5               False            227          S288                0                          2                      0                    26.05
+F4_PF13354_VF_23_3300048016_000522 PF13354    VF      N          0           0.62 0.48       91.5               False            221          S292                0                          0                      0                    28.60
+F4_PF13354_VF_24_3300040801_003590 PF13354    VF      C          0           0.56 0.46       90.3               False            216          S142                0                          0                      0                    26.70
+F4_PF13354_VF_25_3300045954_000073 PF13354    VF      C          0           0.53 0.46       89.9               False            228          S144                0                          0                      0                    26.45
+F4_PF13354_VF_26_3300035007_000011 PF13354    VF      C          0           0.56 0.47       92.0               False            228          S140                0                          0                      0                    25.60
+F4_PF13354_VF_27_3300043466_003709 PF13354    VF      C          0           0.55 0.47       88.5               False            232          S142                0                          0                      0                    25.05
+F4_PF13354_VF_28_3300043446_004659 PF13354    VF      C          0           0.52 0.46       87.4               False            232          S142                0                          3                      0                    26.25
+F4_PF13354_VF_29_3300002835_012293 PF13354    VF      N          0           0.54 0.42       88.1               False            228          S473                0                          2                      0                    26.25
+F4_PF13354_VF_30_3300044633_002422 PF13354    VF      C          0           0.49 0.38       88.9               False            230          S139                0                          0                      0                    28.90
+F4_PF00144_EB_31_3300042556_003998 PF00144    EB      C          0           0.86 0.83       97.4               False            245           S92                0                         11                      0                    16.40
+F4_PF00144_EB_32_3300020478_001991 PF00144    EB      C          0           0.84 0.82       92.1               False            303          S101                2                          2                      1                    11.50
+F4_PF00144_EB_33_3300007793_000235 PF00144    EB      N          0           0.81 0.76       94.8               False            303          S288                0                          0                      0                    15.45
+F4_PF00144_EB_34_3300008016_000125 PF00144    EB      C          0           0.88 0.86       94.7               False            307           S59                0                          0                      0                     7.25
+F4_PF13354_EB_35_3300007296_000273 PF13354    EB      N          0           0.73 0.68       86.3               False            224          S153                0                          8                      0                    22.40
+F4_PF13354_LY_36_3300035034_002254 PF13354    LY   both          0           0.47 0.44       76.3               False            201          S170                0                          9                      0                    27.70
+F4_PF13354_LY_37_3300021364_003460 PF13354    LY      N          0           0.56 0.42       91.2               False            213          S564                0                         13                      0                    21.90
+F4_PF13354_LY_38_3300044486_000006 PF13354    LY      C          0           0.38 0.29       49.5                True            186          S430                0                          0                      0                    30.30
+F4_PF13354_LY_39_3300007536_000001 PF13354    LY      N          0           0.50 0.35       62.1                True            196          S680                0                          0                      0                    29.90
+
+P1 / P2, primary (PF00144_VirionFusion_bact, q < 0.1, stratified null on 1cef RSA x rate):
+test   subset  n_models  n_models_with_interface  n_sig  hits_obs  hits_null_mean  ratio  p_enrich
+  P1      all        21                       13     52        23           18.00   1.28  0.288186
+  P2      all        21                       13     20         1            5.93   0.17  0.837408
+  P1 C_layout        16                       12     52        21           16.94   1.24  0.319234
+  P2 C_layout        16                       12     20         1            5.65   0.18  0.746763
+
+P1 / P2, secondary variants (PF00144):
+test   subset        variant threshold               null  n_models  n_models_with_interface  n_sig  hits_obs  hits_null_mean  ratio  p_enrich
+  P1      all        primary     q<0.1 stratified_af3_rsa        21                       13     52        23           20.30   1.13  0.381131
+  P1      all        primary     q<0.1     circular_shift        21                       13     52        23           15.62   1.47  0.206990
+  P2      all        primary     q<0.1 stratified_af3_rsa        21                       13     20         1            6.91   0.14  0.895055
+  P2      all        primary     q<0.1     circular_shift        21                       13     20         1            5.99   0.17  0.794560
+  P1      all        primary    p<0.05 stratified_ref_rsa        21                       13     67        29           23.91   1.21  0.309235
+  P2      all        primary    p<0.05 stratified_ref_rsa        21                       13     25         1            6.86   0.15  0.877956
+  P1      all consensus_3of5     q<0.1 stratified_ref_rsa        21                       10     52        24           17.73   1.35  0.245138
+  P2      all consensus_3of5     q<0.1 stratified_ref_rsa        21                       10     20         1            5.76   0.17  0.814459
+  P1      all consensus_3of5    p<0.05 stratified_ref_rsa        21                       10     67        30           23.35   1.28  0.254987
+  P2      all consensus_3of5    p<0.05 stratified_ref_rsa        21                       10     25         1            6.65   0.15  0.856907
+  P1      all  geometry_only     q<0.1 stratified_ref_rsa        21                       15     52        39           30.05   1.30  0.234088
+  P2      all  geometry_only     q<0.1 stratified_ref_rsa        21                       15     20         2            9.57   0.21  0.857457
+  P1      all  geometry_only    p<0.05 stratified_ref_rsa        21                       15     67        54           39.89   1.35  0.154092
+  P2      all  geometry_only    p<0.05 stratified_ref_rsa        21                       15     25         2           11.01   0.18  0.901505
+  P1 C_layout        primary     q<0.1 stratified_af3_rsa        16                       12     52        21           18.72   1.12  0.401680
+  P1 C_layout        primary     q<0.1     circular_shift        16                       12     52        21           14.62   1.44  0.257187
+  P2 C_layout        primary     q<0.1 stratified_af3_rsa        16                       12     20         1            6.55   0.15  0.832558
+  P2 C_layout        primary     q<0.1     circular_shift        16                       12     20         1            5.67   0.18  0.707815
+  P1 C_layout        primary    p<0.05 stratified_ref_rsa        16                       12     67        26           22.17   1.17  0.351432
+  P2 C_layout        primary    p<0.05 stratified_ref_rsa        16                       12     25         1            6.32   0.16  0.786361
+  P1 C_layout consensus_3of5     q<0.1 stratified_ref_rsa        16                        9     52        22           16.52   1.33  0.271486
+  P2 C_layout consensus_3of5     q<0.1 stratified_ref_rsa        16                        9     20         1            5.51   0.18  0.720864
+  P1 C_layout consensus_3of5    p<0.05 stratified_ref_rsa        16                        9     67        27           21.77   1.24  0.299035
+  P2 C_layout consensus_3of5    p<0.05 stratified_ref_rsa        16                        9     25         1            6.11   0.16  0.764712
+  P1 C_layout  geometry_only     q<0.1 stratified_ref_rsa        16                       14     52        34           27.90   1.22  0.305835
+  P2 C_layout  geometry_only     q<0.1 stratified_ref_rsa        16                       14     20         2            8.91   0.22  0.803460
+  P1 C_layout  geometry_only    p<0.05 stratified_ref_rsa        16                       14     67        48           37.01   1.30  0.215589
+  P2 C_layout  geometry_only    p<0.05 stratified_ref_rsa        16                       14     25         2           10.20   0.20  0.847108
+  P1 VF_01-14        primary     q<0.1 stratified_ref_rsa        14                       12     52        21           16.72   1.26  0.313384
+  P1 VF_01-14        primary     q<0.1 stratified_af3_rsa        14                       12     52        21           18.79   1.12  0.407830
+  P1 VF_01-14        primary     q<0.1     circular_shift        14                       12     52        21           14.58   1.44  0.257337
+  P2 VF_01-14        primary     q<0.1 stratified_ref_rsa        14                       12     20         1            5.62   0.18  0.749713
+  P2 VF_01-14        primary     q<0.1 stratified_af3_rsa        14                       12     20         1            6.48   0.15  0.831908
+  P2 VF_01-14        primary     q<0.1     circular_shift        14                       12     20         1            5.55   0.18  0.704765
+  P1 VF_01-14        primary    p<0.05 stratified_ref_rsa        14                       12     67        26           22.10   1.18  0.347683
+  P2 VF_01-14        primary    p<0.05 stratified_ref_rsa        14                       12     25         1            6.37   0.16  0.791060
+  P1 VF_01-14 consensus_3of5     q<0.1 stratified_ref_rsa        14                        9     52        22           16.59   1.33  0.272686
+  P2 VF_01-14 consensus_3of5     q<0.1 stratified_ref_rsa        14                        9     20         1            5.35   0.19  0.712914
+  P1 VF_01-14 consensus_3of5    p<0.05 stratified_ref_rsa        14                        9     67        27           21.65   1.25  0.293485
+  P2 VF_01-14 consensus_3of5    p<0.05 stratified_ref_rsa        14                        9     25         1            6.14   0.16  0.764962
+  P1 VF_01-14  geometry_only     q<0.1 stratified_ref_rsa        14                       14     52        34           27.93   1.22  0.308385
+  P2 VF_01-14  geometry_only     q<0.1 stratified_ref_rsa        14                       14     20         2            8.92   0.22  0.804660
+  P1 VF_01-14  geometry_only    p<0.05 stratified_ref_rsa        14                       14     67        48           37.11   1.29  0.217189
+  P2 VF_01-14  geometry_only    p<0.05 stratified_ref_rsa        14                       14     25         2           10.30   0.19  0.844858
+
+Secondary, PF13354_Fused sites on the PF13354 TMP-window models:
+     direction        variant threshold               null  n_models  n_models_with_interface  n_sig  hits_obs  hits_null_mean  ratio  p_enrich
+ lower_in_test        primary     q<0.1 stratified_ref_rsa         9                        0     20         0            0.00    NaN  1.000000
+ lower_in_test        primary     q<0.1 stratified_af3_rsa         9                        0     20         0            0.00    NaN  1.000000
+ lower_in_test        primary     q<0.1     circular_shift         9                        0     20         0            0.00    NaN  1.000000
+higher_in_test        primary     q<0.1 stratified_ref_rsa         9                        0      8         0            0.00    NaN  1.000000
+higher_in_test        primary     q<0.1 stratified_af3_rsa         9                        0      8         0            0.00    NaN  1.000000
+higher_in_test        primary     q<0.1     circular_shift         9                        0      8         0            0.00    NaN  1.000000
+ lower_in_test        primary    p<0.05 stratified_ref_rsa         9                        0     28         0            0.00    NaN  1.000000
+higher_in_test        primary    p<0.05 stratified_ref_rsa         9                        0     19         0            0.00    NaN  1.000000
+ lower_in_test consensus_3of5     q<0.1 stratified_ref_rsa         9                        0     20         0            0.00    NaN  1.000000
+higher_in_test consensus_3of5     q<0.1 stratified_ref_rsa         9                        0      8         0            0.00    NaN  1.000000
+ lower_in_test consensus_3of5    p<0.05 stratified_ref_rsa         9                        0     28         0            0.00    NaN  1.000000
+higher_in_test consensus_3of5    p<0.05 stratified_ref_rsa         9                        0     19         0            0.00    NaN  1.000000
+ lower_in_test  geometry_only     q<0.1 stratified_ref_rsa         9                        3     20         2            0.82   2.44  0.190190
+higher_in_test  geometry_only     q<0.1 stratified_ref_rsa         9                        3      8         0            0.13   0.00  1.000000
+ lower_in_test  geometry_only    p<0.05 stratified_ref_rsa         9                        3     28         2            1.23   1.63  0.354132
+higher_in_test  geometry_only    p<0.05 stratified_ref_rsa         9                        3     19         0            0.41   0.00  1.000000
+
+P3 and active-site placement (all PF13354 and PF00144 jobs):
+                          job_name  family layout  sbl_plddt  low_confidence_sbl S(SxxK)_col54 catalytic_at_interface catalytic_at_interface_any_model  ser_to_partner_min_A  ser_to_confident_partner_min_A  cleft_covered  n_interface_top S70_col42 S130_col103 N214_col185 D233_col203
+F4_PF00144_VF_01_2706795407_000001 PF00144      C       91.4               False          S135                                                                          25.6                             NaN          False                1       NaN         NaN         NaN         NaN
+F4_PF00144_VF_02_2974525060_000001 PF00144      C       90.4               False          S135                                                                          24.9                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_03_2706796056_000001 PF00144      C       89.4               False          S135                                                                          25.9                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_04_2711768806_000001 PF00144      C       90.5               False          S135                                                                          25.8                             NaN          False                1       NaN         NaN         NaN         NaN
+F4_PF00144_VF_05_2595698335_000001 PF00144      C       91.4               False          S135                                                                          27.4                             NaN          False                1       NaN         NaN         NaN         NaN
+F4_PF00144_VF_06_2974703886_000001 PF00144      C       93.7               False          S136                                                                          25.3                            26.7          False               14       NaN         NaN         NaN         NaN
+ F4_PF00144_VF_07_638276472_000001 PF00144      C       91.1               False          S135                                                                          25.4                            26.1          False               14       NaN         NaN         NaN         NaN
+F4_PF00144_VF_08_2974685955_000001 PF00144      C       90.9               False          S128                                                                          25.5                            25.5          False               10       NaN         NaN         NaN         NaN
+F4_PF00144_VF_09_2974527575_000001 PF00144      C       91.4               False          S129                                                                          26.0                            26.0          False               12       NaN         NaN         NaN         NaN
+F4_PF00144_VF_10_2974683194_000001 PF00144      C       91.0               False          S128                                                                          25.6                            25.6          False                7       NaN         NaN         NaN         NaN
+F4_PF00144_VF_11_2595698602_000001 PF00144      C       90.6               False          S130                                                                          25.4                            25.4          False               14       NaN         NaN         NaN         NaN
+F4_PF00144_VF_12_2706796526_000001 PF00144      C       90.9               False          S128                                                                          26.8                            26.8          False               11       NaN         NaN         NaN         NaN
+F4_PF00144_VF_13_2974521769_000001 PF00144      C       89.3               False          S131                                                                          26.9                             NaN          False                1       NaN         NaN         NaN         NaN
+F4_PF00144_VF_14_2706795773_000001 PF00144      C       89.7               False          S130                                                                          27.4                            27.4          False               12       NaN         NaN         NaN         NaN
+F4_PF00144_VF_15_3300017540_000031 PF00144      N       86.7               False          S884                                                                          32.5                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_16_2675903334_000004 PF00144      N       88.0               False          S975                                                                          37.3                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_17_2974520941_000001 PF00144      N       87.0               False         S1002                                                                          40.3                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_18_2862108073_000001 PF00144      N       86.3               False          S862                                                                          30.5                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_19_2548877036_000005 PF00144   both       85.0               False          S879                                                                          21.8                            27.5          False                6       NaN         NaN         NaN         NaN
+F4_PF00144_VF_20_2862873970_000001 PF00144      C       80.5               False          S530                                                                          32.5                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_VF_21_3300036856_000037 PF00144      C       81.4               False          S554                                                                          26.9                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF13354_VF_22_3300038558_000079 PF13354      N       94.5               False           NaN                                                                          25.6                             NaN          False                0      S288        S345        T424        G435
+F4_PF13354_VF_23_3300048016_000522 PF13354      N       91.5               False           NaN                                                                          16.0                             NaN          False                0      S292        S349        S423        G439
+F4_PF13354_VF_24_3300040801_003590 PF13354      C       90.3               False           NaN                                                                          28.2                             NaN          False                0      S142        S195        T275        G286
+F4_PF13354_VF_25_3300045954_000073 PF13354      C       89.9               False           NaN                                                                          27.4                             NaN          False                0      S144        S201        T280        G291
+F4_PF13354_VF_26_3300035007_000011 PF13354      C       92.0               False           NaN                                                                          25.0                             NaN          False                0      S140        S197        T275        G286
+F4_PF13354_VF_27_3300043466_003709 PF13354      C       88.5               False           NaN                                                                          33.3                             NaN          False                0      S142        S200        T279        G290
+F4_PF13354_VF_28_3300043446_004659 PF13354      C       87.4               False           NaN                                                                          29.8                             NaN          False                0      S142        S200        T279        G290
+F4_PF13354_VF_29_3300002835_012293 PF13354      N       88.1               False           NaN                                                                          15.6                             NaN          False                0      S473        S530        Q602        G618
+F4_PF13354_VF_30_3300044633_002422 PF13354      C       88.9               False           NaN                                                                          35.1                             NaN          False                0      S139        S196        T274        G285
+F4_PF00144_EB_31_3300042556_003998 PF00144      C       97.4               False           S92                                                                          14.4                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_EB_32_3300020478_001991 PF00144      C       92.1               False          S101                                                                          31.6                            31.6          False                2       NaN         NaN         NaN         NaN
+F4_PF00144_EB_33_3300007793_000235 PF00144      N       94.8               False          S288                                                                          35.2                             NaN          False                0       NaN         NaN         NaN         NaN
+F4_PF00144_EB_34_3300008016_000125 PF00144      C       94.7               False           S59                                                                          20.8                            20.8          False                0       NaN         NaN         NaN         NaN
+F4_PF13354_EB_35_3300007296_000273 PF13354      N       86.3               False           NaN                                                                          13.5                             NaN          False                0      S153        S232        K304        A319
+F4_PF13354_LY_36_3300035034_002254 PF13354   both       76.3               False           NaN                                                                          15.0                             NaN          False                0      S170        S228        S311        N327
+F4_PF13354_LY_37_3300021364_003460 PF13354      N       91.2               False           NaN                                                                          18.0                             NaN          False                0      S564        S620        N698        N710
+F4_PF13354_LY_38_3300044486_000006 PF13354      C       49.5                True           NaN                                                                          37.7                             NaN          False                0      S430        S494        N580        N592
+F4_PF13354_LY_39_3300007536_000001 PF13354      N       62.1                True           NaN                                                                          30.9                             NaN          False                0      S680        S743        F842        S871

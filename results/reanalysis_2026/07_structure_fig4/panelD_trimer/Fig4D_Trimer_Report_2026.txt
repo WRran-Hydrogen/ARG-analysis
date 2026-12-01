@@ -1,0 +1,85 @@
+Fig. 4D oligomer test on the AF3 homotrimer models (2026-12-01)
+Predictions: /mnt/c/Users/WRran/Koofr/SBL_research/results/reanalysis_2026/07_structure_fig4/panelD_trimer/Fig4D_Trimer_Frozen_Predictions_2026.md
+Models source: /mnt/c/Users/WRran/Koofr/SBL_research/results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted_trimer
+Supported trimer: model_0 ipTM >= 0.6, >= 3/5 models >= 0.6, confident contact (<= 5.0 A, pair PAE < 10.0 A) in all 3 chain pairs; ipTM threshold applied: 0.60
+
+                              job_name                     role          iptm_models_0_4  chain_pair_iptm_min  ptm_model0  ranking_score_model0  mean_plddt  contact_pairs_any_pae  contact_pairs_confident  chain_pairs_with_confident_contact  interface_residues  frac_interface_outside_sbl  protomers_occluded  supported
+F4T_PF00144_VF_01_2706795407_000001_x3                     test 0.19;0.19;0.19;0.17;0.17                 0.17        0.37                  0.23        84.6                    176                        0                                   0                   0                         NaN                   0      False
+F4T_PF00144_VF_06_2974703886_000001_x3                     test 0.25;0.24;0.22;0.22;0.21                 0.21        0.42                  0.29        84.0                    255                        0                                   0                   0                         NaN                   0      False
+F4T_PF00144_VF_09_2974527575_000001_x3                     test 0.21;0.21;0.21;0.21;0.21                 0.17        0.32                  0.27        79.2                    486                        0                                   0                   0                         NaN                   0      False
+F4T_PF00144_VF_15_3300017540_000031_x3                     test 0.43;0.43;0.42;0.43;0.42                 0.38        0.44                  0.47        75.9                   1760                      889                                   3                 558                         1.0                   0      False
+                  F4T_CTRL_R61_1cef_x3 control_monomeric_enzyme 0.14;0.13;0.13;0.13;0.13                 0.11        0.42                  0.19        90.8                     71                        0                                   0                   0                         NaN                   0      False
+             F4T_CTRL_VF_06_SBLonly_x3 control_sbl_domain_alone 0.20;0.18;0.17;0.15;0.14                 0.12        0.45                  0.25        89.8                     80                        0                                   0                   0                         NaN                   0      False
+
+Verdicts:
+  C1 holds: R61 control model_0 ipTM 0.14
+  C2 holds: VF_06 SBL-only control model_0 ipTM 0.20
+  T1 fails: 0 of 4 test proteins form a supported trimer
+  T2 not applicable (no supported trimer)
+  T3 not applicable (no supported trimer)
+  T4 descriptive (0 distinct SBL interface columns < 10)
+  within-viral lower_in_test columns at an SBL interface: none
+
+Catalytic Ser per protomer (other chains):
+                              job_name chain  ser_mapped ser_res  ser_plddt  min_dist_other_chain_any  min_dist_other_chain_confident  occluded
+F4T_PF00144_VF_01_2706795407_000001_x3     A        True    S135       95.2                     10.60                             NaN     False
+F4T_PF00144_VF_01_2706795407_000001_x3     B        True    S135       95.2                     10.98                             NaN     False
+F4T_PF00144_VF_01_2706795407_000001_x3     C        True    S135       95.2                     11.43                             NaN     False
+F4T_PF00144_VF_06_2974703886_000001_x3     A        True    S136       94.3                     11.86                             NaN     False
+F4T_PF00144_VF_06_2974703886_000001_x3     B        True    S136       94.2                     11.71                             NaN     False
+F4T_PF00144_VF_06_2974703886_000001_x3     C        True    S136       94.5                     11.66                             NaN     False
+F4T_PF00144_VF_09_2974527575_000001_x3     A        True    S129       92.6                     21.84                             NaN     False
+F4T_PF00144_VF_09_2974527575_000001_x3     B        True    S129       92.8                     25.06                             NaN     False
+F4T_PF00144_VF_09_2974527575_000001_x3     C        True    S129       92.8                     22.16                             NaN     False
+F4T_PF00144_VF_15_3300017540_000031_x3     A        True    S884       90.8                     16.24                             NaN     False
+F4T_PF00144_VF_15_3300017540_000031_x3     B        True    S884       91.1                     16.02                             NaN     False
+F4T_PF00144_VF_15_3300017540_000031_x3     C        True    S884       91.0                     16.18                             NaN     False
+                  F4T_CTRL_R61_1cef_x3     A        True     S62       97.3                     12.89                             NaN     False
+                  F4T_CTRL_R61_1cef_x3     B        True     S62       97.2                     12.97                             NaN     False
+                  F4T_CTRL_R61_1cef_x3     C        True     S62       97.2                     13.29                             NaN     False
+             F4T_CTRL_VF_06_SBLonly_x3     A        True     S64       95.5                     17.04                             NaN     False
+             F4T_CTRL_VF_06_SBLonly_x3     B        True     S64       95.7                     16.81                             NaN     False
+             F4T_CTRL_VF_06_SBLonly_x3     C        True     S64       95.6                     13.68                             NaN     False
+
+Per-domain inter-chain contacts (all 6 jobs; descriptive):
+                              job_name        domain_1        domain_2  contact_pairs_any_pae  contact_pairs_pae_lt_10  chain_pairs_pae_lt_10  n_interface_res_pae_lt_10  domain_pair_min_pae  domain_pair_median_pae  contact_min_pae  contact_median_pae
+F4T_PF00144_VF_01_2706795407_000001_x3             SBL             SBL                     38                        0                      0                          0                28.00                   30.20            28.00               28.80
+F4T_PF00144_VF_01_2706795407_000001_x3             SBL  Phage_tail_CBM                      0                        0                      0                          0                30.15                   31.20              NaN                 NaN
+F4T_PF00144_VF_01_2706795407_000001_x3             SBL  N_flank/linker                    138                        0                      0                          0                18.30                   30.70            18.65               21.90
+F4T_PF00144_VF_01_2706795407_000001_x3  Phage_tail_CBM  Phage_tail_CBM                      0                        0                      0                          0                31.05                   31.45              NaN                 NaN
+F4T_PF00144_VF_01_2706795407_000001_x3  Phage_tail_CBM  N_flank/linker                      0                        0                      0                          0                26.55                   31.30              NaN                 NaN
+F4T_PF00144_VF_01_2706795407_000001_x3  N_flank/linker  N_flank/linker                      0                        0                      0                          0                25.00                   30.95              NaN                 NaN
+F4T_PF00144_VF_06_2974703886_000001_x3             SBL             SBL                    143                        0                      0                          0                19.40                   26.45            19.45               24.50
+F4T_PF00144_VF_06_2974703886_000001_x3             SBL  Phage_tail_CBM                     29                        0                      0                          0                25.65                   29.45            28.55               29.10
+F4T_PF00144_VF_06_2974703886_000001_x3             SBL  N_flank/linker                      7                        0                      0                          0                24.35                   30.75            26.05               26.55
+F4T_PF00144_VF_06_2974703886_000001_x3  Phage_tail_CBM  Phage_tail_CBM                      0                        0                      0                          0                29.70                   30.80              NaN                 NaN
+F4T_PF00144_VF_06_2974703886_000001_x3  Phage_tail_CBM  N_flank/linker                     76                        0                      0                          0                28.60                   30.85            28.75               30.45
+F4T_PF00144_VF_06_2974703886_000001_x3  N_flank/linker  N_flank/linker                      0                        0                      0                          0                26.85                   31.35              NaN                 NaN
+F4T_PF00144_VF_09_2974527575_000001_x3             SBL             SBL                      0                        0                      0                          0                30.20                   31.20              NaN                 NaN
+F4T_PF00144_VF_09_2974527575_000001_x3             SBL  Phage_tail_CBM                      0                        0                      0                          0                30.70                   31.40              NaN                 NaN
+F4T_PF00144_VF_09_2974527575_000001_x3             SBL      Gly_rich_2                     94                        0                      0                          0                30.35                   31.30            30.55               31.10
+F4T_PF00144_VF_09_2974527575_000001_x3             SBL  N_flank/linker                     82                        0                      0                          0                27.10                   31.35            27.20               28.62
+F4T_PF00144_VF_09_2974527575_000001_x3  Phage_tail_CBM  Phage_tail_CBM                      0                        0                      0                          0                30.30                   31.45              NaN                 NaN
+F4T_PF00144_VF_09_2974527575_000001_x3  Phage_tail_CBM      Gly_rich_2                    138                        0                      0                          0                30.60                   31.40            30.60               31.10
+F4T_PF00144_VF_09_2974527575_000001_x3  Phage_tail_CBM  N_flank/linker                     19                        0                      0                          0                30.55                   31.45            30.55               30.80
+F4T_PF00144_VF_09_2974527575_000001_x3      Gly_rich_2      Gly_rich_2                     48                        0                      0                          0                28.40                   31.00            28.40               30.23
+F4T_PF00144_VF_09_2974527575_000001_x3      Gly_rich_2  N_flank/linker                     88                        0                      0                          0                28.70                   31.35            29.05               31.05
+F4T_PF00144_VF_09_2974527575_000001_x3  N_flank/linker  N_flank/linker                     17                        0                      0                          0                22.60                   31.50            22.70               29.05
+F4T_PF00144_VF_15_3300017540_000031_x3             SBL             SBL                      0                        0                      0                          0                30.50                   31.25              NaN                 NaN
+F4T_PF00144_VF_15_3300017540_000031_x3             SBL Phage_spike_CBM                      0                        0                      0                          0                30.05                   31.20              NaN                 NaN
+F4T_PF00144_VF_15_3300017540_000031_x3             SBL      Gly_rich_2                      0                        0                      0                          0                29.10                   30.85              NaN                 NaN
+F4T_PF00144_VF_15_3300017540_000031_x3             SBL  N_flank/linker                     70                        0                      0                          0                28.35                   31.30            28.35               29.35
+F4T_PF00144_VF_15_3300017540_000031_x3 Phage_spike_CBM Phage_spike_CBM                    233                      193                      3                        147                 5.65                   14.35             5.65                7.60
+F4T_PF00144_VF_15_3300017540_000031_x3 Phage_spike_CBM      Gly_rich_2                     15                        0                      0                          0                16.40                   24.25            16.40               18.55
+F4T_PF00144_VF_15_3300017540_000031_x3 Phage_spike_CBM  N_flank/linker                     40                        9                      3                         12                 7.30                   29.80             7.30               16.00
+F4T_PF00144_VF_15_3300017540_000031_x3      Gly_rich_2      Gly_rich_2                      0                        0                      0                          0                13.55                   18.70              NaN                 NaN
+F4T_PF00144_VF_15_3300017540_000031_x3      Gly_rich_2  N_flank/linker                    301                        9                      3                         13                 8.40                   27.30             8.40               23.35
+F4T_PF00144_VF_15_3300017540_000031_x3  N_flank/linker  N_flank/linker                   1101                      678                      3                        399                 3.75                   27.15             4.05                7.65
+                  F4T_CTRL_R61_1cef_x3             SBL             SBL                     71                        0                      0                          0                27.45                   29.85            27.85               28.90
+             F4T_CTRL_VF_06_SBLonly_x3             SBL             SBL                     80                        0                      0                          0                18.00                   28.70            18.05               27.60
+
+Confident interface residues by domain (all jobs):
+                              job_name          domain   n
+F4T_PF00144_VF_15_3300017540_000031_x3      Gly_rich_2   4
+F4T_PF00144_VF_15_3300017540_000031_x3  N_flank/linker 404
+F4T_PF00144_VF_15_3300017540_000031_x3 Phage_spike_CBM 150

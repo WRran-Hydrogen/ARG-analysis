@@ -71,3 +71,21 @@ through the domain core, so they cannot all sit at an oligomer interface.
 Known limitations, stated now: AF3 ipTM falls when a chain has long disordered parts (VF_09 and VF_15 carry about
 170-220 residues of Gly_rich_2), which works against T1 for those two. Five models from one server seed per job are a
 small sample. The four test proteins are related virion-fusion proteins, not four independent observations.
+
+## Addendum after the test (2026-12-01; everything above is unchanged)
+
+Downloaded 2026-12-01 (`af3_server_results/folds_2026_12_01_00_49.zip`); analysis
+`scripts/local_analysis/fig4_panelD_trimer_test_2026.py`, report `Fig4D_Trimer_Report_2026.txt`.
+
+- C1 holds (R61 model_0 ipTM 0.14) and C2 holds (VF_06 SBL-only 0.20), so the 0.6 threshold applies unchanged.
+- T1 fails: no test protein forms a supported trimer. Model_0 ipTM: VF_01 0.19, VF_06 0.25, VF_09 0.21, VF_15 0.43.
+  VF_01, VF_06 and VF_09 have no confident inter-chain contact at all. T2 and T3 do not apply; T4 has no SBL
+  interface column. No catalytic Ser has a confidently placed atom of another chain within 10 A.
+- Reading, as fixed above: AF3 gives no support for a trimer, so Fig 4D stays with the monomer models and states that
+  the oligomer state is untested.
+- Descriptive only (not a prediction, and below the frozen threshold): VF_15 has 889 confident inter-chain contact
+  pairs in all three chain pairs (chain-pair PAE minimum 3.6-4.0 A). All 558 interface residues lie outside the SBL
+  region: residues 54-415 (no Pfam annotation) and the Phage_spike_CBM (415-566), median pair PAE 6 A. The SBL domains
+  are not placed relative to anything (median PAE 31 A to the other chains and to their own N-terminal part). This
+  matches the limitation stated above (unplaced parts lower ipTM), but under the frozen rule it is not a supported
+  trimer, and it is reported only as an N-terminal assembly with the SBL domains unplaced.

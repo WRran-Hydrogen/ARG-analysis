@@ -1,0 +1,30 @@
+Fig. 4A pocket / scaffold lDDT of the AF3 SBL domains against bacterial crystals (2026-12-01)
+lDDT: inclusion radius 15.0 A, thresholds (0.5, 1.0, 2.0, 4.0) A; residues paired by Pfam HMM column; pocket = reference residues with a heavy atom <= 10.0 A from the catalytic Ser OG
+
+Primary reference, CA lDDT (median [range]):
+  PF00144 af3     triad pLDDT>=80  n=25  pocket 0.731 [0.478-0.837]  scaffold 0.646 [0.478-0.694]  global 0.657 [0.478-0.708]
+  PF00144 crystal triad pLDDT>=80  n= 2  pocket 0.636 [0.535-0.738]  scaffold 0.568 [0.551-0.584]  global 0.579 [0.576-0.581]
+  PF13354 af3     triad pLDDT<80   n= 2  pocket 0.447 [0.395-0.499]  scaffold 0.307 [0.290-0.324]  global 0.335 [0.311-0.359]
+  PF13354 af3     triad pLDDT>=80  n=12  pocket 0.597 [0.553-0.632]  scaffold 0.542 [0.445-0.575]  global 0.548 [0.473-0.586]
+  PF13354 crystal triad pLDDT>=80  n= 2  pocket 0.762 [0.750-0.775]  scaffold 0.792 [0.792-0.793]  global 0.786 [0.784-0.789]
+  PF00144 AF3 (triad pLDDT>=80, n=25): pocket > scaffold in 25/25; median difference +0.090; Wilcoxon signed-rank p = 6e-08
+  PF13354 AF3 (triad pLDDT>=80, n=12): pocket > scaffold in 12/12; median difference +0.054; Wilcoxon signed-rank p = 0.00049
+
+Primary reference, backbone lDDT (median [range]):
+  PF00144 af3     triad pLDDT>=80  n=25  pocket 0.736 [0.481-0.840]  scaffold 0.650 [0.479-0.696]  global 0.659 [0.479-0.709]
+  PF00144 crystal triad pLDDT>=80  n= 2  pocket 0.631 [0.531-0.731]  scaffold 0.568 [0.547-0.588]  global 0.578 [0.576-0.579]
+  PF13354 af3     triad pLDDT<80   n= 2  pocket 0.451 [0.400-0.501]  scaffold 0.307 [0.290-0.324]  global 0.336 [0.312-0.360]
+  PF13354 af3     triad pLDDT>=80  n=12  pocket 0.597 [0.552-0.634]  scaffold 0.539 [0.446-0.573]  global 0.546 [0.475-0.585]
+  PF13354 crystal triad pLDDT>=80  n= 2  pocket 0.767 [0.756-0.778]  scaffold 0.792 [0.788-0.795]  global 0.787 [0.782-0.792]
+  PF00144 AF3 (triad pLDDT>=80, n=25): pocket > scaffold in 25/25; median difference +0.093; Wilcoxon signed-rank p = 6e-08
+  PF13354 AF3 (triad pLDDT>=80, n=12): pocket > scaffold in 12/12; median difference +0.056; Wilcoxon signed-rank p = 0.00049
+
+Reference robustness (CA, AF3 triad pLDDT>=80; median pocket / scaffold per reference):
+  PF00144 1bls_P99                       n=25  pocket 0.581  scaffold 0.517
+  PF00144 1cef_STREPTOMYCES_PF00144      n=25  pocket 0.731  scaffold 0.646
+  PF00144 1ei5_OCHROBACTRUM_PF00144      n=25  pocket 0.649  scaffold 0.496
+  PF13354 1axb_ESCHERICHIA_PF13354       n=12  pocket 0.670  scaffold 0.555
+  PF13354 1blp_STAPHYLOCOCCUS_PF13354    n=12  pocket 0.657  scaffold 0.528
+  PF13354 1bue_ENTEROBACTER_PF13354      n=12  pocket 0.597  scaffold 0.542
+
+Pocket size on each reference: 1axb_ESCHERICHIA_PF13354 37/245; 1blp_STAPHYLOCOCCUS_PF13354 37/245; 1bls_P99 34/318; 1bue_ENTEROBACTER_PF13354 40/249; 1cef_STREPTOMYCES_PF00144 34/289; 1ei5_OCHROBACTRUM_PF00144 38/312

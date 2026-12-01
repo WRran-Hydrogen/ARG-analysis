@@ -1,0 +1,68 @@
+Fig. 4C clean site patch tests (ser_codon_box_switch == False; 2026-12-01; Contrast-FEL commit 5339072 2026-11-30)
+Significant: q < 0.1 (sensitivity p < 0.05); contacts: CA-CA <= 10.0 A and >= 3 HMM columns apart; 10000 permutations per null; seed 20261130
+
+Dropped ser_codon_box_switch == True rows across evaluated sets:
+                   set_id  family  hmm_col          shift        q  ser_box_test ser_box_reference
+     PF00144_VirionFusion PF00144       54  lower_in_test 0.531300  TCN:14;AGY:7     TCN:32;AGY:11
+PF00144_VirionFusion_bact PF00144       54 higher_in_test 0.004666  TCN:14;AGY:7      AGY:29;TCN:1
+      PF00905_CompletePBP PF00905       44  lower_in_test 0.072740 TCN:32;AGY:17      TCN:21;AGY:7
+      PF00905_CompletePBP PF00905      102 higher_in_test 0.822000 TCN:35;AGY:14      TCN:25;AGY:3
+            PF13354_Fused PF13354       42 higher_in_test 0.055130  TCN:11;AGY:3      AGY:25;TCN:5
+            PF13354_Fused PF13354      103 higher_in_test 0.099820   TCN:9;AGY:5      AGY:28;TCN:2
+      PF13354_Fused_viral PF13354       42 higher_in_test 0.625600  TCN:11;AGY:2             TCN:5
+      PF13354_Fused_viral PF13354      103 higher_in_test 0.585200   TCN:9;AGY:4       AGY:3;TCN:2
+
+References (catalytic Ser, SBL-domain termini, N-C terminus distance):
+  PF00144 1cef_STREPTOMYCES_PF00144: chain A, 289/347 residues mapped; Ser S62; N S20 (col 11); C N328 (col 313); N-C 11.9 A
+  PF00144 1bls_P99: chain B, 318/359 residues mapped; Ser S64; N V12 (col 1); C A359 (col 327); N-C 9.6 A
+  PF00144 1ei5_OCHROBACTRUM_PF00144: chain A, 312/518 residues mapped; Ser S62; N E10 (col 2); C L330 (col 326); N-C 14.3 A
+  PF13354 1bue_ENTEROBACTER_PF13354: chain A, 249/265 residues mapped; Ser S70; N D31 (col 4); C D288 (col 254); N-C 13.4 A
+  PF13354 1blp_STAPHYLOCOCCUS_PF13354: chain A, 245/253 residues mapped; Ser S70; N K31 (col 4); C E289 (col 255); N-C 10.9 A
+  PF13354 1axb_ESCHERICHIA_PF13354: chain A, 245/263 residues mapped; Ser S70; N K34 (col 7); C W290 (col 256); N-C 18.6 A
+  PF00905 1k25_pneumoniae_PF00905: chain C, 257/550 residues mapped; Ser S2337; N M2289 (col 1); C E2609 (col 300); N-C 20.8 A
+
+Primary tests (stratified null, q < 0.1, primary reference; BH over 8):
+                   set_id      direction  n_sig  contacts_obs  contacts_null_mean  contacts_null_q025  contacts_null_q975  p_cluster  q_cluster_BH8  median_dist_terminus_obs  median_dist_terminus_null_q500  median_dist_terminus_null_q025  median_dist_terminus_null_q975  p_junction  q_junction_BH8  median_dist_ser_obs  median_dist_ser_null_q500  median_dist_ser_null_q025  median_dist_ser_null_q975  p_ser_two_sided
+PF00144_VirionFusion_bact  lower_in_test     52          70.0               56.59                44.0                71.0   0.042796       0.162917                     23.39                           25.97                           22.61                           28.40    0.061094        0.162917                18.48                      19.26                      17.97                      20.81         0.223578
+PF00144_VirionFusion_bact higher_in_test     19          17.0                8.76                 4.0                15.0   0.012099       0.096790                     29.29                           24.80                           19.68                           29.67    0.971503        0.971503                19.15                      17.89                      16.01                      20.43         0.420358
+            PF13354_Fused  lower_in_test     20          11.0                9.22                 4.0                15.0   0.308069       0.492911                     23.38                           26.72                           19.28                           33.52    0.176682        0.353365                18.10                      18.63                      15.92                      21.78         0.638336
+            PF13354_Fused higher_in_test      6           1.0                1.01                 0.0                 3.0   0.654435       0.747925                     25.56                           23.86                           14.40                           36.01    0.608339        0.747925                14.57                      16.74                      12.49                      22.00         0.314369
+
+Circular-shift null, primary sets (q < 0.1, primary reference):
+                   set_id      direction  n_sig  contacts_obs  contacts_null_mean  p_cluster  median_dist_terminus_obs  median_dist_terminus_null_q500  p_junction  median_dist_ser_obs  median_dist_ser_null_q500  p_ser_two_sided
+PF00144_VirionFusion_bact  lower_in_test     52          70.0               66.78   0.356264                     23.39                           25.77    0.156084                18.48                      18.20         0.743526
+PF00144_VirionFusion_bact higher_in_test     19          17.0               10.54   0.054995                     29.29                           25.66    0.904410                19.15                      17.99         0.664734
+            PF13354_Fused  lower_in_test     20          11.0               12.54   0.651835                     23.38                           25.74    0.306169                18.10                      17.49         0.791921
+            PF13354_Fused higher_in_test      6           1.0                0.72   0.515448                     25.56                           25.77    0.453755                14.57                      17.29         0.280972
+
+Secondary sets (stratified null, q < 0.1, primary reference):
+              set_id      direction  n_sig  contacts_obs  contacts_null_mean  p_cluster  median_dist_terminus_obs  median_dist_terminus_null_q500  p_junction  median_dist_ser_obs  median_dist_ser_null_q500  p_ser_two_sided
+PF00144_VirionFusion  lower_in_test      8           3.0                1.17   0.105589                     19.50                           26.21    0.070693                15.39                      18.87         0.013399
+PF00144_VirionFusion higher_in_test      3           0.0                0.17   1.000000                     17.41                           24.80    0.110089                17.48                      16.55         0.736326
+ PF13354_Fused_viral  lower_in_test     30          27.0               22.88   0.196080                     27.51                           25.57    0.759924                18.17                      18.06         0.904110
+ PF00905_CompletePBP  lower_in_test    111         357.0              341.74   0.227977                     20.62                           19.91    0.751625                19.16                      18.81         0.334167
+ PF00905_CompletePBP higher_in_test      5           1.0                0.51   0.408359                     19.67                           20.42    0.461954                20.27                      19.32         0.804520
+
+Skipped (fewer than 3 significant sites):
+             set_id      direction                   reference threshold  n_sig
+PF13354_Fused_viral higher_in_test   1bue_ENTEROBACTER_PF13354     q<0.1      0
+PF13354_Fused_viral higher_in_test   1bue_ENTEROBACTER_PF13354    p<0.05      1
+PF13354_Fused_viral higher_in_test 1blp_STAPHYLOCOCCUS_PF13354     q<0.1      0
+PF13354_Fused_viral higher_in_test 1blp_STAPHYLOCOCCUS_PF13354    p<0.05      1
+PF13354_Fused_viral higher_in_test    1axb_ESCHERICHIA_PF13354     q<0.1      0
+PF13354_Fused_viral higher_in_test    1axb_ESCHERICHIA_PF13354    p<0.05      1
+
+Reference robustness (stratified null, q < 0.1):
+                   set_id      direction                   reference  n_sig  p_cluster  p_junction  p_ser_two_sided
+PF00144_VirionFusion_bact  lower_in_test   1cef_STREPTOMYCES_PF00144     52   0.042796    0.061094         0.223578
+PF00144_VirionFusion_bact higher_in_test   1cef_STREPTOMYCES_PF00144     19   0.012099    0.971503         0.420358
+PF00144_VirionFusion_bact  lower_in_test                    1bls_P99     54   0.170583    0.001700         0.615738
+PF00144_VirionFusion_bact higher_in_test                    1bls_P99     18   0.000200    0.729427         0.831517
+PF00144_VirionFusion_bact  lower_in_test   1ei5_OCHROBACTRUM_PF00144     53   0.219778    0.015398         0.846715
+PF00144_VirionFusion_bact higher_in_test   1ei5_OCHROBACTRUM_PF00144     18   0.500350    0.273473         0.994901
+            PF13354_Fused  lower_in_test   1bue_ENTEROBACTER_PF13354     20   0.308069    0.176682         0.638336
+            PF13354_Fused higher_in_test   1bue_ENTEROBACTER_PF13354      6   0.654435    0.608339         0.314369
+            PF13354_Fused  lower_in_test 1blp_STAPHYLOCOCCUS_PF13354     21   0.398560    0.282372         0.606739
+            PF13354_Fused higher_in_test 1blp_STAPHYLOCOCCUS_PF13354      5   0.542046    0.683932         0.254775
+            PF13354_Fused  lower_in_test    1axb_ESCHERICHIA_PF13354     20   0.110789    0.092991         0.732927
+            PF13354_Fused higher_in_test    1axb_ESCHERICHIA_PF13354      6   0.594241    0.675832         0.233577
