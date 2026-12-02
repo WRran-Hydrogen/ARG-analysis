@@ -379,6 +379,17 @@ track <- rep_dom %>% distinct(row, row_id, title, family, n, len) %>%
   mutate(y = y_row + ((nk - 1) / 2 - (k - 1)) * TRACK_SP, x_end = X0 + len_disp * f_aa,
          lab = sprintf("%s (%s, %s)", title, family, comma(n)))
 stopifnot(!anyNA(track$y))
+# verified hydrolytic SBLs of families without a track in the hydrolytic row (PF00144: AmpC-type Class C)
+AMBLER <- c(PF00144 = "Class C", PF13354 = "Class A", PF00905 = "Class D")
+hyd_note <- arch_seq %>%
+  filter(architecture_class == "Verified hydrolytic SBL",
+         !family %in% REPS$family[REPS$row_id == "Hydrolytic__All"]) %>%
+  count(family) %>%
+  summarise(lab = paste(sprintf("+%s %s %s", comma(n), family, AMBLER[family]), collapse = ", ")) %>%
+  pull(lab)
+hyd_note <- if (nzchar(hyd_note)) tibble(
+  x = X0, y = min(track$y[track$row_id == "Hydrolytic__All"]) - 0.21,
+  lab = paste0("(", hyd_note, ", not shown)")) else tibble(x = numeric(0), y = numeric(0), lab = character(0))
 seg_dom <- rep_dom %>% left_join(track %>% select(row, y), by = "row") %>%
   mutate(x1 = X0 + xs * f_aa, x2 = X0 + xe * f_aa,
          inside = x2 - x1 >= 0.11 * nchar(lab) + 0.05 | role == "sbl")
@@ -454,6 +465,7 @@ pC <- ggplot() +
   geom_text(data = filter(seg_dom, !inside), aes(x = (x1 + x2) / 2, y = y + BOX_H + 0.01, label = lab),
             vjust = 0, size = 1.35, colour = "grey20") +
   geom_text(data = track, aes(x = x_end + 0.1, y = y, label = lab), hjust = 0, size = 1.65, colour = "grey15") +
+  geom_text(data = hyd_note, aes(x = x, y = y, label = lab), hjust = 0, size = 1.45, colour = "grey45") +
   # group headers inside top band
   annotate("text", x = X0, y = NR + 0.16, hjust = 0, size = 1.95, fontface = "bold", colour = "grey15",
            label = "Representative domain architectures") +
