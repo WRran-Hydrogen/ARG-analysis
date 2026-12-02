@@ -29,7 +29,8 @@
 #      by clade, not by motif state, so the panel is not circular. Complete PBPs
 #      arrived whole by HGT, so there is no new fusion interface to model.
 #      Column labels give the CA distance to the catalytic Ser in 1cef / 1bue
-#      (not for PF00905: the 1k25 mapping of the SxN Ser column is off).
+#      (not for PF00905: in 1k25 the SxN Ser residues S395/S396 have no
+#      coordinates, so HMM columns 102-103 have no reference distance).
 #   C  Where the fused partner sits. The 8 PF00144 SBL -> C-terminal
 #      Phage_tail_CBM models with >= 4 confident interface columns, superposed
 #      on the VF_06 SBL, and the per-model interface map along the SBL HMM
