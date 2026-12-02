@@ -24,7 +24,7 @@
 #      KTG are kept in every viral complete-PBP tip (S/K 160/160, S/N 162/162,
 #      K 162/162), as in bacterial PBPs. The single-domain viral clade from gut
 #      Bacteroidota (Ancient_HGT_Clades P-PF00905-VC001, UFBoot 100, B->V;
-#      406 sequences, 99 % Digestive) has lost the SxxK Lys (H/Q/R) and the KTG
+#      341 sequences, 99 % Digestive) has lost the SxxK Lys (H/Q/R) and the KTG
 #      Lys/Thr (MQG, KQG), and often the motif-1 loop (gap); SxN is kept. Grouped
 #      by clade, not by motif state, so the panel is not circular. Complete PBPs
 #      arrived whole by HGT, so there is no new fusion interface to model.
@@ -238,7 +238,7 @@ Tips of the Fig. 3 PF13354_Fused set")
 
 pB3 <- composition_plot(dB3, b3_levels, b3_cols,
                         title = "PF00905: motifs eroded in one gut-phage clade",
-                        subtitle = "Single-domain viral clade from gut Bacteroidota (UFBoot 100, 406 seqs)\nSxxK Lys and KTG lost, motif-1 loop often deleted (gap); SxN kept")
+                        subtitle = "Single-domain viral clade from gut Bacteroidota (UFBoot 100, 341 seqs)\nSxxK Lys and KTG lost, motif-1 loop often deleted (gap); SxN kept")
 
 pB_top <- ((pB1 + theme(legend.position = "none")) | (pB3 + theme(legend.position = "none"))) +
   plot_layout(widths = c(0.78, 1.32))

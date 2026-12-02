@@ -1,4 +1,4 @@
-Fig. 4B site patch tests (2026-11-30; Contrast-FEL table from commit 60c319f 2026-11-30)
+Fig. 4B site patch tests (2026-12-02; Contrast-FEL table from commit a14e483 2026-12-02)
 Significant: q < 0.1 (sensitivity p < 0.05); contacts: CA-CA <= 10.0 A and >= 3 HMM columns apart; 10000 permutations per null; seed 20261130
 
 References (catalytic Ser, SBL-domain termini, N-C terminus distance):
@@ -29,8 +29,8 @@ Secondary sets (stratified null, q < 0.1, primary reference):
 PF00144_VirionFusion  lower_in_test      8           3.0                1.18   0.104990                     19.50                      26.03    0.076592                15.39                 18.76         0.015398
 PF00144_VirionFusion higher_in_test      3           0.0                0.18   1.000000                     17.41                      24.70    0.121688                17.48                 16.55         0.687131
  PF13354_Fused_viral  lower_in_test     30          27.0               23.17   0.219478                     27.51                      25.69    0.760624                18.17                 18.01         0.878112
- PF00905_CompletePBP  lower_in_test    112         364.0              347.38   0.218678                     20.52                      19.93    0.749525                19.14                 18.83         0.308769
- PF00905_CompletePBP higher_in_test      5           1.0                0.52   0.415258                     19.67                      19.91    0.469053                20.27                 19.29         0.813519
+ PF00905_CompletePBP  lower_in_test    112         383.0              356.12   0.110089                     21.19                      19.85    0.972703                19.14                 18.77         0.276972
+ PF00905_CompletePBP higher_in_test      5           1.0                0.48   0.393161                     19.67                      19.83    0.478852                20.27                 19.18         0.733127
 
 Skipped (fewer than 3 significant sites):
              set_id      direction                   reference threshold  n_sig
@@ -65,15 +65,15 @@ PF00144_VirionFusion_bact higher_in_test     25   0.037396    0.893811         0
             PF13354_Fused  lower_in_test     28   0.406759    0.114489         0.594141
             PF13354_Fused higher_in_test     19   0.152685    0.308069         0.379562
       PF13354_Fused_viral  lower_in_test     55   0.115688    0.488551         0.980102
-      PF00905_CompletePBP  lower_in_test    112   0.219378    0.747225         0.305969
-      PF00905_CompletePBP higher_in_test      5   0.421558    0.460654         0.824718
+      PF00905_CompletePBP  lower_in_test    112   0.110889    0.967903         0.278572
+      PF00905_CompletePBP higher_in_test      5   0.389661    0.477152         0.747125
 
 Partner side of the Test tips (viral tips with a fusion partner):
 partner_side                C   N  both  no_partner_or_unknown
 set_id                                                        
 PF00144_VirionFusion       17   4     1                      0
 PF00144_VirionFusion_bact  17   4     1                      0
-PF00905_CompletePBP         0  49     0                      0
+PF00905_CompletePBP         0  47     0                      0
 PF13354_Fused               1   5     7                      1
 PF13354_Fused_viral         1   5     7                      0
 

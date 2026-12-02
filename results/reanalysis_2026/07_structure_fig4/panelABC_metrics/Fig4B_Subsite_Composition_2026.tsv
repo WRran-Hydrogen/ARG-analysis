@@ -95,54 +95,54 @@ Architecture_Class_Motif_Residues	PF00144	Bacterial	Surface_lysis_fusion		State	
 Architecture_Class_Motif_Residues	PF00144	Bacterial	Surface_lysis_fusion		State	287	Motif3_pos3_G300	Motif3_KTG			10	G	1.0	G:10	Glycine	10	1.0	G:10
 Architecture_Class_Motif_Residues	PF00144	Bacterial	Surface_lysis_fusion		State	287	Motif3_pos3_G300	Motif3_KTG			10	G	1.0	G:10	Proline	0	0.0	
 Architecture_Class_Motif_Residues	PF00144	Bacterial	Surface_lysis_fusion		State	287	Motif3_pos3_G300	Motif3_KTG			10	G	1.0	G:10	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Hydroxyl	1	0.0625	T:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Basic	9	0.5625	H:7;K:2
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Hydrophobic	6	0.375	A:2;F:2;M:1;W:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Glycine	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			16	H	0.4375	H:7;A:2;F:2;K:2;M:1;T:1;W:1	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Hydroxyl	5	0.3125	S:4;T:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Basic	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Acidic	2	0.125	D:2
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Amide	3	0.1875	N:2;Q:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Hydrophobic	2	0.125	A:1;V:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Glycine	2	0.125	G:2
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			16	S	0.25	S:4;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Other	2	0.125	C:1;Y:1
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Hydroxyl	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Basic	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Hydrophobic	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Glycine	16	1.0	G:16
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			16	G	1.0	G:16	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Hydroxyl	6	0.021429	S:4;T:2
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Basic	136	0.485714	H:127;K:8;R:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Acidic	1	0.003571	E:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Amide	9	0.032143	N:8;Q:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Hydrophobic	121	0.432143	W:64;A:38;M:7;F:6;I:3;L:3
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Glycine	2	0.007143	G:2
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			280	H	0.4536	H:127;W:64;A:38;K:8;N:8;M:7;F:6;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Other	5	0.017857	C:3;Y:2
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Hydroxyl	57	0.204301	S:32;T:25
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Basic	17	0.060932	R:16;H:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Acidic	35	0.125448	D:28;E:7
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Amide	39	0.139785	N:26;Q:13
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Hydrophobic	76	0.272401	V:22;I:17;A:16;L:12;W:8;F:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Glycine	43	0.154122	G:43
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Proline	8	0.028674	P:8
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			279	G	0.1541	G:43;S:32;D:28;N:26;T:25;V:22;I:17;A:16;R:16;Q:13;L:12;P:8;W:8;E:7;C:2;Y:2;F:1;H:1	Other	4	0.014337	C:2;Y:2
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Hydroxyl	6	0.021201	S:6
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Basic	1	0.003534	K:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Acidic	1	0.003534	D:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Amide	1	0.003534	N:1
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Hydrophobic	4	0.014134	A:4
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Glycine	270	0.954064	G:270
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			283	G	0.9541	G:270;S:6;A:4;D:1;K:1;N:1	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Hydroxyl	1	0.066667	T:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Basic	8	0.533333	H:6;K:2
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Hydrophobic	6	0.4	A:2;F:2;M:1;W:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Glycine	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	285	Motif3_pos1_H298	Motif3_KTG			15	H	0.4	H:6;A:2;F:2;K:2;M:1;T:1;W:1	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Hydroxyl	4	0.266667	S:3;T:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Basic	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Acidic	2	0.133333	D:2
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Amide	3	0.2	N:2;Q:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Hydrophobic	2	0.133333	A:1;V:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Glycine	2	0.133333	G:2
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	286	Motif3_pos2_T299	Motif3_KTG			15	S	0.2	S:3;D:2;G:2;N:2;A:1;C:1;Q:1;T:1;V:1;Y:1	Other	2	0.133333	C:1;Y:1
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Hydroxyl	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Basic	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Hydrophobic	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Glycine	15	1.0	G:15
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	Other		State	287	Motif3_pos3_G300	Motif3_KTG			15	G	1.0	G:15	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Hydroxyl	6	0.022814	S:4;T:2
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Basic	121	0.460076	H:115;K:5;R:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Acidic	1	0.003802	E:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Amide	9	0.034221	N:8;Q:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Hydrophobic	119	0.452471	W:63;A:37;M:7;F:6;I:3;L:3
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Glycine	2	0.007605	G:2
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	285	Motif3_pos1_H298	Motif3_KTG			263	H	0.4373	H:115;W:63;A:37;N:8;M:7;F:6;K:5;S:4;C:3;I:3;L:3;G:2;T:2;Y:2;E:1;Q:1;R:1	Other	5	0.019011	C:3;Y:2
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Hydroxyl	52	0.198473	S:30;T:22
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Basic	16	0.061069	R:15;H:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Acidic	34	0.129771	D:27;E:7
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Amide	37	0.141221	N:24;Q:13
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Hydrophobic	72	0.274809	V:21;I:16;A:14;L:12;W:8;F:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Glycine	41	0.156489	G:41
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Proline	7	0.026718	P:7
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	286	Motif3_pos2_T299	Motif3_KTG			262	G	0.1565	G:41;S:30;D:27;N:24;T:22;V:21;I:16;R:15;A:14;Q:13;L:12;W:8;E:7;P:7;Y:2;C:1;F:1;H:1	Other	3	0.01145	Y:2;C:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Hydroxyl	6	0.022556	S:6
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Basic	1	0.003759	K:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Acidic	1	0.003759	D:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Amide	1	0.003759	N:1
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Hydrophobic	3	0.011278	A:3
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Glycine	254	0.954887	G:254
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF00144	Viral	SBL_only		State	287	Motif3_pos3_G300	Motif3_KTG			266	G	0.9549	G:254;S:6;A:3;D:1;K:1;N:1	Other	0	0.0	
 Architecture_Class_Motif_Residues	PF00144	Viral	Virion_fusion		State	285	Motif3_pos1_H298	Motif3_KTG			22	H	0.9091	H:20;N:2	Hydroxyl	0	0.0	
 Architecture_Class_Motif_Residues	PF00144	Viral	Virion_fusion		State	285	Motif3_pos1_H298	Motif3_KTG			22	H	0.9091	H:20;N:2	Basic	20	0.909091	H:20
 Architecture_Class_Motif_Residues	PF00144	Viral	Virion_fusion		State	285	Motif3_pos1_H298	Motif3_KTG			22	H	0.9091	H:20;N:2	Acidic	0	0.0	
@@ -295,38 +295,38 @@ Architecture_Class_Motif_Residues	PF13354	Viral	Hydrolytic		State	206	Motif3_pos
 Architecture_Class_Motif_Residues	PF13354	Viral	Hydrolytic		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	1.0	G:21	Glycine	21	1.0	G:21
 Architecture_Class_Motif_Residues	PF13354	Viral	Hydrolytic		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	1.0	G:21	Proline	0	0.0	
 Architecture_Class_Motif_Residues	PF13354	Viral	Hydrolytic		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	1.0	G:21	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Hydroxyl	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Basic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Hydrophobic	17	1.0	L:10;I:4;F:1;M:1;V:1
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Glycine	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			17	L	0.5882	L:10;I:4;F:1;M:1;V:1	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Hydroxyl	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Basic	20	0.909091	K:20
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Hydrophobic	2	0.090909	I:1;V:1
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Glycine	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			22	K	0.9091	K:20;I:1;V:1	Other	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Hydroxyl	11	0.5	T:9;S:2
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Basic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Hydrophobic	7	0.318182	F:2;I:2;V:2;A:1
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Glycine	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			22	T	0.4091	T:9;Y:4;F:2;I:2;S:2;V:2;A:1	Other	4	0.181818	Y:4
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Hydroxyl	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Basic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Acidic	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Amide	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Hydrophobic	2	0.090909	A:2
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Glycine	20	0.909091	G:20
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Proline	0	0.0	
-Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			22	G	0.9091	G:20;A:2	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Hydroxyl	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Basic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Hydrophobic	16	1.0	L:9;I:4;F:1;M:1;V:1
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Glycine	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	138	OmegaLoop_E166	OmegaLoop_E166			16	L	0.5625	L:9;I:4;F:1;M:1;V:1	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Hydroxyl	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Basic	19	0.904762	K:19
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Hydrophobic	2	0.095238	I:1;V:1
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Glycine	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	204	Motif3_pos1_K234	Motif3_KTG			21	K	0.9048	K:19;I:1;V:1	Other	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Hydroxyl	10	0.47619	T:8;S:2
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Basic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Hydrophobic	7	0.333333	F:2;I:2;V:2;A:1
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Glycine	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	205	Motif3_pos2_Ambler235	Motif3_KTG			21	T	0.381	T:8;Y:4;F:2;I:2;S:2;V:2;A:1	Other	4	0.190476	Y:4
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Hydroxyl	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Basic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Acidic	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Amide	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Hydrophobic	2	0.095238	A:2
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Glycine	19	0.904762	G:19
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Proline	0	0.0	
+Architecture_Class_Motif_Residues	PF13354	Viral	SBL_only		State	206	Motif3_pos3_G236	Motif3_KTG			21	G	0.9048	G:19;A:2	Other	0	0.0	
 Architecture_Class_Motif_Residues	PF13354	Viral	Surface_lysis_fusion		State	138	OmegaLoop_E166	OmegaLoop_E166			4	L	0.5	L:2;I:1;K:1	Hydroxyl	0	0.0	
 Architecture_Class_Motif_Residues	PF13354	Viral	Surface_lysis_fusion		State	138	OmegaLoop_E166	OmegaLoop_E166			4	L	0.5	L:2;I:1;K:1	Basic	1	0.25	K:1
 Architecture_Class_Motif_Residues	PF13354	Viral	Surface_lysis_fusion		State	138	OmegaLoop_E166	OmegaLoop_E166			4	L	0.5	L:2;I:1;K:1	Acidic	0	0.0	
