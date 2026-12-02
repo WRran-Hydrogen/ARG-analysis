@@ -175,19 +175,26 @@ strat <- read_tsv(file.path(ECO, "Architecture_Viral_Lineage_Stratification_2026
 
 # 8 focal rows: Uroviricota + Nucleocytoviricota strata where testable
 ROW_SPEC <- tribble(
-  ~row_id,                           ~state_group,           ~heat_phylum,        ~state_key,             ~label_main,                                  ~label_sub,
-  "All_SBL__Uroviricota",            "All_SBL",              "Uroviricota",       "All_SBL",              "All SBL — Uroviricota",                      "1,383 HC UViGs",
-  "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               "46 HC UViGs (Megaviricetes)",
-  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Verified hydrolytic (CARD-anchored)",        "129 HC UViGs (127 Uro. + 2 Hof.)",
-  "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Virion fusion",                              "632 HC UViGs (100% Uro.)",
-  "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "Envelope-binding / lytic fusion",            "70 HC UViGs (100% Uro.)",
-  "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Complete PBP",                               "106 HC UViGs (102 Uro. + 4 Hof.)",
-  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain, unverified — Uroviricota",    "437 HC UViGs",
-  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", "44 HC UViGs (Megaviricetes)"
+  ~row_id,                           ~state_group,           ~heat_phylum,        ~state_key,             ~label_main,                                  ~hc_expected, ~detail,
+  "All_SBL__Uroviricota",            "All_SBL",              "Uroviricota",       "All_SBL",              "All SBL — Uroviricota",                      1383L, "",
+  "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               46L,   "Megaviricetes",
+  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Verified hydrolytic (CARD-anchored)",        129L,  "127 Uro. + 2 Hof.",
+  "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Virion fusion",                              632L,  "100% Uro.",
+  "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "Envelope-binding / lytic fusion",            70L,   "100% Uro.",
+  "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Complete PBP",                               106L,  "102 Uro. + 4 Hof.",
+  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain, unverified — Uroviricota",    437L,  "",
+  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", 44L,   "Megaviricetes"
 )
 NR <- nrow(ROW_SPEC)
 ROW_SPEC <- ROW_SPEC %>% mutate(y = NR + 1 - row_number()) %>%
   left_join(strat, by = "row_id")
+# row labels: curated sequences (all IMG/VR confidence levels, = bubbles) / their UViGs (HC UViGs = heatmap and
+# lineage bars); HC counts checked against the values the figure was built with
+stopifnot(identical(as.integer(ROW_SPEC$n_uvig_hc), ROW_SPEC$hc_expected),
+          all(ROW_SPEC$n_seq_total == ROW_SPEC$n_seq_PF00144 + ROW_SPEC$n_seq_PF00905 + ROW_SPEC$n_seq_PF13354))
+ROW_SPEC <- ROW_SPEC %>%
+  mutate(label_sub = sprintf("%s seqs / %s UViGs (%s HC%s)", comma(n_seq_total), comma(n_uvig_all), comma(n_uvig_hc),
+                             ifelse(detail == "", "", paste0("; ", detail))))
 
 ROW_COL <- c(
   "All_SBL" = "grey35", "All_SBL_Nuc" = "#E6AB02",
