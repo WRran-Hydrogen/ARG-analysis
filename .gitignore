@@ -44,3 +44,7 @@ results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted_trimer/*/
 
 # pixi
 .pixi/
+
+# NCLDV contigs extracted for gene re-prediction (14 MB, regenerable from HPC sbl_contigs.fna)
+results/reanalysis_2026/01_curation_and_context/QC_audit_2026-12-02/*.fna
+results/reanalysis_2026/01_curation_and_context/*.before_viral_qc
