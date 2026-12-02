@@ -8,9 +8,9 @@ PF13354_Fused	primary	3	0.05376	3.045	4.1195
 PF13354_Hydrolytic	primary	1	0.47959	0.0023704	0.0070804
 PF13354_Hydrolytic	primary	2	0.44872	0.069283	0.11233
 PF13354_Hydrolytic	primary	3	0.071688	3.0677	2.5043
-PF00905_CompletePBP	primary	1	0.59418	0.0045597	0.0019362
-PF00905_CompletePBP	primary	2	0.2907	0.20708	0.16124
-PF00905_CompletePBP	primary	3	0.11511	12.851	19.282
+PF00905_CompletePBP	primary	1	0.59873	0.003731	0.0016666
+PF00905_CompletePBP	primary	2	0.28049	0.19791	0.1567
+PF00905_CompletePBP	primary	3	0.12078	11.948	17.083
 PF00144_VirionFusion_shallow	shallow	1	0.48419	0	0
 PF00144_VirionFusion_shallow	shallow	2	0.46543	0.056572	0.011998
 PF00144_VirionFusion_shallow	shallow	3	0.050389	135.77	1924.6
@@ -20,9 +20,9 @@ PF13354_Fused_shallow	shallow	3	0.067282	140.82	140.82
 PF13354_Hydrolytic_shallow	shallow	1	0.8857	0.0061143	0.02267
 PF13354_Hydrolytic_shallow	shallow	2	0.1143	0.39241	0.4991
 PF13354_Hydrolytic_shallow	shallow	3	0	1.0153	1.0114
-PF00905_CompletePBP_shallow	shallow	1	0.59703	0.011709	0.00062627
-PF00905_CompletePBP_shallow	shallow	2	0.33489	0.083056	0.016138
-PF00905_CompletePBP_shallow	shallow	3	0.068081	11.429	56.839
+PF00905_CompletePBP_shallow	shallow	1	0.43861	0.00075872	9.8031e-11
+PF00905_CompletePBP_shallow	shallow	2	0.5118	0.27604	0.016093
+PF00905_CompletePBP_shallow	shallow	3	0.049587	27.704	42428
 PF13354_Fused_viral	contrast	1	0.67218	0.001466	0.0014272
 PF13354_Fused_viral	contrast	2	0.2892	0.048128	0.047531
 PF13354_Fused_viral	contrast	3	0.038625	254.64	260.51
