@@ -7,6 +7,8 @@ Surface_lysis_fusion__Uroviricota	Surface_lysis_fusion	Uroviricota	165	0	14	179	
 Complete_PBP__Uroviricota	Complete_PBP	Uroviricota	0	787	0	787	786	102	565	221	0	0	0	63	39	0	0	0
 SBL_only__Uroviricota	SBL_only	Uroviricota	782	426	40	1248	1247	437	1022	225	0	0	0	301	136	0	0	0
 SBL_only__Nucleocytoviricota	SBL_only	Nucleocytoviricota	219	1	0	220	214	44	0	0	214	0	0	0	0	44	0	0
+Other__Nucleocytoviricota	Other	Nucleocytoviricota	6	0	0	6	6	2	0	0	6	0	0	0	0	2	0	0
+Complete_PBP__Nucleocytoviricota	Complete_PBP	Nucleocytoviricota	0	2	0	2	2	0	0	0	2	0	0	0	0	0	0	0
 All_SBL__All	All_SBL	All	1876	1242	248	3366	3345	1440	2108	951	222	13	51	774	609	46	11	0
 Hydrolytic__All	Hydrolytic	All	1	9	144	154	153	129	75	75	0	2	1	58	69	0	2	0
 Virion_fusion__All	Virion_fusion	All	626	0	48	674	669	632	290	379	0	0	0	279	353	0	0	0

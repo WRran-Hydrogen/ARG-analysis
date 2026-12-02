@@ -339,6 +339,8 @@ def main() -> None:
         ("Complete_PBP", "Uroviricota"),
         ("SBL_only", "Uroviricota"),
         ("SBL_only", "Nucleocytoviricota"),
+        ("Other", "Nucleocytoviricota"),
+        ("Complete_PBP", "Nucleocytoviricota"),
         ("All_SBL", "All"),
         ("Hydrolytic", "All"),
         ("Virion_fusion", "All"),

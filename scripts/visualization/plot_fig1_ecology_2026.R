@@ -13,15 +13,25 @@
 #        verified hydrolytic = CARD identity >= 40 %, coverage >= 70 % and an intact catalytic
 #        triad; no verified hydrolytic SBL carries a non-SBL co-domain, so the steps do not overlap.
 #        Step 2: architecture classes of the non-hydrolytic SBLs (bracketed rows), stratified by
-#        viral phylum where testable. "Tier" is reserved for viral-origin confidence (rows use HC UViGs).
-#        left   curated sequences per Pfam family + 100%-stacked viral lineage
+#        viral phylum where testable. "Tier" is reserved for viral-origin confidence.
+#        row labels  "seqs / UViGs (HC)": curated sequences, all UViGs carrying them, and the HC UViGs
+#               among those (Architecture_Viral_Lineage_Stratification_2026.tsv). Class rows (hydrolytic,
+#               virion, envelope-binding, complete PBP) count the whole class across viral phyla
+#               (<class>__All strata), matching the class table; All SBL / SBL-only rows are per phylum.
+#        left   bubbles = curated sequences per Pfam family (all IMG/VR confidence levels);
+#               100%-stacked viral lineage of the HC UViGs
 #               (Caudoviricetes free/provirus, Megaviricetes, Hofneiviricota/other)
 #        middle log2 habitat enrichment of HC UViGs against phylum background;
 #               stars require BH q < 0.05 at both UViG and metagenome levels;
 #               'x' marks significant zero-observation depletion (both levels)
-#        right  representative domain architectures to scale
+#        right  representative domain architectures to scale; "(family, n)" = sequences with that exact
+#               architecture; single-domain tracks show the title only. Verified hydrolytic SBLs of
+#               families without a track are noted ("+1 PF00144 Class C, not shown"). The
+#               Nucleocytoviricota note is computed from the HC UViGs of the Nucleocytoviricota strata.
+#        bottom function screen (Step 1) over all curated sequences.
 #   D  Habitat -> Viral lineage -> Predicted host flows (n = 3,345 main UViGs).
-#   E  Verified hydrolytic SBL repertoire (n = 154) by CARD enzyme family,
+#   E  Verified hydrolytic SBL repertoire (n = rows of Hydrolytic_SBL_Profile_2026.tsv, 154) by CARD
+#      enzyme family (YRC shown as Class C; the rest pooled as "Other Class A (k families)"),
 #      grouped habitat and primary host phylum.
 #
 # Output: figures/main_2026/Fig1_Global_Distribution_and_Habitat.{pdf,png,tiff}
@@ -410,6 +420,15 @@ trk_chk <- track %>% left_join(ROW_SPEC %>% select(row_id, n_seq_PF00144, n_seq_
                             TRUE ~ n_seq_PF13354))
 print(as.data.frame(trk_chk %>% select(row_id, title, family, n, bubble)))
 stopifnot(all(trk_chk$n <= trk_chk$bubble))
+# Nucleocytoviricota note, in HC UViGs (the heatmap unit): how many carry the SBL domain alone, what the rest carry
+nuc_hc <- function(id) { v <- strat$n_uvig_hc[strat$row_id == id]; stopifnot(length(v) <= 1); if (length(v)) v else 0 }
+nuc_rest <- c("other fusions" = nuc_hc("Other__Nucleocytoviricota"),
+              "complete PBPs" = nuc_hc("Complete_PBP__Nucleocytoviricota"))
+stopifnot(nuc_hc("SBL_only__Nucleocytoviricota") + sum(nuc_rest) == nuc_hc("All_SBL__Nucleocytoviricota"))
+nuc_rest <- nuc_rest[nuc_rest > 0]
+nuc_note <- sprintf("Nucleocytoviricota HC UViGs: %s of %s carry\nSBL domain alone%s",
+                    comma(nuc_hc("SBL_only__Nucleocytoviricota")), comma(nuc_hc("All_SBL__Nucleocytoviricota")),
+                    if (length(nuc_rest)) paste0(" (", paste(nuc_rest, names(nuc_rest), collapse = ", "), ")") else "")
 # verified hydrolytic SBLs of families without a track in the hydrolytic row (PF00144: AmpC-type Class C)
 AMBLER <- c(PF00144 = "Class C", PF13354 = "Class A", PF00905 = "Class D")
 hyd_note <- arch_seq %>%
@@ -507,7 +526,7 @@ pC <- ggplot() +
            label = "to scale; // shortened linker;
 (family, sequences with this architecture)") +
   annotate("text", x = X0, y = NR - 1.02, hjust = 0, size = 1.6, colour = "grey35", lineheight = 0.9,
-           label = "Nucleocytoviricota carry only SBL domain alone (95.7%)\nand other fusions") +
+           label = nuc_note) +
   # bottom keys (one row across the panel; function screen below)
   geom_tile(data = vlin_sw, aes(x = x, y = y), fill = vlin_sw$col, width = 0.24, height = 0.18, colour = "grey35", linewidth = 0.15) +
   geom_text(data = vlin_sw, aes(x = x + 0.2, y = y, label = lab), hjust = 0, size = 1.58, colour = "grey15") +
@@ -610,11 +629,17 @@ hyd_prof <- read_tsv(file.path(ECO, "Hydrolytic_SBL_Profile_2026.tsv"), show_col
       card_enzyme == "OXA" ~ "OXA (Class D)",
       card_enzyme %in% c("KPC", "SHV") ~ "KPC / SHV",
       card_enzyme %in% c("ACI", "CfxA", "TEM", "CTX-M", "BlaZ", "CBP", "MUN") ~ card_enzyme,
-      TRUE ~ "Other Class A (8 families)"
+      card_enzyme == "YRC" ~ "YRC (Class C)",
+      TRUE ~ "Other Class A"
     )
   )
+# remaining enzymes are pooled; all are PF13354 (Class A) and the label carries how many CARD families are pooled
+stopifnot(all(hyd_prof$family[hyd_prof$enz_grp == "Other Class A"] == "PF13354"))
+OTHER_A <- sprintf("Other Class A (%d families)",
+                   n_distinct(hyd_prof$card_enzyme[hyd_prof$enz_grp == "Other Class A"]))
+hyd_prof$enz_grp[hyd_prof$enz_grp == "Other Class A"] <- OTHER_A
 enz_ord <- hyd_prof %>% count(enz_grp, sort = TRUE) %>%
-  mutate(is_other = enz_grp == "Other Class A (8 families)") %>%
+  mutate(is_other = enz_grp == OTHER_A) %>%
   arrange(is_other, desc(n)) %>% pull(enz_grp)
 
 enz_host <- hyd_prof %>%
@@ -639,7 +664,7 @@ pE <- ggplot(hyd_bar, aes(n, enz_grp, fill = hab_grp)) +
   scale_fill_manual(values = HABG_COL, drop = TRUE, name = NULL) +
   scale_x_continuous(limits = c(0, max(enz_tot$tot) * 1.56), expand = expansion(mult = c(0, 0.02))) +
   labs(x = "Verified hydrolytic viral SBL sequences", y = NULL,
-       title = "Verified hydrolytic SBL repertoire (n = 154)",
+       title = sprintf("Verified hydrolytic SBL repertoire (n = %s)", comma(nrow(hyd_prof))),
        subtitle = "CARD family, grouped habitat & primary host") +
   theme_fig +
   theme(legend.position = "none",
