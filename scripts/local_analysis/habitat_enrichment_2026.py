@@ -138,6 +138,30 @@ def rank(lineage: object, r: str) -> str:
     return m.group(1).strip() if m else ""
 
 
+LINEAGE_OVERRIDES = META / "Viral_Lineage_Overrides.tsv"
+
+
+def apply_lineage_overrides(df: pd.DataFrame, uvig_col: str = "uvig", phylum_col: str | None = "viral_phylum",
+                            class_col: str | None = "viral_class") -> pd.DataFrame:
+    """Replace the IMG/VR viral phylum/class of UViGs listed in data/metadata/Viral_Lineage_Overrides.tsv
+    (documented misassignments, one row per UViG with the evidence). Every listed original value must match,
+    so a stale override fails loudly instead of silently relabelling."""
+    if not LINEAGE_OVERRIDES.exists():
+        return df
+    ov = pd.read_csv(LINEAGE_OVERRIDES, sep="\t", dtype=str).set_index("uvig")
+    hit = df[uvig_col].isin(ov.index)
+    for col, orig, new in [(phylum_col, "original_phylum", "corrected_phylum"),
+                           (class_col, "original_class", "corrected_class")]:
+        if col is None or not hit.any():
+            continue
+        o = ov.loc[df.loc[hit, uvig_col]]
+        bad = df.loc[hit, col].values != o[orig].values
+        if bad.any():
+            raise ValueError(f"lineage override out of date for {list(df.loc[hit, uvig_col][bad])} ({col})")
+        df.loc[hit, col] = o[new].values
+    return df
+
+
 def genomad_phylum(lineage: object) -> str:
     """Phylum (4th rank) of a geNomad 'Viruses;realm;kingdom;phylum;class;order;family' string; vMAG labels such as
     '..._caudoviricetes' map Caudoviricetes to Uroviricota."""
@@ -259,6 +283,7 @@ def main() -> None:
             for x in u.loc[mos, "uvig"]
         ]
         u.loc[mos, "topology"] = "Linear"
+    u = apply_lineage_overrides(u)  # documented phylum misassignments (data/metadata/Viral_Lineage_Overrides.tsv)
 
     def viral_lineage_label(phylum: str, vclass: str, topo: str) -> str:
         if phylum == "Uroviricota" or vclass == "Caudoviricetes":

@@ -27,137 +27,135 @@ Digestive	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	37	0	35	2	0
 Freshwater	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	31	31	0	0	0
 Digestive	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	26	0	26	0	0
 Soil	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	23	23	0	0	0
-Plants	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	23	17	6	0	0
 Digestive	Uroviricota	Caudoviricetes, free	Actinobacteriota	High-confidence	True	23	0	23	0	0
+Plants	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	23	17	6	0	0
 Respiratory	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	Putative	True	20	20	0	0	0
 Marine	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	19	19	0	0	0
 Marine	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	19	16	1	2	1
 Digestive	Uroviricota	Caudoviricetes, free	Bacteroidota	High-confidence	True	17	1	6	10	0
 Other host-associated	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	15	8	2	7	0
 Other environmental	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	14	13	0	1	0
-Other host-associated	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	14	1	12	1	0
-Bioreactor	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	14	13	1	0	0
-Digestive	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	14	1	11	2	0
 Digestive	Uroviricota	Caudoviricetes, provirus	Bacteroidota	High-confidence	True	14	1	5	8	0
+Digestive	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	14	1	11	2	0
+Bioreactor	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	14	13	1	0	0
 Other environmental	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	14	6	8	0	0
+Other host-associated	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	14	1	12	1	0
 Plants	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	14	3	11	0	0
 Unclassified	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	13	6	4	3	0
 Marine	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	12	0	0	0	12
-Freshwater	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	11	11	0	0	0
 Unclassified	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	11	10	1	0	0
+Freshwater	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	11	11	0	0	0
 Unclassified	Uroviricota	Caudoviricetes, free	Actinobacteriota	High-confidence	True	10	10	0	0	0
-Freshwater	Unassigned	Hofneiviricota / other	Unknown	Putative	True	10	10	0	0	0
 Other host-associated	Uroviricota	Caudoviricetes, provirus	Bacteroidota	High-confidence	True	10	0	1	9	0
-Other host-associated	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	9	9	0	0	0
-Digestive	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	9	5	4	0	0
-Digestive	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	9	0	9	0	0
+Freshwater	Unassigned	Hofneiviricota / other	Unknown	Putative	True	10	10	0	0	0
 Freshwater	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	9	6	3	0	0
+Digestive	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	9	0	9	0	0
+Digestive	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	9	5	4	0	0
 Bioreactor	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	9	3	6	0	0
-Marine	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	8	8	0	0	0
+Other host-associated	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	9	9	0	0	0
 Solid waste	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	8	8	0	0	0
-Solid waste	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	8	8	0	0	0
 Other host-associated	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	8	0	2	6	0
-Wastewater	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	7	7	0	0	0
+Solid waste	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	8	8	0	0	0
+Marine	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	8	8	0	0	0
 Marine	Unassigned	Hofneiviricota / other	Unknown		True	7	6	1	0	0
+Wastewater	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	7	7	0	0	0
 Other environmental	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	7	0	0	0	7
 Other environmental	Hofneiviricota	Hofneiviricota / other	Pseudomonadota	High-confidence	True	7	0	7	0	0
 Soil	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	7	0	0	0	7
-Soil	Uroviricota	Caudoviricetes, provirus	Bacillota	Putative	False	6	0	0	0	6
-Wastewater	Unassigned	Hofneiviricota / other	Unknown	Putative	True	6	6	0	0	0
-Other environmental	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	6	5	0	1	0
 Plants	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	6	5	1	0	0
-Soil	Unassigned	Hofneiviricota / other	Unknown	Putative	True	5	5	0	0	0
-Unclassified	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	5	0	0	5	0
-Marine	Unassigned	Hofneiviricota / other	Unknown	Putative	True	5	5	0	0	0
+Other environmental	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	6	5	0	1	0
+Wastewater	Unassigned	Hofneiviricota / other	Unknown	Putative	True	6	6	0	0	0
+Soil	Uroviricota	Caudoviricetes, provirus	Bacillota	Putative	False	6	0	0	0	6
 Freshwater	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	Putative	True	5	5	0	0	0
+Unclassified	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	5	0	0	5	0
+Soil	Unassigned	Hofneiviricota / other	Unknown	Putative	True	5	5	0	0	0
+Marine	Unassigned	Hofneiviricota / other	Unknown	Putative	True	5	5	0	0	0
 Plants	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	5	4	1	0	0
-Digestive	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	4	0	0	4	0
 Digestive	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	Putative	True	4	0	3	1	0
-Bioreactor	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	4	4	0	0	0
-Other environmental	Unassigned	Hofneiviricota / other	Unknown	Putative	True	4	3	0	1	0
-Marine	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	4	2	0	2	0
+Digestive	Unassigned	Hofneiviricota / other	Unknown	Putative	True	4	1	3	0	0
+Other engineered	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	4	3	1	0	0
 Thermal	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	4	4	0	0	0
 Unclassified	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	Putative	True	4	4	0	0	0
+Marine	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	4	2	0	2	0
+Other environmental	Unassigned	Hofneiviricota / other	Unknown	Putative	True	4	3	0	1	0
 Plants	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	4	4	0	0	0
 Other host-associated	Uroviricota	Caudoviricetes, provirus	Bacillota	Putative	True	4	2	2	0	0
-Other engineered	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	4	3	1	0	0
+Digestive	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	4	0	0	4	0
 Freshwater	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	4	3	0	1	0
-Soil	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	3	1	1	1	0
+Bioreactor	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	4	4	0	0	0
+Plants	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	3	0	0	0	3
+Wastewater	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	3	3	0	0	0
 Soil	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	3	3	0	0	0
 Soil	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	3	3	0	0	0
 Soil	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	3	2	0	1	0
-Wastewater	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	3	3	0	0	0
+Unclassified	Uroviricota	Caudoviricetes, provirus	Bacteroidota	Putative	True	3	0	3	0	0
+Wastewater	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	3	2	1	0	0
+Freshwater	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	3	2	1	0	0
+Digestive	Uroviricota	Caudoviricetes, free	Patescibacteria	Putative	True	3	0	3	0	0
+Digestive	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	3	0	0	0	3
 Unclassified	Uroviricota	Caudoviricetes, provirus	Bacillota	Putative	True	3	1	2	0	0
 Wastewater	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	3	0	3	0	0
 Unclassified	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	3	3	0	0	0
-Unclassified	Uroviricota	Caudoviricetes, provirus	Bacteroidota	Putative	True	3	0	3	0	0
+Unclassified	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	Putative	True	3	1	1	1	0
+Soil	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	3	1	1	1	0
 Other host-associated	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	3	1	2	0	0
 Other host-associated	Uroviricota	Caudoviricetes, free	Actinobacteriota	High-confidence	True	3	2	1	0	0
-Digestive	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	3	0	0	0	3
-Freshwater	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	3	2	1	0	0
-Digestive	Uroviricota	Caudoviricetes, free	Patescibacteria	Putative	True	3	0	3	0	0
-Digestive	Unassigned	Hofneiviricota / other	Unknown	Putative	True	3	1	2	0	0
-Wastewater	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	3	2	1	0	0
-Other environmental	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	3	3	0	0	0
 Other engineered	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	True	3	3	0	0	0
+Other environmental	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	3	3	0	0	0
 Marine	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	3	2	0	1	0
-Plants	Uroviricota	Caudoviricetes, free	Unknown	Putative	False	3	0	0	0	3
-Unclassified	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	Putative	True	3	1	1	1	0
-Marine	Uroviricota	Caudoviricetes, free	Unknown		True	2	2	0	0	0
+Other host-associated	Unassigned	Hofneiviricota / other	Unknown	Putative	True	3	2	1	0	0
+Microbial	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	2	0	0	2	0
+Other engineered	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	2	0	2	0	0
 Thermal	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	False	2	0	0	0	2
 Unclassified	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	False	2	0	0	0	2
-Other engineered	Uroviricota	Caudoviricetes, free	Pseudomonadota	Putative	True	2	1	1	0	0
-Other engineered	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	True	2	0	2	0	0
-Other engineered	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	2	0	1	1	0
-Respiratory	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	2	2	0	0	0
 Soil	Unassigned	Hofneiviricota / other	Actinobacteriota	Putative	True	2	0	2	0	0
 Soil	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	2	2	0	0	0
-Microbial	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	2	0	0	2	0
-Other engineered	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	2	2	0	0	0
+Other engineered	Uroviricota	Caudoviricetes, free	Unknown	Putative	True	2	0	1	1	0
+Respiratory	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	2	2	0	0	0
 Digestive	Uroviricota	Caudoviricetes, free	Fusobacteriota	Putative	True	2	0	2	0	0
-Digestive	Uroviricota	Caudoviricetes, free	Bacillota	High-confidence	False	2	0	0	0	2
-Bioreactor	Uroviricota	Caudoviricetes, free	Bacillota	Putative	True	2	1	1	0	0
 Bioreactor	Uroviricota	Caudoviricetes, free	Bacillota	High-confidence	True	2	1	0	1	0
-Bioreactor	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	2	0	0	2	0
-Bioreactor	Uroviricota	Caudoviricetes, free	Bacteroidota	Putative	True	2	1	1	0	0
-Digestive	Nucleocytoviricota	Megaviricetes	Unknown	Putative	False	2	0	0	0	2
-Digestive	Unassigned	Hofneiviricota / other	Bacillota	Putative	True	2	0	2	0	0
-Freshwater	Uroviricota	Caudoviricetes, free	Cyanobacteriota	Putative	True	2	0	0	2	0
 Bioreactor	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	2	2	0	0	0
+Bioreactor	Uroviricota	Caudoviricetes, free	Bacillota	Putative	True	2	1	1	0	0
+Bioreactor	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	2	0	0	2	0
+Digestive	Unassigned	Hofneiviricota / other	Bacillota	Putative	True	2	0	2	0	0
+Digestive	Nucleocytoviricota	Megaviricetes	Unknown	Putative	False	2	0	0	0	2
+Bioreactor	Uroviricota	Caudoviricetes, free	Bacteroidota	Putative	True	2	1	1	0	0
+Digestive	Uroviricota	Caudoviricetes, free	Bacillota	High-confidence	False	2	0	0	0	2
 Freshwater	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	False	2	0	0	0	2
 Plants	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	2	2	0	0	0
-Freshwater	Uroviricota	Caudoviricetes, free	Pseudomonadota	Putative	True	2	2	0	0	0
 Digestive	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	High-confidence	True	2	0	2	0	0
+Freshwater	Uroviricota	Caudoviricetes, free	Cyanobacteriota	Putative	True	2	0	0	2	0
+Freshwater	Uroviricota	Caudoviricetes, free	Pseudomonadota	Putative	True	2	2	0	0	0
 Digestive	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	False	2	0	0	0	2
 Digestive	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	False	2	0	0	0	2
+Other engineered	Uroviricota	Caudoviricetes, free	Pseudomonadota	Putative	True	2	1	1	0	0
 Other host-associated	Uroviricota	Caudoviricetes, provirus	Bacteroidota	Putative	True	2	0	1	1	0
+Marine	Uroviricota	Caudoviricetes, free	Unknown		True	2	2	0	0	0
 Plants	Uroviricota	Caudoviricetes, provirus	Pseudomonadota	Putative	True	2	0	2	0	0
 Other host-associated	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	2	0	0	2	0
-Other host-associated	Unassigned	Hofneiviricota / other	Unknown	Putative	True	2	2	0	0	0
-Marine	Hofneiviricota	Hofneiviricota / other	Patescibacteria	High-confidence	True	1	0	0	1	0
-Freshwater	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	False	1	0	0	0	1
+Other engineered	Uroviricota	Caudoviricetes, provirus	Bacillota	High-confidence	True	2	2	0	0	0
 Freshwater	Uroviricota	Caudoviricetes, provirus	Cyanobacteriota	High-confidence	True	1	0	0	1	0
-Freshwater	Unassigned	Hofneiviricota / other	Bacteroidota	Putative	True	1	1	0	0	0
+Freshwater	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	False	1	0	0	0	1
 Bioreactor	Uroviricota	Caudoviricetes, free	Bacteroidota	High-confidence	True	1	0	0	1	0
 Bioreactor	Uroviricota	Caudoviricetes, free	Planctomycetota	Putative	True	1	1	0	0	0
 Bioreactor	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	1	1	0	0	0
-Bioreactor	Unassigned	Hofneiviricota / other	Unknown	Putative	True	1	1	0	0	0
-Digestive	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	1	0	1	0	0
+Freshwater	Unassigned	Hofneiviricota / other	Bacteroidota	Putative	True	1	1	0	0	0
 Digestive	Hofneiviricota	Hofneiviricota / other	Bacillota	High-confidence	False	1	0	0	0	1
+Bioreactor	Unassigned	Hofneiviricota / other	Unknown	Putative	True	1	1	0	0	0
 Digestive	Uroviricota	Caudoviricetes, free	Bacteroidota	Putative	False	1	0	0	0	1
 Digestive	Uroviricota	Caudoviricetes, free	Verrucomicrobiota	Putative	True	1	0	0	1	0
-Marine	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	1	0	0	1	0
+Marine	Hofneiviricota	Hofneiviricota / other	Patescibacteria	High-confidence	True	1	0	0	1	0
 Marine	Uroviricota	Caudoviricetes, provirus	Unknown	Putative	False	1	0	0	0	1
-Marine	Uroviricota	Caudoviricetes, free	Unknown		False	1	0	0	0	1
 Marine	Uroviricota	Caudoviricetes, free	Pseudomonadota	Putative	True	1	1	0	0	0
-Marine	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	False	1	0	0	0	1
 Marine	Uroviricota	Caudoviricetes, free	Actinobacteriota	Putative	True	1	1	0	0	0
+Marine	Unassigned	Hofneiviricota / other	Actinobacteriota	Putative	True	1	1	0	0	0
+Marine	Uroviricota	Caudoviricetes, provirus	Unknown	High-confidence	True	1	0	0	1	0
 Plants	Unassigned	Hofneiviricota / other	Unknown	Putative	True	1	1	0	0	0
 Plants	Uroviricota	Caudoviricetes, free	Pseudomonadota	High-confidence	True	1	1	0	0	0
 Other environmental	Uroviricota	Caudoviricetes, provirus	Actinobacteriota	High-confidence	True	1	1	0	0	0
-Other host-associated	Nucleocytoviricota	Megaviricetes	Unknown	Putative	True	1	0	1	0	0
 Other environmental	Uroviricota	Caudoviricetes, provirus	Halobacteriota	High-confidence	False	1	0	0	0	1
-Marine	Unassigned	Hofneiviricota / other	Actinobacteriota	Putative	True	1	1	0	0	0
+Marine	Uroviricota	Caudoviricetes, free	Unknown	High-confidence	False	1	0	0	0	1
+Marine	Uroviricota	Caudoviricetes, free	Unknown		False	1	0	0	0	1
 Other engineered	Uroviricota	Caudoviricetes, provirus	Bacillota	Putative	True	1	1	0	0	0
 Other engineered	Hofneiviricota	Hofneiviricota / other	Pseudomonadota	High-confidence	True	1	1	0	0	0
 Other environmental	Nucleocytoviricota	Megaviricetes	Unknown	High-confidence	True	1	1	0	0	0

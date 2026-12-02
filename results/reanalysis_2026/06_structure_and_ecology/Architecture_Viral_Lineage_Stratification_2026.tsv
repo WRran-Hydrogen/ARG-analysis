@@ -1,6 +1,6 @@
 row_id	group	phylum_scope	n_seq_PF00144	n_seq_PF00905	n_seq_PF13354	n_seq_total	n_uvig_all	n_uvig_hc	n_all_free	n_all_provirus	n_all_megaviricetes	n_all_hofneiviricota	n_all_other	n_hc_free	n_hc_provirus	n_hc_megaviricetes	n_hc_hofneiviricota	n_hc_other
 All_SBL__Uroviricota	All_SBL	Uroviricota	1601	1225	244	3070	3059	1383	2108	951	0	0	0	774	609	0	0	0
-All_SBL__Nucleocytoviricota	All_SBL	Nucleocytoviricota	225	3	0	228	222	46	0	0	222	0	0	0	0	46	0	0
+All_SBL__Nucleocytoviricota	All_SBL	Nucleocytoviricota	225	1	0	226	220	46	0	0	220	0	0	0	0	46	0	0
 Hydrolytic__Uroviricota	Hydrolytic	Uroviricota	1	9	141	151	150	127	75	75	0	0	0	58	69	0	0	0
 Virion_fusion__Uroviricota	Virion_fusion	Uroviricota	626	0	48	674	669	632	290	379	0	0	0	279	353	0	0	0
 Surface_lysis_fusion__Uroviricota	Surface_lysis_fusion	Uroviricota	165	0	14	179	179	70	134	45	0	0	0	62	8	0	0	0
@@ -8,11 +8,11 @@ Complete_PBP__Uroviricota	Complete_PBP	Uroviricota	0	787	0	787	786	102	565	221	0
 SBL_only__Uroviricota	SBL_only	Uroviricota	782	426	40	1248	1247	437	1022	225	0	0	0	301	136	0	0	0
 SBL_only__Nucleocytoviricota	SBL_only	Nucleocytoviricota	219	1	0	220	214	44	0	0	214	0	0	0	0	44	0	0
 Other__Nucleocytoviricota	Other	Nucleocytoviricota	6	0	0	6	6	2	0	0	6	0	0	0	0	2	0	0
-Complete_PBP__Nucleocytoviricota	Complete_PBP	Nucleocytoviricota	0	2	0	2	2	0	0	0	2	0	0	0	0	0	0	0
-All_SBL__All	All_SBL	All	1876	1242	248	3366	3345	1440	2108	951	222	13	51	774	609	46	11	0
+Complete_PBP__Nucleocytoviricota	Complete_PBP	Nucleocytoviricota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+All_SBL__All	All_SBL	All	1876	1242	248	3366	3345	1440	2108	951	220	13	53	774	609	46	11	0
 Hydrolytic__All	Hydrolytic	All	1	9	144	154	153	129	75	75	0	2	1	58	69	0	2	0
 Virion_fusion__All	Virion_fusion	All	626	0	48	674	669	632	290	379	0	0	0	279	353	0	0	0
 Surface_lysis_fusion__All	Surface_lysis_fusion	All	168	0	14	182	182	70	134	45	0	0	3	62	8	0	0	0
-Complete_PBP__All	Complete_PBP	All	0	798	0	798	797	106	565	221	2	4	5	63	39	0	4	0
+Complete_PBP__All	Complete_PBP	All	0	798	0	798	797	106	565	221	0	4	7	63	39	0	4	0
 SBL_only__All	SBL_only	All	1045	432	41	1518	1507	486	1022	225	214	7	39	301	136	44	5	0
 All_SBL__Hofneiviricota	All_SBL	Hofneiviricota	4	7	2	13	13	11	0	0	0	13	0	0	0	0	11	0

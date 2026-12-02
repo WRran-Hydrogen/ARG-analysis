@@ -1410,6 +1410,12 @@ def main() -> None:
     info = pd.read_excel(INFO_XLSX, sheet_name="ALL_information")
     info["uvig"] = info["UVIG"].astype(str)
     info["viral_phylum"] = info["Taxonomic classification"].apply(lambda x: extract_taxon_rank(x, "p"))
+    # documented phylum misassignments (same table as habitat_enrichment_2026.apply_lineage_overrides)
+    ov_path = BASE / "data" / "metadata" / "Viral_Lineage_Overrides.tsv"
+    if ov_path.exists():
+        ov = pd.read_csv(ov_path, sep="\t", dtype=str).set_index("uvig")["corrected_phylum"]
+        hit = info["uvig"].isin(ov.index)
+        info.loc[hit, "viral_phylum"] = info.loc[hit, "uvig"].map(ov)
     info["host_phylum"] = info["Host taxonomy prediction"].apply(lambda x: extract_taxon_rank(x, "p"))
     info["host_method"] = info["Host prediction method"].fillna("NA").astype(str)
     info["ecosystem_cat"] = info["Ecosystem classification"].apply(classify_ecosystem)

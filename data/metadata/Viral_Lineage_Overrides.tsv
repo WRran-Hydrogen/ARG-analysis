@@ -1,0 +1,3 @@
+uvig	original_phylum	original_class	corrected_phylum	corrected_class	evidence	date
+IMGVR_UViG_3300029403_000129	Nucleocytoviricota	Unassigned	Unassigned	Unassigned	IMG/VR phylum from a single geNomad marker; our geNomad: Unclassified, 0 hallmarks; CheckV 0 viral / 6 host genes; Putative, Tier3; complete class A PBP (TG + TP) on a 50 kb human-gut contig	2026-12-02
+IMGVR_UViG_3300006456_000035	Nucleocytoviricota	Megaviricetes	Unassigned	Unassigned	IMG/VR provirus classified Megaviricetes by vOTU consensus only; our geNomad: Caudoviricetes, 2 hallmarks; CheckV 1 viral / 7 host genes; neighbours DnaB, RuvC; Putative, Tier3; complete class A PBP + PASTA	2026-12-02

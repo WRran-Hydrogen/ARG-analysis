@@ -72,6 +72,8 @@ def main() -> None:
                 lin = str(gtax.get(u, "")).split(";")
                 vcl[i] = lin[4] if len(lin) > 4 and lin[4] else ("Caudoviricetes" if str(gtax.get(u, "")).lower()
                                                                   .endswith("caudoviricetes") else "Unassigned")
+        vcl = he.apply_lineage_overrides(pd.DataFrame({"uvig": v["uvig"].values, "viral_class": vcl}),
+                                         phylum_col=None)["viral_class"].tolist()
         rows.append(pd.DataFrame({"family": fam, "tip": v["tip"].values, "state": v["state"].values,
                                   "habitat": hab, "viral_class": vcl, "topology": topo,
                                   "virus_type": [virus_type(c, tp) for c, tp in zip(vcl, topo)],
