@@ -64,6 +64,11 @@ P3_DIR = hpc.PHASE3_DIR
 ALN_DIR = P3_DIR / "alignments"
 TREES_DIR = P3_DIR / "trees"
 OUT_DIR = hpc.path_setting("SBL_HPC_HGT_DIR", hpc.BASE / "04_hgt_inference")
+# Viral-evidence QC rerun (2026-12-02): SBL_HGT_QC_EXCLUDE names a file with one uid per line (curated viral loci
+# failing 05_viral_evidence_qc.py). Those tips are pruned from every tree before rooting and inference, i.e. treated
+# as missing data; the input trees are not changed and primary.rooted.treefile (the ASR tree) is not overwritten.
+# Run with SBL_HPC_HGT_DIR pointing to a separate output folder.
+QC_EXCLUDE_FILE = hpc.setting("SBL_HGT_QC_EXCLUDE", "")
 
 FAMILIES = ("PF00144", "PF00905", "PF13354", "PF00768", "PF13354_PF00768")
 CL0013_TREES = (
@@ -115,6 +120,26 @@ def load_catalog_metadata() -> tuple[dict[str, dict], dict[str, dict]]:
                 "card_gene_family": row.get("card_gene_family", "NONE"),
             }
     return v_meta, b_meta
+
+
+def load_qc_exclude() -> set[str]:
+    if not QC_EXCLUDE_FILE:
+        return set()
+    return {ln.strip() for ln in Path(QC_EXCLUDE_FILE).read_text(encoding="utf-8").splitlines() if ln.strip()}
+
+
+def qc_prune_newick(nw_str: str, excl: set[str]) -> tuple[str, int]:
+    """Drop excluded tips (branch lengths of merged branches summed; the support label of the surviving child kept)."""
+    if not excl:
+        return nw_str, 0
+    t = Tree(nw_str, parser=1)
+    names = [lf.name for lf in t.leaves()]
+    keep = [n for n in names if n not in excl]
+    n_drop = len(names) - len(keep)
+    if n_drop == 0:
+        return nw_str, 0
+    t.prune(keep, preserve_branch_length=True)
+    return t.write(parser=1), n_drop
 
 
 def tip_domain(uid: str, v_meta: dict[str, dict]) -> str:
@@ -1580,6 +1605,9 @@ def write_au_tasks(prim_events: dict[str, list[dict]]) -> int:
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     v_meta, b_meta = load_catalog_metadata()
+    qc_excl = load_qc_exclude()
+    if qc_excl:
+        print(f"[viral-evidence QC] pruning {len(qc_excl)} excluded uids from every tree; output {OUT_DIR}", flush=True)
     crown_map = extract_superfamily_crown_splits(CROWN_PRIMARY_TREE)
     crown_loo = {spec[0]: extract_superfamily_crown_splits(spec) for spec in CROWN_LOO_TREES}
     # crown criteria must hold in every replicate CL0013 taxon sample (missing replicate = not established)
@@ -1678,6 +1706,9 @@ def main() -> int:
             nw_str = tpath.read_text(encoding="utf-8")
             if not verify_tree_bootstrap_complete(tpath, nw_str):
                 continue
+            nw_str, n_qc = qc_prune_newick(nw_str, qc_excl)
+            if n_qc:
+                print(f"  [{fam} | {key}] {n_qc} QC-excluded tips pruned", flush=True)
             if mode == "primary_style":
                 tr, rmeta, rmethod = root_primary_style(nw_str)
             elif mode == "primary_style_ingroup":
@@ -1707,7 +1738,8 @@ def main() -> int:
                      "root_split_small_side_n": len(root_split_tips(tr))}
             root_splits[fam][key] = (root_split_tips(tr), {lf.name for lf in tr.leaves()})
             if key == "primary_out":
-                write_rooted_treefile(tr, TREES_DIR / fam / f"{fam}.primary.rooted.treefile")
+                write_rooted_treefile(tr, (OUT_DIR / f"{fam}.primary.rooted.qc_pruned.treefile") if qc_excl
+                                      else TREES_DIR / fam / f"{fam}.primary.rooted.treefile")
 
             ev_list, stats = detect_hgt_events(tr, fam, label, rmethod, v_meta, b_meta)
             events_by_fam[fam][key] = (ev_list, {lf.name for lf in tr.leaves()})
@@ -1756,7 +1788,7 @@ def main() -> int:
             if prim and k in root_splits[fam]:
                 rrow[f"root_agreement_{k}"] = agreement(prim, root_splits[fam][k])
         if crown and prim_in_path.is_file():
-            nw_in = prim_in_path.read_text(encoding="utf-8")
+            nw_in, _ = qc_prune_newick(prim_in_path.read_text(encoding="utf-8"), qc_excl)
             try:
                 t_main, _ = root_crown_projection(nw_in, crown)
             except RuntimeError:
