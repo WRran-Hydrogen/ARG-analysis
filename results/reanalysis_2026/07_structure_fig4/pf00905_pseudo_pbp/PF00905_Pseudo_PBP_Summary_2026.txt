@@ -1,24 +1,24 @@
 Curated viral PF00905 sequences by group (Final_Viral_SBL_Catalog.tsv, focal_PF00905, pass_cov65 & pass_fimo_1e5; set aside: {'Verified_Hydrolytic_SBL': 9, 'BlaR1_Sensor_Receptor': 3})
 
-== complete_PBP: 795 sequences, 162 nr85 clusters
+== complete_PBP: 798 sequences, 163 nr85 clusters
    largest clusters: {'PF00905_v85_00182': 79, 'PF00905_v85_00032': 71, 'PF00905_v85_00051': 63}
-   SxxK by regex in domain: 794; KTG at HMM cols: 794
-   length median 765 aa (IQR 744-791); HMM coverage median 0.91; domain score median 77
-   habitat: {'Digestive': 556, 'Other environmental': 98, 'Freshwater': 41, 'Bioreactor': 36} (Digestive 556/795)
-   host phylum: {'Unknown': 552, 'Bacillota': 145, 'Actinobacteriota': 67}
-   viral origin tier: {'Tier3_Fragment_or_Borderline': 453, 'Tier2_Supported_Viral': 221, 'Tier1_HighConfidence_Viral': 121}
-   with genomic context: 795; integrase_PF00589 within 5 ORFs 12; Lipocalin_4_PF13648 within 5 ORFs 0; SEDS_PF01098 within 5 ORFs 1
-   nr85 representatives: 159
+   SxxK by regex in domain: 797; KTG at HMM cols: 797
+   length median 764 aa (IQR 744-790); HMM coverage median 0.91; domain score median 77
+   habitat: {'Digestive': 559, 'Other environmental': 98, 'Freshwater': 41, 'Bioreactor': 36} (Digestive 559/798)
+   host phylum: {'Unknown': 553, 'Bacillota': 146, 'Actinobacteriota': 67}
+   viral origin tier: {'Tier3_Fragment_or_Borderline': 454, 'Tier2_Supported_Viral': 223, 'Tier1_HighConfidence_Viral': 121}
+   with genomic context: 798; integrase_PF00589 within 5 ORFs 12; Lipocalin_4_PF13648 within 5 ORFs 0; SEDS_PF01098 within 5 ORFs 1
+   nr85 representatives: 162
 
-== TP_only_SxxK: 32 sequences, 23 nr85 clusters
+== TP_only_SxxK: 29 sequences, 20 nr85 clusters
    largest clusters: {'PF00905_v85_00019': 8, 'PF00905_v85_00032': 2, 'PF00905_v85_00155': 2}
-   SxxK by regex in domain: 32; KTG at HMM cols: 26
-   length median 418 aa (IQR 388-474); HMM coverage median 0.99; domain score median 141
-   habitat: {'Digestive': 27, 'Freshwater': 1, 'Marine': 1, 'Other environmental': 1} (Digestive 27/32)
-   host phylum: {'Unknown': 23, 'Bacillota': 5, 'Bacteroidota': 2}
-   viral origin tier: {'Tier3_Fragment_or_Borderline': 17, 'Tier2_Supported_Viral': 13, 'Tier1_HighConfidence_Viral': 1, 'MOSAiC_Proteome_Verified_vMAG': 1}
-   with genomic context: 31; integrase_PF00589 within 5 ORFs 3; Lipocalin_4_PF13648 within 5 ORFs 0; SEDS_PF01098 within 5 ORFs 0
-   nr85 representatives: 18
+   SxxK by regex in domain: 29; KTG at HMM cols: 23
+   length median 418 aa (IQR 386-421); HMM coverage median 0.99; domain score median 144
+   habitat: {'Digestive': 24, 'Freshwater': 1, 'Marine': 1, 'Other environmental': 1} (Digestive 24/29)
+   host phylum: {'Unknown': 22, 'Bacillota': 4, 'Patescibacteria': 1}
+   viral origin tier: {'Tier3_Fragment_or_Borderline': 16, 'Tier2_Supported_Viral': 11, 'Tier1_HighConfidence_Viral': 1, 'MOSAiC_Proteome_Verified_vMAG': 1}
+   with genomic context: 28; integrase_PF00589 within 5 ORFs 3; Lipocalin_4_PF13648 within 5 ORFs 0; SEDS_PF01098 within 5 ORFs 0
+   nr85 representatives: 15
 
 == TP_only_noSxxK: 403 sequences, 33 nr85 clusters
    largest clusters: {'PF00905_v85_00017': 157, 'PF00905_v85_00043': 138, 'PF00905_v85_00082': 19}
@@ -36,12 +36,12 @@ Fisher tests, TP_only_noSxxK vs the two other groups pooled (all sequences with 
    Digestive habitat: [[393, 10], [583, 244]], OR = 16.45, p = 2.7e-35
 
 ASR tree tips (viral), motif residues at HMM cols 44-47 / 238-240 (tips without a row in the family codon alignment are counted apart: their residues are unknown, not deleted):
-   complete_PBP (159 tips with a codon row, 0 without): motif1 [('STIK', 27), ('SSIK', 20), ('STYK', 14), ('STMK', 12), ('SSMK', 10)]; motif3 [('KTG', 137), ('KSG', 22)]
-   TP_only_SxxK (14 tips with a codon row, 4 without): motif1 [('STFK', 3), ('SLMK', 2), ('SVIK', 2), ('STIK', 2), ('SQIK', 1)]; motif3 [('KTG', 12), ('KTA', 1), ('---', 1)]
+   complete_PBP (162 tips with a codon row, 0 without): motif1 [('STIK', 28), ('SSIK', 20), ('STYK', 14), ('STMK', 12), ('STFK', 10)]; motif3 [('KTG', 140), ('KSG', 22)]
+   TP_only_SxxK (11 tips with a codon row, 4 without): motif1 [('STFK', 2), ('SLMK', 2), ('SVIK', 2), ('SQIK', 1), ('SFTK', 1)]; motif3 [('KTG', 9), ('KTA', 1), ('---', 1)]
    TP_only_noSxxK (26 tips with a codon row, 6 without): motif1 [('----', 5), ('STMH', 3), ('GLMH', 3), ('GLMQ', 2), ('GLVQ', 1)]; motif3 [('KTG', 7), ('MQG', 5), ('KQG', 2), ('RQG', 1), ('---', 1)]
    set_aside_hydrolytic_or_BlaR1 (6 tips with a codon row, 0 without): motif1 [('STFK', 4), ('STYK', 2)]; motif3 [('KTG', 5), ('KSG', 1)]
 
-Monophyly: 32 TP_only_noSxxK tips; their MRCA holds 1657 tips: {'TP_only_SxxK': 18, 'Bacterial': 1448, 'TP_only_noSxxK': 32, 'complete_PBP': 159}
+Monophyly: 32 TP_only_noSxxK tips; their MRCA holds 1657 tips: {'TP_only_SxxK': 15, 'Bacterial': 1448, 'TP_only_noSxxK': 32, 'complete_PBP': 162}
    MRCA support label: n1774
    MRCA children: ['309 tips (1 noSxxK)', '1348 tips (31 noSxxK)']
 

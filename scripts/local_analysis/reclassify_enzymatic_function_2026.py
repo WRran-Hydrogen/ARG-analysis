@@ -62,14 +62,15 @@ CL0013_HMM_LENS = {
 # 1-based HMM match-state windows; kept identical to 09_build_curated_datasets.py.
 # m1/m2/m3 are the catalytic core columns (PerSite_Domain_Selection_Metrics_2026.tsv motif_role) +/- 2:
 # PF00144 SxxK 54-57, YxN 144-146, KTG 285-287; PF13354 42-45, 103-105, 204-206; PF00905 44-47,
-# SxN 102-104 (consensus "Ssn"), KTG 238-240. Wider windows matched non-catalytic columns (e.g. a
-# K[TS]G in PF00144 columns 272-282, upstream of the catalytic 285-287). Motifs are matched on the
-# match-state string with its gaps, so a deletion breaks a motif instead of joining the residues on
-# either side of it.
+# SxN 102-104 (consensus "Ssn"), KTG 238-240; PF00768 39-42, 103-105, 208-210. Wider windows
+# matched non-catalytic columns (e.g. a K[TS]G in PF00144 columns 272-282, upstream of the
+# catalytic 285-287). Motifs are matched on the match-state string with its gaps, so a deletion
+# breaks a motif instead of joining the residues on either side of it.
 MOTIF_WINDOWS = {
     "PF00144": {"m1": (52, 59), "m2": (142, 148), "omega_e": None, "omega_w": None, "m3": (283, 289)},
     "PF13354": {"m1": (40, 47), "m2": (101, 107), "omega_e": (126, 149), "omega_w": None, "m3": (202, 208)},
     "PF00905": {"m1": (42, 49), "m2": (100, 106), "omega_e": None, "omega_w": (119, 175), "m3": (236, 242)},
+    "PF00768": {"m1": (37, 44), "m2": (101, 107), "omega_e": None, "omega_w": None, "m3": (206, 212)},
 }
 
 CARD_PBP_RE = re.compile(
@@ -217,6 +218,11 @@ def compute_a2m_motif_flags(fam: str, seqs: dict[str, str]) -> dict[str, dict]:
                 m2_cls = "SXN_PBP"
             else:
                 m2_cls = "NONE"
+        elif fam == "PF00768":
+            if re.search(r"[SY][A-Z]N", seg2):
+                m2_cls = "SXN_PBP"
+            else:
+                m2_cls = "NONE"
         else:
             if re.search(r"Y[AS]N", seg2):
                 m2_cls = "YAN_ClassC"
@@ -273,10 +279,13 @@ def classify_row_enzymatic(row: dict, flags: dict | None) -> dict:
         row["motif3_KTG_hmm"] = str(m3)
         row["has_omega_E166"] = str(om_e)
     else:
-        # Unaligned fragments / PF00768 / PF02113: disable HTG false-positives & mark unaligned
+        # Unaligned fragments / PF02113: disable HTG false-positives & mark unaligned
         m1 = as_bool(row.get("motif1_SXXK_hmm", False))
         m1_d = False
         m2 = str(row.get("motif2_class", "NONE"))
+        if fam == "PF00768" and m2 not in ("SXN_PBP", "NONE"):
+            m2 = "NONE"
+            row["motif2_class"] = "NONE"
         m3 = False if fam in MOTIF_WINDOWS else as_bool(row.get("motif3_KTG_hmm", False))
         om_e = as_bool(row.get("has_omega_E166", False))
         trp_cap = False
@@ -573,7 +582,7 @@ def main() -> int:
     print("[1/4] Loading local domain FASTAs & aligning against official Pfam HMMs (A2M)...")
     seqs_by_fam = load_domain_sequences()
     flags_by_fam: dict[str, dict[str, dict]] = {}
-    for fam in ("PF00144", "PF00905", "PF13354"):
+    for fam in ("PF00144", "PF00905", "PF13354", "PF00768"):
         flags_by_fam[fam] = compute_a2m_motif_flags(fam, seqs_by_fam[fam])
         print(f"  {fam}: A2M-aligned {len(flags_by_fam[fam]):,} sequences")
 

@@ -122,14 +122,16 @@ CL0013_HMM_LENS = {
 # 1-based HMM match-state windows. m1/m2/m3 are the catalytic core columns
 # (PerSite_Domain_Selection_Metrics_2026.tsv motif_role) +/- 2: PF00144 SxxK 54-57, YxN 144-146,
 # KTG 285-287; PF13354 42-45, 103-105, 204-206; PF00905 44-47, SxN 102-104 (consensus "Ssn"),
-# KTG 238-240. Wider windows matched non-catalytic columns (a K[TS]G in PF00144 columns 272-282 let
-# HxG family VIII esterases pass as Class C; the old PF00905 m2 window 119-140 missed the SxN).
-# Motifs are matched on the match-state string with its gaps, so a deletion breaks a motif.
+# KTG 238-240; PF00768 SxxK 39-42, SxN 103-105, KTG 208-210. Wider windows matched non-catalytic
+# columns (a K[TS]G in PF00144 columns 272-282 let HxG family VIII esterases pass as Class C;
+# the old PF00905 m2 window 119-140 missed the SxN). Motifs are matched on the match-state string
+# with its gaps, so a deletion breaks a motif.
 # Class D YGN and the Trp cap are still read from omega_w, Omega E166 from omega_e (with inserts).
 MOTIF_WINDOWS = {
     "PF00144": {"m1": (52, 59), "m2": (142, 148), "omega_e": None, "omega_w": None, "m3": (283, 289)},
     "PF13354": {"m1": (40, 47), "m2": (101, 107), "omega_e": (126, 149), "omega_w": None, "m3": (202, 208)},
     "PF00905": {"m1": (42, 49), "m2": (100, 106), "omega_e": None, "omega_w": (119, 175), "m3": (236, 242)},
+    "PF00768": {"m1": (37, 44), "m2": (101, 107), "omega_e": None, "omega_w": None, "m3": (206, 212)},
 }
 
 TIER_PRIORITY = {
@@ -671,6 +673,11 @@ def annotate_card_and_motifs(all_records):
                 if re.search(r"[SY][DN]N", seg2):
                     m2_cls = "SDN_ClassA"
                 elif re.search(r"[SY][A-Z]N", seg2):
+                    m2_cls = "SXN_PBP"
+                else:
+                    m2_cls = "NONE"
+            elif fam == "PF00768":
+                if re.search(r"[SY][A-Z]N", seg2):
                     m2_cls = "SXN_PBP"
                 else:
                     m2_cls = "NONE"

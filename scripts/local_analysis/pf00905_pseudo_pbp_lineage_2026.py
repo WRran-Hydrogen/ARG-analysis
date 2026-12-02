@@ -9,7 +9,7 @@ Sequences: the curated viral PF00905 set of the main text (Final_Viral_SBL_Catal
 pass_cov65 & pass_fimo_1e5: 1,242). Hydrolytic SBLs (enzymatic_validation_class Verified_Hydrolytic_SBL /
 Candidate_Divergent_SBL, the OXA-like Class D) and BlaR1 sensor receptors are set aside: they are neither
 complete PBPs nor single-domain transpeptidase folds. Groups of the rest:
-  complete_PBP  architecture with PBP_dimer / Transgly / PASTA / MrdA / PCB_OB (any motif state)
+  complete_PBP  architecture with PBP_dimer / Transgly / PASTA / MrdA / PCB_OB / PBP_1A_C / PBP_middle (any motif state)
   TP_only_SxxK  no such partner, SxxK present at the HMM columns
   TP_only_noSxxK no such partner, SxxK absent at the HMM columns  (the lineage in question)
 
@@ -63,7 +63,7 @@ FAA = REPO / "data" / "curated_2026" / "PF00905_viral_nr85_clean.faa"
 OUT = RES / "07_structure_fig4" / "pf00905_pseudo_pbp"
 OUT.mkdir(parents=True, exist_ok=True)
 
-PARTNER_RE = "PBP_dimer|Transgly|PASTA|MrdA|PCB_OB"
+PARTNER_RE = "PBP_dimer|Transgly|PASTA|MrdA|PCB_OB|PBP_1A_C|PBP_middle"
 NEIGHBOURS = {"integrase_PF00589": "PF00589", "Lipocalin_4_PF13648": "PF13648", "SEDS_PF01098": "PF01098"}
 GROUPS = ["complete_PBP", "TP_only_SxxK", "TP_only_noSxxK"]
 
