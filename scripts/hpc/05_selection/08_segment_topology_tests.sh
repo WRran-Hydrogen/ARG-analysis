@@ -13,7 +13,7 @@
 # ${SBL_HPC_BASE}/05_selection_pressure/branch_sets/<set>_seg<k>/: seg.faa, constraint.nwk.
 # For each segment:
 #   ml       IQ-TREE ML tree (ModelFinder, UFBoot 1000)
-#   con      ML tree under the constraint (viral tips of the set monophyletic)
+#   constr   ML tree under the constraint (viral tips of the set monophyletic)
 #   au       AU test (10,000 RELL replicates) of the segment's alignment against: its ML tree, its constrained tree and
 #            the ML tree of every other segment, under the segment's best model. au_candidates.labels names the
 #            candidate trees in order (own_ml, viral_constrained, then the other segments' set ids).
@@ -50,14 +50,14 @@ for s in "${segs[@]}"; do
     cd "${B}/${s}"
     [[ -s seg.faa && -s constraint.nwk ]] || { echo "${s}: seg.faa / constraint.nwk missing" >&2; exit 1; }
     [[ -s ml.treefile ]] || "${IQTREE}" -s seg.faa -m MFP -B 1000 -T "${CPUS}" --prefix ml --redo -quiet
-    [[ -s con.treefile ]] || "${IQTREE}" -s seg.faa -m "$(best_model)" -g constraint.nwk -B 1000 -T "${CPUS}" \
-        --prefix con --redo -quiet
+    [[ -s constr.treefile ]] || "${IQTREE}" -s seg.faa -m "$(best_model)" -g constraint.nwk -B 1000 -T "${CPUS}" \
+        --prefix constr --redo -quiet
 done
 for s in "${segs[@]}"; do
     cd "${B}/${s}"
     others=()
     for o in "${segs[@]}"; do [[ "${o}" == "${s}" ]] || others+=("${o}"); done
-    cat ml.treefile con.treefile > au_candidates.trees
+    cat ml.treefile constr.treefile > au_candidates.trees
     for o in "${others[@]}"; do cat "${B}/${o}/ml.treefile" >> au_candidates.trees; done
     printf '%s\n' own_ml viral_constrained "${others[@]}" > au_candidates.labels
     "${IQTREE}" -s seg.faa -m "$(best_model)" -z au_candidates.trees -te ml.treefile -n 0 -zb 10000 -au -T "${CPUS}" \
