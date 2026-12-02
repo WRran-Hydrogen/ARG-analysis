@@ -1,9 +1,9 @@
 family	coding	state	n_tips	n_tips_viral	gains_mean	gains_lo95	gains_hi95	gains_within_viral	losses_mean	losses_within_viral	primary_gains	primary_gains_within_viral	primary_losses
-PF00144	rescan	Virion_fusion	22	22	5.95	5	6	5.94	0.07	0.06	5.96	5.96	0.06
-PF00144	rescan	Surface_lysis_fusion	14	4	8.02	8	8	4.01	0.06	0.01	8.04	4.02	0.05
+PF00144	rescan	Virion_fusion	22	22	6	5	7	5.98	0.07	0.05	5.96	5.96	0.04
+PF00144	rescan	Surface_lysis_fusion	12	2	6	6	6	1.99	0.03	0	6.03	2	0.04
 PF00144	rescan	Complete_PBP	1	0	1	1	1	0	0	0	0	0	0
-PF00144	rescan	Other	387	27	99.16	90	109.525	13.43	50.99	7.68	97.36	12.71	30.9
-PF00144	rescan_uncertain	Virion_fusion	22	22	6.11	5	7.52499999999999	6.02	0.12	0.11	5.96	5.96	0.06
-PF00144	rescan_uncertain	Surface_lysis_fusion	14	4	8.35	8	9	3.91	0.08	0.02	8.04	4.02	0.05
-PF00144	rescan_uncertain	Complete_PBP	1	0	1.08	1	2	0.03	0	0	0	0	0
-PF00144	rescan_uncertain	Other	387	27	95.54	88	105	14.9	45.14	7.32	97.36	12.71	30.9
+PF00144	rescan	Other	385	25	99	91	109.525	12.33	50.59	7.59	96.81	11.88	30.58
+PF00144	rescan_uncertain	Virion_fusion	22	22	6.13	5	7	6.03	0.11	0.11	5.96	5.96	0.04
+PF00144	rescan_uncertain	Surface_lysis_fusion	12	2	6.27	6	7	2.04	0.05	0	6.03	2	0.04
+PF00144	rescan_uncertain	Complete_PBP	1	0	1.1	1	2	0.01	0	0	0	0	0
+PF00144	rescan_uncertain	Other	385	25	94.7	86	103.525	14.09	44.53	7.38	96.81	11.88	30.58

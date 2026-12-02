@@ -1,5 +1,5 @@
 family	coding	state	n_tips	n_tips_viral	gains_mean	gains_lo95	gains_hi95	gains_within_viral	losses_mean	losses_within_viral	primary_gains	primary_gains_within_viral	primary_losses
-PF00905	rescan	Complete_PBP	1588	164	0.68	0	2	0.02	14.47	4.02	1.5	0.04	27.28
-PF00905	rescan	Other	8	2	1.92	1	2	0	0.9	0	1.96	0	0.76
-PF00905	rescan_uncertain	Complete_PBP	1588	164	0.24	0	1	0.04	11.04	4.04	1.5	0.04	27.28
-PF00905	rescan_uncertain	Other	8	2	1.95	1	2	0	0.8	0	1.96	0	0.76
+PF00905	rescan	Complete_PBP	1579	155	0.71	0	2	0	13.41	3.04	1.48	0.04	26.29
+PF00905	rescan	Other	8	2	1.93	1	3	0.01	1	0.01	1.98	0	0.68
+PF00905	rescan_uncertain	Complete_PBP	1579	155	0.27	0	1	0.03	10.05	3.03	1.48	0.04	26.29
+PF00905	rescan_uncertain	Other	8	2	1.98	1	3	0	1	0	1.98	0	0.68

@@ -10,7 +10,8 @@
 #        outer): architecture state, habitat (HABG_COL), virus type (VT_COL).
 #        Viral SBL-only tips encoded by partial ORFs (gene runs off the contig, so a
 #        fusion partner may be missing) are blank in the architecture ring: the ASR
-#        treats them as missing data (asr_exclude in <family>_tip_states.tsv).
+#        treats them as missing data (asr_exclude in <family>_tip_states.tsv). Tips failing the
+#        viral-evidence QC (qc_exclude, also asr_exclude) are blank in the same way.
 #        Outer event markers distinguish evidence tiers:
 #          - Amber diamond: Tier-1 recent B->V HGT (star in label if AU-rejected)
 #          - Triangle:      Tier-2 recent B->V HGT (filled if SH-aLRT>=80 & UFBoot>=95)
@@ -735,7 +736,7 @@ pKey <- ggplot() +
   geom_tile(aes(x = sbl_row$x + 0.045, y = sbl_row$y), fill = PAINT_COL[["SBL_only"]], width = 0.09, height = 0.25) +
   geom_text(data = bind_rows(ksw, sbl_row), aes(x + 0.18, y, label = lab), hjust = 0, size = 1.65) +
   annotate("tile", x = 0.12, y = 1.90, width = 0.18, height = 0.25, fill = "white", colour = "grey55", linewidth = 0.2) +
-  annotate("text", x = 0.30, y = 1.90, label = "Partial ORF\n(not coded)", hjust = 0, size = 1.65, lineheight = 0.85) +
+  annotate("text", x = 0.30, y = 1.90, label = "Partial ORF /\nviral QC (not coded)", hjust = 0, size = 1.65, lineheight = 0.85) +
   annotate("polygon", x = c(2.48, 2.69, 2.69), y = c(1.90, 1.79, 2.01), fill = "#DCDCDC", colour = "#B8B8B8", linewidth = 0.2) +
   annotate("text", x = 2.75, y = 1.90, label = "Collapsed bacterial clade", hjust = 0, size = 1.65) +
   # Column 4: Branches & node support (charcoal solid vs dashed for ASR P >= 0.8 vs < 0.8)
