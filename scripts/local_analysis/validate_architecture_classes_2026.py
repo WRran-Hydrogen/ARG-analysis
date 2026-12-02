@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """Independent checks of the viral SBL architecture classes: catalytic-motif retention and genomic context.
 
-The architecture classes (classify_sbl_architecture_2026.py) are grouped into five main-text classes on two
-evolutionary paths, as supported by the ancestral-state reconstruction (scripts/hpc/06_asr):
-  Path A  Hitchhiking   Hydrolytic SBL (near-identical to bacterial resistance enzymes)
-  Path B  Co-option     Virion fusion (virus-specific, fused after capture), Envelope-binding / lytic fusion,
-                        Complete PBP (captured intact, then trimmed inside viral clades)
-  -       Unresolved    SBL domain only (standalone SBL-like proteins, trimmed PBPs, genes cut by contig ends)
-  -       Supplement    Signalling / sensor and other fusions (no coherent phylogenetic origin)
+The architecture classes (classify_sbl_architecture_2026.py) are grouped into five main-text classes on three
+parallel paths, as supported by the ancestral-state reconstruction (scripts/hpc/06_asr):
+  Path A   Hitchhiking          Hydrolytic SBL (near-identical to bacterial resistance enzymes, no gain inside
+                                viral clades)
+  Path B1  Virion co-option     Virion fusion (gained inside all-viral clades, virus-only); Envelope-binding /
+                                lytic fusion (B1, mixed origin: fused in bacteria and in viral clades)
+  Path B2  PBP capture          Complete PBP (captured intact, modules lost inside viral clades)
+  -        Unresolved           SBL domain only (standalone SBL-like proteins, trimmed PBPs, genes cut by contig ends)
+  -        Supplement           Signalling / sensor and other fusions (no coherent phylogenetic origin)
+Neighbour-gene tests compare each class with the other viral SBL classes pooled (and with the SBL-domain-only
+genes of the same family), never with bacteria.
 
 Check 1, catalytic motifs: share of proteins with the SxxK (motif 1), SxN/YxN/SDN/YGN (motif 2) and KTG (motif 3)
   motifs, and all three, per class and family; viral classes are compared with the bacterial homologues of the
@@ -70,8 +74,8 @@ CLASS5 = {"Verified hydrolytic SBL": "Hydrolytic SBL", "Virion structure": "Viri
           "Cell-surface binding": "Envelope-binding / lytic fusion", "Cell-wall synthesis (PBP)": "Complete PBP",
           "SBL domain only": "SBL domain only", "Signalling / sensor": "Other fusion (supplement)",
           "Other fusion": "Other fusion (supplement)"}
-PATH = {"Hydrolytic SBL": "A_Hitchhiking", "Virion fusion": "B_Co-option",
-        "Envelope-binding / lytic fusion": "B_Co-option", "Complete PBP": "B_Co-option",
+PATH = {"Hydrolytic SBL": "A_Hitchhiking", "Virion fusion": "B1_Virion_cooption",
+        "Envelope-binding / lytic fusion": "B1_Virion_cooption_mixed_origin", "Complete PBP": "B2_PBP_capture",
         "SBL domain only": "Unresolved", "Other fusion (supplement)": "Supplement"}
 ORDER = list(PATH)
 
@@ -280,7 +284,7 @@ def main() -> None:
              "", "Class sizes (all sequences / nr85 representatives):"]
     for c in ORDER:
         s = vir[vir["class5"] == c]
-        lines.append(f"  {c:34s} {PATH[c]:14s} {len(s):5d} / {int(s['rep'].sum()):5d}")
+        lines.append(f"  {c:34s} {PATH[c]:32s} {len(s):5d} / {int(s['rep'].sum()):5d}")
     lines += ["", "Check 1: all three catalytic motifs retained (nr85; viral vs bacterial same family):"]
     m = mt[(mt["unit"] == "nr85_rep") & (mt["domain"] == "Viral")]
     for _, r in m.iterrows():

@@ -1,12 +1,12 @@
 Architecture class validation: catalytic motifs and genomic context (viral SBLs, three main families)
 
 Class sizes (all sequences / nr85 representatives):
-  Hydrolytic SBL                     A_Hitchhiking    154 /    26
-  Virion fusion                      B_Co-option      674 /    31
-  Envelope-binding / lytic fusion    B_Co-option      182 /     9
-  Complete PBP                       B_Co-option      798 /   162
-  SBL domain only                    Unresolved      1518 /   445
-  Other fusion (supplement)          Supplement        40 /    21
+  Hydrolytic SBL                     A_Hitchhiking                      154 /    26
+  Virion fusion                      B1_Virion_cooption                 674 /    31
+  Envelope-binding / lytic fusion    B1_Virion_cooption_mixed_origin    182 /     9
+  Complete PBP                       B2_PBP_capture                     798 /   162
+  SBL domain only                    Unresolved                        1518 /   445
+  Other fusion (supplement)          Supplement                          40 /    21
 
 Check 1: all three catalytic motifs retained (nr85; viral vs bacterial same family):
   PF00144 Hydrolytic SBL                     n=   1  SxxK 100.0%  motif2 100.0%  KTG 100.0%  all 100.0%  (bacterial   1.2%, q=0.022)

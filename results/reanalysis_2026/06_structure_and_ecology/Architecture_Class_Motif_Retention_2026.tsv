@@ -1,53 +1,53 @@
 unit	family	domain	class5	path	n	pct_motif1_SxxK	pct_motif2	pct_motif3_KTG	pct_all_three	top_motif2_type	bacterial_family_pct_all_three	OR_all_three_vs_bacterial_family	fisher_p_vs_bacterial_family	BH_q
 nr85_rep	PF00144	Viral	Hydrolytic SBL	A_Hitchhiking	1	100.0	100.0	100.0	100.0	YAN_ClassC	1.2	inf	0.011851851851851851	0.022123456790123456
-nr85_rep	PF00144	Viral	Virion fusion	B_Co-option	22	95.5	86.4	0.0	0.0	SXN_PBP	1.2	0.0	1.0	1.0
-nr85_rep	PF00144	Viral	Envelope-binding / lytic fusion	B_Co-option	4	100.0	100.0	0.0	0.0	YAN_ClassC	1.2	0.0	1.0	1.0
+nr85_rep	PF00144	Viral	Virion fusion	B1_Virion_cooption	22	95.5	86.4	0.0	0.0	SXN_PBP	1.2	0.0	1.0	1.0
+nr85_rep	PF00144	Viral	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	4	100.0	100.0	0.0	0.0	YAN_ClassC	1.2	0.0	1.0	1.0
 nr85_rep	PF00144	Viral	SBL domain only	Unresolved	371	94.3	57.1	0.3	0.0	NONE	1.2	0.0	0.023325024954408424	0.039924812988133725
 nr85_rep	PF00144	Viral	Other fusion (supplement)	Supplement	18	88.9	55.6	0.0	0.0	NONE	1.2	0.0	1.0	1.0
 nr85_rep	PF00144	Bacterial	Hydrolytic SBL	A_Hitchhiking	77	100.0	100.0	100.0	100.0	YAN_ClassC				
-nr85_rep	PF00144	Bacterial	Envelope-binding / lytic fusion	B_Co-option	128	97.7	71.1	0.0	0.0	YAN_ClassC				
+nr85_rep	PF00144	Bacterial	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	128	97.7	71.1	0.0	0.0	YAN_ClassC				
 nr85_rep	PF00144	Bacterial	SBL domain only	Unresolved	9481	97.2	46.8	1.0	0.6	NONE				
 nr85_rep	PF00144	Bacterial	Other fusion (supplement)	Supplement	2463	98.3	54.9	0.3	0.2	NONE				
 nr85_rep	PF00905	Viral	Hydrolytic SBL	A_Hitchhiking	4	100.0	100.0	100.0	100.0	YGN_ClassD	89.3	inf	1.0	1.0
-nr85_rep	PF00905	Viral	Complete PBP	B_Co-option	162	98.8	100.0	100.0	98.8	SXN_PBP	89.3	9.563	4.24061977588723e-06	1.319303930276027e-05
+nr85_rep	PF00905	Viral	Complete PBP	B2_PBP_capture	162	98.8	100.0	100.0	98.8	SXN_PBP	89.3	9.563	4.24061977588723e-06	1.319303930276027e-05
 nr85_rep	PF00905	Viral	SBL domain only	Unresolved	47	31.9	70.2	46.8	23.4	SXN_PBP	89.3	0.037	7.891989384979133e-26	5.5243925694853925e-25
 nr85_rep	PF00905	Viral	Other fusion (supplement)	Supplement	2	100.0	100.0	100.0	100.0	YGN_ClassD	89.3	inf	1.0	1.0
 nr85_rep	PF00905	Bacterial	Hydrolytic SBL	A_Hitchhiking	318	100.0	88.1	100.0	88.1	YGN_ClassD				
-nr85_rep	PF00905	Bacterial	Complete PBP	B_Co-option	13400	99.2	90.7	98.5	89.4	SXN_PBP				
+nr85_rep	PF00905	Bacterial	Complete PBP	B2_PBP_capture	13400	99.2	90.7	98.5	89.4	SXN_PBP				
 nr85_rep	PF00905	Bacterial	SBL domain only	Unresolved	385	94.0	89.6	93.0	82.1	SXN_PBP				
 nr85_rep	PF00905	Bacterial	Other fusion (supplement)	Supplement	236	96.2	98.3	97.0	95.8	SXN_PBP				
 nr85_rep	PF13354	Viral	Hydrolytic SBL	A_Hitchhiking	21	100.0	100.0	100.0	100.0	SDN_ClassA	69.3	inf	0.0005943222286091374	0.0014700274948631587
-nr85_rep	PF13354	Viral	Virion fusion	B_Co-option	9	100.0	100.0	0.0	0.0	SDN_ClassA	69.3	0.0	2.536335595354626e-05	7.101739666992953e-05
-nr85_rep	PF13354	Viral	Envelope-binding / lytic fusion	B_Co-option	5	80.0	100.0	0.0	0.0	SXN_PBP	69.3	0.0	0.0027665088943271024	0.005958634541627605
+nr85_rep	PF13354	Viral	Virion fusion	B1_Virion_cooption	9	100.0	100.0	0.0	0.0	SDN_ClassA	69.3	0.0	2.536335595354626e-05	7.101739666992953e-05
+nr85_rep	PF13354	Viral	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	5	80.0	100.0	0.0	0.0	SXN_PBP	69.3	0.0	0.0027665088943271024	0.005958634541627605
 nr85_rep	PF13354	Viral	SBL domain only	Unresolved	27	81.5	92.6	44.4	37.0	SDN_ClassA	69.3	0.26	0.0006300117835127823	0.0014700274948631587
 nr85_rep	PF13354	Viral	Other fusion (supplement)	Supplement	1	100.0	100.0	0.0	0.0	SXN_PBP	69.3	0.0	0.3071928071928072	0.45270518954729483
 nr85_rep	PF13354	Bacterial	Hydrolytic SBL	A_Hitchhiking	411	100.0	100.0	100.0	100.0	SDN_ClassA				
-nr85_rep	PF13354	Bacterial	Envelope-binding / lytic fusion	B_Co-option	5	80.0	100.0	60.0	60.0	SXN_PBP				
+nr85_rep	PF13354	Bacterial	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	5	80.0	100.0	60.0	60.0	SXN_PBP				
 nr85_rep	PF13354	Bacterial	SBL domain only	Unresolved	1483	94.7	87.7	67.4	61.4	SDN_ClassA				
 nr85_rep	PF13354	Bacterial	Other fusion (supplement)	Supplement	102	96.1	97.1	62.7	60.8	SDN_ClassA				
 all_sequences	PF00144	Viral	Hydrolytic SBL	A_Hitchhiking	1	100.0	100.0	100.0	100.0	YAN_ClassC	2.6	inf	0.02651543603996094	0.04124623383993924
-all_sequences	PF00144	Viral	Virion fusion	B_Co-option	626	99.8	99.5	0.0	0.0	SXN_PBP	2.6	0.0	1.380689873512547e-07	5.522759494050189e-07
-all_sequences	PF00144	Viral	Envelope-binding / lytic fusion	B_Co-option	168	100.0	100.0	0.0	0.0	SXN_PBP	2.6	0.0	0.024240065028509762	0.039924812988133725
+all_sequences	PF00144	Viral	Virion fusion	B1_Virion_cooption	626	99.8	99.5	0.0	0.0	SXN_PBP	2.6	0.0	1.380689873512547e-07	5.522759494050189e-07
+all_sequences	PF00144	Viral	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	168	100.0	100.0	0.0	0.0	SXN_PBP	2.6	0.0	0.024240065028509762	0.039924812988133725
 all_sequences	PF00144	Viral	SBL domain only	Unresolved	1045	96.2	56.6	0.1	0.0	NONE	2.6	0.0	4.011861808932353e-12	1.8722021775017648e-11
 all_sequences	PF00144	Viral	Other fusion (supplement)	Supplement	36	91.7	72.2	0.0	0.0	SXN_PBP	2.6	0.0	1.0	1.0
 all_sequences	PF00144	Bacterial	Hydrolytic SBL	A_Hitchhiking	268	100.0	100.0	100.0	100.0	YAN_ClassC				
-all_sequences	PF00144	Bacterial	Envelope-binding / lytic fusion	B_Co-option	133	97.7	71.4	0.0	0.0	YAN_ClassC				
+all_sequences	PF00144	Bacterial	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	133	97.7	71.4	0.0	0.0	YAN_ClassC				
 all_sequences	PF00144	Bacterial	SBL domain only	Unresolved	10296	95.6	45.9	1.1	0.8	NONE				
 all_sequences	PF00144	Bacterial	Other fusion (supplement)	Supplement	2615	97.9	54.5	0.3	0.2	NONE				
 all_sequences	PF00905	Viral	Hydrolytic SBL	A_Hitchhiking	9	100.0	100.0	100.0	100.0	YGN_ClassD	87.0	inf	0.6158109486087083	0.821081264811611
-all_sequences	PF00905	Viral	Complete PBP	B_Co-option	798	99.6	100.0	99.9	99.5	SXN_PBP	87.0	29.638	1.0109461070632247e-40	1.4153245498885145e-39
+all_sequences	PF00905	Viral	Complete PBP	B2_PBP_capture	798	99.6	100.0	99.9	99.5	SXN_PBP	87.0	29.638	1.0109461070632247e-40	1.4153245498885145e-39
 all_sequences	PF00905	Viral	SBL domain only	Unresolved	432	6.7	54.2	10.0	5.3	SXN_PBP	87.0	0.008	6.9532022577e-313	1.946896632156e-311
 all_sequences	PF00905	Viral	Other fusion (supplement)	Supplement	3	100.0	100.0	100.0	100.0	YGN_ClassD	87.0	inf	1.0	1.0
 all_sequences	PF00905	Bacterial	Hydrolytic SBL	A_Hitchhiking	562	100.0	92.3	100.0	92.3	YGN_ClassD				
-all_sequences	PF00905	Bacterial	Complete PBP	B_Co-option	14925	98.8	88.4	96.3	87.2	SXN_PBP				
+all_sequences	PF00905	Bacterial	Complete PBP	B2_PBP_capture	14925	98.8	88.4	96.3	87.2	SXN_PBP				
 all_sequences	PF00905	Bacterial	SBL domain only	Unresolved	456	85.3	79.8	80.3	71.1	SXN_PBP				
 all_sequences	PF00905	Bacterial	Other fusion (supplement)	Supplement	260	93.5	95.4	93.8	92.7	SXN_PBP				
 all_sequences	PF13354	Viral	Hydrolytic SBL	A_Hitchhiking	144	100.0	100.0	100.0	100.0	SDN_ClassA	59.4	inf	2.9116052882677416e-32	2.717498269049892e-31
-all_sequences	PF13354	Viral	Virion fusion	B_Co-option	48	100.0	100.0	0.0	0.0	SDN_ClassA	59.4	0.0	2.630500469828628e-19	1.4730802631040315e-18
-all_sequences	PF13354	Viral	Envelope-binding / lytic fusion	B_Co-option	14	92.9	100.0	0.0	0.0	SXN_PBP	59.4	0.0	3.451356861301881e-06	1.2079749014556584e-05
+all_sequences	PF13354	Viral	Virion fusion	B1_Virion_cooption	48	100.0	100.0	0.0	0.0	SDN_ClassA	59.4	0.0	2.630500469828628e-19	1.4730802631040315e-18
+all_sequences	PF13354	Viral	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	14	92.9	100.0	0.0	0.0	SXN_PBP	59.4	0.0	3.451356861301881e-06	1.2079749014556584e-05
 all_sequences	PF13354	Viral	SBL domain only	Unresolved	41	82.9	95.1	46.3	36.6	SDN_ClassA	59.4	0.394	0.0037879270379133933	0.007575854075826787
 all_sequences	PF13354	Viral	Other fusion (supplement)	Supplement	1	100.0	100.0	0.0	0.0	SXN_PBP	59.4	0.0	0.406132484813422	0.5685854787387908
 all_sequences	PF13354	Bacterial	Hydrolytic SBL	A_Hitchhiking	1018	100.0	100.0	100.0	100.0	SDN_ClassA				
-all_sequences	PF13354	Bacterial	Envelope-binding / lytic fusion	B_Co-option	6	66.7	100.0	50.0	50.0	SXN_PBP				
+all_sequences	PF13354	Bacterial	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	6	66.7	100.0	50.0	50.0	SXN_PBP				
 all_sequences	PF13354	Bacterial	SBL domain only	Unresolved	2262	78.6	86.5	47.0	42.6	SDN_ClassA				
 all_sequences	PF13354	Bacterial	Other fusion (supplement)	Supplement	170	88.8	95.3	41.2	40.0	SDN_ClassA				

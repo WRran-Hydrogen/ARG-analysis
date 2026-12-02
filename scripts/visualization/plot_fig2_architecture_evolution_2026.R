@@ -19,8 +19,24 @@
 #        lineages resolved to class/phylum, clinical ARG enzyme tags ([OXA-48],
 #        [BlaZ], [AER], [MUN], [Bc]), and numbered anchors [1]-[8] linking the
 #        circular trees to the pruned subtrees.
-#   D    Multi-layer evidence matrix uniting the five architecture classes into
-#        Path A (Hitchhiking) vs. Path B (Co-option).
+#        Gain markers: fused-state gains on all-viral branches (P > 0.25 in the primary and the
+#        sensitivity maps). When every virion-fusion gain of a family lies in one maximal all-viral
+#        clade (PF00144: node n3035, found from the data as the maximal all-viral clade above the
+#        MRCA of the gain branches), the clade gets an arc bracket outside the rings and the callout
+#        reads "1 lineage, n transitions": gains are counted per all-viral lineage, not as
+#        independent captures.
+#   D    Evidence matrix of the five main-text classes on three parallel fates (no umbrella path):
+#          Path A   Hitchhiking       hydrolytic SBL, acquired intact, no gain inside viral clades
+#          Path B1  Virion co-option  virion fusion, gained inside all-viral clades; envelope-binding /
+#                                     lytic fusion also B1 but of mixed origin (fused in bacteria too)
+#          Path B2  PBP capture       complete PBP, captured intact (24 all-viral clades with a
+#                                     Complete_PBP stem), modules lost inside viral clades
+#          Unresolved                 SBL domain only
+#        Paths come from the path column of Architecture_Class_Evidence_Matrix_2026.tsv
+#        (validate_architecture_classes_2026.py). Neighbour-gene cells compare each class with the
+#        other viral SBL classes pooled (rest), not with bacteria. KTG is computed for PF00905 /
+#        PF13354 only; the PF00144 bacterial relatives rarely carry a canonical KTG (share computed
+#        from Architecture_Class_Motif_Retention_2026.tsv).
 #
 # Output: figures/main_2026/Fig2_Architecture_Evolution.{pdf,png,tiff}
 # Usage:  Rscript scripts/visualization/plot_fig2_architecture_evolution_2026.R
@@ -329,6 +345,27 @@ tree_panel <- function(fam) {
     filter(!is.na(pnode)) %>%
     mutate(r0 = (pd$px[pnode] + pd$x[pnode]) / 2, th = pd$th[pnode], X = pol_x(r0, th), Y = pol_y(r0, th))
 
+  # One all-viral lineage holding every virion-fusion gain (>= 2 gains, e.g. PF00144 node n3035): the maximal
+  # all-viral clade above the MRCA of the gain branches, found from the data; drawn as an arc bracket outside the
+  # rings and named in the gain callout ("1 lineage, n transitions").
+  lin <- NULL
+  vg <- f$gains %>% filter(to == "Virion_fusion")
+  if (nrow(vg) >= 2) {
+    gtips <- unique(unlist(desc[match(vg$child, lab_all)]))
+    m <- as.integer(getMRCA(tr, gtips))
+    if (all(dom[desc[[m]]] == "Viral")) {
+      while (par_node[m] > 0 && all(dom[desc[[par_node[m]]]] == "Viral")) m <- par_node[m]
+      ly <- range(pd$y[match(tr$tip.label[desc[[m]]], pd$label)], na.rm = TRUE)
+      RB <- RO * 1.012
+      lin <- list(node = lab_all[m], n = nrow(vg), a0 = ang(ly[1] - 0.45), a1 = ang(ly[2] + 0.45),
+                  arc = arc_df(RB, ang(ly[1] - 0.45), ang(ly[2] + 0.45)),
+                  ticks = tibble(a = ang(ly + c(-0.45, 0.45))) %>%
+                    mutate(X = pol_x(RB, a), Y = pol_y(RB, a), Xend = pol_x(RO * 0.985, a), Yend = pol_y(RO * 0.985, a)))
+      message(sprintf("%s: virion-fusion gains in one all-viral lineage %s (%d viral tips): %d transitions",
+                      fam, lin$node, length(desc[[m]]), lin$n))
+    }
+  }
+
   ev <- hgt_events(fam)
   ev_m <- vapply(ev$t, function(t) {
     t <- intersect(strsplit(t, ";")[[1]], tr$tip.label)
@@ -416,6 +453,10 @@ tree_panel <- function(fam) {
                          ifelse(grepl("\n", GAIN_LAB[to]), ", ", "\n"),  # two-line names keep P on their last line
                          ifelse(round(plo, 2) == round(phi, 2), sprintf("P = %.2f", phi),
                                 sprintf("P = %.2f\u2013%.2f", plo, phi))),
+           text = if (is.null(lin)) text else ifelse(to == "Virion_fusion" & n == lin$n,
+                    paste0(GAIN_LAB[to], "\n1 lineage, ", n, " transitions\n",
+                           ifelse(round(plo, 2) == round(phi, 2), sprintf("P = %.2f", phi),
+                                  sprintf("P = %.2f–%.2f", plo, phi))), text),
            lx = pol_x(RL, th), ly = pol_y(RL, th),
            hj = ifelse(s > 0.2, 0, ifelse(s < -0.2, 1, 0.5)), vj = ifelse(abs(s) <= 0.2, ifelse(c > 0, 0, 1), 0.5))
   leaders <- gains %>% left_join(labs_df %>% select(grp, lth = th), by = "grp") %>%
@@ -439,6 +480,10 @@ tree_panel <- function(fam) {
     scale_fill_manual(values = HABG_COL, guide = "none") + new_scale_fill() +
     geom_polygon(data = ring_vt, aes(X, Y, group = id, fill = value), colour = NA) +
     scale_fill_manual(values = VT_COL, guide = "none") +
+    { if (!is.null(lin)) list(
+        geom_path(data = lin$arc, aes(X, Y), colour = STATE_COL[["Virion_fusion"]], linewidth = 0.55),
+        geom_segment(data = lin$ticks, aes(X, Y, xend = Xend, yend = Yend), colour = STATE_COL[["Virion_fusion"]],
+                     linewidth = 0.55)) } +
     # Three distinct evidence-tier markers outside the rings
     geom_point(data = htri %>% filter(tier == "Tier2_recent", rob), aes(X, Y), shape = 17, size = 1.15, colour = "black") +
     geom_point(data = htri %>% filter(tier == "Tier2_recent", !rob), aes(X, Y), shape = 24, size = 1.05, stroke = 0.3,
@@ -721,7 +766,7 @@ pKey <- ggplot() +
   coord_cartesian(xlim = c(-0.1, 22.3), ylim = c(1.30, 3.95), clip = "off", expand = FALSE) + theme_void() +
   theme(plot.margin = margin(2, 4, 2, 6))
 
-# ---- Panel D: Path A (Hitchhiking) vs Path B (Co-option) multi-layer evidence matrix -----------------------
+# ---- Panel D: three fates - Path A (hitchhiking), B1 (virion co-option), B2 (PBP capture) -----------------
 EV_STATE <- c("Hydrolytic SBL" = "Hydrolytic", "Virion fusion" = "Virion_fusion",
               "Envelope-binding / lytic fusion" = "Surface_lysis_fusion", "Complete PBP" = "Complete_PBP",
               "SBL domain only" = "SBL_only")
@@ -749,26 +794,33 @@ cells <- bind_rows(
 C_HEAD <- tibble(k = 1:8, lab = c("Gains", "Gains inside\nviral clades", "Losses (inside\nviral clades)",
                                   "Viral / bacterial", "SxxK", "KTG (n)", "Virion-structure\ngene", "Lysis\ngene")) %>%
   mutate(x = CX[k])
-C_GROUP <- tibble(lab = c("Ancestral-state reconstruction", "Tree tips", "Active site", "Neighbour genes"),
+C_GROUP <- tibble(lab = c("Ancestral-state reconstruction", "Tree tips", "Active site", "Neighbours (vs rest)"),
                   x1 = CX[c(1, 4, 5, 7)] - CW[c(1, 4, 5, 7)] / 2, x2 = CX[c(3, 4, 6, 8)] + CW[c(3, 4, 6, 8)] / 2)
 ORIGIN <- c("Hydrolytic" = "Acquired intact from host;\nno gain inside viral clades",
             "Virion_fusion" = "Fused after capture; virus-only,\nrarely lost",
             "Surface_lysis_fusion" = "Independent fusions in bacteria\nand viruses",
             "Complete_PBP" = "Captured intact; modules lost\ninside viral clades",
             "SBL_only" = "Mixed: stand-alone and trimmed PBPs\n(partial ORFs not coded)")
-PATHS <- tibble(lab = c("Path A\nhitchhiking", "Path B\nco-option", "Unresolved"),
-                y1 = c(NC, NC - 3, 1), y2 = c(NC, NC - 1, 1))
-OX <- CX[8] + CW[8] / 2 + 0.35
+PATHS <- tibble(lab = c("Path A:\nHitchhiking", "Path B1:\nVirion\nco-option", "Path B2:\nPBP capture", "Unresolved"),
+                y1 = c(NC, NC - 2, NC - 3, 1), y2 = c(NC, NC - 1, NC - 3, 1))
+# KTG note: computed for PF00905 / PF13354 only; PF00144 bacterial relatives (nr85, all classes) rarely carry KTG
+mret <- read_tsv(file.path(ECO, "Architecture_Class_Motif_Retention_2026.tsv"), show_col_types = FALSE) %>%
+  filter(unit == "nr85_rep", family == "PF00144", domain == "Bacterial")
+KTG_B144 <- sum(mret$n * mret$pct_motif3_KTG) / sum(mret$n)
+KTG_BREF <- unique(ev$pct_KTG_bacterial_same_families)
+stopifnot(length(KTG_BREF) == 1)
+OX <- CX[8] + CW[8] / 2 + 0.6
 ccol <- c(STATE_COL); ccol[["SBL_only"]] <- "#BDBDBD"
 
 pD <- ggplot() +
-  annotate("rect", xmin = -Inf, xmax = Inf, ymin = NC - 3.5, ymax = NC - 0.5, fill = "grey96") +
+  annotate("rect", xmin = -Inf, xmax = Inf, ymin = NC - 2.5, ymax = NC - 0.5, fill = "grey96") +
   geom_segment(data = PATHS, aes(x = 1.4, xend = 1.4, y = y1 - 0.38, yend = y2 + 0.38), linewidth = 0.5, colour = "grey30") +
   geom_text(data = PATHS, aes(x = 1.25, y = (y1 + y2) / 2, label = lab), hjust = 1, size = 1.95, lineheight = 0.85,
             fontface = "bold", colour = "grey20") +
   geom_point(data = ev, aes(x = 1.7, y = y), shape = 22, size = 2.6, stroke = 0.3, fill = ccol[ev$state], colour = "grey30") +
-  geom_text(data = ev, aes(x = 1.95, y = y, label = sprintf("%s (%s)", STATE_LAB[state], comma(n_viral_sequences))),
-            hjust = 0, size = 1.98) +
+  geom_text(data = ev, aes(x = 1.95, y = y, label = paste0(sprintf("%s (%s)", STATE_LAB[state], comma(n_viral_sequences)),
+                                                  ifelse(state == "Surface_lysis_fusion", "\nB1, mixed origin", ""))),
+            hjust = 0, size = 1.98, lineheight = 0.85) +
   # Use geom_rect instead of variable-width geom_tile to avoid pixel-grid cyan/blue border rendering artifacts
   geom_rect(data = cells, aes(xmin = x - w / 2, xmax = x + w / 2, ymin = y - 0.42, ymax = y + 0.42, fill = val),
             colour = "white", linewidth = 0.45) +
@@ -783,8 +835,10 @@ pD <- ggplot() +
             aes(xmin = x - 0.05, xmax = x + 0.05, ymin = 0.02, ymax = 0.22, fill = v), colour = NA) +
   annotate("text", x = CX[1] - 0.45 + c(0, 1.9), y = -0.06, label = c("0%", "100%"), size = 1.65, vjust = 1) +
   annotate("text", x = CX[1] + 1.95, y = 0.12, hjust = 0, size = 1.65, colour = "grey25", lineheight = 0.9,
-           label = paste0("Active site & neighbour genes: viral nr85 reps; KTG in PF00905/PF13354 only (bacterial homologues 95%);\n",
-                          "neighbour genes within 5 ORFs each side; * q < 0.05, ** < 0.01, *** < 0.001 vs all other classes")) +
+           label = sprintf(paste0("Active site & neighbour genes: viral nr85 reps. KTG for PF00905/PF13354 only (bacterial homologues ",
+                                  "%.0f%%);\nPF00144 bacterial relatives lack canonical KTG (%.1f%%). ",
+                                  "Neighbour genes within 5 ORFs each side;\n* q < 0.05, ** < 0.01, *** < 0.001 vs the other viral ",
+                                  "SBL classes pooled (rest), not bacteria"), KTG_BREF, KTG_B144)) +
   coord_cartesian(xlim = c(0, OX + 3.95), ylim = c(-0.32, NC + 1.85), clip = "off", expand = FALSE) +
   theme_void(base_size = 8.5) +
   theme(plot.tag = element_text(size = 12, face = "bold"), plot.margin = margin(2, 4, 2, 2))
