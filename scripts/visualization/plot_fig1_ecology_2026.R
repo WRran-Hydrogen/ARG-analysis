@@ -400,8 +400,16 @@ track <- rep_dom %>% distinct(row, row_id, title, family, n, len) %>%
   mutate(len_disp = vapply(as.character(row), function(r) sq[[r]]$len_disp, numeric(1))) %>%
   group_by(row_id) %>% mutate(k = row_number(), nk = n()) %>% ungroup() %>%
   mutate(y = y_row + ((nk - 1) / 2 - (k - 1)) * TRACK_SP, x_end = X0 + len_disp * f_aa,
-         lab = sprintf("%s (%s, %s)", title, family, comma(n)))
+         # single-domain tracks: one SBL domain is the same architecture in every family, so no (family, n)
+         lab = ifelse(row_id %in% c("SBL_only__Uroviricota", "SBL_only__Nucleocytoviricota"), title,
+                      sprintf("%s (%s, %s)", title, family, comma(n))))
 stopifnot(!anyNA(track$y))
+# a track counts sequences with that exact architecture, so it can never exceed the row's bubble for the family
+trk_chk <- track %>% left_join(ROW_SPEC %>% select(row_id, n_seq_PF00144, n_seq_PF00905, n_seq_PF13354), by = "row_id") %>%
+  mutate(bubble = case_when(family == "PF00144" ~ n_seq_PF00144, family == "PF00905" ~ n_seq_PF00905,
+                            TRUE ~ n_seq_PF13354))
+print(as.data.frame(trk_chk %>% select(row_id, title, family, n, bubble)))
+stopifnot(all(trk_chk$n <= trk_chk$bubble))
 # verified hydrolytic SBLs of families without a track in the hydrolytic row (PF00144: AmpC-type Class C)
 AMBLER <- c(PF00144 = "Class C", PF13354 = "Class A", PF00905 = "Class D")
 hyd_note <- arch_seq %>%
@@ -495,9 +503,10 @@ pC <- ggplot() +
   # group headers inside top band
   annotate("text", x = X0, y = NR + 0.16, hjust = 0, size = 1.95, fontface = "bold", colour = "grey15",
            label = "Representative domain architectures") +
-  annotate("text", x = X0, y = NR - 0.16, hjust = 0, size = 1.65, colour = "grey30",
-           label = "to scale; // shortened linker; (family, sequences)") +
-  annotate("text", x = X0, y = NR - 0.86, hjust = 0, size = 1.6, colour = "grey35", lineheight = 0.9,
+  annotate("text", x = X0, y = NR - 0.07, hjust = 0, vjust = 1, size = 1.65, colour = "grey30", lineheight = 0.9,
+           label = "to scale; // shortened linker;
+(family, sequences with this architecture)") +
+  annotate("text", x = X0, y = NR - 1.02, hjust = 0, size = 1.6, colour = "grey35", lineheight = 0.9,
            label = "Nucleocytoviricota carry only SBL domain alone (95.7%)\nand other fusions") +
   # bottom keys (one row across the panel; function screen below)
   geom_tile(data = vlin_sw, aes(x = x, y = y), fill = vlin_sw$col, width = 0.24, height = 0.18, colour = "grey35", linewidth = 0.15) +
