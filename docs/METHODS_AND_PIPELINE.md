@@ -171,7 +171,7 @@ Integrates `298,926` Prodigal ORFs, `171,901` full-genome `Pfam-A --cut_ga` hits
   - MOSAiC proteome-verified vMAG genes (no contig context) pass.
   - GVMAG genes (IMG/VR v4.1 gives one nucleotide contig per GVMAG): the `35` GVMAG contigs were re-run one by one through CheckV `1.0.3` (db `1.5`) and together through geNomad `1.8.1`, and their prodigal-gv proteins searched against Pfam-A (`--cut_ga`) for NCLDV core genes (MCP, PolB, A32, VLTF3, D5) (`QC_audit_2026-12-02/GVMAG_PerContig_Verification.tsv`, `GVMAG_SBL_Verdicts.tsv`). Of the `17` curated GVMAG SBL genes, `13` lie on a contig with NCLDV evidence (CheckV viral genes `1–21`, NCLDV-assigned geNomad markers `1–17`) and are kept; `3` lie on bin contigs absent from the IMG/VR nucleotide data and `1` on a contig without any viral gene, hallmark or NCLDV marker (`GVMAG-M-3300012954-17`), and these `4` are manual exclusions.
   - NCLDV genetic code: the `328` UViGs carrying an SBL hit with NCLDV taxonomy (IMG/VR or own geNomad) were re-predicted with Prodigal meta, pyrodigal-gv and per-genome training under codes `1/4/6/11/15` (`140` contigs `>= 20 kb`), with a stop-codon usage test. Only `3300006456_000035` (already set to Unassigned) shows a code-6 signature; its SBL ORF extends `270 bp` at the C-terminus with unchanged HMM coverage (`0.807`). No code or mode raised any SBL HMM coverage by `>= 0.1`, so code 11 is retained. miniprot found no introns; frameshifts at `6` loci are flagged, not corrected. `3300037466_004375` (`258 kb`, coding density `0.36` under every code) is kept: its SBL (Tier 1) has a viral-evidence ORF and no host-evidence ORF within `10` ORFs, and the contig carries `9` CheckV viral vs `6` host genes and a geNomad Mimiviridae call.
-  - Primary cohort: `185 / 4,203` fail: `180` no_viral_gene and `1` host_region (`1` Tier 2, the rest Tier 3; all IMG/VR Putative), plus the `4` GVMAG manual exclusions (high-confidence); main families `158 / 3,366`. Downstream numbers are not yet regenerated with this set (pending NCLDV gene re-prediction).
+  - Primary cohort: `185 / 4,203` fail: `180` no_viral_gene and `1` host_region (`1` Tier 2, the rest Tier 3; all IMG/VR Putative), plus the `4` GVMAG manual exclusions (high-confidence); main families `158 / 3,366`. Downstream analyses were regenerated with this set on 2026-12-02 (classification, ecology, ASR and its sensitivity / robustness runs, the `PF00905` selection sets, Figs. 1–4); Section 2 keeps the Stage 1 counts before this QC.
   - Tree tips that fail are kept in the trees (node numbering unchanged) and flagged `qc_exclude` and `asr_exclude` in the ASR tip states: missing data, as for partial-ORF tips.
   - Viral phylum corrections from the same audit (IMG/VR vs own geNomad conflict at kingdom/phylum level; IMG/VR phylum by vOTU consensus or from `<= 1` geNomad marker with no own lineage and no hallmark; GVMAG contig without a CheckV viral gene) go to `data/metadata/Viral_Lineage_Overrides.tsv` (`19` UViGs set to Unassigned, in addition to the two of the same date).
 - Each locus also reports its tier under the lenient comparison rule (`>= 2` hallmarks including holin/endolysin, `2 kb` boundary; `viral_origin_tier_lenient_rule`, named `viral_origin_tier_2023rule` in outputs produced before 2026-11-24); lenient → primary: of `1,539` lenient Tier 1, `1,356` stay Tier 1, `40` → Tier 2, `143` → Tier 3.
@@ -265,10 +265,10 @@ All scripts are in `scripts/local_analysis/` (analysis) and `scripts/visualizati
 
 Main-text families are `PF00144`, `PF00905` and `PF13354`; `PF00768` is classified for the supplement only. Analysis scripts are in `scripts/local_analysis/` unless another path is given; the ASR itself runs on the HPC (`scripts/hpc/06_asr/`). Run order: classification → ASR tip states → ASR (HPC) → branch changes → sensitivity codings → robustness → validation and neighbour context → architecture-labelled selection sets → HyPhy → saturation → summaries → site constraint → ecology → figures.
 
-1. **Step 1, function screen** (input to the classification; Section 2.4): a curated viral SBL (`pass_cov65` & `pass_fimo_1e5`) is hydrolytic when `enzymatic_validation_class = Verified_Hydrolytic_SBL`. That means a CARD β-lactamase match with `>= 40%` identity and `>= 70%` coverage after PBP and sensor entries are removed, plus an intact catalytic triad at the anchored motif columns. Of the `3,366` main-text curated SBLs (`PF00144 1,876`, `PF00905 1,242`, `PF13354 248`):
-   - `154` are verified hydrolytic;
-   - `1,376` have a CARD hit that fails verification;
-   - `1,836` have no CARD hit.
+1. **Step 1, function screen** (input to the classification; Section 2.4): a curated viral SBL (`pass_cov65` & `pass_fimo_1e5`) is hydrolytic when `enzymatic_validation_class = Verified_Hydrolytic_SBL`. That means a CARD β-lactamase match with `>= 40%` identity and `>= 70%` coverage after PBP and sensor entries are removed, plus an intact catalytic triad at the anchored motif columns. Of the `3,208` main-text curated SBLs passing the viral-evidence QC (`PF00144 1,822`, `PF00905 1,141`, `PF13354 245`; `3,366` before the QC):
+   - `153` are verified hydrolytic (`154` before the QC; the CfxA locus that fails is a `no_viral_gene` locus);
+   - `1,349` have a CARD hit that fails verification;
+   - `1,706` have no CARD hit.
 
    These three groups form the bottom bar of Fig. 1C (`plot_fig1_ecology_2026.R`). No verified hydrolytic SBL carries a non-SBL co-domain (the figure script checks this with `stopifnot`), so steps 1 and 2 do not overlap.
 2. **Step 2, architecture classes** (`classify_sbl_architecture_2026.py` → `Viral_SBL_Architecture_Classes_2026.tsv`, `Viral_SBL_Architecture_Summary_2026.tsv`). Co-domains are the Pfam accessions in `domain_architecture` other than the family itself. Each co-domain maps to a module in `data/metadata/SBL_CoDomain_Module_Map.tsv`; Linker domains are ignored, and accessions with no module count as Other fusion.
@@ -278,23 +278,25 @@ Main-text families are `PF00144`, `PF00905` and `PF13354`; `PF00768` is classifi
      | Class | `PF00144` | `PF00905` | `PF13354` |
      |---|---:|---:|---:|
      | Virion structure | `626` | – | `48` |
-     | Cell-surface binding | `168` | – | `1` |
-     | Lysis / peptidoglycan hydrolysis | – | – | `13` |
-     | Complete PBP | – | `798` | – |
-     | Hydrolytic | `1` | `9` | `144` |
+     | Cell-surface binding | `166` | – | `1` |
+     | Lysis / peptidoglycan hydrolysis | – | – | `12` |
+     | Complete PBP | – | `753` | – |
+     | Hydrolytic | `1` | `9` | `143` |
      | Signalling / sensor | `2` | `3` | – |
-     | Other fusion | `34` | – | `1` |
-     | SBL domain only | `1,045` | `432` | `41` |
+     | Other fusion | `33` | – | `1` |
+     | SBL domain only | `994` | `376` | `40` |
+
+     Curated set with the viral-evidence QC (2026-12-02). Before the QC: cell-surface binding `168`, lysis `13`, Complete PBP `798`, hydrolytic `144` (`PF13354`), other fusion `34`, SBL domain only `1,045` / `432` / `41`.
 
    - The main text groups these into five classes (`validate_architecture_classes_2026.py`, `CLASS5`): Hydrolytic SBL; Virion fusion; Envelope-binding / lytic fusion (lysis + cell-surface binding); Complete PBP; SBL domain only. Signalling / sensor and other fusions go to the supplement.
 3. **ASR tip states** (`asr_architecture_tips_2026.py` → `asr_architecture/<family>_tip_states.tsv`). Every tip of the three primary trees gets one of six states. The trees hold viral `nr85` representatives (`PF00144` `416`, `PF00905` `215`, `PF13354` `63`) plus `1,500` bacterial references each.
    - States, assigned with the rules of `classify()`: `Hydrolytic`, `Virion_fusion`, `Surface_lysis_fusion`, `Complete_PBP`, `Other` (signalling and other fusions), `SBL_only`. Virion fusions and surface / lysis fusions are kept as separate states because virion-structure fusions occur only in viral tips.
-   - Partial ORFs: a viral gene that ends within `3` bp of a contig end lacks its start or stop codon (`partial_orf` N / C / NC). A partial `SBL_only` tip may have lost its partner at the contig break, so it is flagged `asr_exclude` (`PF00144 33`, `PF00905 16`, `PF13354 4` tips). Partial tips with a detected partner keep their state. `edge_truncated` (gene within `1` kb of a contig end) is kept for reference only.
+   - Partial ORFs: a viral gene that ends within `3` bp of a contig end lacks its start or stop codon (`partial_orf` N / C / NC). A partial `SBL_only` tip may have lost its partner at the contig break, so it is flagged `asr_exclude` (`PF00144 33`, `PF00905 16`, `PF13354 4` tips). Tips failing the viral-evidence QC (`qc_exclude`: `PF00144 29`, `PF00905 14`, `PF13354 1`) are also `asr_exclude`; together `59` / `30` / `5` missing-data tips (three `PF00144` partial tips also fail the QC). Partial tips with a detected partner keep their state. `edge_truncated` (gene within `1` kb of a contig end) is kept for reference only.
 4. **ASR** (`scripts/hpc/06_asr/asr_architecture.R` via `run_asr_architecture.sh`; `asr_branch_changes.R` via `run_asr_branch_changes.sh`).
    - Tree preparation: polytomies resolved with `multi2di`; branch lengths `<= 0` set to `1e-6`.
    - Models: Mk models ER and SYM, fitted by maximum likelihood (`phytools::fitMk`, root prior `fitzjohn`), with one Q shared by viral and bacterial tips. ARD is not fitted because several states have only a few tips.
    - Missing data: `asr_exclude` tips get tip likelihood `1/k` for every state. This leaves the likelihood of the rest of the tree as if the tip were pruned. No change is counted on their terminal branch, and they stay in the tree so that node numbering is stable.
-   - Model choice: SYM is best in every family (AIC `PF00144` `1292.5` vs ER `1530.4`; `PF00905` `373.9` vs `411.6`; `PF13354` `783.5` vs `848.7`).
+   - Model choice: SYM is best in every family (AIC `PF00144` `1345.7` vs ER `1586.6`; `PF00905` `406.5` vs `442.4`; `PF13354` `786.5` vs `851.7`; run of 2026-12-02 with the QC tips as missing data).
    - Mapping: `200` stochastic maps (`make.simmap`, fitted Q, `fitzjohn` root) give node posteriors (state frequency across maps) and every state change with its branch. A change is inside a viral clade when all tips below its branch are viral.
    - Clade origins: a maximal all-viral clade is an all-viral node whose parent is not all-viral. For every such clade that carries a fused tip, the posterior state is reported at its stem (the parent node, i.e. the bacterial–viral junction) and at its crown (`<family>_viral_clade_origins.tsv`).
    - Outputs: `<family>_model_fit.tsv`, `_transitions.tsv`, `_viral_clade_origins.tsv`, `_asr_tree.nwk`, `_branch_changes.tsv`, `_node_states.tsv` and `ASR_report.txt`.
@@ -318,20 +320,22 @@ Main-text families are `PF00144`, `PF00905` and `PF13354`; `PF00768` is classifi
      - Mapping: `100` stochastic maps are drawn under the fitted hidden-rate generator (`make.simmap`, `fitzjohn` root). Hidden categories are collapsed to the observed state before changes and node states are counted.
    - **Outputs**: `ASR_Robustness_Model_Fit_2026.tsv`; `ASR_Robustness_Gains_2026.tsv`, which puts the primary-run SYM maps, the Fitch MPR average and the HRM maps side by side (key-lineage counts for the primary SYM run are summed from `branch_changes.tsv`, which keeps only branch probabilities `>= 0.05`); `ASR_Robustness_Key_Nodes_2026.tsv`; `ASR_Robustness_PF00905_Clades_2026.tsv`; `ASR_Robustness_Summary_2026.txt`.
    - **Numbers** (`ASR_Robustness_Summary_2026.txt`, 2026-12-02 run):
-     - Model fit: the hidden-rate model has the lower AIC in `PF00144` (logLik `-611.35` vs SYM `-636.27`, ΔAIC `-45.8`) and `PF13354` (`-342.00` vs `-381.77`, ΔAIC `-75.5`); in `PF00905` the two are equivalent (ΔAIC `-0.15`). In every family `r2` goes to about `1e-7` (above the `1e-8` bound): the second category is a near-zero-rate (stable) category, with switching rate α `0.30` (`PF00144`), `0.34` (`PF00905`) and `0.15` (`PF13354`).
+     - Model fit (rerun 2026-12-02 with the viral-QC tips as missing data): the hidden-rate model has the lower AIC in `PF00144` (logLik `-637.13` vs SYM `-662.84`, ΔAIC `-47.4`) and `PF13354` (`-343.34` vs `-383.26`, ΔAIC `-75.8`); in `PF00905` the two are equivalent (ΔAIC `+0.5`). In every family `r2` goes to `1e-8`–`6e-8` (at or near the `1e-8` bound): the second category is a near-zero-rate (stable) category, with switching rate α `0.29` (`PF00144`), `0.35` (`PF00905`) and `0.15` (`PF13354`).
      - Gains (primary SYM maps / Fitch MPR average / HRM maps):
 
        | Family | Target state | Total | Inside all-viral clades | Inside key lineage |
        |---|---|---|---|---|
-       | `PF00144` | `Virion_fusion` | `5.96 / 5.67 / 5.98` | `5.96 / 5.67 / 5.95` | `n3035`: `5.95 / 5.67 / 5.94` |
-       | `PF00144` | `Surface_lysis_fusion` | `8.04 / 8.00 / 8.11` | `4.02 / 4.00 / 4.01` | – |
-       | `PF13354` | `Virion_fusion` | `1.10 / 1.00 / 1.28` | `1.08 / 1.00 / 1.21` | `n2375` including `n2377`: `0.97 / 1.00 / 1.15` (of which inside `n2377`: `0.97 / 0.75 / 1.08`) |
-       | `PF00905` | `Complete_PBP` | `1.50 / 1.40 / 2.05` | `0.04 / 0.00 / 0.09` | – |
+       | `PF00144` | `Virion_fusion` | `5.96 / 5.67 / 5.92` | `5.96 / 5.67 / 5.92` | `n3035`: `5.91 / 5.67 / 5.89` |
+       | `PF00144` | `Surface_lysis_fusion` | `6.03 / 6.00 / 6.09` | `2.00 / 2.00 / 2.03` | – |
+       | `PF13354` | `Virion_fusion` | `1.11 / 1.00 / 1.16` | `1.09 / 1.00 / 1.15` | `n2375` including `n2377`: `0.97 / 1.00 / 1.15` (of which inside `n2377`: `0.97 / 0.75 / 1.07`) |
+       | `PF00905` | `Complete_PBP` | `1.48 / 1.40 / 2.26` | `0.04 / 0.00 / 0.13` | – |
+
+       Before the viral QC, `PF00144` `Surface_lysis_fusion` had `8.04 / 8.00 / 8.11` gains, `4.02 / 4.00 / 4.01` inside all-viral clades: the two all-viral envelope-binding gains removed by the QC sat on QC-failing tips.
 
      - Key nodes:
        - `n3035`: stem and crown `SBL_only` with P = `1.0` under all three methods.
-       - `n2375`: stem `SBL_only` (`0.995 / 1.0 / 0.95`); crown `Surface_lysis_fusion` under SYM and HRM (`0.81`, `0.82`), but `SBL_only` in `75%` of MPRs.
-       - `n2377`: stem `Surface_lysis_fusion` (`0.975 / 0.50 / 0.98`); crown `Virion_fusion` (`0.995 / 1.0 / 0.95`).
+       - `n2375`: stem `SBL_only` (`0.995 / 1.0 / 0.96`); crown `Surface_lysis_fusion` under SYM and HRM (`0.79`, `0.83`), but `SBL_only` in `75%` of MPRs.
+       - `n2377`: stem `Surface_lysis_fusion` (`0.975 / 0.50 / 0.96`); crown `Virion_fusion` (`0.99 / 1.0 / 0.96`).
        - `PF00905`: all `24` all-viral Complete-PBP clades have a `Complete_PBP` stem with P = `1.0` under every method.
 7. **Validation of the classes and neighbour-gene context** (`validate_architecture_classes_2026.py` → `Architecture_Class_Motif_Retention_2026.tsv`, `Architecture_Class_Genomic_Context_2026.tsv`, `Architecture_Class_Validation_Summary_2026.txt`, `Architecture_Class_Evidence_Matrix_2026.tsv`).
    - **Catalytic motifs**: the share of proteins with SxxK (motif 1), SxN / YxN / SDN / YGN (motif 2), KTG (motif 3), and all three, at the anchored HMM columns (Section 2.4), per class and family. Each class is compared with the bacterial homologues of the same family (Fisher exact test). The unit is `nr85` representatives; all sequences are a sensitivity check. KTG is reported for `PF00905` and `PF13354` only (`KTG_FAMILIES`), because the `PF00144` bacterial relatives rarely carry a canonical KTG (`1.5%` of bacterial `nr85` representatives; Fig. 2D note).
@@ -361,14 +365,16 @@ Main-text families are `PF00144`, `PF00905` and `PF13354`; `PF00768` is classifi
      - habitat: the IMG/VR v4.1 ecosystem, collapsed with `habitat_category()`; MOSAiC vMAGs take the GOLD biosample ecosystem;
      - virus type: geNomad class and IMG/VR topology (Caudoviricetes free genome / provirus, Megaviricetes, other);
      - host phylum.
-8. **`PF00905` single-domain lineage and complete-PBP partner rule** (`pf00905_pseudo_pbp_lineage_2026.py` → `07_structure_fig4/pf00905_pseudo_pbp/`; Fig. 4B input). Input: the curated viral `PF00905` set (`1,242`) minus verified hydrolytic SBLs (`9`) and BlaR1 sensors (`3`).
+8. **`PF00905` single-domain lineage and complete-PBP partner rule** (`pf00905_pseudo_pbp_lineage_2026.py` → `07_structure_fig4/pf00905_pseudo_pbp/`; Fig. 4B input). Input: the curated viral `PF00905` set (`1,141` with the viral-evidence QC; `1,242` before) minus verified hydrolytic SBLs (`9`) and BlaR1 sensors (`3`).
    - Groups:
 
      | Group | Rule | Sequences |
      |---|---|---:|
-     | `complete_PBP` | any of PBP_dimer, Transgly, PASTA, MrdA, PCB_OB, PBP_1A_C, PBP_middle | `798` (`162` `nr85` representatives; the same set as the Complete PBP class of the evidence matrix) |
-     | `TP_only_SxxK` | no partner; SxxK at HMM columns `44–47` | `29` |
-     | `TP_only_noSxxK` | no partner; no SxxK | `403` |
+     | `complete_PBP` | any of PBP_dimer, Transgly, PASTA, MrdA, PCB_OB, PBP_1A_C, PBP_middle | `753` (`153` `nr85` representatives; the same set as the Complete PBP class of the evidence matrix; `798` / `162` before the QC) |
+     | `TP_only_SxxK` | no partner; SxxK at HMM columns `44–47` | `24` (`29` before) |
+     | `TP_only_noSxxK` | no partner; no SxxK | `352` (`403` before) |
+
+     The gut-Bacteroidota single-domain clade (node `n2165`, cf. `P-PF00905-VC001`) represents `341` curated sequences after the QC (`406` before; Digestive `336`, Bacteroidota host `238`).
 
    - Per group: habitat; host phylum; integrase (`PF00589`), Lipocalin_4 (`PF13648`) and SEDS (`PF01098`) within five ORFs; motif residues of the ASR tips at columns `44–47` and `238–240` (tips without a codon-alignment row are counted apart from real gaps); and monophyly on `PF00905_asr_tree.nwk`. `TP_only_noSxxK` is compared with the two other groups pooled (Fisher tests).
    - No lipoprotein test: the PROSITE PS00013 pattern is too permissive, and SignalP 6 is not installed.
@@ -382,11 +388,11 @@ Main-text families are `PF00144`, `PF00905` and `PF13354`; `PF00768` is classifi
      | `PF00144_VirionFusion` | clade `n3035` + its two-tip sister | branches into virion-fusion nodes / tips | `65` |
      | `PF13354_Fused` | clade `n2375` + its `26`-tip bacterial sister | virion or envelope-binding / lytic fusion | `44` |
      | `PF13354_Hydrolytic` | all viral hydrolytic tips, each with its three nearest bacterial hydrolytic tips (patristic distance) | all-viral branches | `45` |
-     | `PF00905_CompletePBP` | all-viral clade `n3337` + its `30` nearest bacterial Complete-PBP tips | all-viral branches | `77` |
+     | `PF00905_CompletePBP` | all-viral clade `n3337` + its `30` nearest bacterial Complete-PBP tips | all-viral branches | `75` (`77` before the viral QC; RELAX and Contrast-FEL rerun on 2026-12-02) |
 
    - Shallow subsets: the clade with `>= 4` Test and `>= 4` Reference tips and the smallest median patristic distance.
    - Contrast sets: `PF13354_Fused_viral` (fused vs SBL-only branches inside `n2375`; viral reference only) and `PF00144_VirionFusion_bact` (virion-fusion branches vs the nearest bacterial SBL-only branches; bacterial reference only).
-   - Partial-ORF `SBL_only` tips are left out of the labelled sets.
+   - Partial-ORF `SBL_only` tips and tips failing the viral-evidence QC are left out of the labelled sets (the QC removes `2` viral tips from `PF00905_CompletePBP` and `PF00905_Branch`; no other set changes).
 10. **RELAX and Contrast-FEL** (`run_architecture_hyphy_2026.sh`, HyPhy `>= 2.5` in WSL / Linux; `summarize_architecture_hyphy_2026.R` → `Architecture_RELAX_Summary_2026.tsv`, `Architecture_RELAX_Omega_Classes_2026.tsv`, `Architecture_ContrastFEL_Sites_2026.tsv`).
     - RELAX: Test vs Reference with synonymous rate variation (K < 1 relaxed, K > 1 intensified). BH is applied over the four primary and two contrast sets (six tests). RELAX's flat-likelihood warning is kept as `unreliable_K`. The omega classes come from the alternative model (Test = Reference^K).
     - Contrast-FEL: per-site Test vs Reference omega, with HMM column, motif role, residue composition of Test and Reference tips, distance to the catalytic serine and RSA.
