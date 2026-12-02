@@ -5,8 +5,11 @@ Claim being checked (brought by the user, 2026-12-01): a monophyletic, gut-Bacte
 single-domain PF00905 transpeptidase folds has lost SxxK (HMM cols 44-47) and KTG (cols 238-240), sits next
 to an integrase and a Lipocalin_4 module, and carries a lipoprotein signal peptide (pseudo-PBP lipoprotein).
 
-Groups (all viral PF00905 sequences in Final_Viral_SBL_Catalog.tsv, focal_PF00905):
-  complete_PBP  architecture with PBP_dimer / Transgly / PASTA / MrdA (any motif state)
+Sequences: the curated viral PF00905 set of the main text (Final_Viral_SBL_Catalog.tsv, focal_PF00905,
+pass_cov65 & pass_fimo_1e5: 1,242). Hydrolytic SBLs (enzymatic_validation_class Verified_Hydrolytic_SBL /
+Candidate_Divergent_SBL, the OXA-like Class D) and BlaR1 sensor receptors are set aside: they are neither
+complete PBPs nor single-domain transpeptidase folds. Groups of the rest:
+  complete_PBP  architecture with PBP_dimer / Transgly / PASTA / MrdA / PCB_OB (any motif state)
   TP_only_SxxK  no such partner, SxxK present at the HMM columns
   TP_only_noSxxK no such partner, SxxK absent at the HMM columns  (the lineage in question)
 
@@ -14,8 +17,8 @@ Checks, each per group:
   habitat        IMG/VR v4.1 ecosystem (habitat_enrichment_2026.habitat_category), all sequences
   host phylum    IMG/VR host prediction
   neighbours     PF00589 integrase, PF13648 Lipocalin_4, PF01098 FTSW_RODA_SPOVE within 5 ORFs either side
-  lipoprotein    PROSITE PS00013 (prokaryotic membrane lipoprotein lipid attachment site) in the first 40 aa,
-                 nr85 representatives (pattern only; SignalP 6 is not installed here)
+  (no lipoprotein test: the PROSITE PS00013 pattern is too permissive to call a lipobox, and SignalP 6 is not
+   installed here)
   motifs         residues at HMM cols 44-47 and 238-240 for the ASR tree tips (family codon alignment)
   monophyly      do the TP_only_noSxxK tree tips form one clade in PF00905_asr_tree.nwk?
 
@@ -25,7 +28,6 @@ Outputs (results/reanalysis_2026/07_structure_fig4/pf00905_pseudo_pbp/):
 """
 from __future__ import annotations
 
-import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -61,9 +63,8 @@ FAA = REPO / "data" / "curated_2026" / "PF00905_viral_nr85_clean.faa"
 OUT = RES / "07_structure_fig4" / "pf00905_pseudo_pbp"
 OUT.mkdir(parents=True, exist_ok=True)
 
-PARTNER_RE = "PBP_dimer|Transgly|PASTA|MrdA"
+PARTNER_RE = "PBP_dimer|Transgly|PASTA|MrdA|PCB_OB"
 NEIGHBOURS = {"integrase_PF00589": "PF00589", "Lipocalin_4_PF13648": "PF13648", "SEDS_PF01098": "PF01098"}
-PS00013 = re.compile(r"[^DERK]{6}[LIVMFWSTAG]{2}[LIVMFYSTAGCQ][AGS]C")
 GROUPS = ["complete_PBP", "TP_only_SxxK", "TP_only_noSxxK"]
 
 
@@ -82,18 +83,13 @@ def read_fasta(path: Path) -> dict[str, str]:
     return {k: "".join(v) for k, v in seqs.items()}
 
 
-def lipobox(seq: str) -> bool:
-    """PS00013 in the first 40 aa, with the Cys at position >= 15 and a K/R in the first 7 residues."""
-    head = seq[:40]
-    for m in PS00013.finditer(head):
-        if m.end() >= 15 and re.search("[KR]", head[:7]):
-            return True
-    return False
-
-
 # ---- groups ------------------------------------------------------------------------
 cat = pd.read_csv(CAT, sep="\t", low_memory=False)
-v = cat[cat["pfam_category"] == "focal_PF00905"].copy()
+v = cat[(cat["pfam_category"] == "focal_PF00905") & is_true(cat["pass_cov65"]) & is_true(cat["pass_fimo_1e5"])].copy()
+SET_ASIDE = v["enzymatic_validation_class"].isin(["Verified_Hydrolytic_SBL", "Candidate_Divergent_SBL", "BlaR1_Sensor_Receptor"])
+set_aside = v.loc[SET_ASIDE, "enzymatic_validation_class"].value_counts().to_dict()
+set_aside_uids = set(v.loc[SET_ASIDE, "uid"])
+v = v[~SET_ASIDE].copy()
 v["sxxk_hmm"] = is_true(v["motif1_SXXK_hmm"])
 v["ktg_hmm"] = is_true(v["motif3_KTG_hmm"])
 v["sxxk_regex"] = is_true(v["has_SXXK_in_dom"])
@@ -117,12 +113,10 @@ v = v.merge(nb, on="uid", how="left")
 flank = v["upstream_5_orfs"].fillna("") + ";" + v["downstream_5_orfs"].fillna("")
 for col, acc in NEIGHBOURS.items():
     v[col] = flank.str.contains(acc)
-v["has_context"] = v["upstream_5_orfs"].notna()
+# NONE / NA / UNMAPPED mean no neighbour record; an ORF list starts with "<index>("
+v["has_context"] = (v["upstream_5_orfs"].fillna("") + v["downstream_5_orfs"].fillna("")).str.contains(r"\d+\(")
 
-# ---- lipoprotein pattern on nr85 representatives -------------------------------------
-faa = read_fasta(FAA)
-v["is_nr85_rep"] = v["uid"].isin(faa)
-v["ps00013_lipobox"] = [lipobox(faa[u]) if u in faa else pd.NA for u in v["uid"]]
+v["is_nr85_rep"] = v["uid"].isin(read_fasta(FAA))
 
 v.drop(columns=["upstream_5_orfs", "downstream_5_orfs"]).to_csv(
     OUT / "PF00905_Viral_Lineage_Groups_2026.tsv", sep="\t", index=False)
@@ -131,6 +125,7 @@ v.drop(columns=["upstream_5_orfs", "downstream_5_orfs"]).to_csv(
 codon = read_fasta(CODON)
 tips = pd.read_csv(ASR / "PF00905_tip_states.tsv", sep="\t")
 tips = tips[tips["domain"] == "Viral"].merge(v[["uid", "group"]], left_on="tip", right_on="uid", how="left")
+tips.loc[tips["tip"].isin(set_aside_uids), "group"] = "set_aside_hydrolytic_or_BlaR1"
 
 
 def motif(tip: str, cols: list[int]) -> str:
@@ -155,7 +150,8 @@ tip_grp = dict(zip(tips["tip"], tips["group"]))
 inside_comp = Counter(tip_grp.get(t, tip_dom.get(t, "?")) if tip_dom.get(t) == "Viral" else "Bacterial" for t in inside)
 
 # ---- summary -------------------------------------------------------------------------
-L = ["Viral PF00905 sequences by group (Final_Viral_SBL_Catalog.tsv, focal_PF00905)", ""]
+L = [f"Curated viral PF00905 sequences by group (Final_Viral_SBL_Catalog.tsv, focal_PF00905, pass_cov65 & pass_fimo_1e5; "
+     f"set aside: {set_aside})", ""]
 for g in GROUPS:
     d = v[v["group"] == g]
     L.append(f"== {g}: {len(d)} sequences, {d['mmseqs85_cluster_id'].nunique()} nr85 clusters")
@@ -172,8 +168,7 @@ for g in GROUPS:
     ctx = d[d["has_context"]]
     L.append(f"   with genomic context: {len(ctx)}; " + "; ".join(
         f"{c} within 5 ORFs {int(ctx[c].sum())}" for c in NEIGHBOURS))
-    reps = d[d["is_nr85_rep"]]
-    L.append(f"   PS00013 lipobox in nr85 reps: {int(reps['ps00013_lipobox'].astype(bool).sum())}/{len(reps)}")
+    L.append(f"   nr85 representatives: {int(d['is_nr85_rep'].sum())}")
     L.append("")
 
 L.append("Fisher tests, TP_only_noSxxK vs the two other groups pooled (all sequences with context):")
@@ -185,18 +180,17 @@ for col in ["integrase_PF00589", "Lipocalin_4_PF13648"]:
 x = v["group"] == "TP_only_noSxxK"; hab = v["habitat"] == "Digestive"
 t = [[int((x & hab).sum()), int((x & ~hab).sum())], [int((~x & hab).sum()), int((~x & ~hab).sum())]]
 L.append(f"   Digestive habitat: {t}, OR = {fisher_exact(t)[0]:.2f}, p = {fisher_exact(t)[1]:.2g}")
-reps = v[v["is_nr85_rep"]]
-x = reps["group"] == "TP_only_noSxxK"; lp = reps["ps00013_lipobox"].astype(bool)
-t = [[int((x & lp).sum()), int((x & ~lp).sum())], [int((~x & lp).sum()), int((~x & ~lp).sum())]]
-L.append(f"   PS00013 lipobox (nr85 reps): {t}, p = {fisher_exact(t)[1]:.2g}")
 L.append("")
 
-L.append("ASR tree tips (viral), motif residues at HMM cols 44-47 / 238-240:")
-for g in GROUPS + [None]:
+L.append("ASR tree tips (viral), motif residues at HMM cols 44-47 / 238-240 (tips without a row in the family codon "
+         "alignment are counted apart: their residues are unknown, not deleted):")
+for g in GROUPS + ["set_aside_hydrolytic_or_BlaR1", None]:
     d = tips[tips["group"] == g] if g else tips[tips["group"].isna()]
     if len(d):
-        L.append(f"   {g or 'not in catalog'} ({len(d)} tips): motif1 {Counter(d['motif1']).most_common(5)}; "
-                 f"motif3 {Counter(d['motif3']).most_common(5)}")
+        has_row = d["tip"].isin(codon)
+        d = d[has_row]
+        L.append(f"   {g or 'not curated'} ({len(d)} tips with a codon row, {int((~has_row).sum())} without): "
+                 f"motif1 {Counter(d['motif1']).most_common(5)}; motif3 {Counter(d['motif3']).most_common(5)}")
 L.append("")
 L.append(f"Monophyly: {len(pseudo_tips)} TP_only_noSxxK tips; their MRCA holds {len(inside)} tips: {dict(inside_comp)}")
 L.append(f"   MRCA support label: {mrca.confidence if mrca.confidence is not None else mrca.name}")

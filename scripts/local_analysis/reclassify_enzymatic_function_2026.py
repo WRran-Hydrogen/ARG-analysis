@@ -60,11 +60,16 @@ CL0013_HMM_LENS = {
 }
 
 # 1-based HMM match-state windows; kept identical to 09_build_curated_datasets.py.
-# PF00905 m2 is the PBP SxN at match states 102-104 (consensus "Ssn").
+# m1/m2/m3 are the catalytic core columns (PerSite_Domain_Selection_Metrics_2026.tsv motif_role) +/- 2:
+# PF00144 SxxK 54-57, YxN 144-146, KTG 285-287; PF13354 42-45, 103-105, 204-206; PF00905 44-47,
+# SxN 102-104 (consensus "Ssn"), KTG 238-240. Wider windows matched non-catalytic columns (e.g. a
+# K[TS]G in PF00144 columns 272-282, upstream of the catalytic 285-287). Motifs are matched on the
+# match-state string with its gaps, so a deletion breaks a motif instead of joining the residues on
+# either side of it.
 MOTIF_WINDOWS = {
-    "PF00144": {"m1": (49, 62), "m2": (137, 154), "omega_e": None, "omega_w": None, "m3": (269, 300)},
-    "PF13354": {"m1": (37, 49), "m2": (98, 110), "omega_e": (126, 149), "omega_w": None, "m3": (198, 214)},
-    "PF00905": {"m1": (37, 52), "m2": (102, 104), "omega_e": None, "omega_w": (119, 175), "m3": (229, 252)},
+    "PF00144": {"m1": (52, 59), "m2": (142, 148), "omega_e": None, "omega_w": None, "m3": (283, 289)},
+    "PF13354": {"m1": (40, 47), "m2": (101, 107), "omega_e": (126, 149), "omega_w": None, "m3": (202, 208)},
+    "PF00905": {"m1": (42, 49), "m2": (100, 106), "omega_e": None, "omega_w": (119, 175), "m3": (236, 242)},
 }
 
 CARD_PBP_RE = re.compile(
@@ -182,7 +187,7 @@ def compute_a2m_motif_flags(fam: str, seqs: dict[str, str]) -> dict[str, dict]:
         mseq = "".join(states)
 
         s1, e1 = win_cfg["m1"]
-        seg1 = mseq[s1 - 1 : e1].replace("-", "")
+        seg1 = mseq[s1 - 1 : e1]
         has_m1 = bool(re.search(r"S[A-Z]{2}K", seg1))
         has_m1_clsD = bool(re.search(r"S[TFASV][FYWLIVM]K", seg1)) if fam == "PF00905" else False
 
@@ -197,7 +202,7 @@ def compute_a2m_motif_flags(fam: str, seqs: dict[str, str]) -> dict[str, dict]:
             has_trp_cap = bool(CLASSD_TRPCAP_RE.search(raw_om_w))
 
         s2, e2 = win_cfg["m2"]
-        seg2 = mseq[s2 - 1 : e2].replace("-", "")
+        seg2 = mseq[s2 - 1 : e2]
         if fam == "PF00905":
             if re.search(r"[YF]GN", raw_om_w):
                 m2_cls = "YGN_ClassD"
@@ -221,7 +226,7 @@ def compute_a2m_motif_flags(fam: str, seqs: dict[str, str]) -> dict[str, dict]:
                 m2_cls = "NONE"
 
         s3, e3 = win_cfg["m3"]
-        seg3 = mseq[s3 - 1 : e3].replace("-", "")
+        seg3 = mseq[s3 - 1 : e3]
         if fam == "PF13354":
             has_m3 = bool(re.search(r"[KR][TS][GA]", seg3))
         else:

@@ -283,8 +283,14 @@ build_merged_metadata <- function() {
   v_mge <- p2_raw |>
     mutate(
       nb = paste(coalesce(upstream_5_orfs, ""), coalesce(downstream_5_orfs, ""), sep = " ; "),
-      has_plasmid_rep = grepl("IncF|repA|Rep_1|Rep_2|Rep_3|Rep_trans|StbA|ParA|ParB", nb, ignore.case = TRUE),
-      has_mob_relax   = grepl("Relaxase|Mob_Pre|MobC|MobA|MbeA|TrwC|oriT|Conjugal", nb, ignore.case = TRUE),
+      # Pfam names matched whole (case-sensitive, not inside another name): unanchored, case-insensitive matching
+      # hit DNA_mis_repair ("repa") and Asparagine synthase / Asparaginyl hydroxylase ("para"). ParA / ParB are not
+      # used: they are not plasmid-specific, and here 6 of 7 ParA (PF10609) sit in Wzz capsule kinases and 12 of 18
+      # ParB_N in phage HTH_ParB / N6_N4 methyltransferases.
+      has_plasmid_rep = grepl(paste0("(?<![A-Za-z0-9_])(IncF\\w*|RepA_[CN]|Rep_[123]|Rep_trans|Replic_Relax|",
+                                     "StbA(_[NC])?)(?![A-Za-z0-9_])"), nb, perl = TRUE),
+      has_mob_relax   = grepl(paste0("(?i)(?<![A-Za-z0-9_])(Mob_relaxase|Relaxase|Mob_Pre|Mob_C_put|MobC(_2)?|",
+                                     "MobA_MobL|MbeA|TrwC|oriT)(?![A-Za-z0-9])|conjugal"), nb, perl = TRUE),
       viral_mge_context = case_when(
         has_plasmid_rep ~ "Phage_Plasmid_Hybrid",
         has_mob_relax   ~ "Phage_Mobilizable_Cassette",

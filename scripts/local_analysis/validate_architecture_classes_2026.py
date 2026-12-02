@@ -77,10 +77,18 @@ ORDER = list(PATH)
 
 # neighbour-gene categories, matched on Pfam / eggNOG names of the five ORFs on each side
 CONTEXT = {
-    "virion_structure": re.compile(r"tail|sipho|capsid|portal|baseplate|\btmp|tape|phage_tac|spike|fib(er|re)"
-                                   r"|\bhead|neck|terminase|ltfc|gp37", re.I),
-    "lysis": re.compile(r"holin|lysozyme|lysin|amidase|glucosaminidase|peptidase_m15|muramid|\bchap\b|nlpc_p60"
-                        r"|spanin|glyco_hydro_25|\bslt\b|lysm", re.I),
+    # (?<![a-z])tape: Tape_meas_*, not Pentapeptide repeats; (?<!secre_)tail: not Por_Secre_tail (T9SS sorting
+    # domain). Pfam names of tail sheath / tube, head-tail joining, collar / connector and the terminase small subunit
+    # are listed explicitly (their eggNOG wording often already contains "tail").
+    "virion_structure": re.compile(r"(?<!secre_)tail|sipho|capsid|portal|baseplate|\btmp|(?<![a-z])tape|phage_tac|spike"
+                                   r"|fib(er|re)|\bhead|neck|terminase|ltfc|gp37"
+                                   r"|sheath|phage_tube|phage_ttp|caudo_tap|hk97|phage_t4_gp19|gp18_dom|caudo_bapla"
+                                   r"|phage_coat|phage_cap_|phage_p2_gpu|phage_connect|\bcollar|phage_nu1", re.I),
+    # (?<![a-z])holin: Phage_holin_*, Holin_*, GTA_holin, not Choline_bind (choline-binding repeats);
+    # endolysin|\blysin: not Hemolysin / Haemolysin (HemolysinCabind) or Reprolysin (a metalloprotease);
+    # phage_lysis is the Rz spanin; M23 endopeptidases and transglycosylases are counted like SLT and the amidases
+    "lysis": re.compile(r"(?<![a-z])holin|lysozyme|endolysin|\blysin|amidase|glucosaminidase|peptidase_m15|muramid|\bchap\b|nlpc_p60"
+                        r"|spanin|glyco_hydro_25|\bslt\b|lysm|phage_lysis|peptidase_m23|transglycosylas", re.I),
     "replication_recombination": re.compile(r"integrase|resolvase|recombinase|\brve\b|dnab|reca|helicase|primase"
                                             r"|polymerase|excisionase", re.I),
 }
@@ -99,18 +107,29 @@ def motif_flags(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def neighbours(row) -> list[str]:
-    names = []
+# ORF lists look like "8(hypothetical); 9(PF00149:Metallophos); 11(PF19580;TIGR03395;COG5239:...)": split only
+# before "<index>(", because one ORF's annotation can itself contain ';'. NONE / NA / UNMAPPED mean no record.
+ORF_SPLIT = re.compile(r";\s*(?=\d+\()")
+ORF_ITEM = re.compile(r"\s*\d+\((.*)\)\s*$")
+
+
+def neighbour_orfs(row) -> list[str]:
+    """Annotations of all neighbour ORFs on record (hypothetical ones included)."""
+    anns = []
     for col in ("upstream_5_orfs", "downstream_5_orfs"):
         val = row.get(col)
         if not isinstance(val, str):
             continue
-        for item in val.split(";"):
-            m = re.match(r"\s*\d+\((.*)\)\s*$", item)
-            ann = m.group(1) if m else item.strip()
-            if ann and ann not in ("hypothetical", "NONE", "NA"):
-                names.append(ann)
-    return names
+        for item in ORF_SPLIT.split(val):
+            m = ORF_ITEM.match(item)
+            if m:
+                anns.append(m.group(1).strip())
+    return anns
+
+
+def neighbours(row) -> list[str]:
+    """Annotated neighbour ORFs (hypothetical ones dropped), for the category tests."""
+    return [a for a in neighbour_orfs(row) if a and a not in ("hypothetical", "NONE", "NA")]
 
 
 def fisher(a, n1, b, n2):
@@ -235,7 +254,9 @@ def main() -> None:
     vir["rep"] = vir["in_viral_nr85_rep"].astype(str).str.lower().isin(["true", "1"])
     vir = pd.concat([vir, motif_flags(vir)], axis=1)
     names = vir.apply(neighbours, axis=1)
-    vir["has_context"] = names.str.len() > 0
+    # a locus whose neighbours are all hypothetical still has context (it has no category gene): counting only loci
+    # with an annotated neighbour would drop it from the denominator and inflate the percentages
+    vir["has_context"] = vir.apply(neighbour_orfs, axis=1).str.len() > 0
     for c, rx in CONTEXT.items():
         vir[c] = names.apply(lambda ns, rx=rx: any(rx.search(n) for n in ns))
 

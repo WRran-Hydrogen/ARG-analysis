@@ -54,11 +54,11 @@ Own-Family Official-Seed FIMO (p <= 1e-5) & Coverage >= 0.65 Filter:
   [bias check] PF00768: bacterial 99.82% - viral 100.00% = -0.18 pp
 
 Independent Domain-Slice nr85 Clustering & Functional Tier Breakdown (cov >= 0.65 & FIMO <= 1e-5):
-  PF00144       : Viral cov65+FIMO=1,876 (SBL=1) -> Viral nr85=416 (SBL=1, MOSAiC=4) | Bac cov65+FIMO=12,851 -> Bac nr85=12,149 (SBL=132) -> Tree rep1=1,500 (prophage=3, phylo_rep=1,500)
+  PF00144       : Viral cov65+FIMO=1,876 (SBL=1) -> Viral nr85=416 (SBL=1, MOSAiC=4) | Bac cov65+FIMO=12,851 -> Bac nr85=12,149 (SBL=110) -> Tree rep1=1,500 (prophage=3, phylo_rep=1,500)
   PF00905       : Viral cov65+FIMO=1,242 (SBL=9) -> Viral nr85=215 (SBL=4, MOSAiC=1) | Bac cov65+FIMO=15,797 -> Bac nr85=14,339 (SBL=338) -> Tree rep1=1,500 (prophage=1, phylo_rep=1,500)
-  PF13354       : Viral cov65+FIMO=248 (SBL=145) -> Viral nr85=63 (SBL=22, MOSAiC=0) | Bac cov65+FIMO=2,674 -> Bac nr85=2,001 (SBL=444) -> Tree rep1=1,500 (prophage=0, phylo_rep=1,351)
+  PF13354       : Viral cov65+FIMO=248 (SBL=145) -> Viral nr85=63 (SBL=22, MOSAiC=0) | Bac cov65+FIMO=2,674 -> Bac nr85=2,001 (SBL=443) -> Tree rep1=1,500 (prophage=0, phylo_rep=1,351)
   PF00768       : Viral cov65+FIMO=837 (SBL=0) -> Viral nr85=195 (SBL=0, MOSAiC=1) | Bac cov65+FIMO=3,872 -> Bac nr85=3,681 (SBL=0) -> Tree rep1=1,500 (prophage=4, phylo_rep=1,500)
-  PF13354_PF00768: Viral cov65+FIMO=1,085 (SBL=145) -> Viral nr85=258 (SBL=22, MOSAiC=1) | Bac cov65+FIMO=6,546 -> Bac nr85=5,681 (SBL=444) -> Tree rep1=1,500 (prophage=4, phylo_rep=1,500)
+  PF13354_PF00768: Viral cov65+FIMO=1,085 (SBL=145) -> Viral nr85=258 (SBL=22, MOSAiC=1) | Bac cov65+FIMO=6,546 -> Bac nr85=5,681 (SBL=443) -> Tree rep1=1,500 (prophage=4, phylo_rep=1,500)
   Sister-PRE outgroup for PF00144: PF00905, PF13354, PF00768 (24 seqs)
   Sister-PRE outgroup for PF00905: PF00144, PF13354, PF00768 (24 seqs)
   Sister-PRE outgroup for PF13354: PF00144, PF00905 (24 seqs)
