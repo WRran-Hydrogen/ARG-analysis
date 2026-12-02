@@ -186,8 +186,24 @@ ROW_SPEC <- tribble(
   "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", 44L,   "Megaviricetes"
 )
 NR <- nrow(ROW_SPEC)
-ROW_SPEC <- ROW_SPEC %>% mutate(y = NR + 1 - row_number()) %>%
-  left_join(strat, by = "row_id")
+# counts: phylum-specific rows (All SBL, single-domain) use their phylum stratum; class rows count every sequence of
+# the class whatever its viral phylum (__All stratum), so they match the class table (Fig. 2D); the heatmap stays on
+# heat_phylum
+ROW_SPEC <- ROW_SPEC %>% mutate(y = NR + 1 - row_number(),
+                                count_id = ifelse(state_group %in% c("All_SBL", "SBL_only"), row_id,
+                                                  paste0(state_group, "__All"))) %>%
+  left_join(strat %>% rename(count_id = row_id), by = "count_id")
+stopifnot(!anyNA(ROW_SPEC$n_seq_total))
+# lineage detail of class rows from the HC UViG composition
+hc_detail <- with(ROW_SPEC, {
+  uro <- n_hc_free + n_hc_provirus; oth <- n_uvig_hc - uro
+  ifelse(oth == 0, "100% Uro.",
+         sprintf("%s Uro. + %s %s", comma(uro), comma(oth), ifelse(n_hc_hofneiviricota == oth, "Hof.", "other")))
+})
+old_detail <- ROW_SPEC$detail
+ROW_SPEC$detail <- ifelse(ROW_SPEC$count_id == ROW_SPEC$row_id & ROW_SPEC$state_group %in% c("All_SBL", "SBL_only"),
+                          ROW_SPEC$detail, hc_detail)
+stopifnot(identical(ROW_SPEC$detail, old_detail))
 # row labels: curated sequences (all IMG/VR confidence levels, = bubbles) / their UViGs (HC UViGs = heatmap and
 # lineage bars); HC counts checked against the values the figure was built with
 stopifnot(identical(as.integer(ROW_SPEC$n_uvig_hc), ROW_SPEC$hc_expected),

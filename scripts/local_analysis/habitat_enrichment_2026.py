@@ -341,6 +341,8 @@ def main() -> None:
         ("SBL_only", "Nucleocytoviricota"),
         ("All_SBL", "All"),
         ("Hydrolytic", "All"),
+        ("Virion_fusion", "All"),
+        ("Surface_lysis_fusion", "All"),
         ("Complete_PBP", "All"),
         ("SBL_only", "All"),
         ("All_SBL", "Hofneiviricota"),
