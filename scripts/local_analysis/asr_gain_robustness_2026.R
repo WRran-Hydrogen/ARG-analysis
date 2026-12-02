@@ -40,7 +40,7 @@ args <- commandArgs(trailingOnly = TRUE)
 NSIM <- if (length(args) >= 1) as.integer(args[1]) else 100
 script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
 BASE <- normalizePath(file.path(dirname(script), "..", ".."))
-ASR <- file.path(BASE, "results", "reanalysis_2026", "06_structure_and_ecology", "asr_architecture")
+ASR <- Sys.getenv("SBL_ASR_DIR", file.path(BASE, "results", "reanalysis_2026", "06_structure_and_ecology", "asr_architecture"))
 OUT <- file.path(ASR, "robustness")
 dir.create(OUT, showWarnings = FALSE)
 FAMS <- c("PF00144", "PF00905", "PF13354")

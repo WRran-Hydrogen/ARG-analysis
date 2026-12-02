@@ -187,13 +187,13 @@ strat <- read_tsv(file.path(ECO, "Architecture_Viral_Lineage_Stratification_2026
 ROW_SPEC <- tribble(
   ~row_id,                           ~state_group,           ~heat_phylum,        ~state_key,             ~label_main,                                  ~hc_expected, ~detail,
   "All_SBL__Uroviricota",            "All_SBL",              "Uroviricota",       "All_SBL",              "All SBL — Uroviricota",                      1383L, "",
-  "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               46L,   "Megaviricetes",
+  "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               45L,   "Megaviricetes",
   "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Verified hydrolytic (CARD-anchored)",        129L,  "127 Uro. + 2 Hof.",
   "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Virion fusion",                              632L,  "100% Uro.",
   "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "Envelope-binding / lytic fusion",            70L,   "100% Uro.",
   "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Complete PBP",                               106L,  "102 Uro. + 4 Hof.",
   "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain, unverified — Uroviricota",    437L,  "",
-  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", 44L,   "Megaviricetes"
+  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", 43L,   "Megaviricetes"
 )
 NR <- nrow(ROW_SPEC)
 # counts: phylum-specific rows (All SBL, single-domain) use their phylum stratum; class rows count every sequence of
