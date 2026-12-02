@@ -77,7 +77,9 @@ au_sum = _load(HERE / "04_summarize_au_tests.py", "au04")  # parse_au()
 
 HGT_DIR = hgt.OUT_DIR
 ANC_DIR = hpc.path_setting("SBL_HPC_ANCIENT_DIR", HGT_DIR / "ancient_hgt")
-BB_DIR = ANC_DIR / "backbone"
+# backbone trees can be read from another folder (viral-evidence QC rerun: outputs in a new folder, trees reused)
+BB_DIR = hpc.path_setting("SBL_HPC_BACKBONE_DIR", ANC_DIR / "backbone")
+QC_EXCL = hgt.load_qc_exclude()   # SBL_HGT_QC_EXCLUDE: tips pruned from every tree (missing data)
 AU_DIR = ANC_DIR / "au_tests"
 PRIMARY_FAMILIES = ("PF00144", "PF00905", "PF13354", "PF00768", "PF13354_PF00768")
 BACKBONE_FAMILIES = ("PF00144", "PF00905", "PF13354", "PF00768")
@@ -150,7 +152,9 @@ def read_tree_text(path: Path) -> str | None:
     if not path.is_file():
         return None
     nw = path.read_text(encoding="utf-8").strip()
-    return nw if hgt.verify_tree_bootstrap_complete(path, nw) else None
+    if not hgt.verify_tree_bootstrap_complete(path, nw):
+        return None
+    return hgt.qc_prune_newick(nw, QC_EXCL)[0]
 
 
 def tbe_by_split(path: Path, ingroup: set[str]) -> dict[frozenset, float]:
