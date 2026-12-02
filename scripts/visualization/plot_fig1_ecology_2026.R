@@ -420,10 +420,13 @@ seg_brk <- bind_rows(lapply(names(sq), function(r) if (length(sq[[r]]$breaks))
   tibble(row = as.integer(r), xb = sq[[r]]$breaks))) %>%
   left_join(track %>% select(row, y), by = "row") %>% mutate(x = X0 + xb * f_aa)
 
-CB_X <- HX0 + 0.35 + seq(0, 3.5, length.out = 49); CB_V <- seq(-6, 6, length.out = 49)
+# bottom keys, one row across the full panel width (the left part sits under the row labels):
+#   lineage swatches (left) | log2 colour bar + explanation (middle) | 200 aa scale (right); function screen below
+KEY_Y <- -0.22                        # key row
+CB_X0 <- 2.3; CB_W <- 3.5
+CB_X <- CB_X0 + seq(0, CB_W, length.out = 49); CB_V <- seq(-6, 6, length.out = 49)
 cbar <- tibble(x = CB_X, val = CB_V)
-KEY_Y1 <- -0.14; KEY_Y2 <- -0.46
-SCR_Y <- -0.92; SCR_H <- 0.11; SCR_X0 <- 3.25; SCR_X1 <- HX0 + length(SHOWN) - 0.5
+SCR_Y <- -0.92; SCR_H <- 0.11; SCR_X0 <- -6.2; SCR_X1 <- X0 - 0.3
 scr <- tibble(cat = names(screen), n = as.numeric(screen)) %>%
   mutate(x2 = SCR_X0 + cumsum(n) / sum(n) * (SCR_X1 - SCR_X0), x1 = lag(x2, default = SCR_X0),
          fill = c(STATE_COL[["Hydrolytic"]], "grey55", "grey86"), txt = c("white", "white", "grey15"),
@@ -432,8 +435,8 @@ scr <- tibble(cat = names(screen), n = as.numeric(screen)) %>%
 vlin_sw <- tibble(
   lineage = names(VLIN_COL), col = unname(VLIN_COL),
   lab = c("Caudov., free", "Caudov., provirus", "Megaviricetes", "Hofneivir. / other"),
-  x = c(-0.30, -0.30, 2.68, 2.68),
-  y = c(KEY_Y1, KEY_Y2, KEY_Y1, KEY_Y2)
+  x = c(-10.4, -7.6, -4.05, -1.25),
+  y = KEY_Y
 )
 
 pC <- ggplot() +
@@ -450,7 +453,7 @@ pC <- ggplot() +
   annotate("text", x = -0.27, y = (0.62 + NR - 2.62) / 2, angle = 90, size = 1.55, fontface = "italic",
            colour = "grey20", label = "Non-hydrolytic: architecture classes") +
   # step 1 function screen bar
-  annotate("text", x = -0.30, y = SCR_Y, hjust = 0, size = 1.6, lineheight = 0.9, fontface = "bold", colour = "grey15",
+  annotate("text", x = -10.4, y = SCR_Y, hjust = 0, size = 1.6, lineheight = 0.9, fontface = "bold", colour = "grey15",
            label = sprintf("Function screen\n(%s curated SBLs)", comma(sum(screen)))) +
   geom_rect(data = scr, aes(xmin = x1, xmax = x2, ymin = SCR_Y - SCR_H, ymax = SCR_Y + SCR_H),
             fill = scr$fill, colour = "white", linewidth = 0.2) +
@@ -496,16 +499,16 @@ pC <- ggplot() +
            label = "to scale; // shortened linker; (family, sequences)") +
   annotate("text", x = X0, y = NR - 0.86, hjust = 0, size = 1.6, colour = "grey35", lineheight = 0.9,
            label = "Nucleocytoviricota carry only SBL domain alone (95.7%)\nand other fusions") +
-  # bottom keys (two clean rows, zero overlap)
+  # bottom keys (one row across the panel; function screen below)
   geom_tile(data = vlin_sw, aes(x = x, y = y), fill = vlin_sw$col, width = 0.24, height = 0.18, colour = "grey35", linewidth = 0.15) +
   geom_text(data = vlin_sw, aes(x = x + 0.2, y = y, label = lab), hjust = 0, size = 1.58, colour = "grey15") +
-  geom_tile(data = cbar, aes(x = x, y = KEY_Y1, fill = val), height = 0.18, width = 0.085) +
-  annotate("text", x = HX0 + 0.35 + c(0, 1.75, 3.5), y = KEY_Y2 + 0.05, label = c("≤ -6", "0", "≥ 6"),
+  geom_tile(data = cbar, aes(x = x, y = KEY_Y + 0.06, fill = val), height = 0.18, width = CB_W / 48 + 0.005) +
+  annotate("text", x = CB_X0 + c(0, CB_W / 2, CB_W), y = KEY_Y - 0.17, label = c("≤ -6", "0", "≥ 6"),
            size = 1.6, vjust = 0.5) +
-  annotate("text", x = HX0 + 4.15, y = (KEY_Y1 + KEY_Y2) / 2, hjust = 0, size = 1.55, lineheight = 0.95,
+  annotate("text", x = CB_X0 + CB_W + 0.65, y = KEY_Y, hjust = 0, size = 1.55, lineheight = 0.95,
            label = "log2 enrichment (UViG & metagenome BH q: * <0.05, ** <0.01, *** <0.001)\n× significant zero-count depletion; grey = 0 background UViGs") +
-  annotate("segment", x = X0 + 4.3, xend = X0 + 4.3 + 200 * f_aa, y = KEY_Y1, yend = KEY_Y1, linewidth = 0.4) +
-  annotate("text", x = X0 + 4.3 + 200 * f_aa + 0.1, y = KEY_Y1, label = "200 aa", hjust = 0, size = 1.65) +
+  annotate("segment", x = X0 + 1.5, xend = X0 + 1.5 + 200 * f_aa, y = KEY_Y, yend = KEY_Y, linewidth = 0.4) +
+  annotate("text", x = X0 + 1.5 + 200 * f_aa + 0.1, y = KEY_Y, label = "200 aa", hjust = 0, size = 1.65) +
   scale_fill_gradient2(low = ENR_LOW, mid = "white", high = ENR_HIGH, midpoint = 0, limits = c(-6, 6),
                        na.value = "grey92", guide = "none") +
   scale_x_continuous(breaks = c(FX, VX, HX0 + seq_along(SHOWN) - 1),
