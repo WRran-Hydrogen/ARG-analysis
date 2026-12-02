@@ -345,6 +345,13 @@ def classify_row_enzymatic(row: dict, flags: dict | None) -> dict:
     return row
 
 
+def is_curated_viral(r: dict) -> bool:
+    """Curated viral SBL: pass_cov65 & pass_fimo_1e5 & viral_qc_pass (viral-evidence QC,
+    scripts/hpc/02_genomic_context/05_viral_evidence_qc.py; rows without the column pass)."""
+    return (as_bool(r.get("pass_cov65")) and as_bool(r.get("pass_fimo_1e5"))
+            and str(r.get("viral_qc_pass", "True")) != "False")
+
+
 def update_catalog(tsv_path: Path, flags_by_fam: dict[str, dict[str, dict]], is_bacterial: bool = False) -> list[dict]:
     """Read catalog TSV, re-evaluate enzymatic classification, and write back preserving columns."""
     with open(tsv_path, "r", encoding="utf-8", newline="") as fh:
@@ -396,13 +403,13 @@ def update_phase1_summary(v_rows: list[dict], b_rows: list[dict]) -> None:
         v_sbl = sum(
             1 for r in v_rows
             if r["winning_acc"] in accs
-            and as_bool(r["pass_cov65"]) and as_bool(r["pass_fimo_1e5"])
+            and is_curated_viral(r)
             and r["functional_tier"] == "Putative_Hydrolytic_BetaLactamase"
         )
         v85_sbl = sum(
             1 for r in v_rows
             if r["winning_acc"] in accs
-            and as_bool(r["pass_cov65"]) and as_bool(r["pass_fimo_1e5"])
+            and is_curated_viral(r)
             and as_bool(r["in_viral_nr85_rep"])
             and r["functional_tier"] == "Putative_Hydrolytic_BetaLactamase"
         )
@@ -437,18 +444,19 @@ def update_phase1_summary(v_rows: list[dict], b_rows: list[dict]) -> None:
 
 
 def export_viral_verification_table(v_rows: list[dict]) -> None:
-    """Write dedicated 4,203-row strict viral enzymatic verification table."""
+    """Write the strict viral enzymatic verification table (curated rows that pass the viral-evidence QC)."""
     cols = [
         "uid", "source", "winning_acc", "viral_origin_tier", "seq_len", "hmm_cov",
         "in_viral_nr85_rep", "viral_cluster_size",
         "motif1_SXXK_hmm", "motif2_class", "motif3_KTG_hmm", "has_omega_E166",
         "best_card_hit", "card_gene_family", "card_pident", "card_cov",
         "functional_tier", "enzymatic_validation_class", "functional_evidence", "domain_architecture",
+        "viral_qc_pass",
     ]
     strict_rows = [
         {c: r.get(c, "") for c in cols}
         for r in v_rows
-        if as_bool(r.get("pass_cov65")) and as_bool(r.get("pass_fimo_1e5"))
+        if is_curated_viral(r)
     ]
     out_p = C1_DIR / "Viral_Enzymatic_Function_Verification_2026.tsv"
     with open(out_p, "w", encoding="utf-8", newline="") as fh:
@@ -592,7 +600,7 @@ def main() -> int:
     update_phase1_summary(v_rows, b_rows)
     export_viral_verification_table(v_rows)
 
-    strict_v = [r for r in v_rows if as_bool(r["pass_cov65"]) and as_bool(r["pass_fimo_1e5"])]
+    strict_v = [r for r in v_rows if is_curated_viral(r)]
     print("  Strict curated viral breakdown (n=%d):" % len(strict_v))
     for (fam, ft, vc), cnt in sorted(Counter((r["winning_acc"], r["functional_tier"], r["enzymatic_validation_class"]) for r in strict_v).items()):
         print(f"    {fam:8s} | {ft:34s} | {vc:34s} -> {cnt}")

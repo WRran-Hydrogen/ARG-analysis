@@ -1402,7 +1402,7 @@ def write_summary_report(
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     vcat = pd.read_csv(VIRAL_CAT, sep="\t", low_memory=False)
-    v26 = vcat[vcat["pass_cov65"] & vcat["pass_fimo_1e5"]].copy()
+    v26 = vcat[vcat["pass_cov65"] & vcat["pass_fimo_1e5"] & (vcat["viral_qc_pass"].astype(str) != "False")].copy()
     v26["uvig"] = v26["uid"].astype(str).str.split("|").str[0]
     v26["uid_key"] = v26["uid"].astype(str).str.replace("|", "__", regex=False)
     v26 = v26.drop_duplicates("uid").reset_index(drop=True)

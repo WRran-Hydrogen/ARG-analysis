@@ -301,7 +301,7 @@ build_merged_metadata <- function() {
            n_genomad_hallmark_in_region, flanked_genomad_hallmark_both, viral_mge_context)
 
   v_df <- v_raw |>
-    filter(as_bool(pass_cov65), as_bool(pass_fimo_1e5)) |>
+    filter(as_bool(pass_cov65), as_bool(pass_fimo_1e5), as.character(viral_qc_pass) != "False") |>
     left_join(v_mge, by = "uid") |>
     mutate(
       origin = "Viral",

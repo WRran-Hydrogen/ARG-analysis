@@ -85,7 +85,8 @@ def read_fasta(path: Path) -> dict[str, str]:
 
 # ---- groups ------------------------------------------------------------------------
 cat = pd.read_csv(CAT, sep="\t", low_memory=False)
-v = cat[(cat["pfam_category"] == "focal_PF00905") & is_true(cat["pass_cov65"]) & is_true(cat["pass_fimo_1e5"])].copy()
+v = cat[(cat["pfam_category"] == "focal_PF00905") & is_true(cat["pass_cov65"]) & is_true(cat["pass_fimo_1e5"])
+        & (cat["viral_qc_pass"].astype(str) != "False")].copy()  # viral-evidence QC
 SET_ASIDE = v["enzymatic_validation_class"].isin(["Verified_Hydrolytic_SBL", "Candidate_Divergent_SBL", "BlaR1_Sensor_Receptor"])
 set_aside = v.loc[SET_ASIDE, "enzymatic_validation_class"].value_counts().to_dict()
 set_aside_uids = set(v.loc[SET_ASIDE, "uid"])

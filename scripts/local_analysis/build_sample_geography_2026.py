@@ -207,7 +207,8 @@ def main() -> None:
                                + geo.loc[has, "longitude"].round(2).map("{:.2f}".format))
 
     cat = pd.read_csv(VIRAL_CAT, sep="\t", low_memory=False, dtype={"uid": str})
-    cur = cat[(cat["pass_cov65"] == True) & (cat["pass_fimo_1e5"] == True)].drop_duplicates("uid").copy()  # noqa: E712
+    cur = cat[(cat["pass_cov65"] == True) & (cat["pass_fimo_1e5"] == True)  # noqa: E712
+              & (cat["viral_qc_pass"].astype(str) != "False")].drop_duplicates("uid").copy()  # viral-evidence QC
     is_img = cur["source"] == "IMG_VR"
     cur["taxon_oid"] = np.where(is_img, cur["uid"].str.split("|").str[1], cur["uid"].str.split("_").str[1])
     for fam in FAMILIES:

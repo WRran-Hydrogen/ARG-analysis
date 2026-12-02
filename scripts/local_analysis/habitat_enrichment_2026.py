@@ -249,7 +249,8 @@ def counts(df: pd.DataFrame) -> pd.DataFrame:
 
 def main() -> None:
     cat = pd.read_csv(VIRAL_CAT, sep="\t", low_memory=False)
-    cur = cat[(cat["pass_cov65"] == True) & (cat["pass_fimo_1e5"] == True)].drop_duplicates("uid").copy()  # noqa: E712
+    cur = cat[(cat["pass_cov65"] == True) & (cat["pass_fimo_1e5"] == True)  # noqa: E712
+              & (cat["viral_qc_pass"].astype(str) != "False")].drop_duplicates("uid").copy()  # viral-evidence QC
     cur["uvig"] = cur["uid"].astype(str).str.split("|").str[0]
     fam_by_uvig = cur.groupby("uvig")["winning_acc"].agg(lambda s: set(s))
     src = cur.groupby("uvig")["source"].first()

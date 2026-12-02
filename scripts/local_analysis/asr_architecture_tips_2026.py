@@ -19,6 +19,10 @@ fusion partner to the contig break and its architecture is unknown: it is flagge
 data by scripts/hpc/06_asr/asr_architecture.R (equal tip likelihood for every state, no state change counted on its
 terminal branch) and left out of the architecture-labelled HyPhy sets. Partial tips with a detected fusion partner keep
 their state. edge_truncated (gene ends within EDGE_BP of a contig end) is kept for reference only.
+Viral-evidence QC (2026-12-02): a viral tip that fails viral_qc_pass in the catalog
+(scripts/hpc/02_genomic_context/05_viral_evidence_qc.py) is flagged qc_exclude and also asr_exclude, so it is missing
+data in the same way (its architecture is not used, no change on its terminal branch is counted, the node numbering of
+the tree is kept). It keeps domain Viral, so it neither splits nor creates an all-viral clade on its own.
 
 Output: results/reanalysis_2026/06_structure_and_ecology/asr_architecture/<family>_tip_states.tsv
 """
@@ -86,16 +90,19 @@ def main() -> None:
                     edge = state == "SBL_only" and min(d5, d3) < EDGE_BP
                 except (TypeError, ValueError):
                     pass
+            qc = viral and str(rec.get("viral_qc_pass", "True")) == "False"
+            part = viral and state == "SBL_only" and partial != ""
             rows.append({"tip": t, "domain": "Viral" if viral else "Bacterial", "state": state,
                          "architecture_class": cls, "co_domains": codom, "edge_truncated": edge,
-                         "partial_orf": partial, "asr_exclude": viral and state == "SBL_only" and partial != ""})
+                         "partial_orf": partial, "qc_exclude": qc, "asr_exclude": part or qc,
+                         "asr_exclude_reason": ";".join([x for x, f in (("partial_orf", part), ("viral_qc", qc)) if f])})
         df = pd.DataFrame(rows)
         df.to_csv(OUT / f"{fam}_tip_states.tsv", sep="\t", index=False)
         print(fam, len(df), "tips")
         print(pd.crosstab(df["state"], df["domain"]).to_string())
         print("  viral SBL_only near a contig end:", int(df["edge_truncated"].sum()),
               "| partial ORFs (all states):", int((df["partial_orf"] != "").sum()),
-              "| excluded from ASR (partial SBL_only):", int(df["asr_exclude"].sum()))
+              "| excluded from ASR:", int(df["asr_exclude"].sum()), "(viral QC:", int(df["qc_exclude"].sum()), ")")
 
 
 if __name__ == "__main__":

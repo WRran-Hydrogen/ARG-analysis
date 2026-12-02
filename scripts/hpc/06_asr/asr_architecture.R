@@ -13,6 +13,7 @@
 #         the contig end) are missing data: equal prior probability for every state, which leaves the likelihood of
 #         the rest of the tree exactly as if the tip were pruned, and no state change on their terminal branch is
 #         counted. Keeping them in the tree keeps the node numbering of the mapped tree that downstream sets use.
+#         Viral tips that fail the viral-evidence QC (qc_exclude, also flagged asr_exclude) are missing data the same way.
 #         The hidden-partner sensitivity run is scripts/local_analysis/asr_rescan_sensitivity_2026.R.
 # Every state change of every map is located on its branch; a change is "within a viral clade" when all tips
 # below the branch are viral. For each maximal all-viral clade carrying a fused tip, the posterior state of its
@@ -56,8 +57,9 @@ po <- reorder(tr, "postorder")$edge
 for (i in seq_len(nrow(po))) all_viral[po[i, 1]] <- all_viral[po[i, 1]] && all_viral[po[i, 2]]
 viral_below <- all_viral[tr$edge[, 2]]
 parent_of <- integer(nN); parent_of[tr$edge[, 2]] <- tr$edge[, 1]
-msg("%s: %d tips (%d viral), %d states; %d partial-ORF SBL_only tips as missing data", fam, nT,
-    sum(tp$domain == "Viral"), length(states), sum(excl))
+qcx <- if ("qc_exclude" %in% names(tp)) tp$qc_exclude %in% c(TRUE, "True", "TRUE") else rep(FALSE, nT)
+msg("%s: %d tips (%d viral), %d states; %d tips as missing data (%d viral QC)", fam, nT,
+    sum(tp$domain == "Viral"), length(states), sum(excl), sum(qcx))
 
 fits <- lapply(MODELS, function(m) { msg("fitMk %s", m); fitMk(tr, pm, model = m, pi = "fitzjohn") })
 aic <- data.frame(model = MODELS, logLik = sapply(fits, function(f) as.numeric(logLik(f))),
@@ -125,7 +127,7 @@ cand <- which(all_viral & seq_len(nN) != nT + 1)
 maximal <- cand[!all_viral[parent_of[cand]]]
 orig <- do.call(rbind, lapply(maximal, function(nd) {
   tips <- if (nd <= nT) nd else match(extract.clade(tr, nd)$tip.label, tr$tip.label)
-  tst <- ifelse(excl[tips], "Partial_ORF_missing", as.character(x[tips])); fused <- intersect(unique(tst), FUSED)
+  tst <- ifelse(qcx[tips], "QC_excluded", ifelse(excl[tips], "Partial_ORF_missing", as.character(x[tips]))); fused <- intersect(unique(tst), FUSED)
   if (!length(fused)) return(NULL)
   stem <- parent_of[nd]
   p_node <- function(n) if (n <= nT) setNames(as.numeric(states == as.character(x[n])), states) else ace[as.character(n), ]
@@ -144,7 +146,7 @@ write.table(rbind(tr_primary, tr_sens), file.path(OUT, paste0(fam, "_transitions
 
 rep <- c(sprintf("--- %s: %d tips (%d viral); %d stochastic maps ---", fam, nT, sum(tp$domain == "Viral"), NSIM),
          paste(capture.output(print(table(tp$state, tp$domain))), collapse = "\n"),
-         sprintf("Partial-ORF SBL_only tips treated as missing data: %d", sum(excl)),
+         sprintf("Tips treated as missing data: %d (partial-ORF SBL_only %d, viral QC %d)", sum(excl), sum(excl & !qcx), sum(qcx)),
          sprintf("Model fit (AIC): %s; best = %s", paste(sprintf("%s %.1f", aic$model, aic$AIC), collapse = ", "), best),
          "Gains of fused states (primary run; mean [95%] total / mean within viral clades):")
 for (s in intersect(FUSED, states)) {

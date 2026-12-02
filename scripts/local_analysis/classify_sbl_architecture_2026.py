@@ -71,6 +71,7 @@ def main() -> None:
     modules = dict(pd.read_csv(MODULE_MAP, sep="\t")[["acc", "module"]].itertuples(index=False))
     cat = pd.read_csv(VIRAL_CAT, sep="\t", low_memory=False)
     cur = cat[(cat["pass_cov65"] == True) & (cat["pass_fimo_1e5"] == True)  # noqa: E712
+              & (cat["viral_qc_pass"].astype(str) != "False")  # viral-evidence QC (05_viral_evidence_qc.py)
               & cat["winning_acc"].isin(FAMILIES)].drop_duplicates("uid").copy()
     res = [classify(f, a, e, modules) for f, a, e in
            zip(cur["winning_acc"], cur["domain_architecture"].fillna(""), cur["enzymatic_validation_class"].fillna(""))]
