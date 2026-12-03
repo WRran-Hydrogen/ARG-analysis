@@ -1,0 +1,21 @@
+group	motif2_form	motif3_form	n	unit
+A	YxN	KxG	1	nr85_rep
+B1	SxN	HxG	1	nr85_rep
+B1	YxN	HxG	20	nr85_rep
+B1	Yx[non-N]	HxG	1	nr85_rep
+B1	Yx[non-N]	other	2	nr85_rep
+PF00144 domain-only	SxN	gap	3	nr85_rep
+PF00144 domain-only	SxN	other	1	nr85_rep
+PF00144 domain-only	YxN	HxG	96	nr85_rep
+PF00144 domain-only	YxN	KxG	3	nr85_rep
+PF00144 domain-only	YxN	WxG	24	nr85_rep
+PF00144 domain-only	YxN	gap	30	nr85_rep
+PF00144 domain-only	YxN	other	34	nr85_rep
+PF00144 domain-only	Yx[non-N]	HxG	28	nr85_rep
+PF00144 domain-only	Yx[non-N]	KxG	1	nr85_rep
+PF00144 domain-only	Yx[non-N]	WxG	36	nr85_rep
+PF00144 domain-only	Yx[non-N]	gap	11	nr85_rep
+PF00144 domain-only	Yx[non-N]	other	65	nr85_rep
+PF00144 domain-only	other	HxG	1	nr85_rep
+PF00144 domain-only	other	WxG	1	nr85_rep
+PF00144 domain-only	other	other	3	nr85_rep

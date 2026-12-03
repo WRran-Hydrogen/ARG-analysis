@@ -32,10 +32,15 @@
 #                                     lytic fusion also B1 but of mixed origin (fused in bacteria too)
 #          Path B2  PBP capture       complete PBP, captured intact (24 all-viral clades with a
 #                                     Complete_PBP stem), modules lost inside viral clades
-#          Unresolved                 SBL domain only
+#          Unresolved                 SBL domain only, split into PF00144 domain-only, PF00905
+#                                     pseudo-PBP / domain-only and PF13354 single-domain (sequence
+#                                     count and active-site motifs only; one pooled ASR state)
 #        Paths come from the path column of Architecture_Class_Evidence_Matrix_2026.tsv
 #        (validate_architecture_classes_2026.py). Neighbour-gene cells compare each class with the
-#        other viral SBL classes pooled (rest), not with bacteria. KTG is computed for PF00905 /
+#        other viral SBL classes pooled (rest), not with bacteria. Active site: SxxK, motif 2 and KTG.
+#        Motif 2 is the share with the family's canonical form (SxN PF13354 / PF00905, YxN PF00144,
+#        SxV class D), with the non-canonical share as an orange bar (Architecture_Class_Motif2_
+#        PerProtein_2026.tsv, architecture_motif2_states_2026.py). KTG is computed for PF00905 /
 #        PF13354 only; the PF00144 bacterial relatives rarely carry a canonical KTG (share computed
 #        from Architecture_Class_Motif_Retention_2026.tsv).
 #
@@ -768,79 +773,143 @@ pKey <- ggplot() +
   theme(plot.margin = margin(2, 4, 2, 6))
 
 # ---- Panel D: three fates - Path A (hitchhiking), B1 (virion co-option), B2 (PBP capture) -----------------
+# Rows: the four classes on a path and the three Unresolved (SBL domain only) subgroups. Subgroup rows carry the
+# sequence count and the active-site motifs only: SBL domain only is one pooled ASR state, so its gains, losses and
+# tree tips are not split by family, and no neighbour-gene test is given per subgroup.
 EV_STATE <- c("Hydrolytic SBL" = "Hydrolytic", "Virion fusion" = "Virion_fusion",
               "Envelope-binding / lytic fusion" = "Surface_lysis_fusion", "Complete PBP" = "Complete_PBP",
               "SBL domain only" = "SBL_only")
-C_ROWS <- c("Hydrolytic", "Virion_fusion", "Surface_lysis_fusion", "Complete_PBP", "SBL_only")
-NC <- length(C_ROWS)
+C_ROWS <- c("Hydrolytic", "Virion_fusion", "Surface_lysis_fusion", "Complete_PBP")
+SUBG <- c("PF00144 domain-only", "PF00905 pseudo-PBP / domain-only", "PF13354 single-domain")
+SUBG_LAB <- c("PF00144 domain-only", "PF00905 pseudo-PBP /\ndomain-only", "PF13354 single-domain")
+NC <- length(C_ROWS) + length(SUBG)
 ev <- read_tsv(file.path(ECO, "Architecture_Class_Evidence_Matrix_2026.tsv"), show_col_types = FALSE) %>%
-  mutate(state = EV_STATE[class5], y = NC + 1 - match(state, C_ROWS))
-stopifnot(!anyNA(ev$y), nrow(ev) == NC)
+  mutate(state = EV_STATE[class5])
+stopifnot(!anyNA(ev$state), nrow(ev) == 5)
+ev_c <- ev %>% filter(state %in% C_ROWS) %>% mutate(y = NC + 1 - match(state, C_ROWS))
+# Motif 2 (architecture_motif2_states_2026.py): canonical form by family (SxN PF13354 / PF00905, YxN PF00144; SxV
+# for the class D hydrolytic PF00905), read at the HMM core columns of the ASR codon alignments; viral nr85 reps.
+# Reps without an aligned motif (not tips of the ASR tree) are left out of the motif 2 denominator.
+m2pp <- read_tsv(file.path(ECO, "Architecture_Class_Motif2_PerProtein_2026.tsv"), show_col_types = FALSE)
+m2_sum <- function(d) d %>% filter(nr85_rep) %>%
+  summarise(n_inf = sum(!motif2_state %in% c("partial", "not_aligned")),
+            n_can = sum(canonical), n_na = sum(motif2_state %in% c("partial", "not_aligned")),
+            n_missing = sum(motif2_state == "missing"))
+m2_c <- m2pp %>% filter(class5 %in% names(EV_STATE)[1:4]) %>% group_by(class5) %>% m2_sum() %>%
+  mutate(state = EV_STATE[class5])
+m2_s <- m2pp %>% filter(group %in% SUBG) %>% group_by(group) %>% m2_sum()
+sub_rows <- m2pp %>% filter(group %in% SUBG) %>% group_by(group, family) %>%
+  summarise(n_seq = n(), n_rep = sum(nr85_rep), pct_SxxK = 100 * mean(catalogue_motif1_SxxK[nr85_rep]),
+            pct_KTG = 100 * mean(catalogue_motif3_KTG[nr85_rep]), .groups = "drop") %>%
+  left_join(m2_s, by = "group") %>%
+  mutate(y = NC + 1 - length(C_ROWS) - match(group, SUBG), lab = SUBG_LAB[match(group, SUBG)],
+         ktg_ok = family %in% c("PF00905", "PF13354"))
+stopifnot(nrow(sub_rows) == 3, sum(sub_rows$n_seq) == ev$n_viral_sequences[ev$state == "SBL_only"],
+          sum(sub_rows$n_rep) == ev$n_viral_nr85[ev$state == "SBL_only"])
+ev_c <- ev_c %>% left_join(m2_c %>% select(-class5), by = "state")
+# SxxK of the class rows recomputed from the per-protein table must equal the evidence matrix
+chk <- m2pp %>% filter(nr85_rep, class5 %in% names(EV_STATE)[1:4]) %>% group_by(class5) %>%
+  summarise(p = round(100 * mean(catalogue_motif1_SxxK), 1)) %>% mutate(state = EV_STATE[class5])
+stopifnot(all.equal(chk$p[match(ev_c$state, chk$state)], ev_c$pct_SxxK_viral))
+m2_lab <- function(can, inf) ifelse(inf > 0, sprintf("%.0f%%", 100 * can / inf), "n/a")
 star <- function(q) case_when(q < 0.001 ~ "***", q < 0.01 ~ "**", q < 0.05 ~ "*", TRUE ~ "")
-CX <- 6.15 + c(0, 1.05, 2.25, 3.55, 4.75, 5.91, 7.2, 8.25)
-CW <- c(0.96, 0.96, 1.28, 1.18, 0.96, 1.18, 0.96, 0.96)
+CX <- 5.95 + c(0, 1.02, 2.2, 3.47, 4.58, 5.62, 6.80, 8.05, 9.06)
+CW <- c(0.94, 0.94, 1.26, 1.13, 0.94, 1.0, 1.16, 0.94, 0.94)
 cells <- bind_rows(
-  ev %>% transmute(y, k = 1, val = NA_real_, lab = sprintf("%.1f", asr_gains)),
-  ev %>% transmute(y, k = 2, val = 100 * asr_share_gains_within_viral_clades, lab = sprintf("%.0f%%", val)),
-  ev %>% transmute(y, k = 3, val = NA_real_, lab = sprintf("%.1f (%.1f)", asr_losses, asr_losses_within_viral_clades)),
-  ev %>% transmute(y, k = 4, val = 100 * tips_viral / (tips_viral + tips_bacterial),
-                   lab = sprintf("%s / %s", comma(tips_viral), comma(tips_bacterial))),
-  ev %>% transmute(y, k = 5, val = pct_SxxK_viral, lab = sprintf("%.0f%%", val)),
-  ev %>% transmute(y, k = 6, val = pct_KTG_viral, lab = sprintf("%.0f%% (%d)", val, n_KTG_informative_viral)),
-  ev %>% transmute(y, k = 7, val = pct_virion_structure_neighbour,
-                   lab = sprintf("%.0f%%%s", val, star(BH_q_virion_structure_neighbour))),
-  ev %>% transmute(y, k = 8, val = pct_lysis_neighbour, lab = sprintf("%.0f%%%s", val, star(BH_q_lysis_neighbour)))
+  ev_c %>% transmute(y, k = 1, val = NA_real_, lab = sprintf("%.1f", asr_gains)),
+  ev_c %>% transmute(y, k = 2, val = 100 * asr_share_gains_within_viral_clades, lab = sprintf("%.0f%%", val)),
+  ev_c %>% transmute(y, k = 3, val = NA_real_, lab = sprintf("%.1f (%.1f)", asr_losses, asr_losses_within_viral_clades)),
+  ev_c %>% transmute(y, k = 4, val = 100 * tips_viral / (tips_viral + tips_bacterial),
+                     lab = sprintf("%s / %s", comma(tips_viral), comma(tips_bacterial))),
+  ev_c %>% transmute(y, k = 5, val = pct_SxxK_viral, lab = sprintf("%.0f%%", val)),
+  ev_c %>% transmute(y, k = 6, val = 100 * n_can / n_inf, lab = m2_lab(n_can, n_inf)),
+  ev_c %>% transmute(y, k = 7, val = pct_KTG_viral, lab = sprintf("%.0f%% (%d)", val, n_KTG_informative_viral)),
+  ev_c %>% transmute(y, k = 8, val = pct_virion_structure_neighbour,
+                     lab = sprintf("%.0f%%%s", val, star(BH_q_virion_structure_neighbour))),
+  ev_c %>% transmute(y, k = 9, val = pct_lysis_neighbour, lab = sprintf("%.0f%%%s", val, star(BH_q_lysis_neighbour))),
+  sub_rows %>% transmute(y, k = 5, val = pct_SxxK, lab = sprintf("%.0f%%", val)),
+  sub_rows %>% transmute(y, k = 6, val = 100 * n_can / n_inf, lab = m2_lab(n_can, n_inf)),
+  sub_rows %>% transmute(y, k = 7, val = ifelse(ktg_ok, pct_KTG, NA_real_),
+                         lab = ifelse(ktg_ok, sprintf("%.0f%% (%d)", pct_KTG, n_rep), "n/a"))
 ) %>%
   mutate(x = CX[k], w = CW[k], txt = ifelse(!is.na(val) & val > 60, "white", "grey10"))
-C_HEAD <- tibble(k = 1:8, lab = c("Gains", "Gains inside\nviral clades", "Losses (inside\nviral clades)",
-                                  "Viral / bacterial", "SxxK", "KTG (n)", "Virion-structure\ngene", "Lysis\ngene")) %>%
+# motif 2: non-canonical (nc) reps as an orange bar along the bottom of the cell (width = nc share of the assessable
+# reps) and a second line with their number; reps with no aligned motif (n/a) are named in the footnote
+m2_note <- bind_rows(ev_c %>% transmute(y, n_can, n_inf, n_na), sub_rows %>% transmute(y, n_can, n_inf, n_na)) %>%
+  filter(n_inf - n_can > 0) %>%
+  mutate(lab = sprintf("%d nc", n_inf - n_can), share = (n_inf - n_can) / n_inf,
+         txt = ifelse(100 * n_can / n_inf > 60, "white", "grey10"))
+N_NA <- sub_rows %>% filter(n_na > 0) %>% arrange(desc(y))
+stopifnot(sum(ev_c$n_na) == 0)
+cells <- cells %>% mutate(ylab = ifelse(k == 6 & y %in% m2_note$y, y + 0.1, y))
+C_HEAD <- tibble(k = 1:9, lab = c("Gains", "Gains inside\nviral clades", "Losses (inside\nviral clades)",
+                                  "Viral / bacterial", "SxxK", "Motif 2", "KTG (n)", "Virion-structure\ngene",
+                                  "Lysis\ngene")) %>%
   mutate(x = CX[k])
 C_GROUP <- tibble(lab = c("Ancestral-state reconstruction", "Tree tips", "Active site", "Neighbours (vs rest)"),
-                  x1 = CX[c(1, 4, 5, 7)] - CW[c(1, 4, 5, 7)] / 2, x2 = CX[c(3, 4, 6, 8)] + CW[c(3, 4, 6, 8)] / 2)
+                  x1 = CX[c(1, 4, 5, 8)] - CW[c(1, 4, 5, 8)] / 2, x2 = CX[c(3, 4, 7, 9)] + CW[c(3, 4, 7, 9)] / 2)
 ORIGIN <- c("Hydrolytic" = "Acquired intact from host;\nno gain inside viral clades",
             "Virion_fusion" = "Fused after capture; virus-only,\nrarely lost",
             "Surface_lysis_fusion" = "Independent fusions in bacteria\nand viruses",
-            "Complete_PBP" = "Captured intact; modules lost\ninside viral clades",
-            "SBL_only" = "Mixed: stand-alone and trimmed PBPs\n(partial ORFs not coded)")
-PATHS <- tibble(lab = c("Path A:\nHitchhiking", "Path B1:\nVirion\nco-option", "Path B2:\nPBP capture", "Unresolved"),
-                y1 = c(NC, NC - 2, NC - 3, 1), y2 = c(NC, NC - 1, NC - 3, 1))
+            "Complete_PBP" = "Captured intact; modules lost\ninside viral clades")
+YU <- range(sub_rows$y)
+PATHS <- tibble(lab = c("Path A:\nHitchhiking", "Path B1:\nVirion\nco-option", "Path B2:\nPBP capture", "Unresolved:\nSBL domain\nonly"),
+                y1 = c(NC, NC - 2, NC - 3, YU[1]), y2 = c(NC, NC - 1, NC - 3, YU[2]))
 # KTG note: computed for PF00905 / PF13354 only; PF00144 bacterial relatives (nr85, all classes) rarely carry KTG
 mret <- read_tsv(file.path(ECO, "Architecture_Class_Motif_Retention_2026.tsv"), show_col_types = FALSE) %>%
   filter(unit == "nr85_rep", family == "PF00144", domain == "Bacterial")
 KTG_B144 <- sum(mret$n * mret$pct_motif3_KTG) / sum(mret$n)
 KTG_BREF <- unique(ev$pct_KTG_bacterial_same_families)
 stopifnot(length(KTG_BREF) == 1)
-OX <- CX[8] + CW[8] / 2 + 0.6
+OX <- CX[9] + CW[9] / 2 + 0.45
 ccol <- c(STATE_COL); ccol[["SBL_only"]] <- "#BDBDBD"
+NCOL <- "#B35806"
+row_lab <- bind_rows(
+  ev_c %>% transmute(y, fill = ccol[state],
+                     lab = paste0(sprintf("%s (%s)", STATE_LAB[state], comma(n_viral_sequences)),
+                                  ifelse(state == "Surface_lysis_fusion", "\nB1, mixed origin", ""))),
+  sub_rows %>% transmute(y, fill = ccol[["SBL_only"]], lab = sprintf("%s (%s)", lab, comma(n_seq)))
+)
 
 pD <- ggplot() +
   annotate("rect", xmin = -Inf, xmax = Inf, ymin = NC - 2.5, ymax = NC - 0.5, fill = "grey96") +
   geom_segment(data = PATHS, aes(x = 1.4, xend = 1.4, y = y1 - 0.38, yend = y2 + 0.38), linewidth = 0.5, colour = "grey30") +
   geom_text(data = PATHS, aes(x = 1.25, y = (y1 + y2) / 2, label = lab), hjust = 1, size = 1.95, lineheight = 0.85,
             fontface = "bold", colour = "grey20") +
-  geom_point(data = ev, aes(x = 1.7, y = y), shape = 22, size = 2.6, stroke = 0.3, fill = ccol[ev$state], colour = "grey30") +
-  geom_text(data = ev, aes(x = 1.95, y = y, label = paste0(sprintf("%s (%s)", STATE_LAB[state], comma(n_viral_sequences)),
-                                                  ifelse(state == "Surface_lysis_fusion", "\nB1, mixed origin", ""))),
-            hjust = 0, size = 1.98, lineheight = 0.85) +
+  geom_point(data = row_lab, aes(x = 1.62, y = y), shape = 22, size = 2.6, stroke = 0.3, fill = row_lab$fill, colour = "grey30") +
+  geom_text(data = row_lab, aes(x = 1.85, y = y, label = lab), hjust = 0, size = 1.98, lineheight = 0.85) +
+  annotate("text", x = (CX[1] - CW[1] / 2 + CX[4] + CW[4] / 2) / 2, y = mean(YU), size = 1.75, colour = "grey40",
+           fontface = "italic", lineheight = 0.9,
+           label = sprintf(paste0("One pooled ASR state:\n%.1f gains, %.0f%% inside viral clades;\n",
+                                  "gains, losses and tips not split by family"),
+                           ev$asr_gains[ev$state == "SBL_only"], 100 * ev$asr_share_gains_within_viral_clades[ev$state == "SBL_only"])) +
   # Use geom_rect instead of variable-width geom_tile to avoid pixel-grid cyan/blue border rendering artifacts
   geom_rect(data = cells, aes(xmin = x - w / 2, xmax = x + w / 2, ymin = y - 0.42, ymax = y + 0.42, fill = val),
             colour = "white", linewidth = 0.45) +
-  geom_text(data = cells, aes(x, y, label = lab), colour = cells$txt, size = 1.82) +
+  geom_text(data = cells, aes(x, ylab, label = lab), colour = cells$txt, size = 1.82) +
+  geom_rect(data = m2_note, aes(xmin = CX[6] - CW[6] / 2, xmax = CX[6] - CW[6] / 2 + share * CW[6], ymin = y - 0.42,
+                                ymax = y - 0.31), fill = NCOL, colour = NA) +
+  geom_text(data = m2_note, aes(x = CX[6], y = y - 0.17, label = lab), colour = m2_note$txt, size = 1.5) +
   geom_text(data = C_HEAD, aes(x, NC + 0.62, label = lab), size = 1.72, lineheight = 0.85, vjust = 0, colour = "grey15") +
   geom_segment(data = C_GROUP, aes(x = x1 + 0.03, xend = x2 - 0.03, y = NC + 1.32, yend = NC + 1.32), linewidth = 0.35) +
   geom_text(data = C_GROUP, aes(x = (x1 + x2) / 2, y = NC + 1.4, label = lab), size = 1.9, fontface = "bold", vjust = 0) +
   annotate("text", x = OX, y = NC + 1.4, label = "Inferred origin", hjust = 0, vjust = 0, size = 1.9, fontface = "bold") +
-  geom_text(data = ev, aes(x = OX, y = y, label = ORIGIN[state]), hjust = 0, size = 1.78, lineheight = 0.85, colour = "grey15") +
+  geom_text(data = ev_c, aes(x = OX, y = y, label = ORIGIN[state]), hjust = 0, size = 1.78, lineheight = 0.85, colour = "grey15") +
+  annotate("text", x = OX, y = mean(YU), hjust = 0, size = 1.78, lineheight = 0.85, colour = "grey15",
+           label = "Mixed: stand-alone SBLs and\ntrimmed PBPs (partial ORFs\nnot coded)") +
   scale_fill_gradient(low = "#F3F5F9", high = "#3E5C8A", limits = c(0, 100), oob = squish, na.value = "grey93", guide = "none") +
   geom_rect(data = tibble(x = CX[1] - 0.45 + seq(0, 1.9, length.out = 21), v = seq(0, 100, 5)),
-            aes(xmin = x - 0.05, xmax = x + 0.05, ymin = 0.02, ymax = 0.22, fill = v), colour = NA) +
-  annotate("text", x = CX[1] - 0.45 + c(0, 1.9), y = -0.06, label = c("0%", "100%"), size = 1.65, vjust = 1) +
-  annotate("text", x = CX[1] + 1.95, y = 0.12, hjust = 0, size = 1.65, colour = "grey25", lineheight = 0.9,
-           label = sprintf(paste0("Active site & neighbour genes: viral nr85 reps. KTG for PF00905/PF13354 only (bacterial homologues ",
-                                  "%.0f%%);\nPF00144 bacterial relatives lack canonical KTG (%.1f%%). ",
-                                  "Neighbour genes within 5 ORFs each side;\n* q < 0.05, ** < 0.01, *** < 0.001 vs the other viral ",
-                                  "SBL classes pooled (rest), not bacteria"), KTG_BREF, KTG_B144)) +
-  coord_cartesian(xlim = c(0, OX + 3.95), ylim = c(-0.32, NC + 1.85), clip = "off", expand = FALSE) +
+            aes(xmin = x - 0.05, xmax = x + 0.05, ymin = 0.0, ymax = 0.2, fill = v), colour = NA) +
+  annotate("text", x = CX[1] - 0.45 + c(0, 1.9), y = -0.08, label = c("0%", "100%"), size = 1.65, vjust = 1) +
+  annotate("text", x = CX[1] + 1.95, y = 0.42, hjust = 0, vjust = 1, size = 1.65, colour = "grey25", lineheight = 0.9,
+           label = sprintf(paste0("Active site & neighbour genes: viral nr85 reps. Motif 2: share with the family's canonical form ",
+                                  "(SxN PF13354 / PF00905,\nYxN PF00144, SxV class D OXA); orange bar and nc: non-canonical reps; ",
+                                  "%s Unresolved reps (top to bottom) without\nan aligned motif are left out. ",
+                                  "KTG for PF00905 / PF13354 only (bacterial homologues %.0f%%); PF00144 bacterial relatives\n",
+                                  "lack canonical KTG (%.1f%%). Neighbour genes within 5 ORFs each side; ",
+                                  "* q < 0.05, ** < 0.01, *** < 0.001 vs the other viral SBL\nclasses pooled (rest), not bacteria"),
+                           paste(N_NA$n_na, collapse = " / "), KTG_BREF, KTG_B144)) +
+  coord_cartesian(xlim = c(0, OX + 3.25), ylim = c(-1.0, NC + 1.85), clip = "off", expand = FALSE) +
   theme_void(base_size = 8.5) +
   theme(plot.tag = element_text(size = 12, face = "bold"), plot.margin = margin(2, 4, 2, 2))
 
@@ -864,6 +933,6 @@ rows <- lapply(1:3, function(i)
                   theme(plot.tag = element_blank())) + labs(tag = LETTERS[i]) + tag_in)
 fig2 <- wrap_plots(
   c(rows, list(wrap_elements(full = pKey), wrap_elements(full = pD + labs(tag = "D") + tag_in))),
-  ncol = 1, heights = c(1.00, 0.93, 0.93, 0.30, 0.74)
+  ncol = 1, heights = c(1.00, 0.93, 0.93, 0.30, 0.98)
 )
 save_fig(fig2, file.path(OUT, "Fig2_Architecture_Evolution"), 248)
