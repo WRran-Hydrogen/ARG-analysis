@@ -2,4 +2,4 @@ set_id	family	n_seqs	n_codons	n_recruitment	n_gain	n_recruitment_and_gain	n_cont
 PF00144_Branch	PF00144	93	319	1	6	0	14	0	0	all-viral clade n3035 (SBL only + virion fusion) + 30 nearest bacterial tips	results/reanalysis_2026/05_selection_pressure/branch_sets/PF00144_Branch
 PF13354_Branch	PF13354	54	250	1	2	1	4	0	0	all-viral clade n2375 (virion / envelope fusion) + bacterial sister clade + 10 nearest outer bacterial tips	results/reanalysis_2026/05_selection_pressure/branch_sets/PF13354_Branch
 PF13354_HydroBranch	PF13354	45	254	18	0	0	26	2	0	hitchhiking: viral hydrolytic tips + three nearest bacterial hydrolytic tips each	results/reanalysis_2026/05_selection_pressure/branch_sets/PF13354_HydroBranch
-PF00905_Branch	PF00905	77	287	1	0	0	2	0	0	all-viral complete-PBP clade n3337 + 30 nearest bacterial complete-PBP tips	results/reanalysis_2026/05_selection_pressure/branch_sets/PF00905_Branch
+PF00905_Branch	PF00905	75	287	1	0	0	2	0	0	all-viral complete-PBP clade n3337 + 30 nearest bacterial complete-PBP tips	results/reanalysis_2026/05_selection_pressure/branch_sets/PF00905_Branch

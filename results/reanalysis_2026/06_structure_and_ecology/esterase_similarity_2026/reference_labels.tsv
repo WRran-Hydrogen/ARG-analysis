@@ -1,0 +1,199 @@
+target	class	description	family	ref_set
+bac__1axb_ESCHERICHIA_PF13354	ClassA	class A	PF13354	a_bacterial_catalog
+bac__1blp_STAPHYLOCOCCUS_PF13354	ClassA	class A	PF13354	a_bacterial_catalog
+bac__1bls_P99	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__1bue_ENTEROBACTER_PF13354	ClassA	class A	PF13354	a_bacterial_catalog
+bac__1cef_STREPTOMYCES_PF00144	R61	R61 DD-peptidase (1cef)	PF00144	a_bacterial_catalog
+bac__1ei5_OCHROBACTRUM_PF00144	DAP	D-aminopeptidase (1ei5)	PF00144	a_bacterial_catalog
+bac__1k25_pneumoniae_PF00905	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__1mwr_methicillin_resistant_Staphylococcus_PF00905	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NC_000913_4377814_1_72-420	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NC_002163_273321_1_23-247	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NC_003197_2004516_1_268-607	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NC_004347_854515_1_20-259	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NC_007530_2328589_1_72-286	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NC_014259_2378276_1_43-268	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NC_014330_1472303_1_43-263	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NC_015567_2381456_1_29-376	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NC_015875_400281_1_290-609	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NC_016845_2549406_1_44-261	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_AMXF01000006_19076_1_43-258	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_AP018587_37019_1_327-639	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_AP019631_110606_1_42-260	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_AP022508_394303_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_AP022548_67910_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_AP023069_1463002_1_264-558	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_BOQB01000467_278_1_68-282	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_BOQD01000194_8719_1_68-282	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CABEJC010000013_62_1_47-263	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CABFKH010000018_12594_1_63-277	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CABHWP010000031_89708_1_51-267	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CABHYW010000003_565998_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CABKQE010000002_751685_1_55-263	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CACVAC010000001_838711_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CDBI01000070_65794_1_34-371	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CDBL01000037_3876_1_57-404	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CDBW01000017_123644_1_62-409	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CGBL01000009_130260_1_26-242	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CM014773_6860_1_41-257	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP008782_3079433_1_27-263	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP009787_632468_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP011254_4785903_1_54-270	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP011269_2599615_1_52-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP013912_2765_1_40-256	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP014070_2797373_1_53-269	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP014842_3979607_1_63-277	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP015401_998223_1_40-265	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP017184_417888_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP020000_1708232_1_43-268	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP020046_174211_1_50-267	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP020549_1993513_1_423-661	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP020549_351728_1_290-609	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP020549_388528_1_330-623	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP021520_1453457_1_264-558	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP022046_2756156_1_344-656	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP023665_311659_1_63-277	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP026364_3594417_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP030880_177879_1_43-270	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP031123_4567216_1_48-273	ClassA	class A (PBP-tier)	PF13354	a_bacterial_catalog
+bac__NZ_CP033744_3172497_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP033844_5085488_1_49-265	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP034683_2458035_1_48-273	ClassA	class A (PBP-tier)	PF13354	a_bacterial_catalog
+bac__NZ_CP035997_363335_1_108-322	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP039887_1538868_1_264-558	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP041926_52386_1_50-266	ClassA	class A (PBP-tier)	PF13354	a_bacterial_catalog
+bac__NZ_CP043318_509916_1_12-360	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP043953_2227873_1_34-269	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP044101_648934_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP044483_16685_1_13-251	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP045771_513151_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP045783_210818_1_42-259	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP046293_2268691_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP047349_2037276_1_51-267	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP047366_2417736_1_108-322	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP048784_2400013_1_29-376	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP049019_1752552_1_92-306	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP049362_1980439_1_43-258	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP050150_4446516_1_40-377	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP059494_2786875_1_66-280	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP059690_1616739_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP063457_198038_1_38-269	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP064875_2387051_1_108-322	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP065745_4593662_1_41-388	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP065838_2641562_1_42-259	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP065921_1865473_1_24-240	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP066119_228225_1_32-267	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP068211_5651976_1_30-267	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP069563_1906639_1_45-270	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP071070_2636140_1_54-270	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP071071_56886_1_61-409	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP072186_1895454_1_26-242	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_CP072255_1941292_1_44-270	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP072549_2200008_1_29-266	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP076657_1366456_1_8-226	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP077392_470879_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP079718_4290407_1_33-259	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP081105_673144_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP081906_1225900_1_63-289	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP082833_4261306_1_54-270	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP083737_4444132_1_40-387	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_CP086328_2739000_1_68-282	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP091088_2716447_1_83-299	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP091244_2744190_1_42-258	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_CP096201_1478658_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP104006_3192305_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CP107102_2033158_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_CQAZ01000002_193450_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_FMPG01000008_11825_1_26-242	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_FRBS01000009_58348_1_361-583	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_JABBJF010000052_7869_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JABBJF010000064_106_1_17-245	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_JABZEO010000018_17315_1_43-258	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_JACHYB010000001_922060_1_48-275	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JACKVC010000031_30551_1_52-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JACSPT010000022_42156_1_23-251	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_JACTVJ010000121_31_1_46-263	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JAEUBJ010000005_529796_1_329-578	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_JAGEVN010000002_56054_1_335-580	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_JAHEVX010000008_18431_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_JAINZN010000006_216_1_32-272	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_JAJVHF010000019_211_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JAPJIT010000004_141097_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JRGM01000179_14315_1_46-393	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_JTLZ01000005_335029_1_52-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_JYGP01000002_1206092_1_290-609	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_KB849702_7526_1_27-270	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_KB889965_2601379_1_2-140	ClassA	class A (PBP-tier)	PF13354	a_bacterial_catalog
+bac__NZ_KE384548_417424_1_53-269	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_KI518126_899_1_9-231	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_KI973153_3890266_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_KN150731_372891_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_KN150745_2664755_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_LBHB01000009_35_1_34-270	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_LQOP01000004_1403_1_52-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_LR134494_2466764_1_29-376	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_LR607336_418478_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_LR699007_814321_1_32-379	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_LR822015_581198_1_368-698	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_LS483369_1290189_1_264-558	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_LS483429_655915_1_415-597	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_LSME01000002_174756_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_LT883155_2400505_1_29-376	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_LZDS01000022_172_1_64-287	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_MAOI01000079_533747_1_108-322	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_MRZN01000005_60180_1_26-242	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_MRZN01000005_63221_1_331-578	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_NGVR01000032_49100_1_52-268	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_NNRN01000051_59460_1_39-387	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_NOIH01000025_8546_1_36-252	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_NRSM01000039_1975_1_42-258	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_NWUW01000015_74707_1_68-282	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_PENW01000008_181838_1_50-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_PQGD01000039_7948_1_45-261	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_PQSZ01000011_126621_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_QFBC01000001_668371_1_39-269	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_QFVP01000003_472580_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_QJSU01000007_80905_1_49-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_QQEZ01000006_148613_1_264-558	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_RAXT01000163_31_1_42-272	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_RBCK01000002_372397_1_290-609	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_RHWV01000001_1184270_1_53-269	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_RQVV01000057_232582_1_392-665	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_RWKA01000006_21794_1_52-266	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_RXSJ01000003_17155_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_SDFS01000001_200652_1_68-282	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_SGVY01000044_20318_1_62-289	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_SJON01000014_87445_1_33-381	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_SPMY01000045_59778_1_31-248	ClassA	class A	PF13354	a_bacterial_catalog
+bac__NZ_UGGV01000002_105436_1_26-259	ClassD	class D-like (PF00905 hydrolytic)	PF00905	a_bacterial_catalog
+bac__NZ_VFSH01000011_48873_1_290-609	PBP	PBP transpeptidase	PF00905	a_bacterial_catalog
+bac__NZ_WBVY01000001_60774_1_39-387	AmpC	AmpC-like	PF00144	a_bacterial_catalog
+bac__NZ_WHIY01000003_340_1_53-269	ClassA	class A	PF13354	a_bacterial_catalog
+vh__IMGVR_UViG_3300034161_000011__3300034161__Ga0370513_000385_15_1_33-381	ViralHydrolytic	viral verified hydrolytic PF00144	PF00144	b_viral_hydrolytic
+vh__IMGVR_UViG_3300038828_000099__3300038828__Ga0238661_003809_7_1_52-268	ViralHydrolytic	viral verified hydrolytic PF00905	PF00905	b_viral_hydrolytic
+vh__IMGVR_UViG_2548876760_000004__2548876760__2548957779__6522-42136_27_1_64-287	ViralHydrolytic	viral verified hydrolytic PF00905	PF00905	b_viral_hydrolytic
+vh__IMGVR_UViG_2912029355_000008__2912029355__2912029355__3286834-3332691_32_1_33-259	ViralHydrolytic	viral verified hydrolytic PF00905	PF00905	b_viral_hydrolytic
+vh__IMGVR_UViG_2922986456_000002__2922986456__2922986456__1628820-1694122_56_1_44-271	ViralHydrolytic	viral verified hydrolytic PF00905	PF00905	b_viral_hydrolytic
+vh__IMGVR_UViG_2511231199_000001__2511231199__2511244679_34_1_50-266	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2547132501_000001__2547132501__2547290276_9_1_45-261	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2574180019_000006__2574180019__2574206804_96_1_50-266	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300003472_000107__3300003472__BeaverFeces_1011150_2_1_35-270	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300006252_000028__3300006252__Ga0099396_100098_11_1_62-289	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300006568_000044__3300006568__Ga0100215_101530_19_1_63-289	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300029510_000117__3300029510__Ga0244782_102056_6_1_43-257	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300049638_000816__3300049638__Ga0499516_002021_1_1_65-292	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2843834578_000006__2843834578__2843834578__2537625-2606971_73_1_63-277	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2597489894_000002__2597489894__2597516581__30696-49451_5_1_78-292	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2627853770_000004__2627853770__2627887784__3008629-3058206_57_1_46-263	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2531839009_000002__2531839009__2531841787__333377-414202_73_1_57-271	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_2671180122_000014__2671180122__2671192855__5509224-5543101_23_1_69-287	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+vh__IMGVR_UViG_3300029111_000171__3300029111__Ga0168815_100204__62288-76609_7_1_57-284	ViralHydrolytic	viral verified hydrolytic PF13354	PF13354	b_viral_hydrolytic
+ref__1bls_P99	AmpC	P99 AmpC		c_ref_pdbs
+ref__1bue_ENTEROBACTER_PF13354	ClassA	NMC-A class A		c_ref_pdbs
+ref__1k25_pneumoniae_PF00905	PBP	PBP2x		c_ref_pdbs
+est__1BTL_A	ClassA	TEM-1 class A		d_esterase_refs
+est__1CI8_A	Esterase_VIII	EstB family VIII esterase		d_esterase_refs
+est__1CI9_A	Esterase_VIII	EstB family VIII esterase		d_esterase_refs
+est__1KE4_A	AmpC	AmpC		d_esterase_refs
+est__3PTE_A	R61	R61 DD-peptidase		d_esterase_refs
+est__4IVK_A	Esterase_VIII	EstU1 family VIII esterase		d_esterase_refs

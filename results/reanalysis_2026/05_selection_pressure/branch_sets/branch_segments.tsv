@@ -1,5 +1,5 @@
 set_id	parent	codon_from	codon_to	hmm_from	hmm_to
 PF13354_Branch_seg1	PF13354_Branch	1	152	6	157
 PF13354_Branch_seg3	PF13354_Branch	192	250	197	255
-PF00905_Branch_seg1	PF00905_Branch	1	232	1	234
-PF00905_Branch_seg2	PF00905_Branch	233	287	235	299
+PF00905_Branch_seg1	PF00905_Branch	1	73	1	73
+PF00905_Branch_seg2	PF00905_Branch	74	287	74	299
