@@ -1,0 +1,8 @@
+run	from	to	mean	lo95	hi95	mean_within_viral_clades	share_within_viral_clades
+primary	SBL_only	Other	96.81	90	104.025	11.88	0.123
+primary	Other	SBL_only	30.58	23.975	37	5.43	0.178
+primary	SBL_only	Surface_lysis_fusion	6.03	6	6.02500000000001	2	0.333
+primary	SBL_only	Virion_fusion	5.96	5	6	5.96	1
+primary	SBL_only	Hydrolytic	1	1	1	0	0
+primary	Surface_lysis_fusion	SBL_only	0.04	0	1	0	0.143
+primary	Virion_fusion	SBL_only	0.04	0	1	0.04	1

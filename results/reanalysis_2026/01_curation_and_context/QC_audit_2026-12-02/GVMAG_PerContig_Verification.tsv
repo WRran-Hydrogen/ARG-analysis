@@ -1,0 +1,36 @@
+uvig	length	checkv_genes	checkv_viral_genes	checkv_host_genes	checkv_provirus	checkv_contamination	genomad_virus	genomad_virus_score	genomad_hallmarks	genomad_taxonomy	agg_chrom	agg_plasmid	agg_virus	n_genes	n_markers	n_hallmark	n_ncldv_markers	n_caudo_markers	n_ncldv_hallmarks	hallmarks	ncldv_core_pfams
+IMGVR_UViG_GVMAG-S-3300000558-93_000001	57934	66	11	1	No	0.0	True	0.959	1.0	Viruses;Varidnaviria;Bamfordvirae;;;;	0.0171	0.0239	0.959	66	5	1	2	1	0	?	PolB,PolB_exo
+IMGVR_UViG_GVMAG-M-3300002447-5_000001	20025	19	5	2	No	0.0	True	0.9823	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0068	0.0109	0.9823	19	11	1	6	2	1	Major capsid protein N-terminus; La	
+IMGVR_UViG_GVMAG-M-3300004240-8_000001	5669	6	2	1	No	0.0	True	0.9491	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0192	0.0317	0.9491	6	1	0	1	0	0		
+IMGVR_UViG_GVMAG-S-3300005662-156_000001	15974	17	6	1	No	0.0	True	0.9821	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0068	0.0112	0.9821	17	11	1	10	0	1	Major capsid protein N-terminus	MCP,MCP_N
+IMGVR_UViG_GVMAG-M-3300009161-52_000001	34503	27	6	1	No	0.0	True	0.979	2.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0081	0.0129	0.979	27	10	2	7	1	1	phage terminase, large subunit, PBS; Poxvirus A22 protein	
+IMGVR_UViG_GVMAG-M-3300009161-71_000001	17527	17	5	1	No	0.0	True	0.9331	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0338	0.0331	0.9331	17	8	0	3	1	0		
+IMGVR_UViG_GVMAG-M-3300009161-11_000001	10905	7	0	1	No	0.0	True	0.9635	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0146	0.0219	0.9635	7	2	0	1	0	0		
+IMGVR_UViG_GVMAG-M-3300009529-2_000001	22641	22	6	2	No	0.0	True	0.9547	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0207	0.0246	0.9547	22	3	0	1	0	0		
+IMGVR_UViG_GVMAG-M-3300012954-17_000001	10533	16	0	1	No	0.0	True	0.8983	0.0	Unclassified	0.0547	0.047	0.8983	16	2	0	0	0	0		
+IMGVR_UViG_GVMAG-M-3300013004-36_000001	8514	7	2	1	Yes	27.04	True	0.9639	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0152	0.0209	0.9639	7	2	0	2	0	0		
+IMGVR_UViG_GVMAG-M-3300013094-3_000001	27431	19	5	2	No	0.0	True	0.9643	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0186	0.0171	0.9643	19	13	0	6	1	0		
+IMGVR_UViG_GVMAG-S-3300013131-116_000001	7948	10	4	1	No	0.0	True	0.9755	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0086	0.016	0.9755	10	5	0	4	0	0		
+IMGVR_UViG_GVMAG-M-3300017724-5_000001	21956	29	4	3	No	0.0	False				0.2196	0.1539	0.6265	29	4	0	1	1	0		
+IMGVR_UViG_GVMAG-M-3300018428-44_000001	19952	16	3	1	No	0.0	True	0.9057	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0496	0.0447	0.9057	16	6	0	2	1	0		
+IMGVR_UViG_GVMAG-M-3300020185-49_000001	32646	33	4	8	Yes	77.31	True	0.9296	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0312	0.0392	0.9296	33	9	0	5	1	0		
+IMGVR_UViG_GVMAG-M-3300020187-22_000001	22579	22	5	1	No	0.0	True	0.969	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0123	0.0187	0.969	22	5	0	2	1	0		
+IMGVR_UViG_GVMAG-M-3300020192-26_000001	94709	88	21	2	No	0.0	False				0.0386	0.0562	0.9052	88	4	0	2	0	0		
+IMGVR_UViG_GVMAG-M-3300021074-12_000001	5797	8	1	0	No	0.0	True	0.982	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0069	0.0111	0.982	8	4	0	3	0	0		
+IMGVR_UViG_GVMAG-S-404869-41_000001	28878	28	0	20	No	0.0	False				0.9584	0.0299	0.0116	28	13	0	0	0	0		
+IMGVR_UViG_GVMAG-M-3300023174-55_000001	22320	23	6	0	No	0.0	True	0.9799	1.0	Viruses;Duplodnaviria;Heunggongvirae;Uroviricota;Caudoviricetes;;	0.0076	0.0126	0.9799	23	7	1	1	5	1	Major capsid protein N-terminus	
+IMGVR_UViG_GVMAG-M-3300023174-155_000001	11036	16	2	4	No	0.0	True	0.9123	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0327	0.055	0.9123	16	1	0	1	0	0		
+IMGVR_UViG_GVMAG-M-3300023179-145_000001	11176	8	1	1	No	0.0	True	0.9264	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0311	0.0424	0.9264	8	3	0	1	0	0		
+IMGVR_UViG_GVMAG-M-3300023179-109_000001	9059	6	2	1	No	0.0	False				0.3518	0.1783	0.47	6	2	0	0	0	0		
+IMGVR_UViG_GVMAG-M-3300023184-115_000001	52930	46	7	3	No	0.0	True	0.9782	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0086	0.0132	0.9782	46	20	0	11	2	0		
+IMGVR_UViG_GVMAG-M-3300023184-81_000001	15743	20	5	1	No	0.0	True	0.98	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0079	0.0121	0.98	20	13	1	10	0	1	Vaccinia virus I7 processing peptid	
+IMGVR_UViG_GVMAG-M-3300024261-71_000001	7179	7	3	2	Yes	68.84	True	0.9642	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0155	0.0203	0.9642	7	3	1	1	0	1	Poxvirus A32 protein	
+IMGVR_UViG_GVMAG-S-1085360-44_000001	54343	57	21	2	No	0.0	True	0.968	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.0131	0.0189	0.968	57	20	1	7	7	1	Poxvirus A22 protein	
+IMGVR_UViG_GVMAG-M-3300025310-20_000001	98433	99	8	1	No	0.0	True	0.8618	2.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.029	0.1093	0.8618	99	5	2	3	1	2	DNA excision repair protein (rad2); Phage-related protein, predicted en	VLTF3
+IMGVR_UViG_GVMAG-M-3300025572-1_000001	39877	44	6	1	No	0.0	True	0.9127	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;;	0.037	0.0503	0.9127	44	3	1	1	0	0	Viral RNA dependent RNA polymerase	
+IMGVR_UViG_GVMAG-S-1101174-77_000001	37206	34	8	5	Yes	14.43	False				0.0523	0.0407	0.907	34	9	0	2	2	0		
+IMGVR_UViG_GVMAG-S-1101174-64_000001	41769	46	12	2	No	0.0	True	0.9799	0.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Imitervirales;Mimiviridae	0.0076	0.0125	0.9799	46	13	0	7	2	0		
+IMGVR_UViG_GVMAG-M-3300027770-43_000001	180137	190	36	11	No	0.0	False				0.0187	0.0202	0.9611	190	35	2	5	9	1	Poxvirus A32 protein; Poxvirus rifampicin resistance prot	MCP,MCP_N
+IMGVR_UViG_GVMAG-S-1101169-99_000001	10184	12	5	0	No	0.0	True	0.847	1.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Pimascovirales;Marseilleviridae	0.0844	0.0686	0.847	12	4	1	1	0	0	Poxvirus A22 protein	
+IMGVR_UViG_GVMAG-M-3300027771-3_000001	40875	41	5	1	No	0.0	True	0.978	0.0	Viruses;;;;;;	0.0079	0.0142	0.978	41	7	0	2	2	0		PolB,PolB_exo
+IMGVR_UViG_GVMAG-S-1035082-76_000001	38487	37	11	1	No	0.0	True	0.9794	2.0	Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota;Megaviricetes;Algavirales;Phycodnaviridae	0.0074	0.0132	0.9794	37	20	2	17	0	1	group I intron endonuclease; Major capsid protein N-terminus	MCP_N

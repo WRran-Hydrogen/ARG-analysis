@@ -1,0 +1,94 @@
+== ALL
+consensus_localisation     n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+all                                                                                                                  
+all                     1512          385           397            221           72                   424          13
+
+== (a) nr85 by architecture_class
+consensus_localisation              n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+architecture_class                                                                                                            
+Cell-surface binding                5            0             4              0            0                     1           0
+Cell-wall synthesis (PBP)         162            2             9             88           50                    10           3
+Lysis / peptidoglycan hydrolysis    4            0             0              0            1                     3           0
+Other fusion                       31            1            20              1            1                     8           0
+SBL domain only                   626           39           258             58           11                   254           6
+Signalling / sensor                 4            0             0              2            0                     2           0
+Verified hydrolytic SBL            26            5            15              5            0                     1           0
+Virion structure                   31            0             0              1            7                    23           0
+
+== (b) PF00144 SBL domain only: NCLDV vs phage
+consensus_localisation    n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+host_group                                                                                                          
+NCLDV                   219            0            12             25            6                   176           0
+phage                   276           15            84             20            2                   152           3
+
+== set pseudoPBP
+consensus_localisation    n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+set                                                                                                                 
+pseudoPBP               403          350            18              7            0                    25           3
+
+== set hydrolytic_ctrl
+consensus_localisation    n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+set                                                                                                                 
+hydrolytic_ctrl         154           11            82             55            0                     5           1
+
+== set NCLDV_SBLonly
+consensus_localisation    n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+set                                                                                                                 
+NCLDV_SBLonly           222            0            13             25            6                   177           1
+
+== disagreement notes (Unresolved)
+                                   count
+consensus_note                          
+PEFT Sec/SPII vs SignalP6 Sec/SPI      5
+PEFT Sec/SPI vs DeepTMHMM TM           2
++1 residue S                           1
++1 residue H                           1
+PEFT NO_SP vs DeepTMHMM SP+TM          1
+PEFT Sec/SPI vs DeepTMHMM GLOB         1
++1 residue L                           1
++1 residue K                           1
+
+== PF00144 SBL-only with structure (n=277): consensus x best6 structural class x motif2
+motif2                                     NONE  SXN  YAN  All
+consensus_localisation struct_best6_class                     
+Cytoplasmic_globular   AmpC                  13   13    9   35
+                       DAP                    0    2    1    3
+                       Esterase_VIII         58   15    3   76
+                       R61                   10   24   29   63
+Lipoprotein            AmpC                   0    1    0    1
+                       Esterase_VIII          4    0    2    6
+                       R61                    0    1    1    2
+Membrane_TM            AmpC                   0    1    0    1
+                       Esterase_VIII          1    0    0    1
+                       R61                    0    2    2    4
+Secreted_SPI           AmpC                   5    2    5   12
+                       DAP                    0    0    2    2
+                       Esterase_VIII         23    5    8   36
+                       R61                    2    2    7   11
+Signal_anchor          AmpC                   0    0    3    3
+                       Esterase_VIII          6    2    0    8
+                       R61                    2    4    5   11
+Unresolved             AmpC                   1    0    0    1
+                       Esterase_VIII          1    0    0    1
+All                                         126   74   77  277
+
+== PF00144 SBL-only with structure: host x best6 class x consensus
+consensus_localisation         Cytoplasmic_globular  Lipoprotein  Membrane_TM  Secreted_SPI  Signal_anchor  Unresolved
+host_group struct_best6_class                                                                                         
+NCLDV      AmpC                                  18            0            1             0              3           0
+           Esterase_VIII                         48            0            0             1              5           0
+           R61                                   15            0            3             3              4           0
+phage      AmpC                                  17            1            0            12              0           1
+           DAP                                    3            0            0             2              0           0
+           Esterase_VIII                         28            6            1            35              3           1
+           R61                                   48            2            1             8              7           0
+
+== N-terminal truncation flag (sequences in the completeness table)
+nterm_truncation_flag   False  True 
+consensus_localisation              
+Cytoplasmic_globular      180      3
+Lipoprotein                11      0
+Membrane_TM                 7      0
+Secreted_SPI               94      1
+Signal_anchor              72      8
+Unresolved                  2      0

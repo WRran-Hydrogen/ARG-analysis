@@ -1,0 +1,41 @@
+group	panel	category	n	total	main_text
+PF00144	function	PBP / esterase / lysin homolog	1820	1822	True
+PF00144	function	Verified hydrolytic SBL	1	1822	True
+PF00144	function	Other	1	1822	True
+PF00905	function	PBP / esterase / lysin homolog	1129	1141	True
+PF00905	function	Verified hydrolytic SBL	9	1141	True
+PF00905	function	Other	3	1141	True
+PF13354	function	Verified hydrolytic SBL	143	245	True
+PF13354	function	PBP / esterase / lysin homolog	99	245	True
+PF13354	function	Other	3	245	True
+PF00768	function	PBP / esterase / lysin homolog	810	810	False
+PF00144	host	Unknown	1060	1810	True
+PF00144	host	Actinobacteriota	483	1810	True
+PF00144	host	Bacillota	228	1810	True
+PF00144	host	Pseudomonadota	31	1810	True
+PF00144	host	Bacteroidota	6	1810	True
+PF00144	host	Others	2	1810	True
+PF00905	host	Unknown	610	1140	True
+PF00905	host	Bacteroidota	256	1140	True
+PF00905	host	Bacillota	186	1140	True
+PF00905	host	Actinobacteriota	64	1140	True
+PF00905	host	Pseudomonadota	20	1140	True
+PF00905	host	Others	4	1140	True
+PF13354	host	Bacillota	70	244	True
+PF13354	host	Unknown	52	244	True
+PF13354	host	Cyanobacteriota	47	244	True
+PF13354	host	Bacteroidota	43	244	True
+PF13354	host	Pseudomonadota	28	244	True
+PF13354	host	Actinobacteriota	2	244	True
+PF13354	host	Others	2	244	True
+PF00768	host	Unknown	749	810	False
+PF00768	host	Bacillota	57	810	False
+PF00768	host	Pseudomonadota	2	810	False
+PF00768	host	Bacteroidota	1	810	False
+PF00768	host	Others	1	810	False
+Hydrolytic_main	host	Bacillota	64	152	True
+Hydrolytic_main	host	Bacteroidota	43	152	True
+Hydrolytic_main	host	Pseudomonadota	36	152	True
+Hydrolytic_main	host	Unknown	6	152	True
+Hydrolytic_main	host	Actinobacteriota	2	152	True
+Hydrolytic_main	host	Others	1	152	True

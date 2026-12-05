@@ -1,0 +1,87 @@
+family	oat_key	tree_label	rooting_method	primary_alignment_track	total_tips	viral_tips	bacterial_tips	collapsed_polytomies	f81_mu_hat	f81_logL	mad_score	mad_rai	root_split_shalrt	root_split_ufboot	root_on_terminal_branch	root_split_small_side_n	nested_fitch_ml_events	tier1_hgt_events	tier1_prereg_events	tier1_single_tip_events	tier1_long_branch_flag_events	tier1_B_to_V_events	tier1_V_to_B_events	tier1_hydrolytic_sbl_events	tier2_hgt_events	prophage_borne_events	tier1_B_to_V_viral_nr85_tips	tier1_B_to_V_expanded_seqs	tier1_V_to_B_bac_tips	root_f1_outgroup	outgroup_n	root_metric	youden_j
+PF00144	primary_out	Primary_MAD	MAD	hmm	1887	387	1500	0	0.4113	-584.7	0.08737	0.9432			True	1	103	4	4	4	0	3	1	0	31	0	3	6	1				
+PF00144	primary_in_Crown	Sensitivity_Crown_Projected	Crown_Projected	hmm	1887	387	1500	0	0.4113	-584.7	0.53197		100.0	100.0	False	4	104	4	4	4	0	3	1	0	31	0	3	6	1	1.0	90.0		
+PF00144	legacy_sarg24_out	Appendix_Legacy_SARG24_Outgroup	Sister_PRE	hmm	1887	387	1500	0	0.4163	-584.32					True	1	100	4	4	4	0	3	1	0	28	0	3	6	1	0.5	24.0		
+PF00144	clean_prof_out	OAT_Clean_GTDB12_Outgroup	Sister_PRE	hmm	1887	387	1500	0	0.4069	-589.79			77.3	85.0	False	15	112	4	4	4	0	2	2	0	30	0	2	4	2	1.0	12.0		
+PF00144	primary_in_MAD	Primary_Ingroup_MAD	MAD	hmm	1887	387	1500	0	0.4113	-584.7	0.08737	0.9432			True	1	103	4	4	4	0	3	1	0	31	0	3	6	1				
+PF00144	primary_in_MinVar	Primary_Ingroup_MinVar	MinVar	hmm	1887	387	1500	0	0.4113	-584.7			83.8	42.0	False	199	105	4	4	4	0	3	1	0	31	0	3	6	1			0.30595	
+PF00144	primary_in_Midpoint	Primary_Ingroup_Midpoint	Midpoint	hmm	1887	387	1500	0	0.4113	-584.7			83.4	41.0	False	217	104	4	4	4	0	3	1	0	31	0	3	6	1			5.1112	
+PF00144	primary_in_YoudenJ	Appendix_Youden_J	Youden_J_Appendix	hmm	1887	387	1500	0	0.4113	-584.7			89.6	49.0	False	738	104	4	4	4	0	3	1	0	31	0	3	6	1				0.3132
+PF00144	mafft_out	OAT_MAFFT_ClipKIT	Ingroup_MAD	hmm	1887	387	1500	1	0.5406	-577.45	0.09502	0.9943			True	1	101	6	6	5	1	3	3	0	27	0	4	22	3				
+PF00144	rep2	OAT_rep2	Ingroup_MAD	hmm	1887	387	1500	1	0.4526	-645.21	0.10765	0.922			True	1	126	3	3	3	0	2	1	0	32	0	2	3	1				
+PF00144	rep3	OAT_rep3	Ingroup_MAD	hmm	1887	387	1500	1	0.4531	-652.18	0.1014	0.9548			True	1	131	5	5	5	0	3	2	0	32	0	3	6	2				
+PF00144	rep4	OAT_rep4	Ingroup_MAD	hmm	1887	387	1500	0	0.4583	-659.96	0.10329	0.8602	97.5	99.0	False	4	123	4	4	4	0	0	4	0	26	0	0	0	4				
+PF00144	rep5	OAT_rep5	Ingroup_MAD	hmm	1887	387	1500	0	0.4319	-643.11	0.09463	0.8748			True	1	127	5	5	4	0	3	2	0	29	0	3	5	3				
+PF00144	phylo	OAT_phylo	Ingroup_MAD	hmm	1887	387	1500	0	0.4103	-601.36	0.10124	0.9967	96.9	99.0	False	4	110	6	6	5	0	1	5	0	20	0	1	2	6				
+PF00144	nopro	OAT_nopro	Ingroup_MAD	hmm	1884	387	1497	0	0.4163	-586.81	0.10515	0.9692	96.1	96.0	False	4	104	4	4	4	0	3	1	0	24	0	3	5	1				
+PF00144	cov60	OAT_cov60	Ingroup_MAD	hmm	1899	399	1500	0	0.4051	-593.39	0.09413	0.9472			True	1	109	4	4	4	0	3	1	0	28	0	3	6	1				
+PF00144	cov70	OAT_cov70	Ingroup_MAD	hmm	1858	360	1498	0	0.408	-557.76	0.08955	0.8873			True	1	101	4	4	4	0	2	2	0	29	0	2	4	2				
+PF00144	pmsf_c20	OAT_PMSF_C20	Ingroup_MAD	hmm	1887	387	1500	0	0.4026	-587.16	0.09417	0.9179	91.6	96.0	False	2	106	4	4	4	1	2	2	0	20	0	2	4	2				
+PF00905	primary_out	Primary_MAD	MAD	hmm	1701	201	1500	0	0.1991	-178.86	0.12451	0.961	100.0	100.0	False	49	22	0	0	0	0	0	0	0	5	0	0	0	0				
+PF00905	primary_in_Crown	Sensitivity_Crown_Projected	Crown_Projected	hmm	1701	201	1500	0	0.1991	-178.86	0.59725		39.9	58.0	False	4	22	0	0	0	0	0	0	0	5	0	0	0	0	1.0	90.0		
+PF00905	legacy_sarg24_out	Appendix_Legacy_SARG24_Outgroup	Sister_PRE	hmm	1701	201	1500	0	0.1978	-185.31			98.5	69.0	False	7	28	1	1	0	0	1	0	0	6	0	24	154	0	0.9565	24.0		
+PF00905	clean_prof_out	OAT_Clean_GTDB12_Outgroup	Sister_PRE	hmm	1701	201	1500	0	0.1756	-176.57			78.3	86.0	False	3	25	1	1	0	0	1	0	0	7	0	24	388	0	1.0	12.0		
+PF00905	primary_in_MAD	Primary_Ingroup_MAD	MAD	hmm	1701	201	1500	0	0.1991	-178.86	0.12451	0.961	100.0	100.0	False	49	22	0	0	0	0	0	0	0	5	0	0	0	0				
+PF00905	primary_in_MinVar	Primary_Ingroup_MinVar	MinVar	hmm	1701	201	1500	0	0.1991	-178.86			99.8	100.0	False	289	22	0	0	0	0	0	0	0	5	0	0	0	0			0.32926	
+PF00905	primary_in_Midpoint	Primary_Ingroup_Midpoint	Midpoint	hmm	1701	201	1500	0	0.1991	-178.86			62.3	50.0	False	372	22	0	0	0	0	0	0	0	5	0	0	0	0			4.48519	
+PF00905	primary_in_YoudenJ	Appendix_Youden_J	Youden_J_Appendix	hmm	1701	201	1500	0	0.1991	-178.86			69.9	12.0	False	295	22	0	0	0	0	0	0	0	5	0	0	0	0				0.7173
+PF00905	mafft_out	OAT_MAFFT_ClipKIT	Ingroup_MAD	hmm	1701	201	1500	0	0.235	-187.23	0.15651	0.9612	100.0	100.0	False	49	22	0	0	0	0	0	0	0	6	0	0	0	0				
+PF00905	rep2	OAT_rep2	Ingroup_MAD	hmm	1701	201	1500	0	0.3153	-261.05	0.14957	0.9368	100.0	93.0	False	79	38	1	1	0	0	1	0	0	10	0	24	388	0				
+PF00905	rep3	OAT_rep3	Ingroup_MAD	hmm	1701	201	1500	0	0.3451	-281.7	0.11286	0.8035			True	1	42	1	2	0	0	1	0	0	11	0	24	388	0				
+PF00905	rep4	OAT_rep4	Ingroup_MAD	hmm	1701	201	1500	0	0.3255	-263.25	0.15171	0.9884	98.5	99.0	False	65	44	1	1	1	0	1	0	0	13	0	1	2	0				
+PF00905	rep5	OAT_rep5	Ingroup_MAD	hmm	1701	201	1500	0	0.3193	-272.88	0.13683	0.9479			True	1	45	2	4	2	0	1	1	1	12	0	1	3	1				
+PF00905	phylo	OAT_phylo	Ingroup_MAD	hmm	1701	201	1500	0	0.2175	-200.98	0.17728	0.9848	98.3	99.0	False	44	28	1	1	1	0	0	1	0	9	0	0	0	1				
+PF00905	nopro	OAT_nopro	Ingroup_MAD	hmm	1700	201	1499	0	0.2013	-180.37	0.10661	0.7729	98.8	100.0	False	49	23	1	1	0	0	1	0	0	6	0	24	388	0				
+PF00905	cov60	OAT_cov60	Ingroup_MAD	hmm	1708	208	1500	0	0.2152	-198.42	0.12534	0.9139	100.0	100.0	False	50	30	0	0	0	0	0	0	0	8	0	0	0	0				
+PF00905	cov70	OAT_cov70	Ingroup_MAD	hmm	1695	196	1499	0	0.1923	-173.61	0.11454	0.8431	99.1	99.0	False	49	22	0	0	0	0	0	0	0	6	0	0	0	0				
+PF00905	pmsf_c20	OAT_PMSF_C20	Ingroup_MAD	hmm	1701	201	1500	0	0.2024	-187.68	0.11796	0.8785	96.5	99.0	False	49	25	0	0	0	0	0	0	0	8	0	0	0	0				
+PF13354	primary_out	Primary_MAD	MAD	hmm	1562	62	1500	0	0.88	-235.57	0.13157	0.9752	99.6	100.0	False	17	21	2	3	2	0	2	0	1	8	0	2	5	0				
+PF13354	primary_in_Crown	Sensitivity_Crown_Projected	Crown_Projected	hmm	1562	62	1500	0	0.88	-235.57	0.56937		94.1	92.0	False	6	21	2	3	2	0	2	0	1	8	0	2	5	0	1.0	31.0		
+PF13354	legacy_sarg24_out	Appendix_Legacy_SARG24_Outgroup	Sister_PRE	hmm	1562	62	1500	0	0.9285	-239.23					True	1	20	1	2	1	0	1	0	0	8	0	1	2	0	0.4	24.0		
+PF13354	clean_prof_out	OAT_Clean_GTDB12_Outgroup	Sister_PRE	hmm	1562	62	1500	0	0.9039	-237.07			98.3	100.0	False	5	17	1	2	1	0	1	0	1	9	0	1	3	0	1.0	12.0		
+PF13354	primary_in_MAD	Primary_Ingroup_MAD	MAD	hmm	1562	62	1500	0	0.88	-235.57	0.13157	0.9752	99.6	100.0	False	17	21	2	3	2	0	2	0	1	8	0	2	5	0				
+PF13354	primary_in_MinVar	Primary_Ingroup_MinVar	MinVar	hmm	1562	62	1500	0	0.88	-235.57			99.9	94.0	False	476	21	2	3	2	0	2	0	1	8	0	2	5	0			0.36998	
+PF13354	primary_in_Midpoint	Primary_Ingroup_Midpoint	Midpoint	hmm	1562	62	1500	0	0.88	-235.57			92.8	90.0	False	96	21	2	3	2	0	2	0	1	8	0	2	5	0			4.53602	
+PF13354	primary_in_YoudenJ	Appendix_Youden_J	Youden_J_Appendix	hmm	1562	62	1500	0	0.88	-235.57			82.8	34.0	False	753	21	2	3	2	0	2	0	1	8	0	2	5	0				0.4348
+PF13354	mafft_out	OAT_MAFFT_ClipKIT	Ingroup_MAD	hmm	1562	62	1500	1	1.1241	-242.85	0.08844	0.8479			True	1	20	2	2	2	0	2	0	1	8	0	2	5	0				
+PF13354	rep2	OAT_rep2	Ingroup_MAD	hmm	1562	62	1500	0	0.9182	-228.4	0.16025	0.9722	50.1	53.0	False	25	23	3	3	3	0	2	1	2	9	0	2	5	1				
+PF13354	rep3	OAT_rep3	Ingroup_MAD	hmm	1562	62	1500	0	0.9238	-227.59	0.14475	0.9798	99.1	99.0	False	20	21	2	2	2	0	2	0	2	7	0	2	6	0				
+PF13354	rep4	OAT_rep4	Ingroup_MAD	hmm	1562	62	1500	0	0.8953	-228.79	0.14498	0.8613	99.9	100.0	False	18	22	2	2	1	0	1	1	1	9	0	1	3	8				
+PF13354	rep5	OAT_rep5	Ingroup_MAD	hmm	1562	62	1500	0	0.9264	-242.85	0.13416	0.9618	78.1	54.0	False	30	23	2	3	2	0	2	0	1	9	0	2	5	0				
+PF13354	phylo	OAT_phylo	Ingroup_MAD	hmm	1413	62	1351	1	0.8742	-229.82	0.13657	0.9916			True	1	25	0	0	0	0	0	0	0	13	0	0	0	0				
+PF13354	nopro	OAT_nopro	Ingroup_MAD	hmm	1562	62	1500	0	0.8676	-235.58	0.14035	0.9149	99.9	100.0	False	17	19	1	1	1	0	1	0	0	9	0	1	2	0				
+PF13354	cov60	OAT_cov60	Ingroup_MAD	hmm	1565	65	1500	0	0.899	-236.22	0.11945	0.9366	98.9	100.0	False	17	23	3	4	3	0	3	0	2	5	0	3	7	0				
+PF13354	cov70	OAT_cov70	Ingroup_MAD	hmm	1540	61	1479	0	0.9496	-231.1	0.14541	0.9943	100.0	100.0	False	28	19	1	2	1	0	1	0	0	8	0	1	2	0				
+PF13354	pmsf_c20	OAT_PMSF_C20	Ingroup_MAD	hmm	1562	62	1500	0	0.7151	-237.04	0.13048	0.9664	88.3	84.0	False	10	20	1	1	1	0	1	0	1	8	0	1	3	0				
+PF00768	primary_out	Primary_MAD	MAD	hmm	1689	189	1500	1	0.2779	-189.31	0.11606	0.9218			True	1	24	0	0	0	0	0	0	0	4	0	0	0	0				
+PF00768	primary_in_Crown	Sensitivity_Crown_Projected	Crown_Projected	hmm	1689	189	1500	0	0.2779	-189.31	0.14906		99.9	96.0	False	138	24	0	0	0	0	0	0	0	4	0	0	0	0	1.0	90.0		
+PF00768	legacy_sarg24_out	Appendix_Legacy_SARG24_Outgroup	Sister_PRE	hmm	1689	189	1500	0	0.2416	-181.14					True	1	20	1	1	1	0	0	1	0	3	0	0	0	1	0.3448	24.0		
+PF00768	clean_prof_out	OAT_Clean_GTDB12_Outgroup	Sister_PRE	hmm	1689	189	1500	0	0.255	-186.61					True	1	19	1	1	1	0	0	1	0	2	0	0	0	1	1.0	12.0		
+PF00768	primary_in_MAD	Primary_Ingroup_MAD	MAD	hmm	1689	189	1500	1	0.2779	-189.31	0.11606	0.9218			True	1	24	0	0	0	0	0	0	0	4	0	0	0	0				
+PF00768	primary_in_MinVar	Primary_Ingroup_MinVar	MinVar	hmm	1689	189	1500	0	0.2779	-189.31			56.8	60.0	False	179	24	0	0	0	0	0	0	0	4	0	0	0	0			0.15967	
+PF00768	primary_in_Midpoint	Primary_Ingroup_Midpoint	Midpoint	hmm	1689	189	1500	0	0.2779	-189.31			84.7	75.0	False	143	24	0	0	0	0	0	0	0	4	0	0	0	0			3.53076	
+PF00768	primary_in_YoudenJ	Appendix_Youden_J	Youden_J_Appendix	hmm	1689	189	1500	0	0.2779	-189.31			87.2	95.0	False	178	24	0	0	0	0	0	0	0	4	0	0	0	0				0.8286
+PF00768	mafft_out	OAT_MAFFT_ClipKIT	Ingroup_MAD	hmm	1689	189	1500	0	0.2483	-172.91	0.08793	0.9561			True	1	20	0	0	0	0	0	0	0	4	0	0	0	0				
+PF00768	rep2	OAT_rep2	Ingroup_MAD	hmm	1689	189	1500	0	0.2175	-161.6	0.1069	0.8411			True	1	22	0	0	0	0	0	0	0	2	0	0	0	0				
+PF00768	rep3	OAT_rep3	Ingroup_MAD	hmm	1689	189	1500	0	0.2291	-168.38	0.13366	0.9623	95.7	89.0	False	231	24	0	1	0	0	0	0	0	5	0	0	0	0				
+PF00768	rep4	OAT_rep4	Ingroup_MAD	hmm	1689	189	1500	1	0.2335	-196.28	0.1078	0.9003			True	1	23	1	1	1	0	0	1	0	3	0	0	0	1				
+PF00768	rep5	OAT_rep5	Ingroup_MAD	hmm	1689	189	1500	1	0.259	-181.32	0.12321	0.9576			True	1	23	0	0	0	0	0	0	0	6	0	0	0	0				
+PF00768	phylo	OAT_phylo	Ingroup_MAD	hmm	1689	189	1500	1	0.2101	-166.31	0.12281	0.9193			True	1	27	0	0	0	0	0	0	0	2	0	0	0	0				
+PF00768	nopro	OAT_nopro	Ingroup_MAD	hmm	1685	189	1496	0	0.2522	-182.7	0.12293	0.9745	85.8	28.0	False	178	23	0	0	0	0	0	0	0	6	0	0	0	0				
+PF00768	pmsf_c20	OAT_PMSF_C20	Ingroup_MAD	hmm	1689	189	1500	1	0.2489	-183.65	0.11219	0.9181			True	1	19	1	1	1	0	0	1	0	2	0	0	0	1				
+PF13354_PF00768	primary_out	Primary_MAD	MAD	struct	1751	251	1500	0	0.3813	-327.54	0.11237	0.6476	100.0	100.0	False	654	42	3	3	3	0	3	0	3	13	0	3	7	0				
+PF13354_PF00768	primary_in_Crown	Sensitivity_Crown_Projected	Crown_Projected	struct	1751	251	1500	0	0.3813	-327.54	0.11237		100.0	100.0	False	654	42	3	3	3	0	3	0	3	13	0	3	7	0	1.0	124.0		
+PF13354_PF00768	legacy_sarg24_out	Appendix_Legacy_SARG24_Outgroup	Sister_PRE	struct	1751	251	1500	0	0.3833	-325.14			74.8	98.0	False	2	42	3	3	3	0	3	0	3	11	0	3	7	0	0.6667	24.0		
+PF13354_PF00768	clean_prof_out	OAT_Clean_GTDB12_Outgroup	Sister_PRE	struct	1751	251	1500	0	0.3729	-319.4					True	1	39	2	2	2	0	1	1	2	11	0	1	2	1	1.0	12.0		
+PF13354_PF00768	primary_in_MAD	Primary_Ingroup_MAD	MAD	struct	1751	251	1500	0	0.3813	-327.54	0.11237	0.6476	100.0	100.0	False	654	42	3	3	3	0	3	0	3	13	0	3	7	0				
+PF13354_PF00768	primary_in_MinVar	Primary_Ingroup_MinVar	MinVar	struct	1751	251	1500	0	0.3813	-327.54			100.0	100.0	False	654	42	3	3	3	0	3	0	3	13	0	3	7	0			0.37021	
+PF13354_PF00768	primary_in_Midpoint	Primary_Ingroup_Midpoint	Midpoint	struct	1751	251	1500	0	0.3813	-327.54			100.0	100.0	False	654	42	3	3	3	0	3	0	3	13	0	3	7	0			5.74468	
+PF13354_PF00768	primary_in_YoudenJ	Appendix_Youden_J	Youden_J_Appendix	struct	1751	251	1500	0	0.3813	-327.54			72.5	21.0	False	167	42	3	3	3	0	3	0	3	13	0	3	7	0				0.6281
+PF13354_PF00768	mafft_out	OAT_MAFFT_ClipKIT	Ingroup_MAD	struct	1751	251	1500	0	0.3856	-317.3	0.07218	0.6972			True	1	36	3	3	3	0	2	1	3	9	0	2	5	1				
+PF13354_PF00768	rep2	OAT_rep2	Ingroup_MAD	struct	1751	251	1500	0	0.4062	-361.29	0.10694	0.9737	100.0	100.0	False	3	45	2	2	2	0	2	0	2	17	0	2	4	0				
+PF13354_PF00768	rep3	OAT_rep3	Ingroup_MAD	struct	1751	251	1500	1	0.3942	-346.61	0.09601	0.9892			True	1	46	3	4	3	0	2	1	3	10	0	2	5	1				
+PF13354_PF00768	rep4	OAT_rep4	Ingroup_MAD	struct	1751	251	1500	1	0.3809	-336.8	0.07551	0.9722			True	1	39	1	1	1	0	1	0	1	7	0	1	2	0				
+PF13354_PF00768	rep5	OAT_rep5	Ingroup_MAD	struct	1751	251	1500	1	0.4033	-367.03	0.09562	0.9731			True	1	43	4	4	4	0	3	1	4	10	0	3	7	1				
+PF13354_PF00768	phylo	OAT_phylo	Ingroup_MAD	struct	1751	251	1500	0	0.3433	-314.29	0.11451	0.9556	10.1	26.0	False	34	43	2	2	2	0	2	0	2	13	0	2	5	0				
+PF13354_PF00768	nopro	OAT_nopro	Ingroup_MAD	struct	1747	251	1496	0	0.4015	-337.57	0.07959	0.9323	98.7	100.0	False	2	40	3	3	3	0	2	1	3	9	0	2	5	1				
+PF13354_PF00768	pmsf_c20	OAT_PMSF_C20	Ingroup_MAD	struct	1751	251	1500	0	0.3999	-324.24	0.06578	0.7119			True	1	41	2	2	2	0	2	0	2	8	0	2	5	0				

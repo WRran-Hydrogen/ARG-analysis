@@ -1,0 +1,16 @@
+family	method	to	total	within_all_viral	key_lineages
+PF00144	SYM_simmap_primary	Virion_fusion	5.96	5.96	n3035:5.91
+PF00144	SYM_simmap_primary	Surface_lysis_fusion	6.03	2	n3035:0.00
+PF00144	Fitch_MPR_average	Virion_fusion	5.67	5.67	n3035:5.67
+PF00144	Fitch_MPR_average	Surface_lysis_fusion	6	2	n3035:0.00
+PF00144	HRM_simmap	Virion_fusion	5.92	5.92	n3035:5.89
+PF00144	HRM_simmap	Surface_lysis_fusion	6.09	2.03	n3035:0.00
+PF00905	SYM_simmap_primary	Complete_PBP	1.48	0.04	
+PF00905	Fitch_MPR_average	Complete_PBP	1.4	0	
+PF00905	HRM_simmap	Complete_PBP	2.26	0.13	
+PF13354	SYM_simmap_primary	Virion_fusion	1.11	1.09	n2375:0.00;n2377:0.97
+PF13354	SYM_simmap_primary	Surface_lysis_fusion	5.54	2.52	n2375:1.17;n2377:0.26
+PF13354	Fitch_MPR_average	Virion_fusion	1	1	n2375:0.25;n2377:0.75
+PF13354	Fitch_MPR_average	Surface_lysis_fusion	5.75	2.75	n2375:1.75;n2377:0.00
+PF13354	HRM_simmap	Virion_fusion	1.16	1.15	n2375:0.08;n2377:1.07
+PF13354	HRM_simmap	Surface_lysis_fusion	5.65	2.56	n2375:1.25;n2377:0.31

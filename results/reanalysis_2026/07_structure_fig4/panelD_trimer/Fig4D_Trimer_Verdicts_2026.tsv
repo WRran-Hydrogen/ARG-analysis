@@ -1,0 +1,7 @@
+prediction_id	category	rule	threshold	observed_value	applicable	verdict	details
+C1	control	R61 control (1cef x3) not a supported trimer (model_0 ipTM < 0.60)	model_0 ipTM < 0.60	model_0 ipTM=0.14; confident_pairs=0	True	holds	ipTM models 0..4 = 0.14;0.13;0.13;0.13;0.13; applied test threshold = 0.60
+C2	control	VF_06 SBL-only control is not a supported trimer	not supported	model_0 ipTM=0.20; confident_pairs=0	True	holds	ipTM models 0..4 = 0.20;0.18;0.17;0.15;0.14
+T1	primary	>= 3 of 4 test proteins form a supported trimer	>= 3 / 4	0 / 4	True	fails	model_0 ipTM: F4T_PF00144_VF_01_2706795407_000001_x3=0.19; F4T_PF00144_VF_06_2974703886_000001_x3=0.25; F4T_PF00144_VF_09_2974527575_000001_x3=0.21; F4T_PF00144_VF_15_3300017540_000031_x3=0.43
+T2	primary	In every supported trimer, >= 70% of interface residues lie outside SBL region	>= 0.70 outside SBL	NA (0 supported trimers)	False	not_applicable	No supported trimer under frozen rule
+T3	primary	In every supported trimer, no protomer has an occluded catalytic Ser cleft	0 occluded protomers (<=10 A & PAE<10 A)	0 / 18 protomers across all 6 jobs	False	not_applicable	No supported trimer; across all 6 jobs 0/18 protomers have any confident inter-chain contact within 10 A of Ser OG
+T4	secondary	lower_in_test sites enriched at SBL interface (tested only if >=10 SBL interface cols)	>= 10 distinct SBL interface cols	0 distinct SBL interface cols	False	descriptive_only	0 SBL interface cols in supported trimers; within-viral cols at interface: none

@@ -1,0 +1,58 @@
+# COLOR MAPPING GUIDE (ARG_research)
+
+## 1. ENVIRONMENTAL HABITATS (15 Categories: Fig 1, Fig 2 habitat ring)
+## Revised 2026-11: hues kept apart from the architecture classes (crimson, blue, green, purple, greys);
+## the R source of truth is scripts/visualization/sbl_palette_2026.R (HAB_COL; pooled classes in HABG_COL)
+Digestive                  #F16913  Warm Orange
+Respiratory                #F768A1  Pink
+Other Host-associated      #FDBE85  Soft Apricot
+Marine                     #2A8C82  Deep Teal       (was #08519C Deep Navy)
+Freshwater                 #7CCBDD  Light Cyan      (was #41B6C4)
+Wastewater                 #94877B  Warm Gray       (was #756BB1 Slate Purple)
+Soil                       #A6611A  Umber Brown     (was #8C510A)
+Plants                     #C2B04A  Olive           (was #31A354 Leaf Green)
+Thermal                    #C3B1D6  Pale Lavender   (was #800026 Deep Burgundy)
+Solid waste                #B9AC9D  Taupe           (was #BA68C8 Medium Orchid)
+Microbial                  #C98B4E  Light Ochre     (was #BF812D)
+Bioreactor                 #6E6259  Dark Taupe      (was #525252)
+Other engineered           #D6CDC2  Pale Taupe      (was #808080)
+Other environment          #CDDAC0  Pale Sage       (was #A6BDDB Silver Blue)
+Unclassified               #F2F2F2  Near White      (was #D9D9D9)
+Engineered (pooled)        #7E7066  Taupe
+
+## 2. VIRAL PHYLA (5 Phyla: Fig 1C, 1D, Fig 2A Ring 3)
+Uroviricota                #B3CDE3  Pastel Ice Blue
+Nucleocytoviricota         #FBB4AE  Pastel Rose
+Phixviricota               #FFF2AE  Pastel Cream
+Preplasmiviricota          #CCEBC5  Pastel Mint
+Hofneiviricota             #DECBE4  Pastel Lilac
+
+## 3. BACTERIAL HOST PHYLA (Fig 2A Ring 4)
+Bacillota                  #5C6BC0  Iris Indigo
+Pseudomonadota             #00897B  Deep Pine Teal
+Actinobacteriota           #C0CA33  Mustard Gold
+Bacteroidota               #E57373  Soft Coral
+Cyanobacteria              #00E676  Electric Mint
+Others                     #8E24AA  Mulberry Purple
+Unassigned                 #ECEFF1  Light Silver
+
+## 4. FIGURE 2 PANEL C HOST ORDERS (Alpha, Beta, Gamma Ladders)
+[Alphaproteobacteria]
+Hyphomicrobiales           #B45309  Amber Bronze (Dark)
+Rhodospirillales           #F59E0B  Golden Amber
+Burkholderiales            #FBBF24  Wheat Gold
+
+
+[Betaproteobacteria]
+Neisseriales               #1E3A8A  Midnight Cobalt (Dark)
+Rhodocyclales              #2563EB  Royal Blue
+Candidatus                 #60A5FA  Vivid Azure
+
+
+[Gammaproteobacteria]
+Pseudomonadales            #023E2A  Dark Pine (Darkest)
+Cardiobacteriales          #065F46  Deep Emerald
+Chromatiales               #059669  Classic Green
+Xanthomonadales            #10B981  Jade Mint
+Moraxellales               #6EE7B7  Light Seafoam
+Steroidobacterales         #D1FAE5  Ice Mint (Lightest)

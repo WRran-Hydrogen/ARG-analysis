@@ -1,0 +1,22 @@
+family	group	n_anchors	status	other_anchor_groups	clade_size	UFBoot	SH
+PF00144	Archaeal_Pab87_type_peptidase	3	monophyletic	""	4	100	100
+PF00144	Class_C_lactamase_AmpC	4	monophyletic	""	70	100	100
+PF00144	D_aminopeptidase_D_stereospecific_amidase	3	mixed	DD_peptidase_LMM_PBP_R61_like:2, Eukaryotic_LACTB_lactamase_like:1, FmtA_like_teichoic_acid_esterase:1, Phage_encoded_PF00144_contrast:2	483	66	97.8
+PF00144	DD_peptidase_LMM_PBP_R61_like	4	mixed	Archaeal_Pab87_type_peptidase:3, Class_C_lactamase_AmpC:4, D_aminopeptidase_D_stereospecific_amidase:3, Eukaryotic_LACTB_lactamase_like:3, Family_VIII_esterase_EstB_like:5, FmtA_like_teichoic_acid_esterase:2, Fungal_polyglycine_hydrolase:2, Fungal_statin_esterase_acyltransferase:3, Nylon_oligomer_hydrolase_NylB:2, Phage_encoded_PF00144_contrast:2, Structure_backed_function_unassigned:2	1950	0	0
+PF00144	Eukaryotic_LACTB_lactamase_like	3	mixed	Archaeal_Pab87_type_peptidase:3, D_aminopeptidase_D_stereospecific_amidase:3, DD_peptidase_LMM_PBP_R61_like:2, Family_VIII_esterase_EstB_like:5, FmtA_like_teichoic_acid_esterase:2, Fungal_polyglycine_hydrolase:2, Fungal_statin_esterase_acyltransferase:3, Nylon_oligomer_hydrolase_NylB:2, Phage_encoded_PF00144_contrast:2, Structure_backed_function_unassigned:2	1813	39	0
+PF00144	Family_VIII_esterase_EstB_like	5	mixed	Eukaryotic_LACTB_lactamase_like:1, Fungal_statin_esterase_acyltransferase:3, Structure_backed_function_unassigned:1	751	64	82.6
+PF00144	FmtA_like_teichoic_acid_esterase	2	mixed	Archaeal_Pab87_type_peptidase:3, D_aminopeptidase_D_stereospecific_amidase:3, DD_peptidase_LMM_PBP_R61_like:2, Eukaryotic_LACTB_lactamase_like:3, Family_VIII_esterase_EstB_like:5, Fungal_polyglycine_hydrolase:2, Fungal_statin_esterase_acyltransferase:3, Nylon_oligomer_hydrolase_NylB:2, Phage_encoded_PF00144_contrast:2, Structure_backed_function_unassigned:2	1813	39	0
+PF00144	Fungal_polyglycine_hydrolase	2	monophyletic	""	2	100	99.3
+PF00144	Fungal_statin_esterase_acyltransferase	3	monophyletic	""	3	100	99.9
+PF00144	Nylon_oligomer_hydrolase_NylB	2	monophyletic	""	24	82	89.7
+PF00144	Phage_encoded_PF00144_contrast	2	monophyletic	""	66	85	97.7
+PF00144	Structure_backed_function_unassigned	2	mixed	Eukaryotic_LACTB_lactamase_like:1, Family_VIII_esterase_EstB_like:5, FmtA_like_teichoic_acid_esterase:1, Fungal_statin_esterase_acyltransferase:3, Nylon_oligomer_hydrolase_NylB:2	983	67	96.9
+PF00905	Bacteroidota_class_B_PBP_pseudo_PBP_donor_side	5	monophyletic	""	47	30	63.9
+PF00905	Class_A_HMM_PBP_bifunctional	4	monophyletic	""	302	71	90
+PF00905	Class_B_HMM_PBP_monofunctional_TPase	5	mixed	Bacteroidota_class_B_PBP_pseudo_PBP_donor_side:5, Class_A_HMM_PBP_bifunctional:4	1664	27	95.5
+PF00905	Class_D_lactamase_OXA	5	monophyletic	""	48	43	35.2
+PF00905	lactam_sensor_BlaR1_MecR1	2	monophyletic	""	4	99	96.8
+PF13354	Class_A1_Gram_negative	5	mixed	Class_A1_Gram_positive_Actinomycetota:3, Phage_encoded_PF13354_contrast:1	315	84	69.3
+PF13354	Class_A1_Gram_positive_Actinomycetota	3	monophyletic	""	100	94	91.3
+PF13354	Class_A2_PER_VEB_CfxA_type	4	monophyletic	""	47	95	97.8
+PF13354	Phage_encoded_PF13354_contrast	2	mixed	Class_A1_Gram_negative:5, Class_A1_Gram_positive_Actinomycetota:3, Class_A2_PER_VEB_CfxA_type:4	1338	34	88.8

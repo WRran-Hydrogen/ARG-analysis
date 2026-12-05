@@ -1,0 +1,19 @@
+Set: PF00144_VirionFusion_bact; Contrast-FEL q < 0.1, serine codon-box switches dropped.
+Models: 14 PF00144 VF models with SBL -> C-terminal Phage_tail_CBM (VF_01-VF_14).
+Face = SBL columns at a confident CBM interface (<= 5 A, pair PAE < 10 A) in >= 2 models.
+Face columns (15): 69,70,71,72,73,74,77,80,81,157,158,159,160,161,162
+
+Models with >= 1 confident CBM contact: 12/14; of these touching the face: 11
+Models with >= 4 face columns (face_docked): 8 (VF_06,VF_07,VF_08,VF_09,VF_10,VF_11,VF_12,VF_14)
+Ser OG - partner min distance, all 14: 24.9-27.4 A
+Ser OG - partner min distance, face_docked: 25.4-27.4 A; min pair PAE 2.7-6.5 A
+Catalytic-motif columns on the face: 0/10
+Face columns, CA distance to Ser in 1cef: median 24.7 A (range 19.0-26.6)
+
+lower_in_test: face 4/15 (27%) vs elsewhere 51/303 (17%); Fisher enrichment p = 0.250, two-sided p = 0.304; face sites: 71,72,74,162
+higher_in_test: face 0/15 (0%) vs elsewhere 19/303 (6%); Fisher enrichment p = 1.000, two-sided p = 1.000; face sites: 
+
+Site counts vs the panel C 3D patch test (1cef):
+  lower_in_test: 55 sites over all 318 tested columns; 52 have a 1cef residue; without one: 9,89,316
+  higher_in_test: 19 sites over all 318 tested columns; 19 have a 1cef residue; without one: none
+  1cef residues map to HMM columns 11-313 (PF00144 HMM: 1-318 tested); columns inside that range with no 1cef residue (deleted in 1cef): 33,86,87,88,89,93,120,121,259,260,261,262,263,264

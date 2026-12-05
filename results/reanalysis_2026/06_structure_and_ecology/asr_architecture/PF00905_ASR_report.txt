@@ -1,0 +1,92 @@
+--- PF00905: 1715 tips (215 viral); 200 stochastic maps ---
+              
+               Bacterial Viral
+  Complete_PBP      1404   162
+  Hydrolytic          37     4
+  Other                6     2
+  SBL_only            53    47
+Tips treated as missing data: 30 (partial-ORF SBL_only 16, viral QC 14)
+Model fit (AIC): ER 442.4, SYM 406.5; best = SYM
+Gains of fused states (primary run; mean [95%] total / mean within viral clades):
+  -> Complete_PBP              1.5 [1-4],   0.0 within viral clades (share 0.03); losses  26.3 (  5.0 within viral clades)
+  -> Other                     2.0 [1-3],   0.0 within viral clades (share 0.00); losses   0.7 (  0.0 within viral clades)
+Maximal all-viral clades with fused tips (stem = bacterial-viral junction):
+   clade_node n_viral_tips                                          tip_states
+         3337           52 Complete_PBP:47;Partial_ORF_missing:3;QC_excluded:2
+         3402           29                       Complete_PBP:28;QC_excluded:1
+         3134           25                       Complete_PBP:24;QC_excluded:1
+         3277           12               Complete_PBP:11;Partial_ORF_missing:1
+         3327           10                        Complete_PBP:7;QC_excluded:3
+         3167            8                                      Complete_PBP:8
+         3390            6  Complete_PBP:4;Partial_ORF_missing:1;QC_excluded:1
+         3191            4                                      Complete_PBP:4
+         3325            3                                      Complete_PBP:3
+         1720            2                                             Other:2
+         3159            2                                      Complete_PBP:2
+         3299            2                                      Complete_PBP:2
+         3324            2                           Complete_PBP:1;SBL_only:1
+         3399            2                        Complete_PBP:1;QC_excluded:1
+          374            1                                      Complete_PBP:1
+          382            1                                      Complete_PBP:1
+         1413            1                                      Complete_PBP:1
+         1468            1                                      Complete_PBP:1
+         1574            1                                      Complete_PBP:1
+         1588            1                                      Complete_PBP:1
+         1598            1                                      Complete_PBP:1
+         1672            1                                      Complete_PBP:1
+         1680            1                                      Complete_PBP:1
+         1683            1                                      Complete_PBP:1
+         1686            1                                      Complete_PBP:1
+   stem_top_state stem_P_SBL_only stem_P_fused_tipstate crown_top_state
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+            Other               0                     1           Other
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+     Complete_PBP               0                     1    Complete_PBP
+   crown_P_fused_tipstate
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     0.98
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+                     1.00
+Run time: 3.9 min

@@ -1,0 +1,79 @@
+unit	group	family	motif2_state	core_triplet_pattern	n
+all_viral	A	PF00144	YxN	YxN	1
+all_viral	A	PF13354	SxN	SxN	21
+all_viral	B1	PF00144	YxN	YxN	20
+all_viral	B1	PF00144	non_canonical	YxE	2
+all_viral	B1	PF00144	SxN	YxS	1
+all_viral	B1	PF00144	non_canonical	YxD	1
+all_viral	B1	PF13354	SxN	SxN	14
+all_viral	B2	PF00905	SxN	SxN	153
+all_viral	PF00144 domain-only	PF00144	YxN	YxN	185
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxS	36
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxG	26
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxT	25
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxD	19
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxA	12
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxP	8
+all_viral	PF00144 domain-only	PF00144	non_canonical	Yx-	4
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxI	4
+all_viral	PF00144 domain-only	PF00144	SxN	YxG	3
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxL	3
+all_viral	PF00144 domain-only	PF00144	YxN	YxD	2
+all_viral	PF00144 domain-only	PF00144	non_canonical	FxH	2
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxR	2
+all_viral	PF00144 domain-only	PF00144	SxN	YxS	1
+all_viral	PF00144 domain-only	PF00144	non_canonical	FxN	1
+all_viral	PF00144 domain-only	PF00144	non_canonical	IxG	1
+all_viral	PF00144 domain-only	PF00144	non_canonical	SxG	1
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxH	1
+all_viral	PF00144 domain-only	PF00144	non_canonical	YxM	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	SxN	SxN	22
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	GxN	4
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	AxN	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	NxN	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	RxQ	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxE	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxI	1
+all_viral	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxV	1
+all_viral	PF13354 single-domain	PF13354	SxN	SxN	21
+all_viral	PF13354 single-domain	PF13354	non_canonical	SxD	1
+all_viral	PF13354 single-domain	PF13354	non_canonical	SxI	1
+nr85_rep	A	PF00144	YxN	YxN	1
+nr85_rep	A	PF13354	SxN	SxN	21
+nr85_rep	B1	PF00144	YxN	YxN	20
+nr85_rep	B1	PF00144	non_canonical	YxE	2
+nr85_rep	B1	PF00144	SxN	YxS	1
+nr85_rep	B1	PF00144	non_canonical	YxD	1
+nr85_rep	B1	PF13354	SxN	SxN	14
+nr85_rep	B2	PF00905	SxN	SxN	153
+nr85_rep	PF00144 domain-only	PF00144	YxN	YxN	185
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxS	36
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxG	26
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxT	25
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxD	19
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxA	12
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxP	8
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	Yx-	4
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxI	4
+nr85_rep	PF00144 domain-only	PF00144	SxN	YxG	3
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxL	3
+nr85_rep	PF00144 domain-only	PF00144	YxN	YxD	2
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	FxH	2
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxR	2
+nr85_rep	PF00144 domain-only	PF00144	SxN	YxS	1
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	FxN	1
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	IxG	1
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	SxG	1
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxH	1
+nr85_rep	PF00144 domain-only	PF00144	non_canonical	YxM	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	SxN	SxN	22
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	GxN	4
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	AxN	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	NxN	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	RxQ	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxE	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxI	1
+nr85_rep	PF00905 pseudo-PBP / domain-only	PF00905	non_canonical	SxV	1
+nr85_rep	PF13354 single-domain	PF13354	SxN	SxN	21
+nr85_rep	PF13354 single-domain	PF13354	non_canonical	SxD	1
+nr85_rep	PF13354 single-domain	PF13354	non_canonical	SxI	1

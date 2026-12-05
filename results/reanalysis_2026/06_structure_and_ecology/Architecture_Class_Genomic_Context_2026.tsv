@@ -1,0 +1,121 @@
+unit	family	class5	path	context	n_with_context	n_with_neighbour	pct	pct_rest	OR_vs_rest	fisher_p_vs_rest	pct_SBL_domain_only	OR_vs_SBL_domain_only	fisher_p_vs_SBL_domain_only	BH_q_vs_rest	BH_q_vs_SBL_domain_only
+nr85_rep	PF00144	Hydrolytic SBL	A_Hitchhiking	virion_structure	1	1	100.0	26.2	inf	0.26370757180156656	21.6	inf	0.2180232558139535	0.4653663031792351	0.43604651162790703
+nr85_rep	PF00144	Hydrolytic SBL	A_Hitchhiking	lysis	1	0	0.0	12.3	0.0	1.0	11.1	0.0	1.0	1.0	1.0
+nr85_rep	PF00144	Hydrolytic SBL	A_Hitchhiking	replication_recombination	1	0	0.0	12.0	0.0	1.0	12.8	0.0	1.0	1.0	1.0
+nr85_rep	PF00144	Virion fusion	B1_Virion_cooption	virion_structure	22	22	100.0	21.9	inf	2.879355745385424e-14	21.6	inf	2.4366515443054334e-14	1.5022725628097864e-13	1.949321235444347e-13
+nr85_rep	PF00144	Virion fusion	B1_Virion_cooption	lysis	22	7	31.8	11.1	3.745	0.010851640584097337	11.1	3.746	0.011021059107970977	0.02770631638492937	0.03526738914550712
+nr85_rep	PF00144	Virion fusion	B1_Virion_cooption	replication_recombination	22	0	0.0	12.7	0.0	0.09108342310961952	12.8	0.0	0.09058936291123307	0.19517876380632754	0.222989201012266
+nr85_rep	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	2	0	0.0	26.5	0.0	1.0	21.6	0.0	1.0	1.0	1.0
+nr85_rep	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	2	0	0.0	12.3	0.0	1.0	11.1	0.0	1.0	1.0	1.0
+nr85_rep	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	2	0	0.0	12.1	0.0	1.0	12.8	0.0	1.0	1.0	1.0
+nr85_rep	PF00144	SBL domain only	Unresolved	virion_structure	343	74	21.6	67.5	0.132	8.18591685889106e-09				3.0697188220841475e-08	
+nr85_rep	PF00144	SBL domain only	Unresolved	lysis	343	38	11.1	22.5	0.429	0.06925828952854064				0.1560709203277405	
+nr85_rep	PF00144	SBL domain only	Unresolved	replication_recombination	343	44	12.8	5.0	2.796	0.2003521424388529				0.38777834020423146	
+nr85_rep	PF00144	Other fusion (supplement)	Supplement	virion_structure	15	4	26.7	26.4	1.016	1.0	21.6	1.322	0.7485838488666102	1.0	0.9967067351662977
+nr85_rep	PF00144	Other fusion (supplement)	Supplement	lysis	15	2	13.3	12.2	1.104	0.7046599449946744	11.1	1.235	0.6786771568231393	0.9092386387028057	0.9457510571985004
+nr85_rep	PF00144	Other fusion (supplement)	Supplement	replication_recombination	15	2	13.3	12.0	1.133	0.6984150232071301	12.8	1.045	1.0	0.9092386387028057	1.0
+nr85_rep	PF00905	Hydrolytic SBL	A_Hitchhiking	virion_structure	4	3	75.0	1.5	193.0	6.021493407662833e-05	2.4	120.0	0.001107419712070875	0.00021252329674104116	0.00425249169435216
+nr85_rep	PF00905	Hydrolytic SBL	A_Hitchhiking	lysis	4	1	25.0	6.6	4.692	0.25365591223306194	9.8	3.083	0.3866237122051076	0.4543090965368274	0.6627835066373274
+nr85_rep	PF00905	Hydrolytic SBL	A_Hitchhiking	replication_recombination	4	0	0.0	20.4	0.0	0.5857336211900913	29.3	0.0	0.5605758582502768	0.8317712523260563	0.8408637873754152
+nr85_rep	PF00905	Complete PBP	B2_PBP_capture	virion_structure	153	2	1.3	8.5	0.142	0.028145821185712436	2.4	0.53	0.5115144757224507	0.07036455296428108	0.8024863358696819
+nr85_rep	PF00905	Complete PBP	B2_PBP_capture	lysis	153	9	5.9	10.6	0.525	0.324645941247532	9.8	0.578	0.47901777223978964	0.5646016369522295	0.7664284355836634
+nr85_rep	PF00905	Complete PBP	B2_PBP_capture	replication_recombination	153	27	17.6	27.7	0.56	0.1471210761639683	29.3	0.518	0.1239076725154496	0.28941851048649503	0.2766310828251898
+nr85_rep	PF00905	SBL domain only	Unresolved	virion_structure	41	1	2.4	3.1	0.77	1.0				1.0	
+nr85_rep	PF00905	SBL domain only	Unresolved	lysis	41	4	9.8	6.3	1.611	0.49152976922979874				0.7660204195789071	
+nr85_rep	PF00905	SBL domain only	Unresolved	replication_recombination	41	12	29.3	17.6	1.936	0.12406226945894556				0.25233003957751643	
+nr85_rep	PF00905	Other fusion (supplement)	Supplement	virion_structure	2	0	0.0	3.0	0.0	1.0	2.4	0.0	1.0	1.0	1.0
+nr85_rep	PF00905	Other fusion (supplement)	Supplement	lysis	2	0	0.0	7.1	0.0	1.0	9.8	0.0	1.0	1.0	1.0
+nr85_rep	PF00905	Other fusion (supplement)	Supplement	replication_recombination	2	1	50.0	19.7	4.077	0.3608040201005025	29.3	2.417	0.5182724252491696	0.6013400335008375	0.8024863358696819
+nr85_rep	PF13354	Hydrolytic SBL	A_Hitchhiking	virion_structure	21	9	42.9	19.5	3.094	0.07230527813896276	7.7	9.0	0.006475046036847546	0.15775697048500964	0.022597289548010498
+nr85_rep	PF13354	Hydrolytic SBL	A_Hitchhiking	lysis	21	4	19.0	29.3	0.569	0.5422327247754448	26.9	0.639	0.7310148516385466	0.8033077404080664	0.9967067351662977
+nr85_rep	PF13354	Hydrolytic SBL	A_Hitchhiking	replication_recombination	21	8	38.1	14.6	3.59	0.0543427263267315	15.4	3.385	0.09986071322526353	0.12540629152322652	0.2333599530309654
+nr85_rep	PF13354	Virion fusion	B1_Virion_cooption	virion_structure	9	3	33.3	26.4	1.393	0.6957779531386004	7.7	6.0	0.09457478005865101	0.9092386387028057	0.22697947214076244
+nr85_rep	PF13354	Virion fusion	B1_Virion_cooption	lysis	9	2	22.2	26.4	0.796	1.0	26.9	0.776	1.0	1.0	1.0
+nr85_rep	PF13354	Virion fusion	B1_Virion_cooption	replication_recombination	9	1	11.1	24.5	0.385	0.6697204837015477	15.4	0.688	1.0	0.9092386387028057	1.0
+nr85_rep	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	5	3	60.0	24.6	4.607	0.12154037350011634	7.7	18.0	0.019898652824125576	0.25146284172437866	0.057886990033819856
+nr85_rep	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	5	3	60.0	22.8	5.077	0.10318154746359218	26.9	4.071	0.2955135335558028	0.21722431044966772	0.5673859844271414
+nr85_rep	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	5	0	0.0	24.6	0.0	0.5790265557018835	15.4	0.0	1.0	0.8317712523260563	1.0
+nr85_rep	PF13354	SBL domain only	Unresolved	virion_structure	26	2	7.7	41.7	0.117	0.0036434791344564354				0.010663841369140786	
+nr85_rep	PF13354	SBL domain only	Unresolved	lysis	26	7	26.9	25.0	1.105	1.0				1.0	
+nr85_rep	PF13354	SBL domain only	Unresolved	replication_recombination	26	4	15.4	27.8	0.473	0.35861972632424366				0.6013400335008375	
+nr85_rep	PF13354	Other fusion (supplement)	Supplement	virion_structure	1	0	0.0	27.9	0.0	1.0	7.7	0.0	1.0	1.0	1.0
+nr85_rep	PF13354	Other fusion (supplement)	Supplement	lysis	1	0	0.0	26.2	0.0	1.0	26.9	0.0	1.0	1.0	1.0
+nr85_rep	PF13354	Other fusion (supplement)	Supplement	replication_recombination	1	1	100.0	21.3	inf	0.2258064516129032	15.4	inf	0.18518518518518517	0.4105571847507331	0.3864734299516908
+nr85_rep	All_main	Hydrolytic SBL	A_Hitchhiking	virion_structure	26	13	50.0	17.9	4.577	0.0002949949268449468	18.8	4.325	0.0005493235357182945	0.0009833164228164892	0.002292828670824186
+nr85_rep	All_main	Hydrolytic SBL	A_Hitchhiking	lysis	26	5	19.2	11.6	1.809	0.2224569589576067	12.0	1.754	0.3499129642428711	0.4105571847507331	0.6220674919873264
+nr85_rep	All_main	Hydrolytic SBL	A_Hitchhiking	replication_recombination	26	8	30.8	14.9	2.546	0.046457141379176364	14.6	2.593	0.04522874734833078	0.10931092089217968	0.11735026339026366
+nr85_rep	All_main	Virion fusion	B1_Virion_cooption	virion_structure	31	25	80.6	16.1	21.675	4.0240449037849176e-14	18.8	18.019	2.3155957658409812e-12	2.0120224518924587e-13	1.587837096576673e-11
+nr85_rep	All_main	Virion fusion	B1_Virion_cooption	lysis	31	9	29.0	11.1	3.285	0.006945794858243474	12.0	3.014	0.01230463546740915	0.018119464847591672	0.036913906402227456
+nr85_rep	All_main	Virion fusion	B1_Virion_cooption	replication_recombination	31	1	3.2	16.1	0.173	0.07023191414748323	14.6	0.194	0.10209497945104737	0.1560709203277405	0.2333599530309654
+nr85_rep	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	7	3	42.9	19.0	3.205	0.13386573636606447	18.8	3.244	0.13259677925057084	0.267731472732129	0.2893020638194273
+nr85_rep	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	7	3	42.9	11.6	5.716	0.04017840481633694	12.0	5.526	0.044571192541365726	0.09642817155920866	0.11735026339026366
+nr85_rep	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	7	0	0.0	15.7	0.0	0.6030341579363908	14.6	0.0	0.6001016838729161	0.8317712523260563	0.8711547282077527
+nr85_rep	All_main	Complete PBP	B2_PBP_capture	virion_structure	153	2	1.3	24.8	0.04	6.80349421304007e-14	18.8	0.057	1.1767372373983752e-09	3.265677222259234e-13	6.275931932791335e-09
+nr85_rep	All_main	Complete PBP	B2_PBP_capture	lysis	153	9	5.9	13.8	0.39	0.006604385952113602	12.0	0.46	0.041842139206150125	0.01761169587230294	0.11735026339026366
+nr85_rep	All_main	Complete PBP	B2_PBP_capture	replication_recombination	153	27	17.6	14.8	1.23	0.44281625880645675	14.6	1.25	0.4315713542106563	0.7085060140903308	0.7268570176179474
+nr85_rep	All_main	SBL domain only	Unresolved	virion_structure	410	77	18.8	20.0	0.925	0.7555954467662895				0.9618993182392925	
+nr85_rep	All_main	SBL domain only	Unresolved	lysis	410	49	12.0	11.9	1.003	1.0				1.0	
+nr85_rep	All_main	SBL domain only	Unresolved	replication_recombination	410	60	14.6	17.0	0.836	0.4303897990829395				0.6979294039182803	
+nr85_rep	All_main	Other fusion (supplement)	Supplement	virion_structure	18	4	22.2	19.1	1.207	0.76150362693944	18.8	1.236	0.7579124131993722	0.9618993182392925	0.9967067351662977
+nr85_rep	All_main	Other fusion (supplement)	Supplement	lysis	18	2	11.1	12.0	0.92	1.0	12.0	0.921	1.0	1.0	1.0
+nr85_rep	All_main	Other fusion (supplement)	Supplement	replication_recombination	18	4	22.2	15.3	1.58	0.5033734695928131	14.6	1.667	0.32619691753308977	0.7744207224504818	0.6022096939072427
+all_sequences	PF00144	Hydrolytic SBL	A_Hitchhiking	virion_structure	1	1	100.0	50.7	inf	1.0	28.3	inf	0.2841253791708797	1.0	0.5566538040898867
+all_sequences	PF00144	Hydrolytic SBL	A_Hitchhiking	lysis	1	0	0.0	32.5	0.0	1.0	13.6	0.0	1.0	1.0	1.0
+all_sequences	PF00144	Hydrolytic SBL	A_Hitchhiking	replication_recombination	1	0	0.0	11.0	0.0	1.0	19.7	0.0	1.0	1.0	1.0
+all_sequences	PF00144	Virion fusion	B1_Virion_cooption	virion_structure	626	624	99.7	24.9	940.216	1.3033366108106575e-251	28.3	788.914	2.849987575264394e-220	7.820019664863945e-250	1.3679940361269092e-218
+all_sequences	PF00144	Virion fusion	B1_Virion_cooption	lysis	626	453	72.4	11.5	20.088	4.15880733264591e-154	13.6	16.688	9.954577705447733e-131	1.247642199793773e-152	2.389098649307456e-129
+all_sequences	PF00144	Virion fusion	B1_Virion_cooption	replication_recombination	626	1	0.2	16.8	0.008	4.2692000855171256e-38	19.7	0.007	8.537708580427073e-44	4.269200085517126e-37	1.1708857481728558e-42
+all_sequences	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	166	0	0.0	55.8	0.0	1.8420454605093876e-55	28.3	0.0	2.620068651702885e-22	2.456060614012517e-54	3.144082382043462e-21
+all_sequences	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	166	0	0.0	35.8	0.0	1.6703281690698186e-30	13.6	0.0	3.001245324701569e-10	1.5418413868336786e-29	1.6948208892432391e-09
+all_sequences	PF00144	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	166	0	0.0	12.1	0.0	2.229671237337554e-09	19.7	0.0	5.3921322700137766e-15	9.226225809672638e-09	4.705860890193842e-14
+all_sequences	PF00144	SBL domain only	Unresolved	virion_structure	988	280	28.3	77.5	0.115	1.0015435685690686e-100				2.003087137138137e-99	
+all_sequences	PF00144	SBL domain only	Unresolved	lysis	988	134	13.6	55.2	0.127	8.77652669706599e-82				1.5045474337827412e-80	
+all_sequences	PF00144	SBL domain only	Unresolved	replication_recombination	988	195	19.7	0.6	40.377	2.170102773705724e-48				2.367384844042608e-47	
+all_sequences	PF00144	Other fusion (supplement)	Supplement	virion_structure	33	15	45.5	50.8	0.807	0.6002710034460566	28.3	2.107	0.04864658885355546	0.8317712523260563	0.12289664552477168
+all_sequences	PF00144	Other fusion (supplement)	Supplement	lysis	33	3	9.1	33.0	0.203	0.0023625105123518428	13.6	0.637	0.6079934040616608	0.0074605595126900305	0.8711547282077527
+all_sequences	PF00144	Other fusion (supplement)	Supplement	replication_recombination	33	4	12.1	11.0	1.115	0.7787412340821445	19.7	0.561	0.3728649832444186	0.9734265426026806	0.6508188798448034
+all_sequences	PF00905	Hydrolytic SBL	A_Hitchhiking	virion_structure	9	8	88.9	0.7	1123.0	1.66746343972212e-15	1.1	742.0	4.0501172287767285e-13	9.52836251269783e-15	2.9908557997120455e-12
+all_sequences	PF00905	Hydrolytic SBL	A_Hitchhiking	lysis	9	1	11.1	9.5	1.196	0.5930595914446676	17.1	0.607	1.0	0.8317712523260563	1.0
+all_sequences	PF00905	Hydrolytic SBL	A_Hitchhiking	replication_recombination	9	0	0.0	21.5	0.0	0.21780019222490332	22.4	0.0	0.21546079157640874	0.40837536042169376	0.43604651162790703
+all_sequences	PF00905	Complete PBP	B2_PBP_capture	virion_structure	753	4	0.5	3.1	0.167	0.0008823719663420997	1.1	0.495	0.4518002060436795	0.002861746917866269	0.7401789618529632
+all_sequences	PF00905	Complete PBP	B2_PBP_capture	lysis	753	43	5.7	16.8	0.3	6.484438698227201e-09	17.1	0.294	4.397850345604993e-09	2.5101053025395617e-08	2.2220717535688385e-08
+all_sequences	PF00905	Complete PBP	B2_PBP_capture	replication_recombination	753	158	21.0	22.0	0.943	0.7031846049570118	22.4	0.92	0.5905955434050651	0.9092386387028057	0.8711547282077527
+all_sequences	PF00905	SBL domain only	Unresolved	virion_structure	375	4	1.1	1.6	0.677	0.6004549219005064				0.8317712523260563	
+all_sequences	PF00905	SBL domain only	Unresolved	lysis	375	64	17.1	5.8	3.372	4.747359264968495e-09				1.898943705987398e-08	
+all_sequences	PF00905	SBL domain only	Unresolved	replication_recombination	375	84	22.4	20.8	1.1	0.5387058541095492				0.8033077404080664	
+all_sequences	PF00905	Other fusion (supplement)	Supplement	virion_structure	3	0	0.0	1.4	0.0	1.0	1.1	0.0	1.0	1.0	1.0
+all_sequences	PF00905	Other fusion (supplement)	Supplement	lysis	3	0	0.0	9.5	0.0	1.0	17.1	0.0	1.0	1.0	1.0
+all_sequences	PF00905	Other fusion (supplement)	Supplement	replication_recombination	3	1	33.3	21.3	1.849	0.5131976674165883	22.4	1.732	0.5353537185892285	0.7795407606327924	0.8157770949931101
+all_sequences	PF13354	Hydrolytic SBL	A_Hitchhiking	virion_structure	143	22	15.4	14.7	1.055	1.0	10.0	1.636	0.4549016536388003	1.0	0.7401789618529632
+all_sequences	PF13354	Hydrolytic SBL	A_Hitchhiking	lysis	143	7	4.9	51.0	0.049	2.6543026800877103e-17	20.0	0.206	0.005299220461946476	1.676401692686975e-16	0.019566352474879298
+all_sequences	PF13354	Hydrolytic SBL	A_Hitchhiking	replication_recombination	143	79	55.2	7.8	14.504	1.3564338884628981e-15	15.0	6.995	4.4822531116298835e-06	8.138603330777389e-15	2.0490299938879467e-05
+all_sequences	PF13354	Virion fusion	B1_Virion_cooption	virion_structure	48	5	10.4	16.2	0.6	0.3753837014626717	10.0	1.047	1.0	0.6170690982948028	1.0
+all_sequences	PF13354	Virion fusion	B1_Virion_cooption	lysis	48	36	75.0	11.7	22.696	1.352403640320338e-17	20.0	12.0	4.423365149913535e-07	9.016024268802253e-17	2.123215271958497e-06
+all_sequences	PF13354	Virion fusion	B1_Virion_cooption	replication_recombination	48	1	2.1	43.7	0.027	1.7962628294773726e-09	15.0	0.121	0.04355705397568369	7.69826926918874e-09	0.11735026339026366
+all_sequences	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	13	6	46.2	13.4	5.558	0.006176928187584772	10.0	7.714	0.008965135283513155	0.016846167784322106	0.029677689214388372
+all_sequences	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	13	8	61.5	22.0	5.678	0.003436867146378811	20.0	6.4	0.01187698974942205	0.010310601439136435	0.03678035535304893
+all_sequences	PF13354	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	13	0	0.0	37.5	0.0	0.004999572115827942	15.0	0.0	0.31688826473985815	0.014165864916964198	0.5964955571573801
+all_sequences	PF13354	SBL domain only	Unresolved	virion_structure	40	4	10.0	16.1	0.579	0.468953985268888				0.7404536609508758	
+all_sequences	PF13354	SBL domain only	Unresolved	lysis	40	8	20.0	24.9	0.755	0.6860830287451741				0.9092386387028057	
+all_sequences	PF13354	SBL domain only	Unresolved	replication_recombination	40	6	15.0	39.5	0.27	0.003422519013395172				0.010310601439136435	
+all_sequences	PF13354	Other fusion (supplement)	Supplement	virion_structure	1	0	0.0	15.2	0.0	1.0	10.0	0.0	1.0	1.0	1.0
+all_sequences	PF13354	Other fusion (supplement)	Supplement	lysis	1	0	0.0	24.2	0.0	1.0	20.0	0.0	1.0	1.0	1.0
+all_sequences	PF13354	Other fusion (supplement)	Supplement	replication_recombination	1	1	100.0	35.2	inf	0.35510204081632657	15.0	inf	0.17073170731707318	0.6013400335008375	0.3642276422764228
+all_sequences	All_main	Hydrolytic SBL	A_Hitchhiking	virion_structure	153	31	20.3	30.9	0.568	0.005076101595245504	20.5	0.984	1.0	0.014165864916964198	1.0
+all_sequences	All_main	Hydrolytic SBL	A_Hitchhiking	lysis	153	8	5.2	24.6	0.169	5.777351160932048e-10	14.7	0.321	0.0007288846681207271	2.5677116270809103e-09	0.0029155386724829084
+all_sequences	All_main	Hydrolytic SBL	A_Hitchhiking	replication_recombination	153	79	51.6	14.8	6.143	8.1013395277644365e-25	20.3	4.188	1.0758112994553043e-15	6.0760046458233274e-24	1.0327788474770921e-14
+all_sequences	All_main	Virion fusion	B1_Virion_cooption	virion_structure	674	629	93.3	13.6	88.621	0.0	20.5	54.115	9.910206414475506e-240	0.0	9.513798157896487e-238
+all_sequences	All_main	Virion fusion	B1_Virion_cooption	lysis	674	489	72.6	10.6	22.26	4.2154332911570404e-219	14.7	15.359	1.0652167359329001e-150	1.6861733164628162e-217	3.4086935549852804e-149
+all_sequences	All_main	Virion fusion	B1_Virion_cooption	replication_recombination	674	2	0.3	20.9	0.011	1.4371665602698856e-56	20.3	0.012	6.303736193100172e-50	2.1557498404048284e-55	1.0085977908960275e-48
+all_sequences	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	virion_structure	179	6	3.4	32.0	0.074	6.320519094118842e-21	20.5	0.134	1.8491639647989892e-10	4.4615428899662416e-20	1.1094983788793936e-09
+all_sequences	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	lysis	179	8	4.5	24.8	0.142	1.3900998809422155e-12	14.7	0.272	4.061870626838106e-05	6.415845604348687e-12	0.0001772452637165719
+all_sequences	All_main	Envelope-binding / lytic fusion	B1_Virion_cooption_mixed_origin	replication_recombination	179	0	0.0	17.5	0.0	4.402884483621992e-15	20.3	0.0	4.5043611786988136e-17	2.4015733547029047e-14	4.804651923945401e-16
+all_sequences	All_main	Complete PBP	B2_PBP_capture	virion_structure	753	4	0.5	39.6	0.008	8.848841904509277e-131	20.5	0.021	1.606082127587859e-52	2.1237220570822267e-129	3.0836776849686893e-51
+all_sequences	All_main	Complete PBP	B2_PBP_capture	lysis	753	43	5.7	29.2	0.147	1.0869692795836084e-48	14.7	0.352	8.15109614825131e-11	1.30436313550033e-47	5.216701534880839e-10
+all_sequences	All_main	Complete PBP	B2_PBP_capture	replication_recombination	753	158	21.0	15.2	1.48	0.0002639292542313927	20.3	1.042	0.7373605089308242	0.0009049003002219179	0.9967067351662977
+all_sequences	All_main	SBL domain only	Unresolved	virion_structure	1403	288	20.5	38.1	0.419	1.764633407512915e-27				1.5125429207253556e-26	
+all_sequences	All_main	SBL domain only	Unresolved	lysis	1403	206	14.7	30.7	0.389	7.395717993335262e-27				5.91657439466821e-26	
+all_sequences	All_main	SBL domain only	Unresolved	replication_recombination	1403	285	20.3	13.6	1.614	5.863682627129702e-07				2.132248228047164e-06	
+all_sequences	All_main	Other fusion (supplement)	Supplement	virion_structure	37	15	40.5	30.3	1.569	0.2076509563133278	20.5	2.64	0.006590876118169728	0.39552563107300537	0.022597289548010498
+all_sequences	All_main	Other fusion (supplement)	Supplement	lysis	37	3	8.1	23.8	0.282	0.02996236395714203	14.7	0.513	0.34742426437365126	0.07337721785422538	0.6220674919873264
+all_sequences	All_main	Other fusion (supplement)	Supplement	replication_recombination	37	6	16.2	16.6	0.974	1.0	20.3	0.759	0.6797585723614221	1.0	0.9457510571985004

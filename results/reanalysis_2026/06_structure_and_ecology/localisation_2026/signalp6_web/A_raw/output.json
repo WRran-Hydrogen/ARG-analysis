@@ -1,0 +1,3600 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 224
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_all_results.zip",
+  "SEQUENCES": {
+    "sbl00188": {
+      "Name": "sbl00188",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00188_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9995,
+        0.0005
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00197": {
+      "Name": "sbl00197",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00197_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00201": {
+      "Name": "sbl00201",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00201_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00202": {
+      "Name": "sbl00202",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00202_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00207": {
+      "Name": "sbl00207",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00207_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00209": {
+      "Name": "sbl00209",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00209_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00220": {
+      "Name": "sbl00220",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00220_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.999,
+        0.001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00272": {
+      "Name": "sbl00272",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00272_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00274": {
+      "Name": "sbl00274",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00274_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0002,
+        0.9998
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 19 and 20. Probability 0.981781"
+    },
+    "sbl00291": {
+      "Name": "sbl00291",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00291_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00328": {
+      "Name": "sbl00328",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00328_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00329": {
+      "Name": "sbl00329",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00329_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00369": {
+      "Name": "sbl00369",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00369_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0005,
+        0.9995
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 25 and 26. Probability 0.965690"
+    },
+    "sbl00371": {
+      "Name": "sbl00371",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00371_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00374": {
+      "Name": "sbl00374",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00374_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00381": {
+      "Name": "sbl00381",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00381_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9998,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00382": {
+      "Name": "sbl00382",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00382_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00385": {
+      "Name": "sbl00385",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00385_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00388": {
+      "Name": "sbl00388",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00388_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00389": {
+      "Name": "sbl00389",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00389_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00395": {
+      "Name": "sbl00395",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00395_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00396": {
+      "Name": "sbl00396",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00396_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00405": {
+      "Name": "sbl00405",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00405_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00408": {
+      "Name": "sbl00408",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00408_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00413": {
+      "Name": "sbl00413",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00413_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00417": {
+      "Name": "sbl00417",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00417_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00418": {
+      "Name": "sbl00418",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00418_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.895,
+        0.105
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00423": {
+      "Name": "sbl00423",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00423_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.998,
+        0.002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00443": {
+      "Name": "sbl00443",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00443_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9995,
+        0.0005
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00444": {
+      "Name": "sbl00444",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00444_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00451": {
+      "Name": "sbl00451",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00451_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.998,
+        0.002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00452": {
+      "Name": "sbl00452",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00452_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00484": {
+      "Name": "sbl00484",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00484_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00504": {
+      "Name": "sbl00504",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00504_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00515": {
+      "Name": "sbl00515",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00515_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00538": {
+      "Name": "sbl00538",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00538_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9987,
+        0.0013
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00539": {
+      "Name": "sbl00539",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00539_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3519,
+        0.6481
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 22 and 23. Probability 0.460765"
+    },
+    "sbl00543": {
+      "Name": "sbl00543",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00543_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00547": {
+      "Name": "sbl00547",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00547_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00549": {
+      "Name": "sbl00549",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00549_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9987,
+        0.0013
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00550": {
+      "Name": "sbl00550",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00550_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00551": {
+      "Name": "sbl00551",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00551_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3519,
+        0.6481
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 22 and 23. Probability 0.460765"
+    },
+    "sbl00552": {
+      "Name": "sbl00552",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00552_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9987,
+        0.0013
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00553": {
+      "Name": "sbl00553",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00553_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00554": {
+      "Name": "sbl00554",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00554_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9997,
+        0.0004
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00556": {
+      "Name": "sbl00556",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00556_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3519,
+        0.6481
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 22 and 23. Probability 0.460765"
+    },
+    "sbl00558": {
+      "Name": "sbl00558",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00558_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9987,
+        0.0013
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00560": {
+      "Name": "sbl00560",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00560_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00563": {
+      "Name": "sbl00563",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00563_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00569": {
+      "Name": "sbl00569",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00569_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9997,
+        0.0003
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00570": {
+      "Name": "sbl00570",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00570_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00571": {
+      "Name": "sbl00571",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00571_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00572": {
+      "Name": "sbl00572",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00572_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00577": {
+      "Name": "sbl00577",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00577_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00579": {
+      "Name": "sbl00579",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00579_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00580": {
+      "Name": "sbl00580",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00580_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00584": {
+      "Name": "sbl00584",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00584_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00590": {
+      "Name": "sbl00590",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00590_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00591": {
+      "Name": "sbl00591",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00591_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00592": {
+      "Name": "sbl00592",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00592_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00594": {
+      "Name": "sbl00594",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00594_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00599": {
+      "Name": "sbl00599",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00599_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00620": {
+      "Name": "sbl00620",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00620_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9997,
+        0.0003
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00621": {
+      "Name": "sbl00621",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00621_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00622": {
+      "Name": "sbl00622",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00622_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00624": {
+      "Name": "sbl00624",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00624_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00643": {
+      "Name": "sbl00643",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00643_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00646": {
+      "Name": "sbl00646",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00646_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00647": {
+      "Name": "sbl00647",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00647_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00648": {
+      "Name": "sbl00648",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00648_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00649": {
+      "Name": "sbl00649",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00649_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00650": {
+      "Name": "sbl00650",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00650_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00663": {
+      "Name": "sbl00663",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00663_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00680": {
+      "Name": "sbl00680",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00680_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00681": {
+      "Name": "sbl00681",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00681_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00689": {
+      "Name": "sbl00689",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00689_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00690": {
+      "Name": "sbl00690",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00690_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00694": {
+      "Name": "sbl00694",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00694_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00695": {
+      "Name": "sbl00695",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00695_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00697": {
+      "Name": "sbl00697",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00697_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00698": {
+      "Name": "sbl00698",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00698_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00699": {
+      "Name": "sbl00699",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00699_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00702": {
+      "Name": "sbl00702",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00702_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00703": {
+      "Name": "sbl00703",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00703_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00705": {
+      "Name": "sbl00705",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00705_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00706": {
+      "Name": "sbl00706",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00706_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00708": {
+      "Name": "sbl00708",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00708_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00710": {
+      "Name": "sbl00710",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00710_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00780": {
+      "Name": "sbl00780",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00780_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0002,
+        0.9998
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 21 and 22. Probability 0.892657"
+    },
+    "sbl00810": {
+      "Name": "sbl00810",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00810_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl00836": {
+      "Name": "sbl00836",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl00836_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0003,
+        0.9996
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 26 and 27. Probability 0.973487"
+    },
+    "sbl01030": {
+      "Name": "sbl01030",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01030_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01031": {
+      "Name": "sbl01031",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01031_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01032": {
+      "Name": "sbl01032",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01032_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01033": {
+      "Name": "sbl01033",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01033_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01034": {
+      "Name": "sbl01034",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01034_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.8506,
+        0.1494
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01036": {
+      "Name": "sbl01036",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01036_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01037": {
+      "Name": "sbl01037",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01037_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01041": {
+      "Name": "sbl01041",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01041_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01042": {
+      "Name": "sbl01042",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01042_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01043": {
+      "Name": "sbl01043",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01043_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.8506,
+        0.1494
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01045": {
+      "Name": "sbl01045",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01045_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01050": {
+      "Name": "sbl01050",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01050_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9994,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01073": {
+      "Name": "sbl01073",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01073_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01075": {
+      "Name": "sbl01075",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01075_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9975,
+        0.0026
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01083": {
+      "Name": "sbl01083",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01083_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9991,
+        0.001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01084": {
+      "Name": "sbl01084",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01084_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01085": {
+      "Name": "sbl01085",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01085_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01088": {
+      "Name": "sbl01088",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01088_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01105": {
+      "Name": "sbl01105",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01105_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01109": {
+      "Name": "sbl01109",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01109_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01142": {
+      "Name": "sbl01142",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01142_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01144": {
+      "Name": "sbl01144",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01144_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01145": {
+      "Name": "sbl01145",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01145_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9986,
+        0.0014
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01146": {
+      "Name": "sbl01146",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01146_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01149": {
+      "Name": "sbl01149",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01149_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01158": {
+      "Name": "sbl01158",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01158_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0225,
+        0.9774
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 23 and 24. Probability 0.857681"
+    },
+    "sbl01161": {
+      "Name": "sbl01161",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01161_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0225,
+        0.9774
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 23 and 24. Probability 0.857681"
+    },
+    "sbl01167": {
+      "Name": "sbl01167",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01167_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0003,
+        0.9997
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 16 and 17. Probability 0.973814"
+    },
+    "sbl01177": {
+      "Name": "sbl01177",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01177_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0225,
+        0.9774
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 23 and 24. Probability 0.857681"
+    },
+    "sbl01178": {
+      "Name": "sbl01178",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01178_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01179": {
+      "Name": "sbl01179",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01179_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01182": {
+      "Name": "sbl01182",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01182_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9908,
+        0.0092
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01190": {
+      "Name": "sbl01190",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01190_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01192": {
+      "Name": "sbl01192",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01192_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01193": {
+      "Name": "sbl01193",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01193_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01194": {
+      "Name": "sbl01194",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01194_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01195": {
+      "Name": "sbl01195",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01195_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01197": {
+      "Name": "sbl01197",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01197_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01212": {
+      "Name": "sbl01212",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01212_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01213": {
+      "Name": "sbl01213",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01213_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0907,
+        0.9093
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 18 and 19. Probability 0.730655"
+    },
+    "sbl01215": {
+      "Name": "sbl01215",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01215_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01216": {
+      "Name": "sbl01216",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01216_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01217": {
+      "Name": "sbl01217",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01217_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01221": {
+      "Name": "sbl01221",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01221_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01222": {
+      "Name": "sbl01222",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01222_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9995,
+        0.0006
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01238": {
+      "Name": "sbl01238",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01238_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01239": {
+      "Name": "sbl01239",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01239_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9989,
+        0.0011
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01240": {
+      "Name": "sbl01240",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01240_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9989,
+        0.0011
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01241": {
+      "Name": "sbl01241",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01241_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01242": {
+      "Name": "sbl01242",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01242_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01243": {
+      "Name": "sbl01243",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01243_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9989,
+        0.0011
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01244": {
+      "Name": "sbl01244",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01244_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01246": {
+      "Name": "sbl01246",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01246_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9989,
+        0.0011
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01248": {
+      "Name": "sbl01248",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01248_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01249": {
+      "Name": "sbl01249",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01249_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01250": {
+      "Name": "sbl01250",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01250_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01252": {
+      "Name": "sbl01252",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01252_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01255": {
+      "Name": "sbl01255",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01255_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01257": {
+      "Name": "sbl01257",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01257_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01260": {
+      "Name": "sbl01260",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01260_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01262": {
+      "Name": "sbl01262",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01262_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01265": {
+      "Name": "sbl01265",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01265_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.7112,
+        0.2888
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01267": {
+      "Name": "sbl01267",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01267_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01268": {
+      "Name": "sbl01268",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01268_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01271": {
+      "Name": "sbl01271",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01271_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01273": {
+      "Name": "sbl01273",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01273_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01276": {
+      "Name": "sbl01276",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01276_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01278": {
+      "Name": "sbl01278",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01278_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01280": {
+      "Name": "sbl01280",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01280_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01281": {
+      "Name": "sbl01281",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01281_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01283": {
+      "Name": "sbl01283",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01283_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01284": {
+      "Name": "sbl01284",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01284_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01286": {
+      "Name": "sbl01286",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01286_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01287": {
+      "Name": "sbl01287",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01287_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01288": {
+      "Name": "sbl01288",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01288_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01289": {
+      "Name": "sbl01289",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01289_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01290": {
+      "Name": "sbl01290",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01290_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01291": {
+      "Name": "sbl01291",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01291_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0091,
+        0.9909
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 21 and 22. Probability 0.954976"
+    },
+    "sbl01292": {
+      "Name": "sbl01292",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01292_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01293": {
+      "Name": "sbl01293",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01293_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01294": {
+      "Name": "sbl01294",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01294_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01295": {
+      "Name": "sbl01295",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01295_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01300": {
+      "Name": "sbl01300",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01300_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01303": {
+      "Name": "sbl01303",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01303_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01304": {
+      "Name": "sbl01304",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01304_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01305": {
+      "Name": "sbl01305",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01305_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01307": {
+      "Name": "sbl01307",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01307_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01310": {
+      "Name": "sbl01310",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01310_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01312": {
+      "Name": "sbl01312",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01312_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01313": {
+      "Name": "sbl01313",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01313_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01316": {
+      "Name": "sbl01316",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01316_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01318": {
+      "Name": "sbl01318",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01318_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01322": {
+      "Name": "sbl01322",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01322_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01323": {
+      "Name": "sbl01323",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01323_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01326": {
+      "Name": "sbl01326",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01326_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01327": {
+      "Name": "sbl01327",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01327_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01329": {
+      "Name": "sbl01329",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01329_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01333": {
+      "Name": "sbl01333",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01333_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01337": {
+      "Name": "sbl01337",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01337_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9998,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01340": {
+      "Name": "sbl01340",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01340_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3184,
+        0.6816
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 26 and 27. Probability 0.452660"
+    },
+    "sbl01341": {
+      "Name": "sbl01341",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01341_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3184,
+        0.6816
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 26 and 27. Probability 0.452660"
+    },
+    "sbl01342": {
+      "Name": "sbl01342",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01342_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01343": {
+      "Name": "sbl01343",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01343_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.3184,
+        0.6816
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 26 and 27. Probability 0.452660"
+    },
+    "sbl01350": {
+      "Name": "sbl01350",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01350_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01359": {
+      "Name": "sbl01359",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01359_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01391": {
+      "Name": "sbl01391",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01391_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01396": {
+      "Name": "sbl01396",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01396_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01397": {
+      "Name": "sbl01397",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01397_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01402": {
+      "Name": "sbl01402",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01402_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01408": {
+      "Name": "sbl01408",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01408_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01415": {
+      "Name": "sbl01415",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01415_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01416": {
+      "Name": "sbl01416",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01416_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01430": {
+      "Name": "sbl01430",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01430_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01437": {
+      "Name": "sbl01437",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01437_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01447": {
+      "Name": "sbl01447",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01447_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01448": {
+      "Name": "sbl01448",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01448_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01490": {
+      "Name": "sbl01490",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01490_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01491": {
+      "Name": "sbl01491",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01491_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9973,
+        0.0027
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01492": {
+      "Name": "sbl01492",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01492_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01493": {
+      "Name": "sbl01493",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01493_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9999,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01494": {
+      "Name": "sbl01494",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01494_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        0.9989,
+        0.0011
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01495": {
+      "Name": "sbl01495",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01495_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01496": {
+      "Name": "sbl01496",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01496_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01497": {
+      "Name": "sbl01497",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01497_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01498": {
+      "Name": "sbl01498",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01498_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0002,
+        0.9998
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 19 and 20. Probability 0.981751"
+    },
+    "sbl01499": {
+      "Name": "sbl01499",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01499_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01500": {
+      "Name": "sbl01500",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01500_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01501": {
+      "Name": "sbl01501",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01501_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01502": {
+      "Name": "sbl01502",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01502_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01503": {
+      "Name": "sbl01503",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01503_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01504": {
+      "Name": "sbl01504",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01504_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    },
+    "sbl01505": {
+      "Name": "sbl01505",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01505_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0003,
+        0.9997
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": "Cleavage site between pos. 16 and 17. Probability 0.973829"
+    },
+    "sbl01506": {
+      "Name": "sbl01506",
+      "Plot_eps": "",
+      "Plot_png": "",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/output_sbl01506_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)"
+      ],
+      "CS_pos": ""
+    }
+  },
+  "FORMAT": "txt",
+  "ORG": "eukarya",
+  "MODE": "fast",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6B108864000C190F5207C066/region_output.gff3"
+}

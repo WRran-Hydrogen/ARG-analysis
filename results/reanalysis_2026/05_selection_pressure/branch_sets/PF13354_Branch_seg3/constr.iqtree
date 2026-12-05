@@ -1,0 +1,359 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: seg.faa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 100955
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 54 sequences with 59 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 56
+Number of distinct site patterns: 59
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.pfam+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.7592
+
+ Category  Relative_rate  Proportion
+  1         0.2627         0.2500
+  2         0.6267         0.2500
+  3         1.0626         0.2500
+  4         2.0480         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4580.6752 (s.e. 232.3059)
+Unconstrained log-likelihood (without tree): -240.5747
+Number of free parameters (#branches + #model parameters): 106
+Akaike information criterion (AIC) score: 9373.3503
+Corrected Akaike information criterion (AICc) score: 32057.3503
+Bayesian information criterion (BIC) score: 9593.5693
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 106
+Sample size (n, alignment length): 59
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 33.2194
+Sum of internal branch lengths: 10.9788 (33.0493% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0169) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'SEQ0001' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--SEQ0001
+|
++--SEQ0002
+|
+|                +**SEQ0003
+|             +--| (40)
+|             |  |                 +-----SEQ0050
+|             |  +-----------------| (100)
+|             |                    +--SEQ0051
+|          +--| (37)
+|          |  |  +--SEQ0004
+|          |  +--| (97)
+|          |     +----SEQ0005
+|      +---| (98)
+|      |   |                                   +--SEQ0006
+|      |   |                                +--| (84)
+|      |   |                                |  +--SEQ0015
+|      |   |                             +--| (59)
+|      |   |                             |  |  +--SEQ0008
+|      |   |                             |  +--| (99)
+|      |   |                             |     +--SEQ0009
+|      |   |                          +--| (58)
+|      |   |                          |  +---------SEQ0016
+|      |   |                       +**| (28)
+|      |   |                       |  +--SEQ0012
+|      |   |                    +--| (66)
+|      |   |                    |  |  +--SEQ0010
+|      |   |                    |  +--| (75)
+|      |   |                    |     +--SEQ0011
+|      |   |                 +**| (42)
+|      |   |                 |  +---SEQ0013
+|      |   |              +--| (36)
+|      |   |              |  +------SEQ0007
+|      |   |           +--| (62)
+|      |   |           |  +--SEQ0014
+|      |   |       +---| (100)
+|      |   |       |   |     +--SEQ0017
+|      |   |       |   |  +--| (66)
+|      |   |       |   |  |  +-------------------SEQ0018
+|      |   |       |   +--| (63)
+|      |   |       |      |             +---------SEQ0019
+|      |   |       |      |          +--| (40)
+|      |   |       |      |          |  +---------------------SEQ0020
+|      |   |       |      +----------| (67)
+|      |   |       |                 |      +--SEQ0021
+|      |   |       |                 +------| (92)
+|      |   |       |                        |  +--SEQ0022
+|      |   |       |                        +--| (92)
+|      |   |       |                           +--SEQ0023
+|      |   |    +--| (48)
+|      |   |    |  |                                    +----SEQ0024
+|      |   |    |  |                                 +--| (78)
+|      |   |    |  |                                 |  +----------SEQ0025
+|      |   |    |  |                              +--| (68)
+|      |   |    |  |                              |  +----SEQ0049
+|      |   |    |  |                           +--| (56)
+|      |   |    |  |                           |  |     +--SEQ0044
+|      |   |    |  |                           |  |  +**| (90)
+|      |   |    |  |                           |  |  |  |  +--SEQ0045
+|      |   |    |  |                           |  |  |  +--| (76)
+|      |   |    |  |                           |  |  |     +--SEQ0047
+|      |   |    |  |                           |  +--| (99)
+|      |   |    |  |                           |     +--SEQ0046
+|      |   |    |  |                        +--| (51)
+|      |   |    |  |                        |  +---SEQ0043
+|      |   |    |  |                     +**| (47)
+|      |   |    |  |                     |  +---SEQ0048
+|      |   |    |  |                  +--| (63)
+|      |   |    |  |                  |  |        +--SEQ0034
+|      |   |    |  |                  |  |     +--| (83)
+|      |   |    |  |                  |  |     |  +--SEQ0035
+|      |   |    |  |                  |  |  +--| (68)
+|      |   |    |  |                  |  |  |  |  +------SEQ0036
+|      |   |    |  |                  |  |  |  +--| (75)
+|      |   |    |  |                  |  |  |     +--SEQ0037
+|      |   |    |  |                  |  +--| (60)
+|      |   |    |  |                  |     |  +--SEQ0038
+|      |   |    |  |                  |     +**| (65)
+|      |   |    |  |                  |        +--SEQ0039
+|      |   |    |  |               +--| (41)
+|      |   |    |  |               |  +--SEQ0042
+|      |   |    |  |            +--| (43)
+|      |   |    |  |            |  +--SEQ0040
+|      |   |    |  |         +--| (71)
+|      |   |    |  |         |  +--SEQ0041
+|      |   |    |  |      +**| (20)
+|      |   |    |  |      |  |           +--SEQ0028
+|      |   |    |  |      |  |        +--| (65)
+|      |   |    |  |      |  |        |  +--SEQ0030
+|      |   |    |  |      |  |     +--| (65)
+|      |   |    |  |      |  |     |  +--SEQ0029
+|      |   |    |  |      |  |  +--| (68)
+|      |   |    |  |      |  |  |  +--SEQ0031
+|      |   |    |  |      |  +--| (95)
+|      |   |    |  |      |     +---SEQ0032
+|      |   |    |  +------| (93)
+|      |   |    |         |     +---SEQ0026
+|      |   |    |         |  +--| (85)
+|      |   |    |         |  |  +--SEQ0033
+|      |   |    |         +--| (52)
+|      |   |    |            +--SEQ0027
+|      |   +----| (51)
+|      |        +-------------------SEQ0052
+|   +--| (98)
+|   |  +------SEQ0054
++---| (87)
+    +--------------SEQ0053
+
+Tree in newick format:
+
+(SEQ0001:0.3410048926,SEQ0002:0.2838650408,(((((SEQ0003:0.0000022019,(SEQ0050:0.5806171590,SEQ0051:0.2068350996)100:1.7026322070)40:0.2094961539,(SEQ0004:0.1344377349,SEQ0005:0.4938080937)97:0.0689640669)37:0.0797203685,(((((((((((SEQ0006:0.1319024123,SEQ0015:0.1401767959)84:0.0850544995,(SEQ0008:0.0916461147,SEQ0009:0.0484024937)99:0.1672830012)59:0.0376014233,SEQ0016:0.9470549575)58:0.0476037626,SEQ0012:0.1523523828)28:0.0000024015,(SEQ0010:0.1226995639,SEQ0011:0.1758350777)75:0.0531268429)66:0.0975705516,SEQ0013:0.4347348333)42:0.0158271379,SEQ0007:0.6458321496)36:0.0624941323,SEQ0014:0.3268273490)62:0.2578060139,((SEQ0017:0.1766285075,SEQ0018:1.8516785726)66:0.2446039401,((SEQ0019:1.0111113432,SEQ0020:2.0593258076)40:0.1490081269,(SEQ0021:0.1657543011,(SEQ0022:0.2056479139,SEQ0023:0.1713528012)92:0.1240514293)92:0.6628979822)67:1.0931155050)63:0.1446697363)100:0.3961048669,(((((((((((SEQ0024:0.4647158954,SEQ0025:1.0268713760)78:0.2554627281,SEQ0049:0.4983845989)68:0.2115252645,((SEQ0044:0.0767667372,(SEQ0045:0.1005024969,SEQ0047:0.0417254149)76:0.0343030511)90:0.0118461443,SEQ0046:0.0759744255)99:0.2616608439)56:0.0489193417,SEQ0043:0.4301204700)51:0.0765358385,SEQ0048:0.4380084526)47:0.0112248263,(((SEQ0034:0.1339259575,SEQ0035:0.2424518333)83:0.1240587170,(SEQ0036:0.6984895871,SEQ0037:0.3156490162)75:0.1604715574)68:0.1803540984,(SEQ0038:0.1366103422,SEQ0039:0.1081930054)65:0.0000023107)60:0.2091454629)63:0.1697762233,SEQ0042:0.2576009792)41:0.0461372815,SEQ0040:0.0989844834)43:0.0773359142,SEQ0041:0.0965142686)71:0.2928203395,((((SEQ0028:0.2655290016,SEQ0030:0.2553193423)65:0.0706393925,SEQ0029:0.1593928655)65:0.0469659780,SEQ0031:0.0365322514)68:0.0816375839,SEQ0032:0.4142556884)95:0.1687084254)20:0.0055379937,((SEQ0026:0.4443987466,SEQ0033:0.2098731051)85:0.2531295090,SEQ0027:0.3085951966)52:0.1359275767)93:0.6575399272)48:0.2032745364,SEQ0052:1.9100023770)51:0.4783153248)98:0.4568302318,SEQ0054:0.6859975025)98:0.1794387304,SEQ0053:1.4096703332)87:0.3696154198);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -4583.479330
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--SEQ0001
+|
++--SEQ0002
+|
+|              +--SEQ0003
+|           +--| (56)
+|           |  |  +--SEQ0004
+|           |  +--| (97)
+|           |     +----SEQ0005
+|      +----| (98)
+|      |    |                                    +--SEQ0006
+|      |    |                                 +--| (84)
+|      |    |                                 |  +--SEQ0015
+|      |    |                              +--| (59)
+|      |    |                              |  |  +--SEQ0008
+|      |    |                              |  +--| (99)
+|      |    |                              |     +--SEQ0009
+|      |    |                           +--| (58)
+|      |    |                           |  +----------SEQ0016
+|      |    |                        +--| (28)
+|      |    |                        |  +--SEQ0012
+|      |    |                     +--| (66)
+|      |    |                     |  |  +--SEQ0010
+|      |    |                     |  +--| (75)
+|      |    |                     |     +--SEQ0011
+|      |    |                  +--| (42)
+|      |    |                  |  +----SEQ0013
+|      |    |               +--| (36)
+|      |    |               |  +------SEQ0007
+|      |    |            +--| (62)
+|      |    |            |  +--SEQ0014
+|      |    |        +---| (100)
+|      |    |        |   |     +--SEQ0017
+|      |    |        |   |  +--| (66)
+|      |    |        |   |  |  +--------------------SEQ0018
+|      |    |        |   +--| (63)
+|      |    |        |      |            +-----------SEQ0019
+|      |    |        |      |         +--| (54)
+|      |    |        |      |         |  |       +--SEQ0021
+|      |    |        |      |         |  +-------| (92)
+|      |    |        |      |         |          |  +--SEQ0022
+|      |    |        |      |         |          +--| (92)
+|      |    |        |      |         |             +--SEQ0023
+|      |    |        |      +---------| (67)
+|      |    |        |                +---------------------SEQ0020
+|      |    |     +--| (48)
+|      |    |     |  |                           +----SEQ0024
+|      |    |     |  |                        +--| (78)
+|      |    |     |  |                        |  +----------SEQ0025
+|      |    |     |  |                     +--| (68)
+|      |    |     |  |                     |  +----SEQ0049
+|      |    |     |  |                  +--| (56)
+|      |    |     |  |                  |  |     +--SEQ0044
+|      |    |     |  |                  |  |  +--| (90)
+|      |    |     |  |                  |  |  |  |  +--SEQ0045
+|      |    |     |  |                  |  |  |  +--| (76)
+|      |    |     |  |                  |  |  |     +--SEQ0047
+|      |    |     |  |                  |  +--| (99)
+|      |    |     |  |                  |     +--SEQ0046
+|      |    |     |  |               +--| (51)
+|      |    |     |  |               |  +----SEQ0043
+|      |    |     |  |            +--| (47)
+|      |    |     |  |            |  +----SEQ0048
+|      |    |     |  |         +--| (63)
+|      |    |     |  |         |  |        +--SEQ0034
+|      |    |     |  |         |  |     +--| (83)
+|      |    |     |  |         |  |     |  +--SEQ0035
+|      |    |     |  |         |  |  +--| (68)
+|      |    |     |  |         |  |  |  |  +-------SEQ0036
+|      |    |     |  |         |  |  |  +--| (75)
+|      |    |     |  |         |  |  |     +--SEQ0037
+|      |    |     |  |         |  +--| (60)
+|      |    |     |  |         |     |  +--SEQ0038
+|      |    |     |  |         |     +--| (65)
+|      |    |     |  |         |        +--SEQ0039
+|      |    |     |  |      +--| (71)
+|      |    |     |  |      |  |  +--SEQ0040
+|      |    |     |  |      |  +--| (44)
+|      |    |     |  |      |     |  +--SEQ0041
+|      |    |     |  |      |     +--| (31)
+|      |    |     |  |      |        +--SEQ0042
+|      |    |     |  +------| (93)
+|      |    |     |         |        +---SEQ0026
+|      |    |     |         |     +--| (85)
+|      |    |     |         |     |  +--SEQ0033
+|      |    |     |         |  +--| (52)
+|      |    |     |         |  |  +--SEQ0027
+|      |    |     |         +--| (42)
+|      |    |     |            |           +--SEQ0028
+|      |    |     |            |        +--| (65)
+|      |    |     |            |        |  +--SEQ0030
+|      |    |     |            |     +--| (65)
+|      |    |     |            |     |  +--SEQ0029
+|      |    |     |            |  +--| (68)
+|      |    |     |            |  |  +--SEQ0031
+|      |    |     |            +--| (95)
+|      |    |     |               +---SEQ0032
+|      |    |  +--| (51)
+|      |    |  |  +---------------------SEQ0052
+|      |    +--| (58)
+|      |       |                   +-----SEQ0050
+|      |       +-------------------| (100)
+|      |                           +--SEQ0051
+|   +--| (98)
+|   |  +-------SEQ0054
++---| (87)
+    +----------------SEQ0053
+
+
+Consensus tree in newick format: 
+
+(SEQ0001:0.3020927612,SEQ0002:0.3298486404,((((SEQ0003:0.1796037133,(SEQ0004:0.1306372585,SEQ0005:0.5032021156)97:0.1054391706)56:0.0923513406,((((((((((((SEQ0006:0.1339700574,SEQ0015:0.1409776124)84:0.0858143396,(SEQ0008:0.0933054965,SEQ0009:0.0481915108)99:0.1684490194)59:0.0350723541,SEQ0016:0.9595674792)58:0.0505677285,SEQ0012:0.1538924641)28:0.0000025097,(SEQ0010:0.1242584277,SEQ0011:0.1772773349)75:0.0539978511)66:0.0991384960,SEQ0013:0.4399431569)42:0.0156836616,SEQ0007:0.6540864595)36:0.0651934926,SEQ0014:0.3324040003)62:0.2379793644,((SEQ0017:0.2011931966,SEQ0018:1.8232741153)66:0.2378933889,((SEQ0019:1.1001284886,(SEQ0021:0.1615341122,(SEQ0022:0.2076549895,SEQ0023:0.1738797674)92:0.1319407063)92:0.7076983553)54:0.2390133196,SEQ0020:1.9543446020)67:0.9411026411)63:0.1446548862)100:0.4278568845,((((((((SEQ0024:0.5018468084,SEQ0025:1.0094364304)78:0.2521330520,SEQ0049:0.5131345582)68:0.1668481230,((SEQ0044:0.0794431219,(SEQ0045:0.1007642459,SEQ0047:0.0427007737)76:0.0346662453)90:0.0000028260,SEQ0046:0.0855240644)99:0.2835342833)56:0.0466466596,SEQ0043:0.4350790256)51:0.0777604631,SEQ0048:0.4492141902)47:0.0340530646,(((SEQ0034:0.1350658871,SEQ0035:0.2459492128)83:0.1274626330,(SEQ0036:0.7095844607,SEQ0037:0.3202930122)75:0.1585304729)68:0.1836654804,(SEQ0038:0.1390149830,SEQ0039:0.1107648449)65:0.0000023361)60:0.1754328115)63:0.1282339124,(SEQ0040:0.0894677284,(SEQ0041:0.1534245839,SEQ0042:0.2832912768)31:0.0333349881)44:0.0771940593)71:0.1663269975,(((SEQ0026:0.4242813794,SEQ0033:0.2335560164)85:0.2402625640,SEQ0027:0.3380859847)52:0.0944602253,((((SEQ0028:0.2696485100,SEQ0030:0.2592000873)65:0.0717054358,SEQ0029:0.1607738801)65:0.0428933202,SEQ0031:0.0420162003)68:0.0794706971,SEQ0032:0.4232497365)95:0.2138911093)42:0.1258318344)93:0.6175878130)48:0.1719913165,SEQ0052:1.9387374419)51:0.2684123806,(SEQ0050:0.5838504717,SEQ0051:0.2204865099)100:1.7397171485)58:0.2374684825)98:0.4555604175,SEQ0054:0.6929104910)98:0.1675139590,SEQ0053:1.4605239097)87:0.3748811395);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t con.treefile -m "Q.pfam+G4{1.75918}" --length 59
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s seg.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s seg.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:01:57 2026
+Total CPU time used: 325.564245 seconds (0h:5m:25s)
+Total wall-clock time used: 47.86307864 seconds (0h:0m:47s)
+

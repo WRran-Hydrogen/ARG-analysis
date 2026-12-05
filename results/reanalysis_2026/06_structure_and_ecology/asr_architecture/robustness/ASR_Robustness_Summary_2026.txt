@@ -1,0 +1,93 @@
+ASR robustness (asr_gain_robustness_2026.R; 2026-12-02; HRM maps = 100)
+
+Model fit
+PF00144  parsimony score 126; SYM logLik -662.844 (refit -662.844, k = 10, AIC 1345.7); HRM logLik -637.128 (k = 12, AIC 1298.3, dAIC -47.4), r2 = 5.72e-08, alpha = 0.291; share of node states in the r2 category 0.48
+PF00905  parsimony score 30; SYM logLik -197.231 (refit -197.231, k = 6, AIC 406.5); HRM logLik -195.488 (k = 8, AIC 407.0, dAIC +0.5), r2 = 3.41e-08, alpha = 0.346; share of node states in the r2 category 0.82
+PF13354  parsimony score 73; SYM logLik -383.257 (refit -383.257, k = 10, AIC 786.5); HRM logLik -343.341 (k = 12, AIC 710.7, dAIC -75.8), r2 = 1e-08, alpha = 0.149; share of node states in the r2 category 0.68
+
+  family             model   logLik  k     AIC        r2  alpha deltaAIC_vs_SYM
+ PF00144 SYM_primary_fitMk -662.844 10 1345.69        NA     NA            0.00
+ PF00144         SYM_refit -662.844 10 1345.69        NA     NA            0.00
+ PF00144  HRM_scaled_2rate -637.128 12 1298.26 5.719e-08 0.2915          -47.43
+ PF00905 SYM_primary_fitMk -197.231  6  406.46        NA     NA            0.00
+ PF00905         SYM_refit -197.231  6  406.46        NA     NA            0.00
+ PF00905  HRM_scaled_2rate -195.488  8  406.98 3.410e-08 0.3456            0.52
+ PF13354 SYM_primary_fitMk -383.257 10  786.51        NA     NA            0.00
+ PF13354         SYM_refit -383.257 10  786.51        NA     NA            0.00
+ PF13354  HRM_scaled_2rate -343.341 12  710.68 1.000e-08 0.1493          -75.83
+
+Gains into fused states: total / on branches into all-viral clades / inside key lineages
+  family             method                   to total within_all_viral
+ PF00144 SYM_simmap_primary        Virion_fusion  5.96             5.96
+ PF00144 SYM_simmap_primary Surface_lysis_fusion  6.03             2.00
+ PF00144  Fitch_MPR_average        Virion_fusion  5.67             5.67
+ PF00144  Fitch_MPR_average Surface_lysis_fusion  6.00             2.00
+ PF00144         HRM_simmap        Virion_fusion  5.92             5.92
+ PF00144         HRM_simmap Surface_lysis_fusion  6.09             2.03
+ PF00905 SYM_simmap_primary         Complete_PBP  1.48             0.04
+ PF00905  Fitch_MPR_average         Complete_PBP  1.40             0.00
+ PF00905         HRM_simmap         Complete_PBP  2.26             0.13
+ PF13354 SYM_simmap_primary        Virion_fusion  1.11             1.09
+ PF13354 SYM_simmap_primary Surface_lysis_fusion  5.54             2.52
+ PF13354  Fitch_MPR_average        Virion_fusion  1.00             1.00
+ PF13354  Fitch_MPR_average Surface_lysis_fusion  5.75             2.75
+ PF13354         HRM_simmap        Virion_fusion  1.16             1.15
+ PF13354         HRM_simmap Surface_lysis_fusion  5.65             2.56
+          key_lineages
+            n3035:5.91
+            n3035:0.00
+            n3035:5.67
+            n3035:0.00
+            n3035:5.89
+            n3035:0.00
+                      
+                      
+                      
+ n2375:0.00;n2377:0.97
+ n2375:1.17;n2377:0.26
+ n2375:0.25;n2377:0.75
+ n2375:1.75;n2377:0.00
+ n2375:0.08;n2377:1.07
+ n2375:1.25;n2377:0.31
+
+Key clades: stem (parent of the maximal all-viral clade) and crown states
+  family clade  role  node             method            top_state P_top
+ PF00144 n3035  stem n3034 SYM_simmap_primary             SBL_only 1.000
+ PF00144 n3035 crown n3035 SYM_simmap_primary             SBL_only 1.000
+ PF00144 n3035  stem n3034    Fitch_MPR_share             SBL_only 1.000
+ PF00144 n3035 crown n3035    Fitch_MPR_share             SBL_only 1.000
+ PF00144 n3035  stem n3034         HRM_simmap             SBL_only 1.000
+ PF00144 n3035 crown n3035         HRM_simmap             SBL_only 1.000
+ PF13354 n2375  stem n2374 SYM_simmap_primary             SBL_only 0.995
+ PF13354 n2375 crown n2375 SYM_simmap_primary Surface_lysis_fusion 0.790
+ PF13354 n2375  stem n2374    Fitch_MPR_share             SBL_only 1.000
+ PF13354 n2375 crown n2375    Fitch_MPR_share             SBL_only 0.750
+ PF13354 n2375  stem n2374         HRM_simmap             SBL_only 0.960
+ PF13354 n2375 crown n2375         HRM_simmap Surface_lysis_fusion 0.830
+ PF13354 n2377  stem n2376 SYM_simmap_primary Surface_lysis_fusion 0.975
+ PF13354 n2377 crown n2377 SYM_simmap_primary        Virion_fusion 0.990
+ PF13354 n2377  stem n2376    Fitch_MPR_share Surface_lysis_fusion 0.500
+ PF13354 n2377 crown n2377    Fitch_MPR_share        Virion_fusion 1.000
+ PF13354 n2377  stem n2376         HRM_simmap Surface_lysis_fusion 0.960
+ PF13354 n2377 crown n2377         HRM_simmap        Virion_fusion 0.960
+ P_SBL_only
+      1.000
+      1.000
+      1.000
+      1.000
+      1.000
+      1.000
+      0.995
+      0.210
+      1.000
+      0.750
+      0.960
+      0.170
+      0.005
+      0.000
+      0.250
+      0.000
+      0.020
+      0.000
+
+PF00905 maximal all-viral clades with a Complete_PBP tip: 24; stem Complete_PBP with P >= 0.5: SYM 24, Fitch 24, HRM 24; minimum stem P: SYM 1.000, Fitch 1.000, HRM 1.000

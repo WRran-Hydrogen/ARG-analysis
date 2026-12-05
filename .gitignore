@@ -1,0 +1,50 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Machine-specific configuration (templates *.example are tracked)
+config/local.env
+config/hpc.env
+scripts/hpc/hpc.env
+
+# Confidential peer-review correspondence (kept locally only)
+docs/private/
+
+# Large inputs distributed via Figshare (see README > Data availability)
+data/structures/ProteinStructure/
+
+# Third-party GOLD public export (download from gold.jgi.doe.gov/downloads; ~240 MB)
+data/metadata/goldData.xlsx
+
+# Staging / scratch produced while running the pipeline
+scratch/
+.wsl_stage/
+*.tmp
+*.log
+*.blastdb*
+*.pjs
+*.pdb.bak
+Rplots.pdf
+
+# Raw AlphaFold Server downloads (MSAs + PAE matrices, ~0.5 GB; archived with the structure models on Figshare)
+results/reanalysis_2026/07_structure_fig4/af3_server_results/*.zip
+# Per-model full_data JSON (PAE + contact matrices, ~0.3 GB) from the extracted downloads; same Figshare archive.
+# model_0.cif, summary_confidences and job_request stay tracked.
+results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted/*/*_full_data_*.json
+results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted_trimer/*/*_full_data_*.json
+
+# pixi
+.pixi/
+
+# NCLDV contigs extracted for gene re-prediction (14 MB, regenerable from HPC sbl_contigs.fna)
+results/reanalysis_2026/01_curation_and_context/QC_audit_2026-12-02/*.fna
+results/reanalysis_2026/01_curation_and_context/*.before_viral_qc

@@ -1,0 +1,98 @@
+############ PF00144 ############
+Named nodes (0-based preorder index, all nodes):
+  Node 1956: ASR label n2900, 66 tips, support (SH-aLRT/UFBoot) 99.9/100.0; composition {('bacterial', 'Hydrolytic'): 64, ('phage', 'Hydrolytic'): 1, ('phage', 'SBL_only'): 1}
+  Node 1935: ASR label n2885, 136 tips, support (SH-aLRT/UFBoot) 66.2/52.0; composition {('NCLDV', 'SBL_only'): 6, ('bacterial', 'Hydrolytic'): 64, ('bacterial', 'Other'): 5, ('bacterial', 'SBL_only'): 54, ('phage', 'Hydrolytic'): 1, ('phage', 'SBL_only'): 6}
+  Node 451: ASR label n2144, 740 tips, support (SH-aLRT/UFBoot) 33.6/17.0; composition {('NCLDV', 'Other'): 1, ('NCLDV', 'SBL_only'): 16, ('bacterial', 'Other'): 64, ('bacterial', 'SBL_only'): 615, ('bacterial', 'Surface_lysis_fusion'): 1, ('phage', 'Other'): 4, ('phage', 'SBL_only'): 39}
+  Node 11: ASR label n1923, 203 tips, support (SH-aLRT/UFBoot) 99.5/52.0; composition {('NCLDV', 'SBL_only'): 28, ('bacterial', 'Other'): 12, ('bacterial', 'SBL_only'): 73, ('phage', 'Other'): 6, ('phage', 'SBL_only'): 83, ('phage', 'Surface_lysis_fusion'): 1}
+  Node 2207: ASR label n3021, 489 tips, support (SH-aLRT/UFBoot) 24.6/53.0; composition {('NCLDV', 'Other'): 1, ('NCLDV', 'SBL_only'): 19, ('bacterial', 'Other'): 58, ('bacterial', 'SBL_only'): 263, ('bacterial', 'Surface_lysis_fusion'): 3, ('phage', 'Other'): 2, ('phage', 'SBL_only'): 120, ('phage', 'Surface_lysis_fusion'): 1, ('phage', 'Virion_fusion'): 22}
+  Node 417: ASR label n2126, 16 tips, support (SH-aLRT/UFBoot) 97.7/99.0; composition {('NCLDV', 'SBL_only'): 13, ('phage', 'SBL_only'): 3}
+  nesting: {1956: [1935], 1935: [], 451: [], 11: [], 2207: [], 417: []}
+
+1) Node 1956
+  bacterial by state: {'Hydrolytic': 64} | SARG in clade: 15 of 15 in tree
+  bacterial functional_tier: {'Putative_Hydrolytic_BetaLactamase': 64}
+  viral tip: IMGVR_UViG_3300034161_000011|3300034161|Ga0370513_000385_15 | phage Uroviricota | state Hydrolytic | arch Verified hydrolytic SBL | enz Verified_Hydrolytic_SBL
+  viral tip: IMGVR_UViG_2724679121_000007|2724679121|2724709782|2766546-2787485_32 | phage Uroviricota | state SBL_only | arch SBL domain only | enz Truncated_SBL_Pseudogene
+  NCLDV tips in 1956: 0
+
+2) Node 1935
+  sister of n2900 (66 tips): n2965 2 tips, support 98.6/100.0; {('bacterial', 'SBL_only'): 2}
+  sister of n2899 (68 tips): GTDB|GCF_001545115.1|WP_068471002.1 1 tips, support tip; {('bacterial', 'SBL_only'): 1}
+  sister of n2898 (69 tips): IMGVR_UViG_3300037421_000158|3300037421|Ga0372950_0029767_2 1 tips, support tip; {('phage', 'SBL_only'): 1}
+  sister of n2897 (70 tips): n2966 5 tips, support 65.5/51.0; {('bacterial', 'SBL_only'): 5}
+  sister of n2896 (75 tips): n2970 28 tips, support 91.3/55.0; {('bacterial', 'Other'): 4, ('bacterial', 'SBL_only'): 22, ('phage', 'SBL_only'): 2}
+  sister of n2895 (103 tips): n2890 6 tips, support 59.9/56.0; {('bacterial', 'Other'): 1, ('bacterial', 'SBL_only'): 4, ('phage', 'SBL_only'): 1}
+  sister of n2889 (109 tips): n2997 2 tips, support 67.4/78.0; {('bacterial', 'SBL_only'): 2}
+  sister of n2888 (111 tips): n2998 2 tips, support 24.5/48.0; {('bacterial', 'SBL_only'): 2}
+  sister of n2887 (113 tips): n2999 22 tips, support 99.5/94.0; {('NCLDV', 'SBL_only'): 6, ('bacterial', 'SBL_only'): 15, ('phage', 'SBL_only'): 1}
+  sister of n2886 (135 tips): GTDB|GCF_000745915.1|WP_034338294.1 1 tips, support tip; {('bacterial', 'SBL_only'): 1}
+  Node 1935 minus Node 1956: 70 tips; {('NCLDV', 'SBL_only'): 6, ('bacterial', 'Other'): 5, ('bacterial', 'SBL_only'): 54, ('phage', 'SBL_only'): 5}
+  NCLDV tips in 1935: 6; inside 1956: 0
+  MRCA of the 1935 NCLDV tips: n3002, 6 tips, support 92.7/96.0; {('NCLDV', 'SBL_only'): 6}
+
+3) Viral tips in tree: 416 | NCLDV: 96 | inside 1956: 2
+   viral tips flagged qc_exclude (viral-evidence QC failures, kept in tree as missing data in ASR): 29 | NCLDV after QC: 88 | NCLDV-assigned but QC-excluded: 8
+   Node1956: viral 2 (QC-excluded 0); NCLDV 0 (of which QC-excluded 0)
+   Node1935: viral 13 (QC-excluded 2); NCLDV 6 (of which QC-excluded 2)
+   Node451: viral 60 (QC-excluded 5); NCLDV 17 (of which QC-excluded 0)
+   Node11: viral 118 (QC-excluded 4); NCLDV 28 (of which QC-excluded 1)
+   Node2207: viral 165 (QC-excluded 8); NCLDV 20 (of which QC-excluded 2)
+   Node417: viral 16 (QC-excluded 3); NCLDV 13 (of which QC-excluded 3)
+
+4) NCLDV tips: smallest named clade among {451, 11, 2207, 417}
+   {'11': 28, '2207': 20, 'none': 18, '451': 17, '417': 13} of 96
+  Reference crystal sequences vs tree tips (MMseqs2): none is itself a tip; best hit per reference and its clades:
+   AmpC_Ecoli_1KE4: best tip SARG|AAZ85968 pident 98.8 qcov 1.00; in Node1956, Node1935
+   EstB_Bgladioli_1CI8: best tip GTDB|GCF_044360685.1|WP_395834234.1 pident 56.4 qcov 0.96; in Node451
+   EstU1_4IVK: best tip GTDB|GCF_006738645.1|WP_197735843.1 pident 47.2 qcov 0.89; in Node451
+   R61_Streptomyces_3PTE: best tip GTDB|GCF_001543895.1|WP_066888488.1 pident 44.2 qcov 0.99; in Node2207
+  Best pident to each reference among the tips of each clade:
+   Node1956: AmpC 98.8, EstB 40.2, EstU1 32.4, R61 32.0
+   Node1935: AmpC 98.8, EstB 40.2, EstU1 32.4, R61 35.4
+   Node451: AmpC 33.0, EstB 56.4, EstU1 47.9, R61 42.8
+   Node11: AmpC 37.7, EstB 37.6, EstU1 30.2, R61 30.7
+   Node2207: AmpC 33.3, EstB 41.0, EstU1 34.2, R61 44.2
+   Node417: AmpC 23.9, EstB 36.5, EstU1 27.4, R61 28.6
+   Node451 bacterial species mentioning Burkholderia/Streptomyces: 0 B. gladioli, 1 Streptomyces (of 608 with species)
+   Node11 bacterial species mentioning Burkholderia/Streptomyces: 0 B. gladioli, 0 Streptomyces (of 77 with species)
+   Node2207 bacterial species mentioning Burkholderia/Streptomyces: 0 B. gladioli, 0 Streptomyces (of 303 with species)
+   Node417 bacterial species mentioning Burkholderia/Streptomyces: 0 B. gladioli, 0 Streptomyces (of 0 with species)
+
+5) Localisation consensus and structural best class per clade (viral tips joined by uid)
+  Node1956: viral tips 2 (NCLDV 0); with localisation 2: {'Secreted_SPI': 1, 'Cytoplasmic_globular': 1}; with structure 1: {'AmpC': 1}
+  Node1935: viral tips 13 (NCLDV 6); with localisation 13: {'Cytoplasmic_globular': 8, 'Secreted_SPI': 4, 'Signal_anchor': 1}; with structure 7: {'AmpC': 6, 'Esterase_VIII': 1}
+  Node451: viral tips 60 (NCLDV 17); with localisation 60: {'Cytoplasmic_globular': 42, 'Secreted_SPI': 8, 'Signal_anchor': 4, 'Lipoprotein': 3, 'Unresolved': 2, 'Membrane_TM': 1}; with structure 38: {'Esterase_VIII': 32, 'AmpC': 6}
+  Node11: viral tips 118 (NCLDV 28); with localisation 118: {'Cytoplasmic_globular': 56, 'Secreted_SPI': 51, 'Lipoprotein': 7, 'Signal_anchor': 4}; with structure 75: {'Esterase_VIII': 69, 'AmpC': 6}
+  Node2207: viral tips 165 (NCLDV 20); with localisation 165: {'Cytoplasmic_globular': 107, 'Secreted_SPI': 24, 'Signal_anchor': 23, 'Lipoprotein': 5, 'Membrane_TM': 5, 'Unresolved': 1}; with structure 91: {'R61': 74, 'AmpC': 10, 'DAP': 4, 'Esterase_VIII': 3}
+  Node417: viral tips 16 (NCLDV 13); with localisation 16: {'Cytoplasmic_globular': 15, 'Signal_anchor': 1}; with structure 11: {'R61': 6, 'AmpC': 5}
+  Node1935_minus_1956: viral tips 11 (NCLDV 6); with localisation 11: {'Cytoplasmic_globular': 7, 'Secreted_SPI': 3, 'Signal_anchor': 1}; with structure 6: {'AmpC': 5, 'Esterase_VIII': 1}
+
+############ PF00905 ############
+TP_only_noSxxK tips: 29
+Walking up from the main pseudo-PBP clade (ASR n2165):
+  n2165: 22 tips, support 80.0/78.0; {'TP_only_noSxxK': 20, 'viral_other': 2}
+     sister n2186: 6 tips, support 80.0/90.0; {'TP_only_noSxxK': 2, 'TP_only_SxxK': 2, 'viral_other': 2}; phyla(viral) {'Uroviricota': 6}; localisation of tips in consensus table {'Signal_anchor': 6}
+  n2164: 28 tips, support 100.0/100.0; {'TP_only_noSxxK': 22, 'viral_other': 4, 'TP_only_SxxK': 2}
+     sister n2191: 2 tips, support 93.3/97.0; {'Bacterial': 2}; phyla(viral) {}; localisation of tips in consensus table {}
+  n2163: 30 tips, support 99.8/100.0; {'TP_only_noSxxK': 22, 'viral_other': 4, 'TP_only_SxxK': 2, 'Bacterial': 2}
+     sister n2192: 6 tips, support 93.2/87.0; {'Bacterial': 5, 'TP_only_noSxxK': 1}; phyla(viral) {'Nucleocytoviricota': 1}; localisation of tips in consensus table {'Cytoplasmic_globular': 1}
+  n2162: 36 tips, support 82.6/56.0; {'TP_only_noSxxK': 23, 'Bacterial': 7, 'viral_other': 4, 'TP_only_SxxK': 2}
+     sister n2197: 5 tips, support 72.2/51.0; {'Bacterial': 5}; phyla(viral) {}; localisation of tips in consensus table {}
+  n2161: 41 tips, support 79.7/32.0; {'TP_only_noSxxK': 23, 'Bacterial': 12, 'viral_other': 4, 'TP_only_SxxK': 2}
+     sister n2201: 2 tips, support 56.2/18.0; {'Bacterial': 2}; phyla(viral) {}; localisation of tips in consensus table {}
+  n2160: 43 tips, support 87.0/27.0; {'TP_only_noSxxK': 23, 'Bacterial': 14, 'viral_other': 4, 'TP_only_SxxK': 2}
+     sister GTDB|GCF_003096835.1|WP_116496488.1: 1 tips, support tip; {'Bacterial': 1}; phyla(viral) {}; localisation of tips in consensus table {}
+10 nearest non-pseudo tips (patristic distance from the pseudo-PBP clade root):
+   1.067 GTDB|GCF_000183135.1|WP_013445019.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.205 GTDB|GCF_000010645.1|WP_012573759.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.471 GTDB|GCF_000236705.1|WP_014203138.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.502 GTDB|GCF_001192835.1|WP_062038355.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.545 GTDB|GCF_021183825.1|WP_233028209.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.562 GTDB|GCF_020149915.1|WP_240526559.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.575 GTDB|GCF_013166655.1|WP_172276857.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.576 GTDB|GCF_001443605.1|WP_057952643.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.581 GTDB|GCF_010686655.1|WP_163283729.1 Bacterial Cell-wall synthesis (PBP) loc=
+   1.600 GTDB|GCF_003096835.1|WP_116496488.1 Bacterial Cell-wall synthesis (PBP) loc=
+
+Pseudo-PBP lipoproteins (consensus, n=350): median PEFT-SP cleavage after residue 16 (IQR 16-17); median SignalP6 16 (n=350); lipobox Cys = residue 17
+Viral complete PBPs (PF00905, nr85, consensus table, n=162): {'Signal_anchor': 88, 'Membrane_TM': 50, 'Cytoplasmic_globular': 10, 'Secreted_SPI': 9, 'Unresolved': 3, 'Lipoprotein': 2}

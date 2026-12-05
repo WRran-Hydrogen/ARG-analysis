@@ -1,0 +1,2 @@
+family	domain	state	n_tips	n_rarefied	n_motif_cols	n_background_cols	H_motif	H_motif_lo	H_motif_hi	H_background	H_background_lo	H_background_hi	constraint	constraint_lo	constraint_hi
+PF00905	Bacterial	Hydrolytic	37	8	10	189	0.3575	0.2271	0.5008	1.5929	1.3967	1.7219	0.2249	0.139	0.319

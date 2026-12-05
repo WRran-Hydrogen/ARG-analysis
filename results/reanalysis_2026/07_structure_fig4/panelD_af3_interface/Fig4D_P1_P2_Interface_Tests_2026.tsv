@@ -1,0 +1,65 @@
+family	set_id	test	direction	subset	n_models	n_models_with_interface	variant	threshold	null	primary	n_tested_sites	n_sig	interface_site_pairs_all	hits_obs	hits_null_mean	ratio	p_enrich	ratio_ci95_lo	ratio_ci95_hi
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	13	primary	q<0.1	stratified_ref_rsa	True	289	52	87	23	18.0	1.28	0.28818559072046396	0.23	2.31
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	13	primary	q<0.1	stratified_af3_rsa	False	289	52	87	23	20.3	1.13	0.38113094345282733	0.18	2.12
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	13	primary	q<0.1	circular_shift	False	289	52	87	23	15.62	1.47	0.20698965051747412		
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	13	primary	q<0.1	stratified_ref_rsa	True	289	20	87	1	5.93	0.17	0.8374081295935203	0.0	0.99
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	13	primary	q<0.1	stratified_af3_rsa	False	289	20	87	1	6.91	0.14	0.8950552472376381	0.0	0.85
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	13	primary	q<0.1	circular_shift	False	289	20	87	1	5.99	0.17	0.7945602719864007		
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	13	primary	p<0.05	stratified_ref_rsa	False	289	67	87	29	23.91	1.21	0.30923453827308633	0.4	2.1
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	13	primary	p<0.05	stratified_ref_rsa	False	289	25	87	1	6.86	0.15	0.8779561021948903	0.0	0.87
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	10	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	52	85	24	17.73	1.35	0.24513774311284436	0.26	2.46
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	10	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	20	85	1	5.76	0.17	0.8144592770361482	0.0	1.13
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	10	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	67	85	30	23.35	1.28	0.25498725063746813	0.43	2.16
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	10	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	25	85	1	6.65	0.15	0.8569071546422679	0.0	0.94
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	15	geometry_only	q<0.1	stratified_ref_rsa	False	289	52	143	39	30.05	1.3	0.23408829558522073	0.44	2.21
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	15	geometry_only	q<0.1	stratified_ref_rsa	False	289	20	143	2	9.57	0.21	0.8574571271436429	0.0	1.04
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	all	21	15	geometry_only	p<0.05	stratified_ref_rsa	False	289	67	143	54	39.89	1.35	0.15409229538523073	0.62	2.07
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	all	21	15	geometry_only	p<0.05	stratified_ref_rsa	False	289	25	143	2	11.01	0.18	0.9015049247537623	0.0	0.89
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	12	primary	q<0.1	stratified_ref_rsa	True	289	52	81	21	16.94	1.24	0.3192340382980851	0.08	2.39
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	12	primary	q<0.1	stratified_af3_rsa	False	289	52	81	21	18.72	1.12	0.4016799160041998	0.07	2.2
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	12	primary	q<0.1	circular_shift	False	289	52	81	21	14.62	1.44	0.2571871406429678		
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	12	primary	q<0.1	stratified_ref_rsa	True	289	20	81	1	5.65	0.18	0.7467626618669067	0.0	1.07
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	12	primary	q<0.1	stratified_af3_rsa	False	289	20	81	1	6.55	0.15	0.8325583720813959	0.0	0.89
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	12	primary	q<0.1	circular_shift	False	289	20	81	1	5.67	0.18	0.7078146092695365		
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	12	primary	p<0.05	stratified_ref_rsa	False	289	67	81	26	22.17	1.17	0.3514324283785811	0.29	2.08
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	12	primary	p<0.05	stratified_ref_rsa	False	289	25	81	1	6.32	0.16	0.7863606819659017	0.0	0.97
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	9	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	52	79	22	16.52	1.33	0.27148642567871606	0.13	2.53
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	9	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	20	79	1	5.51	0.18	0.7208639568021599	0.0	1.13
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	9	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	67	79	27	21.77	1.24	0.29903504824758764	0.29	2.18
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	9	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	25	79	1	6.11	0.16	0.7647117644117795	0.0	0.99
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	14	geometry_only	q<0.1	stratified_ref_rsa	False	289	52	133	34	27.9	1.22	0.30583470826458675	0.3	2.14
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	14	geometry_only	q<0.1	stratified_ref_rsa	False	289	20	133	2	8.91	0.22	0.8034598270086496	0.0	1.18
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	C_layout	16	14	geometry_only	p<0.05	stratified_ref_rsa	False	289	67	133	48	37.01	1.3	0.21558922053897306	0.56	2.05
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	C_layout	16	14	geometry_only	p<0.05	stratified_ref_rsa	False	289	25	133	2	10.2	0.2	0.8471076446177691	0.0	0.96
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	12	primary	q<0.1	stratified_ref_rsa	False	289	52	81	21	16.72	1.26	0.31338433078346084	0.1	2.41
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	12	primary	q<0.1	stratified_af3_rsa	False	289	52	81	21	18.79	1.12	0.407829608519574	0.09	2.19
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	12	primary	q<0.1	circular_shift	False	289	52	81	21	14.58	1.44	0.25733713314334283		
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	12	primary	q<0.1	stratified_ref_rsa	False	289	20	81	1	5.62	0.18	0.7497125143742813	0.0	1.07
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	12	primary	q<0.1	stratified_af3_rsa	False	289	20	81	1	6.48	0.15	0.831908404579771	0.0	0.94
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	12	primary	q<0.1	circular_shift	False	289	20	81	1	5.55	0.18	0.7047647617619119		
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	12	primary	p<0.05	stratified_ref_rsa	False	289	67	81	26	22.1	1.18	0.3476826158692065	0.29	2.09
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	12	primary	p<0.05	stratified_ref_rsa	False	289	25	81	1	6.37	0.16	0.7910604469776511	0.0	0.95
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	9	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	52	79	22	16.59	1.33	0.2726863656817159	0.14	2.52
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	9	consensus_3of5	q<0.1	stratified_ref_rsa	False	289	20	79	1	5.35	0.19	0.7129143542822859	0.0	1.17
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	9	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	67	79	27	21.65	1.25	0.29348532573371333	0.32	2.28
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	9	consensus_3of5	p<0.05	stratified_ref_rsa	False	289	25	79	1	6.14	0.16	0.7649617519124043	0.0	0.9
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	14	geometry_only	q<0.1	stratified_ref_rsa	False	289	52	133	34	27.93	1.22	0.3083845807709614	0.28	2.17
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	14	geometry_only	q<0.1	stratified_ref_rsa	False	289	20	133	2	8.92	0.22	0.8046597670116494	0.0	1.1
+PF00144	PF00144_VirionFusion_bact	P1	lower_in_test	VF_01-14	14	14	geometry_only	p<0.05	stratified_ref_rsa	False	289	67	133	48	37.11	1.29	0.21718914054297286	0.54	2.04
+PF00144	PF00144_VirionFusion_bact	P2	higher_in_test	VF_01-14	14	14	geometry_only	p<0.05	stratified_ref_rsa	False	289	25	133	2	10.3	0.19	0.8448577571121444	0.0	1.03
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	primary	q<0.1	stratified_ref_rsa	False	242	20	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	primary	q<0.1	stratified_af3_rsa	False	242	20	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	primary	q<0.1	circular_shift	False	242	20	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	primary	q<0.1	stratified_ref_rsa	False	242	8	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	primary	q<0.1	stratified_af3_rsa	False	242	8	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	primary	q<0.1	circular_shift	False	242	8	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	primary	p<0.05	stratified_ref_rsa	False	242	28	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	primary	p<0.05	stratified_ref_rsa	False	242	19	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	consensus_3of5	q<0.1	stratified_ref_rsa	False	242	20	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	consensus_3of5	q<0.1	stratified_ref_rsa	False	242	8	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	0	consensus_3of5	p<0.05	stratified_ref_rsa	False	242	28	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	0	consensus_3of5	p<0.05	stratified_ref_rsa	False	242	19	0	0	0.0		1.0		
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	3	geometry_only	q<0.1	stratified_ref_rsa	False	242	20	7	2	0.82	2.44	0.19019049047547623	0.0	9.0
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	3	geometry_only	q<0.1	stratified_ref_rsa	False	242	8	7	0	0.13	0.0	1.0	0.0	0.0
+PF13354	PF13354_Fused	secondary	lower_in_test	TMP_window_VF	9	3	geometry_only	p<0.05	stratified_ref_rsa	False	242	28	7	2	1.23	1.63	0.35413229338533075	0.0	6.2
+PF13354	PF13354_Fused	secondary	higher_in_test	TMP_window_VF	9	3	geometry_only	p<0.05	stratified_ref_rsa	False	242	19	7	0	0.41	0.0	1.0	0.0	0.0

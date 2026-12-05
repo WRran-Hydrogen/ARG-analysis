@@ -1,0 +1,19 @@
+## gff-version 3
+sbl00274	SignalP-6.0	signal_peptide	1	19	0.9997886	.	.	.
+sbl00369	SignalP-6.0	signal_peptide	1	25	0.99950963	.	.	.
+sbl00539	SignalP-6.0	signal_peptide	1	22	0.6481166	.	.	.
+sbl00551	SignalP-6.0	signal_peptide	1	22	0.6481166	.	.	.
+sbl00556	SignalP-6.0	signal_peptide	1	22	0.6481166	.	.	.
+sbl00780	SignalP-6.0	signal_peptide	1	21	0.99983287	.	.	.
+sbl00836	SignalP-6.0	signal_peptide	1	26	0.99964195	.	.	.
+sbl01158	SignalP-6.0	signal_peptide	1	23	0.9774105	.	.	.
+sbl01161	SignalP-6.0	signal_peptide	1	23	0.9774105	.	.	.
+sbl01167	SignalP-6.0	signal_peptide	1	16	0.99972254	.	.	.
+sbl01177	SignalP-6.0	signal_peptide	1	23	0.9774105	.	.	.
+sbl01213	SignalP-6.0	signal_peptide	1	18	0.9093215	.	.	.
+sbl01291	SignalP-6.0	signal_peptide	1	21	0.99089223	.	.	.
+sbl01340	SignalP-6.0	signal_peptide	1	26	0.68161505	.	.	.
+sbl01341	SignalP-6.0	signal_peptide	1	26	0.68161505	.	.	.
+sbl01343	SignalP-6.0	signal_peptide	1	26	0.68161505	.	.	.
+sbl01498	SignalP-6.0	signal_peptide	1	19	0.9997623	.	.	.
+sbl01505	SignalP-6.0	signal_peptide	1	16	0.9997234	.	.	.
