@@ -7,9 +7,9 @@
 #SBATCH --output=branch_sel_%A_%a.out
 #
 # Branch-level selection tests, one array task per (set, analysis) line of branch_hpc_tasks.tsv.
-# Sets are built locally by scripts/local_analysis/build_branch_selection_sets_2026.R and copied to
+# Sets are built locally by scripts/local_analysis/23_build_branch_selection_sets_2026.R and copied to
 # ${SBL_HPC_BASE}/05_selection_pressure/branch_sets/<set_id>/. Same HyPhy options as the local runner
-# scripts/local_analysis/run_branch_selection_hyphy_2026.sh:
+# scripts/local_analysis/24_run_branch_selection_hyphy_2026.sh:
 #   absrel              aBSREL on the {Tested} branches of tree_absrel.nwk, --srv Yes, --multiple-hits Double+Triple
 #   busted_<class>      BUSTED on the {Foreground} branches of tree_busted_<class>.nwk, --srv Yes, --error-sink Yes
 #   gard                GARD nucleotide GTR + GDD, Faster mode; gard.status = complete / timeout / error_rc<N>

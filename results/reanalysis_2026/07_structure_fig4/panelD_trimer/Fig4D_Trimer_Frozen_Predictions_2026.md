@@ -1,7 +1,7 @@
 # Fig. 4D oligomer test: predictions fixed before the AlphaFold 3 trimer models exist
 
 Written 2026-11-30, before any job of `../af3_server_inputs/AF3_Server_Trimer_jobs.json` was submitted. Jobs are
-built by `scripts/local_analysis/build_af3_trimer_jobs_2026.py`, which writes the manifest
+built by `scripts/local_analysis/30_build_af3_trimer_jobs_2026.py`, which writes the manifest
 `AF3_Server_Trimer_Job_Manifest_2026.tsv` next to them. Everything below is fixed now. The analysis script, written
 after the download, implements these definitions and may not change a threshold, a site set or a reading.
 
@@ -75,7 +75,7 @@ small sample. The four test proteins are related virion-fusion proteins, not fou
 ## Addendum after the test (2026-12-01; everything above is unchanged)
 
 Downloaded 2026-12-01 (`af3_server_results/folds_2026_12_01_00_49.zip`); analysis
-`scripts/local_analysis/fig4_panelD_trimer_test_2026.py`, report `Fig4D_Trimer_Report_2026.txt`.
+`scripts/local_analysis/38_fig4_panelD_trimer_test_2026.py`, report `Fig4D_Trimer_Report_2026.txt`.
 
 - C1 holds (R61 model_0 ipTM 0.14) and C2 holds (VF_06 SBL-only 0.20), so the 0.6 threshold applies unchanged.
 - T1 fails: no test protein forms a supported trimer. Model_0 ipTM: VF_01 0.19, VF_06 0.25, VF_09 0.21, VF_15 0.43.

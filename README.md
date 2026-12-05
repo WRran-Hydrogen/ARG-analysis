@@ -39,6 +39,7 @@ SBL_research/
 ├── envs/hpc.yml                            # HPC environment specification
 ├── config/
 │   ├── local.env.example                   # Template -> copy to config/local.env (git-ignored)
+│   ├── hgt_qc_exclude_uids.txt             # Viral-QC exclusion list (SBL_HGT_QC_EXCLUDE) for the HGT rerun
 │   └── hpc.env.example                     # Template -> copy to config/hpc.env (git-ignored)
 ├── docs/
 │   └── METHODS_AND_PIPELINE.md             # Full methods, software versions & pipeline specification
@@ -48,6 +49,7 @@ SBL_research/
 │   ├── hmm_models/                         # Official Pfam-A / Clan CL0013 HMMs (*_official.hmm)
 │   ├── metadata/                           # information.xlsx, Pfam-A.clans.tsv, Color_Mapping_Guide.txt
 │   ├── motifs/                             # Motif graph node/edge tables
+│   ├── reference_anchors/                  # Reference anchor sequences and candidate tables for the v2 anchor trees
 │   ├── phylogeny/                          # Structure-guided tree (maxcc.nwk)
 │   ├── structures/
 │   │   ├── ref_pdbs/                       # Reference crystal structures + cl0013_crystal_anchors/ (14 FoldMason seeds)
@@ -63,12 +65,14 @@ SBL_research/
 │   │   ├── 03_alignment_and_trees/         # 01-03 primary trees, 04-06 CL0013 & PMSF, 07-09 structure-guided CL0013 & joint tree
 │   │   ├── 04_hgt_inference/               # 01-02 rooting, ancestral states, HGT events, OAT; 03-05 AU tests; 06-11 ancient HGT
 │   │   └── 05_selection/                   # 01-04 codon alignments, saturation, HyPhy, summaries
-│   ├── local_analysis/                     # Enzymatic re-stratification & structure/ecology analyses (run locally)
-│   └── visualization/                      # R figure scripts (trees, CL0013 superfamily, HGT robustness)
+│   │   └── 06_asr/                         # 01-05 ancestral-state reconstruction of architecture (run order)
+│   ├── local_analysis/                     # 01-39, numbered in run order: 01-07 curation QC, Fig 1 inputs; 08-15 ASR / Fig 2; 16-22 architecture selection / Fig 3; 23-28 branch selection; 29-39 structure / Fig 4
+│   └── visualization/                      # 01-10 figure scripts (Fig 1-4, trees, supplementary figures) + shared sbl_palette_2026.R, fig4_common_2026.R
 ├── results/
 │   └── reanalysis_2026/                    # Stage-numbered results
 │       ├── 01_curation_and_context/        # Curated catalogs, Viral_Enzymatic_Function_Verification_2026.tsv, Phase 2 tables & upstream_audits/
 │       ├── 03_primary_trees/               # Primary trees, rooted trees, IQ-TREE reports, CL0013 superfamily trees & tip annotations
+│       │   └── v2_anchors/                 # Trees with reference anchors (alignments, IQ-TREE runs, group assignment, NCLDV placement)
 │       ├── 04_hgt_inference/               # HGT event catalogs, rooting decisions, OAT matrix & summary report
 │       ├── 05_selection_pressure/          # Codon saturation/Xia tests, motif constraint & HyPhy selection
 │       ├── 06_structure_and_ecology/       # 3D crystal/ESMFold biophysics, diversity & CMH ecology tables
@@ -78,6 +82,7 @@ SBL_research/
 │   ├── main_2026/                          # Main figures of the 2026 revision (e.g. Fig4_Structure_And_Cooption)
 │   └── supplementary_2026/                 # Supplementary figures (e.g. FigS_Structure_Tests)
 └── archive/
+    ├── fig3_v1/                            # Superseded Fig 3 (v1) script and PDF/TIFF (provenance only)
     ├── v0_original_submission/             # First-release R/Python/docking code (provenance only)
     └── v1_baseline_5701_audit/             # Baseline 5,701-cohort audit (run_pipeline.py, scripts 01-09, Table_S01-S13, Fig_S01-S05)
 ```
@@ -129,29 +134,29 @@ Submit each driver from its own folder (Slurm uses the submit directory to locat
 
 - **Enzymatic function verification** (local catalogs + `Viral_Enzymatic_Function_Verification_2026.tsv`; the HPC catalogs already carry these tiers):
   ```bash
-  python scripts/local_analysis/reclassify_enzymatic_function_2026.py
+  python scripts/local_analysis/01_reclassify_enzymatic_function_2026.py
   ```
 - **Structure, diversity & CMH ecology**: download **Protein Structure Data Parts 1–4** from the Figshare collection below into `data/structures/ProteinStructure/`, then run:
   ```bash
-  python scripts/local_analysis/phase6_structure_and_ecology_2026.py
+  python scripts/local_analysis/07_phase6_structure_and_ecology_2026.py
   ```
 - **Fig. 4, structure of the co-opted SBL domains** (`results/reanalysis_2026/07_structure_fig4/`; needs `ProteinStructure/` and the AlphaFold Server downloads from Figshare in `07_structure_fig4/af3_server_results/`; methods and numbers in `docs/METHODS_AND_PIPELINE.md`, Section 4.4):
   ```bash
-  python scripts/local_analysis/fig4_panelABC_metrics_2026.py          # A geometry, B composition, 3D site-patch tests
-  python scripts/local_analysis/fig4_panelB_tipstate_composition_2026.py
-  python scripts/local_analysis/fig4_panelD_af3_interface_test_2026.py # frozen interface predictions P1-P3 (supersedes fig4_panelD_interface_test_2026.py)
-  python scripts/local_analysis/fig4_panelC_docking_face_2026.py
-  python scripts/local_analysis/fig4_pocket_scaffold_lddt_2026.py      # pocket vs scaffold lDDT against the crystals
-  python scripts/local_analysis/fig4_panelD_trimer_test_2026.py        # homotrimer test (frozen predictions)
-  python scripts/visualization/render_fig4_structures_2026.py          # PyMOL renders
-  Rscript scripts/visualization/plot_fig4_structure_cooption_2026.R
-  Rscript scripts/visualization/plot_figS_structure_tests_2026.R
+  python scripts/local_analysis/32_fig4_panelABC_metrics_2026.py          # A geometry, B composition, 3D site-patch tests
+  python scripts/local_analysis/33_fig4_panelB_tipstate_composition_2026.py
+  python scripts/local_analysis/35_fig4_panelD_af3_interface_test_2026.py # frozen interface predictions P1-P3 (supersedes 34_fig4_panelD_interface_test_2026.py)
+  python scripts/local_analysis/36_fig4_panelC_docking_face_2026.py
+  python scripts/local_analysis/37_fig4_pocket_scaffold_lddt_2026.py      # pocket vs scaffold lDDT against the crystals
+  python scripts/local_analysis/38_fig4_panelD_trimer_test_2026.py        # homotrimer test (frozen predictions)
+  python scripts/visualization/04_render_fig4_structures_2026.py          # PyMOL renders
+  Rscript scripts/visualization/05_plot_fig4_structure_cooption_2026.R
+  Rscript scripts/visualization/10_plot_figS_structure_tests_2026.R
   ```
   Main results: in the `37/39` AF3 models with triad pLDDT `>= 80` the Ser–Lys, Ser–motif 2 and oxyanion-hole distances match the bacterial crystals; the pocket (`<= 10 Å` of the Ser Oγ) is the best-preserved part of the fold (CA-lDDT vs 1cef `0.73` vs scaffold `0.65`, `25/25` models; vs 1bue `0.60` vs `0.54`, `12/12`), although AF3 used homologous templates, so part of the pocket's fidelity may come from template information; the C-terminal tail CBM docks on one SBL face `~25 Å` from the Ser in every PF00144 model, a face without catalytic-motif columns and not enriched for Contrast-FEL shift sites; Contrast-FEL shift sites form no robust 3D patch; the frozen interface prediction P1 (shift sites enriched at the partner interface) is not supported (observed / null `1.28`, 95% CI `0.23–2.31`, `p = 0.29`) and no test protein forms a supported AF3 homotrimer (`0/4`).
 - **Tree & HGT figures (R)**:
   ```bash
-  Rscript scripts/visualization/plot_phylogenetic_trees_2026.R
-  Rscript scripts/visualization/plot_phylogeny_cl0013_and_hgt_2026.R
+  Rscript scripts/visualization/06_plot_phylogenetic_trees_2026.R
+  Rscript scripts/visualization/07_plot_phylogeny_cl0013_and_hgt_2026.R
   ```
 
 > **Note on large HPC files**: Multi-gigabyte raw HPC intermediates (`bac120_metadata.tsv.gz`, full `Pfam-A.domtbl`, raw bacterial genomes, geNomad/CheckV/eggNOG job outputs) remain on the cluster; earlier first-release and 5,701-baseline code/tables are preserved in `archive/`, and superseded 2023 input datasets in `data/legacy_2023/`.

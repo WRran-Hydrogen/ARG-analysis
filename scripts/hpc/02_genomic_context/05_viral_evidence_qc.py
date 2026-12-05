@@ -14,10 +14,10 @@ MOSAiC proteome-verified vMAG genes are not in the Phase 2 table and pass.
 
 Every downstream analysis uses the curated set  pass_cov65 & pass_fimo_1e5 & viral_qc_pass.  Rows are never deleted,
 the nr85 representatives and the trees are unchanged; failing tree tips are treated as missing data in the
-ancestral-state reconstruction (asr_architecture_tips_2026.py, column qc_exclude).
+ancestral-state reconstruction (08_asr_architecture_tips_2026.py, column qc_exclude).
 
 Catalog updated in place (a copy of the original is kept with --backup-suffix): Final_Viral_SBL_Catalog.tsv.
-Run reclassify_enzymatic_function_2026.py afterwards: it keeps these columns and rebuilds
+Run 01_reclassify_enzymatic_function_2026.py afterwards: it keeps these columns and rebuilds
 Viral_Enzymatic_Function_Verification_2026.tsv from the QC-passing curated rows.
 Usage (local copy of the results):
   python scripts/hpc/02_genomic_context/05_viral_evidence_qc.py --base results/reanalysis_2026/01_curation_and_context

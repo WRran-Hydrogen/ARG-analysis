@@ -7,12 +7,12 @@
 #SBATCH --output=arch_sel_%A_%a.out
 #
 # Architecture-stratified selection tests (Fig. 3), one array task per (set, analysis) line of a task list.
-# Sets are built locally by scripts/local_analysis/build_architecture_selection_sets_2026.R and copied to
+# Sets are built locally by scripts/local_analysis/16_build_architecture_selection_sets_2026.R and copied to
 # ${SBL_HPC_BASE}/05_selection_pressure/architecture_sets/<set_id>/ (codon.fna, tree.nwk with {Test} / {Reference}
-# branches). Same HyPhy options as the local runner scripts/local_analysis/run_architecture_hyphy_2026.sh:
+# branches). Same HyPhy options as the local runner scripts/local_analysis/18_run_architecture_hyphy_2026.sh:
 #   relax         RELAX Test vs Reference, --models Minimal --srv Yes (relax.json, relax.log)
 #   contrast_fel  Contrast-FEL with branch sets Test and Reference (contrast_fel.json, contrast_fel.log)
-# Finished outputs are skipped. The summary (scripts/local_analysis/summarize_architecture_hyphy_2026.R) also reads
+# Finished outputs are skipped. The summary (scripts/local_analysis/19_summarize_architecture_hyphy_2026.R) also reads
 # relax.log for RELAX's flat-likelihood warning, so copy the logs back with the JSON files.
 #
 # Usage (from scripts_hpc/05_selection/):

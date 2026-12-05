@@ -9,7 +9,7 @@
 # Topology test of the GARD segments of one branch set (one array task per line of segment_topology_tasks.tsv).
 # The segments are the <set>_seg<k> directories present (k need not be consecutive: a segment shorter than the
 # 40-codon minimum is not built, e.g. PF13354_Branch has seg1 and seg3). At least two are required.
-# Inputs from scripts/local_analysis/prepare_segment_topology_tests_2026.R in
+# Inputs from scripts/local_analysis/26_prepare_segment_topology_tests_2026.R in
 # ${SBL_HPC_BASE}/05_selection_pressure/branch_sets/<set>_seg<k>/: seg.faa, constraint.nwk.
 # For each segment:
 #   ml       IQ-TREE ML tree (ModelFinder, UFBoot 1000)

@@ -54,9 +54,8 @@ wrap_tagged <- function(inner_plot, tag_label) {
 
 save_fig <- function(fig, stem, h, w = 183) {
   ggsave(paste0(stem, ".pdf"), fig, width = w, height = h, units = "mm", device = cairo_pdf)
-  ggsave(paste0(stem, ".png"), fig, width = w, height = h, units = "mm", dpi = 300)
   ggsave(paste0(stem, ".tiff"), fig, width = w, height = h, units = "mm", dpi = 300, compression = "lzw")
-  cat("Written:", stem, "{.pdf,.png,.tiff}\n")
+  cat("Written:", stem, "{.pdf,.tiff}\n")
 }
 
 # ---- residue composition bars (Fig. 4B) ----------------------------------------

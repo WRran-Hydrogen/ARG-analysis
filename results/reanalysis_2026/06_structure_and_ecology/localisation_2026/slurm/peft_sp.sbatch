@@ -13,7 +13,7 @@ set -euo pipefail
 B=/gpfs/scratch/hcb24wcu/sbl_reanalysis/localisation_2026
 P=$B/peft_sp
 PY=$P/env/bin/python
-OUT=$B/peft_sp/out; mkdir -p "$OUT"
+OUT=${OUT:-$B/peft_sp/out}; mkdir -p "$OUT"
 nvidia-smi -L || true
 # two-line FASTA (predict.py reads header/sequence by alternating lines)
 awk '/^>/{if(s)print s; print; s=""; next}{s=s $0}END{print s}' $B/localisation_input.faa > $OUT/input_2line.faa
