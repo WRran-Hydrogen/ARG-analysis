@@ -120,9 +120,12 @@ topo_f <- file.path(BR, "Segment_Topology_Tests_2026.tsv")
 topo_note <- ""
 if (file.exists(topo_f)) {
   topo <- read_tsv(topo_f, show_col_types = FALSE)
+  # Both bounds are rounded away from the data (floor for the lower, ceiling for the upper) so the
+  # printed inequality is never tighter than the values it summarises.
+  ceil_sig1 <- function(x) { e <- floor(log10(x)); ceiling(x / 10^e) * 10^e }
   topo_note <- sprintf("\nAU, every segment: viral clade kept (p \u2265 %.2f),\nother segment's tree rejected (p \u2264 %s)",
                        floor(min(topo$pAU_viral_constrained) * 100) / 100,
-                       format(signif(max(topo$pAU_other_segment_ml), 1), scientific = TRUE))
+                       format(ceil_sig1(max(topo$pAU_other_segment_ml)), scientific = TRUE))
 }
 pB <- ggplot(grid, aes(cls, row_lab)) +
   geom_tile(aes(fill = state), colour = "white", linewidth = 0.6) +
@@ -167,7 +170,7 @@ pC <- ggplot(dC) +
   scale_y_continuous(breaks = dC$y, labels = dC$row_lab, limits = c(0.5, nrow(dC) + 0.6)) +
   scale_x_continuous(breaks = seq(0, 300, 50), expand = c(0, 0)) +
   coord_cartesian(xlim = c(0, 335), clip = "off") +
-  labs(x = "Pfam HMM column", y = NULL, title = "GARD: one breakpoint just before KTG in each fused set",
+  labs(x = "Pfam HMM column", y = NULL, title = "GARD recombination breakpoints on the domain",
        subtitle = "dark: catalytic motif core; orange: breakpoint
 (branch tests rerun on each segment, B)") +
   theme_fig + theme(panel.grid.major.y = element_blank(), plot.margin = margin(4, 62, 4, 4),

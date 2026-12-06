@@ -70,8 +70,8 @@ PF13354_HydroBranch	full	PF13354_HydroBranch	SEQ0002	Control	bacterial	TRUE	0.66
 PF13354_HydroBranch	full	PF13354_HydroBranch	SEQ0008	Control	bacterial	TRUE	0.4754151	1	Hydrolytic:1	tested	1	1	0	1	0.0230540331394469	1	0.0100526560221687
 PF13354_HydroBranch	full	PF13354_HydroBranch	SEQ0009	Recruitment	viral	TRUE	0.495967	1	Hydrolytic:1	tested	1	1	0	1	0.0801297483306628	1	3.64706285953857e-05
 PF13354_HydroBranch	full	PF13354_HydroBranch	SEQ0010	Control	bacterial	TRUE	0.823095	1	Hydrolytic:1	tested	1	1	0	1	0.011600401399243	1	0.00980941496204064
-PF00905_Branch	full	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	49	Complete_PBP:49	tested	1	1	0	1	1.77897376859868e-05	1	1.61271535314139e-05
-PF00905_Branch	full	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	1	1	0	1	0.0330971534540977	1	0.0346650436971849
+PF00905_Branch	full	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	47	Complete_PBP:47	tested	1	1	0	1	2.02095622744453e-05	1	1.81312529760915e-05
+PF00905_Branch	full	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	1	1	0	1	0.029615524633469	1	0.0342300094443567
 PF13354_Branch_seg1	segment	PF13354_Branch	N10	Control	mixed	FALSE	0.271481	44	Other:4;SBL_only:26;Surface_lysis_fusion:5;Virion_fusion:9	tested	1	1	0	1	1.54018274654491e-05	1	0.0050894885365989
 PF13354_Branch_seg1	segment	PF13354_Branch	SEQ0036	Gain	bacterial	TRUE	0.856243	1	Surface_lysis_fusion:1	tested	1	1	0	1	0.0414330567175706	1	0.0365175109490157
 PF13354_Branch_seg1	segment	PF13354_Branch	SEQ0025	Control	bacterial	TRUE	0.913248	1	SBL_only:1	tested	1	1	0	1	0.00656512136505173	1	0.000401369371540044
@@ -84,8 +84,8 @@ PF13354_Branch_seg3	segment	PF13354_Branch	SEQ0025	Control	bacterial	TRUE	0.9132
 PF13354_Branch_seg3	segment	PF13354_Branch	N50	Control	bacterial	FALSE	0.289396	4	Other:1;SBL_only:3	tested	0.5	1	-6.69734388030702	1	1e+10	1	1e+10
 PF13354_Branch_seg3	segment	PF13354_Branch	N11	Recruitment+Gain	viral	FALSE	0.296276	18	Other:1;SBL_only:4;Surface_lysis_fusion:4;Virion_fusion:9	tested	0.5	1	-6.91971438067594	1	6421393904761.91	1	1e+10
 PF13354_Branch_seg3	segment	PF13354_Branch	SEQ0007	Control	viral	TRUE	0.887232	1	SBL_only:1	tested	1	1	0	1	3.87830199038813e-05	1	0.0013608127078094
-PF00905_Branch_seg1	segment	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	49	Complete_PBP:49	tested	1	1	0	1	2.20166318501065e-05	1	2.19325679533985e-05
-PF00905_Branch_seg1	segment	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	1	1	0	1	0.0881753273446028	1	0.0845340064313449
-PF00905_Branch_seg2	segment	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	49	Complete_PBP:49	tested	1	1	0	1	0.00401329791706543	1	0.00830877332426461
-PF00905_Branch_seg2	segment	PF00905_Branch	N28	Control	bacterial	FALSE	0.3099302	2	Complete_PBP:2	tested	0.5	1	-1.55180582233697	1	1826544825390.57	1	1e+10
-PF00905_Branch_seg2	segment	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	1	1	0	1	4.06908965989356e-05	1	0.000201502474935834
+PF00905_Branch_seg1	segment	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	47	Complete_PBP:47	tested	1	1	0	1	0.00855164505873828	1	1e+10
+PF00905_Branch_seg1	segment	PF00905_Branch	N28	Control	bacterial	FALSE	0.3099302	2	Complete_PBP:2	tested	0.5	1	-7.27743758005818	1	1e+10	1	0.240723732518194
+PF00905_Branch_seg1	segment	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	0.5	1	-6.74606295700141	1	27040304556977.4	1	1e+10
+PF00905_Branch_seg2	segment	PF00905_Branch	N29	Recruitment	viral	FALSE	0.316121	47	Complete_PBP:47	tested	1	1	0	1	1.91319622788368e-05	1	2.01484814228479e-05
+PF00905_Branch_seg2	segment	PF00905_Branch	N6	Control	bacterial	FALSE	0.303827	3	Complete_PBP:3	tested	1	1	0	1	0.0207750710676477	1	0.0185011460006617
