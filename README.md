@@ -1,8 +1,8 @@
-# Global Diversity and Functional Evolution of Viral Serine-β-Lactamase Genes (`SBL_research`)
+# Global Virome Analyses of β-Lactamase-Like Domains Beyond Antibiotic Resistance (`SBL_research`)
 
 Reproducible bioinformatics codebase and curated datasets supporting the manuscript:
 
-> **Global analyses reveal the diversity and functional evolution of viral serine-β-lactamase genes linked to antibiotic resistance**
+> **Global virome analyses reveal widespread co-option of β-lactamase-like domains beyond antibiotic resistance**
 
 This repository reconstructs and extends the complete serine-β-lactamase (SBL) analytical pipeline centered on the three focal families—**`PF00144`** (Beta-lactamase, Class A/C-like), **`PF00905`** (Transpeptidase / Penicillin-binding protein domain), and **`PF13354`** (Beta-lactamase2)—while integrating the broader **Pfam Clan `CL0013` evolutionary context** (`PF00768` [`Peptidase_S11`], `PF02113` [`Peptidase_S13`], and non-penicillin-recognizing outgroup families `PF04960`, `PF06089`, `PF27310`) as auxiliary validation. The workflow implements a five-layer credibility framework covering official Pfam `--cut_ga` profiling, unified MEME/FIMO motif filtering, bacterial reference prophage decontamination, locus-level viral genomic neighborhood verification, deterministic phylogenetic horizontal gene transfer (HGT) inference, lineage-resolved and 3D-localized selection analyses, and confounder-controlled ecological modeling (full methods: [`docs/METHODS_AND_PIPELINE.md`](docs/METHODS_AND_PIPELINE.md)).
 
@@ -76,6 +76,8 @@ SBL_research/
 │       ├── 04_hgt_inference/               # HGT event catalogs, rooting decisions, OAT matrix & summary report
 │       ├── 05_selection_pressure/          # Codon saturation/Xia tests, motif constraint & HyPhy selection
 │       ├── 06_structure_and_ecology/       # 3D crystal/ESMFold biophysics, diversity & CMH ecology tables
+│       │   ├── localisation_2026/          # DeepTMHMM + PEFT-SP + SignalP 6 web predictions, consensus localisation, pseudo-PBP vs bacterial neighbours, PF00144 clade checks
+│       │   └── esterase_similarity_2026/   # Foldseek of the single SBL domains against esterase / DD-peptidase / lactamase / PBP references
 │       └── 07_structure_fig4/              # Fig. 4: AF3 fusion/trimer models, active-site geometry, pocket lDDT, site & interface tests, PyMOL renders
 ├── figures/
 │   ├── trees_2026_R/                       # Phylogenetic, domain-context, CL0013 and HGT robustness figures
