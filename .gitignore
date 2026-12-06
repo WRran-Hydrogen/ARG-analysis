@@ -48,3 +48,8 @@ results/reanalysis_2026/07_structure_fig4/af3_server_results/extracted_trimer/*/
 # NCLDV contigs extracted for gene re-prediction (14 MB, regenerable from HPC sbl_contigs.fna)
 results/reanalysis_2026/01_curation_and_context/QC_audit_2026-12-02/*.fna
 results/reanalysis_2026/01_curation_and_context/*.before_viral_qc
+
+# Draft/intermediate PNG renders under figures/ (commit 4ba7115: exported figures
+# are PDF + TIFF only). PNGs tracked elsewhere (archive/ baseline, PyMOL renders)
+# are unaffected.
+figures/**/*.png
