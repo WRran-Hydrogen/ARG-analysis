@@ -53,3 +53,7 @@ results/reanalysis_2026/01_curation_and_context/*.before_viral_qc
 # are PDF + TIFF only). PNGs tracked elsewhere (archive/ baseline, PyMOL renders)
 # are unaffected.
 figures/**/*.png
+# Uniform 2026-12 ESMFold models of every main-text viral SBL domain (3,208 files, ~608 MB;
+# array job 5298285). Same Figshare archive as ProteinStructure; the pLDDT table is tracked in
+# results/reanalysis_2026/08_structures_2026/esmfold_plddt.tsv.
+data/structures/esmfold_2026/
