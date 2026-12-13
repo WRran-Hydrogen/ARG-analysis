@@ -1,0 +1,36 @@
+anchor_group	accession	file	model_version	global_plddt	uniprot_id	organism	seq_len	note
+Class_C_lactamase_AmpC	P00811	AF-P00811-F1-model_v6.pdb	6	96.25	AMPC_ECOLI	Escherichia coli (strain K12)	377	
+Class_C_lactamase_AmpC	P05364	AF-P05364-F1-model_v6.pdb	6	95.56	AMPC_ENTCL	Enterobacter cloacae	381	
+Class_C_lactamase_AmpC	P24735	AF-P24735-F1-model_v6.pdb	6	94.12	AMPC_PSEAE	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	397	
+Class_C_lactamase_AmpC	Q48434	AF-Q48434-F1-model_v6.pdb	6	95.62	BLCY2_KLEPN	Klebsiella pneumoniae	381	
+DD_peptidase_LMM_PBP_R61_like	P15555	AF-P15555-F1-model_v6.pdb	6	91.56	DAC_STRSR	Streptomyces sp. (strain R61)	406	
+DD_peptidase_LMM_PBP_R61_like	P0AD70	AF-P0AD70-F1-model_v6.pdb	6	93.75	AMPH_ECOLI	Escherichia coli (strain K12)	385	
+DD_peptidase_LMM_PBP_R61_like	P32959	AF-P32959-F1-model_v6.pdb	6	96.56	PBPE_BACSU	Bacillus subtilis (strain 168)	451	
+DD_peptidase_LMM_PBP_R61_like	Q0WHI2	AF-Q0WHI2-F1-model_v6.pdb	6	93.25	Q0WHI2_YERPE	Yersinia pestis	388	
+D_aminopeptidase_D_stereospecific_amidase	Q9ZBA9	AF-Q9ZBA9-F1-model_v6.pdb	6	95.44	DAP_BRUAN	Brucella anthropi	520	
+D_aminopeptidase_D_stereospecific_amidase	Q9LCC8	AF-Q9LCC8-F1-model_v6.pdb	6	93.56	Q9LCC8_BRUAN	Brucella anthropi	363	
+D_aminopeptidase_D_stereospecific_amidase	P94288	AF-P94288-F1-model_v6.pdb	6	89.94	P94288_BACCE	Bacillus cereus	388	
+Family_VIII_esterase_EstB_like	Q9KX40	AF-Q9KX40-F1-model_v6.pdb	6	96.25	ESTB_BURGA	Burkholderia gladioli	392	
+Family_VIII_esterase_EstB_like	AFU54388.1							GenBank accession, not in AlphaFold DB by UniProt id
+Family_VIII_esterase_EstB_like	Q1I192	AF-Q1I192-F1-model_v6.pdb	6	96.44	Q1I192_9BACT	uncultured bacterium pCosCE1	388	
+Family_VIII_esterase_EstB_like	K4DIE4	AF-K4DIE4-F1-model_v6.pdb	6	96.25	K4DIE4_PAENT	Paenarthrobacter nitroguajacolicus	372	
+Family_VIII_esterase_EstB_like	P71778	AF-P71778-F1-model_v6.pdb	6	85.94	LIPL_MYCTU	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	429	
+FmtA_like_teichoic_acid_esterase	O50608	AF-O50608-F1-model_v6.pdb	6	93.94	FMTA_STAAU	Staphylococcus aureus	397	
+FmtA_like_teichoic_acid_esterase	Q7A3Q5	AF-Q7A3Q5-F1-model_v6.pdb	6	86.19	FLP_STAAN	Staphylococcus aureus (strain N315)	498	
+Fungal_statin_esterase_acyltransferase	B6H6L7	AF-B6H6L7-F1-model_v6.pdb	6	98.38	PCEST_PENRW	Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255)	399	
+Fungal_statin_esterase_acyltransferase	Q9Y7D1	AF-Q9Y7D1-F1-model_v6.pdb	6	97.06	LOVD_ASPTE	Aspergillus terreus	413	
+Fungal_statin_esterase_acyltransferase	Q3S2U2	AF-Q3S2U2-F1-model_v6.pdb	6	89.75	MOKF_MONPI	Monascus pilosus	413	
+Nylon_oligomer_hydrolase_NylB	P07061	AF-P07061-F1-model_v6.pdb	6	97.25	NYLB_PAEUR	Paenarthrobacter ureafaciens	392	
+Nylon_oligomer_hydrolase_NylB	A0A6L8PZN3	AF-A0A6L8PZN3-F1-model_v6.pdb	6	91.06	A0A6L8PZN3_BACAN	Bacillus anthracis	419	
+Eukaryotic_LACTB_lactamase_like	P83111	AF-P83111-F1-model_v6.pdb	6	78.94	LACTB_HUMAN	Homo sapiens	547	
+Eukaryotic_LACTB_lactamase_like	Q7KWX1	AF-Q7KWX1-F1-model_v6.pdb	6	78.56	BLML1_DICDI	Dictyostelium discoideum	628	
+Eukaryotic_LACTB_lactamase_like	Q09621	AF-Q09621-F1-model_v6.pdb	6	89.88	LACT2_CAEEL	Caenorhabditis elegans	473	
+Fungal_polyglycine_hydrolase	C7YS44	AF-C7YS44-F1-model_v6.pdb	6	93.88	PGH_FUSV7	Fusarium vanettenii (strain ATCC MYA-4622 / CBS 123669 / FGSC 9596 / NRRL 45880 / 77-13-4)	636	
+Fungal_polyglycine_hydrolase	A0A0A7LRQ7	AF-A0A0A7LRQ7-F1-model_v6.pdb	6	93.12	PGH_EPISO	Epicoccum sorghinum	642	
+Archaeal_Pab87_type_peptidase	Q9V2D6	AF-Q9V2D6-F1-model_v6.pdb	6	95.75	Q9V2D6_PYRAB	Pyrococcus abyssi (strain GE5 / Orsay)	447	
+Archaeal_Pab87_type_peptidase	A0A160VS87	AF-A0A160VS87-F1-model_v6.pdb	6	96.5	A0A160VS87_9EURY	Thermococcus chitonophagus	432	
+Archaeal_Pab87_type_peptidase	A2BLL8	AF-A2BLL8-F1-model_v6.pdb	6	94.44	A2BLL8_HYPBU	Hyperthermus butylicus (strain DSM 5456 / JCM 9403 / PLM1-5)	434	
+Phage_encoded_PF00144_contrast	Q9B091							no AlphaFold DB entry
+Phage_encoded_PF00144_contrast	A0A088FA76							no AlphaFold DB entry
+Structure_backed_function_unassigned	B6VTD5	AF-B6VTD5-F1-model_v6.pdb	6	94.12	B6VTD5_9BACT	Phocaeicola dorei DSM 17855	361	
+Structure_backed_function_unassigned	Q9HT32	AF-Q9HT32-F1-model_v6.pdb	6	92.62	Q9HT32_PSEAE	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	414	
