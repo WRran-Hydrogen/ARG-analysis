@@ -1,0 +1,102 @@
+PF00905 nucleophile loss placed on PF00905.focused.mad_rooted.treefile
+tips 268 (53 viral, 215 bacterial); simmap 200 maps, seed 20261207
+
+tip states by pool
+           
+             NA no_SxxK SxxK
+  bacterial   0     105  110
+  viral       5      44    4
+
+bacterial loss-carriers on this tree: 105
+viral loss tips on this tree: 44
+
+Mk model fit
+ model    logLik npar      AIC   dAIC
+    ER -131.8940    1 265.7879 31.253
+   ARD -115.2674    2 234.5349  0.000
+best model: ARD
+
+expected changes over the maps: SxxK -> no_SxxK 57.73 ; no_SxxK -> SxxK 0.00
+branches carrying an expected loss >= 0.5: 57  (51.42 of the total)
+ child child_is_tip clade_size n_viral_below exp_to_no_SxxK
+     1         TRUE          1             0          1.000
+    13         TRUE          1             0          1.000
+    16         TRUE          1             0          1.000
+    19         TRUE          1             0          1.000
+    20         TRUE          1             0          1.000
+    54         TRUE          1             0          1.000
+    61         TRUE          1             0          1.000
+    64         TRUE          1             0          1.000
+    65         TRUE          1             0          1.000
+    74         TRUE          1             0          1.000
+    78         TRUE          1             0          1.000
+    79         TRUE          1             0          1.000
+    95         TRUE          1             0          1.000
+    98         TRUE          1             0          1.000
+   101         TRUE          1             0          1.000
+   103         TRUE          1             0          1.000
+   106         TRUE          1             0          1.000
+   110         TRUE          1             0          1.000
+   114         TRUE          1             0          1.000
+   115         TRUE          1             0          1.000
+   120         TRUE          1             0          1.000
+   121         TRUE          1             0          1.000
+   124         TRUE          1             0          1.000
+   127         TRUE          1             0          1.000
+   129         TRUE          1             0          1.000
+   130         TRUE          1             0          1.000
+   134         TRUE          1             0          1.000
+   137         TRUE          1             0          1.000
+   140         TRUE          1             0          1.000
+   142         TRUE          1             0          1.000
+   147         TRUE          1             0          1.000
+   156         TRUE          1             0          1.000
+   175         TRUE          1             0          1.000
+   180         TRUE          1             0          1.000
+   183         TRUE          1             0          1.000
+   184         TRUE          1             0          1.000
+   187         TRUE          1             0          1.000
+   190         TRUE          1             0          1.000
+   526        FALSE          2             2          1.000
+   256         TRUE          1             1          1.000
+   257         TRUE          1             1          1.000
+   298        FALSE         29             0          0.950
+   479        FALSE         45            43          0.880
+   366        FALSE          3             0          0.810
+   331        FALSE          2             0          0.790
+   428        FALSE         18             0          0.730
+   280        FALSE          3             0          0.695
+   263         TRUE          1             0          0.625
+   264         TRUE          1             0          0.625
+   343        FALSE          2             0          0.570
+   197         TRUE          1             0          0.565
+   198         TRUE          1             0          0.565
+   423        FALSE          2             0          0.535
+   261         TRUE          1             1          0.525
+   262         TRUE          1             1          0.525
+   111         TRUE          1             0          0.515
+   112         TRUE          1             0          0.515
+
+MRCA of the 44 viral loss tips: node 477, 55 tips (53 viral, 2 bacterial)
+  of its tips: no_SxxK 46, SxxK 4, unscoreable 5
+  bacterial tips inside it: 2  (nucleophile-lost 2)
+  posterior at the MRCA : SxxK 1.000, no_SxxK 0.000
+  posterior at its STEM : SxxK 1.000, no_SxxK 0.000    <- the last ancestor shared with bacteria
+  sister group: 4 tips (0 viral, 4 bacterial); nucleophile-lost 0
+  sister group motif forms: STFK, SVFK
+
+the 105 bacterial loss-carriers: where they fall relative to the viral loss clade
+
+              elsewhere inside_viral_loss_clade 
+                    103                       2 
+  their nearest tip is viral: 2 of 105
+                                 tip motif1               placement
+ GTDB|GCF_000144405.1|WP_044046212.1   ALMR inside_viral_loss_clade
+ GTDB|GCF_030296935.1|WP_022601440.1   -LIH inside_viral_loss_clade
+ nearest_tip_state nearest_tip_viral
+           no_SxxK              TRUE
+           no_SxxK              TRUE
+
+READING
+The stem posterior is 1.000 for SxxK and 2 bacterial loss-carriers fall inside the clade;
+read the tables before concluding.
