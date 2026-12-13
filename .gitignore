@@ -57,3 +57,19 @@ figures/**/*.png
 # array job 5298285). Same Figshare archive as ProteinStructure; the pLDDT table is tracked in
 # results/reanalysis_2026/08_structures_2026/esmfold_plddt.tsv.
 data/structures/esmfold_2026/
+
+# IQ-TREE run intermediates (regenerable from the alignment; the .treefile, .contree and
+# .iqtree of every tree are tracked, as everywhere else under results/).
+*.ufboot
+*.ckp.gz
+*.mldist
+*.splits.nex
+*.model.gz
+*.uniqueseq.phy
+*.bionj
+
+# hmmalign A2M grids and BLAST protein databases built while running a module
+# (regenerated from the tracked FASTA inputs by the script that needs them).
+*.a2m
+*_blastdb.p??
+*_blastdb.p?
