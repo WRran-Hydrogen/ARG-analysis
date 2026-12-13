@@ -40,9 +40,9 @@ source(file.path(script_dir, "sbl_palette_2026.R"))  # STATE_COL, ENR_HIGH
 
 SETS <- tribble(
   ~set_id,               ~set_lab,                                   ~family,
-  "PF13354_HydroBranch", "Hydrolytic SBL (PF13354)\nhitchhiking",    "PF13354",
-  "PF00905_Branch",      "Complete PBP (PF00905)",                   "PF00905",
-  "PF00144_Branch",      "Virion fusion clade (PF00144)",            "PF00144",
+  "PF13354_HydroBranch", "Predicted \u03b2-lactamase (PF13354)\nhitchhiking",    "PF13354",
+  "PF00905_Branch",      "Multidomain PBP (PF00905)",                   "PF00905",
+  "PF00144_Branch",      "Tail-protein fusion clade (PF00144)",            "PF00144",
   "PF13354_Branch",      "Virion / envelope fusion\n(PF13354)",      "PF13354")
 CLASS_LEV <- c("Recruitment", "Gain", "Control")
 CLASS_COL <- c("Recruitment" = "#3A3A3A", "Gain" = STATE_COL[["Virion_fusion"]], "Control" = "#A8A8A8")
@@ -178,7 +178,7 @@ pC <- ggplot(dC) +
 
 # ---- assemble --------------------------------------------------------------------------------------------------
 save_fig <- function(fig, stem, h) {
-  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf)
+  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf, family = "Arial")
   ggsave(paste0(stem, ".tiff"), fig, width = 183, height = h, units = "mm", dpi = 300, compression = "lzw")
   cat("Written:", stem, "{.pdf,.tiff}\n")
 }

@@ -4,15 +4,23 @@
 # Architecture classes carry the main message and keep the saturated hues (crimson, blue, green, purple, greys).
 # Habitat colours avoid those hues so the two can sit side by side (Fig. 2 rings, Fig. 1 map and heat map):
 # Marine is teal instead of navy, Plants olive instead of leaf green, Thermal and the engineered classes no longer
-# use burgundy / purples, and Unclassified is lighter than "SBL domain only". Minimum OKLab distance between a focal
-# architecture class (hydrolytic, virion fusion, envelope / lytic, complete PBP) and any grouped habitat: 14 (was 5).
-# Viral branches are charcoal so that red means hydrolytic SBL only. data/metadata/Color_Mapping_Guide.txt lists the
-# same habitat values.
+# use burgundy / purples, and Unclassified is lighter than "Single-domain SBL". Minimum OKLab distance between a focal
+# architecture class (predicted β-lactamase, tail-protein fusion, SLH/lysin-domain fusion, multidomain PBP) and any
+# grouped habitat: 14 (was 5). Viral branches are charcoal so that red means predicted β-lactamase only.
+# data/metadata/Color_Mapping_Guide.txt lists the same habitat values.
 # ==============================================================================
 
-STATE_LAB <- c("Hydrolytic" = "Hydrolytic SBL", "Virion_fusion" = "Virion fusion",
-               "Surface_lysis_fusion" = "Envelope-binding / lytic fusion", "Complete_PBP" = "Complete PBP",
-               "Other" = "Other fusion", "SBL_only" = "SBL domain only")
+# Display names of the architecture classes (2026-12-06). The state keys (left) and the class names stored in the
+# result tables (Hydrolytic SBL, Virion fusion, Envelope-binding / lytic fusion, Complete PBP, SBL domain only) are
+# unchanged; figures and text use the names on the right:
+#   Predicted β-lactamase   similarity to CARD β-lactamases (sequence-based, not assayed)
+#   Tail-protein fusion     co-domains: tail-spike / tail-protein CBMs, tape measure protein
+#   SLH/lysin-domain fusion co-domains: S-layer homology domain (most), endolysin / VanY / amidase domains
+#   Multidomain PBP         complete penicillin-binding protein
+#   Single-domain SBL       no co-domain
+STATE_LAB <- c("Hydrolytic" = "Predicted \u03b2-lactamase", "Virion_fusion" = "Tail-protein fusion",
+               "Surface_lysis_fusion" = "SLH/lysin-domain fusion", "Complete_PBP" = "Multidomain PBP",
+               "Other" = "Other fusion", "SBL_only" = "Single-domain SBL")
 STATE_COL <- c("Hydrolytic" = "#B2182B", "Virion_fusion" = "#2166AC", "Surface_lysis_fusion" = "#4DAF4A",
                "Complete_PBP" = "#762A83", "Other" = "#969696", "SBL_only" = "#DDDDDD")
 

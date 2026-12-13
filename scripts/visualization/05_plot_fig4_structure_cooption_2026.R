@@ -133,7 +133,7 @@ pA_plot <- ggplot() +
              colour = "grey10", fill = "grey25", size = 1.5, stroke = 0.45) +
   facet_grid(family ~ .) +
   scale_colour_manual(values = STATE_COL[c("Virion_fusion", "Surface_lysis_fusion")],
-                      labels = c(Virion_fusion = "Virion fusion", Surface_lysis_fusion = "Envelope / lytic fusion"),
+                      labels = c(Virion_fusion = "Tail-protein fusion", Surface_lysis_fusion = "SLH/lysin-domain fusion"),
                       name = "AF3 model") +
   scale_shape_manual(values = c("Template crystal" = 23, "Other crystal" = 2), name = NULL) +
   scale_y_continuous(breaks = 1:3, labels = rev(METRIC_LEVELS), limits = c(0.6, 3.55)) +
@@ -157,10 +157,10 @@ pA_full <- wrap_tagged((pA_img1 | pA_img2 | pA_plot) + plot_layout(widths = c(1,
 b1_rows <- tribble(
   ~domain,     ~state,          ~row_lab,
   "Bacterial", "Hydrolytic",    "Bacterial hydrolytic",
-  "Bacterial", "SBL_only",      "Bacterial SBL only",
+  "Bacterial", "SBL_only",      "Bacterial single-domain SBL",
   "Bacterial", "Other",         "Bacterial other fusion",
-  "Viral",     "SBL_only",      "Viral SBL only",
-  "Viral",     "Virion_fusion", "Viral virion fusion"
+  "Viral",     "SBL_only",      "Viral single-domain SBL",
+  "Viral",     "Virion_fusion", "Viral tail-protein fusion"
 )
 dB1 <- sub_df %>%
   filter(source == "Architecture_Class_Motif_Residues", family == "PF00144", hmm_col %in% 285:287) %>%
@@ -177,11 +177,11 @@ b1_cols <- setNames(sprintf("%s\n%s", c("H298", "T299", "G300"),
 b2_map <- function(domain, state) {
   case_when(domain == "Bacterial" ~ "Bacterial (matched clade)",
             state %in% c("SBL_only", "Other") ~ "Viral, no SBL-partner fusion",
-            state == "Surface_lysis_fusion" ~ "Viral envelope / lytic fusion",
-            state == "Virion_fusion" ~ "Viral virion fusion")
+            state == "Surface_lysis_fusion" ~ "Viral SLH/lysin-domain fusion",
+            state == "Virion_fusion" ~ "Viral tail-protein fusion")
 }
 b2_order <- c("Bacterial (matched clade)", "Viral, no SBL-partner fusion",
-              "Viral envelope / lytic fusion", "Viral virion fusion")
+              "Viral SLH/lysin-domain fusion", "Viral tail-protein fusion")
 dB2 <- tip_df %>%
   filter(set_id == "PF13354_Fused") %>%
   mutate(grp = b2_map(domain, state)) %>%
@@ -200,9 +200,9 @@ AA_CHEM <- c(S = "Hydroxyl", T = "Hydroxyl", H = "Basic", K = "Basic", R = "Basi
              W = "Hydrophobic", A = "Hydrophobic", M = "Hydrophobic", G = "Glycine", P = "Proline", `-` = "Gap")
 b3_rows <- tribble(
   ~lineage,                 ~row_lab,
-  "Bacterial_Complete_PBP", "Bacterial complete PBP",
+  "Bacterial_Complete_PBP", "Bacterial multidomain PBP",
   "Bacterial_SBL_only",     "Bacterial TP domain only",
-  "Viral_Complete_PBP",     "Viral complete PBP",
+  "Viral_Complete_PBP",     "Viral multidomain PBP",
   "Viral_VC001_lineage",    "Viral gut-Bacteroidota clade"
 )
 b3_cols <- c(`44` = "S\nSxxK", `47` = "K\nSxxK", `102` = "S\nSxN", `104` = "N\nSxN",
@@ -233,7 +233,7 @@ pB1 <- composition_plot(dB1, b1_levels, b1_cols,
 Family-wide tip states")
 pB2 <- composition_plot(dB2, b2_levels, b2_cols,
                         title = "PF13354 subsites change across the viral clade",
-                        subtitle = "KIG and G233 only in virion fusions (9 tips ≈ one gain)
+                        subtitle = "KIG and G233 only in tail-protein fusions (9 tips ≈ one gain)
 Tips of the Fig. 3 PF13354_Fused set")
 
 pB3 <- composition_plot(dB3, b3_levels, b3_cols,
@@ -275,7 +275,7 @@ motif_df <- dock_col %>% filter(motif_role != "Background") %>%
 motif_lab <- motif_df %>% group_by(motif) %>% summarise(x = mean(hmm_col), .groups = "drop")
 cf_sites <- dock_col %>% filter(shift != "") %>%
   mutate(shift = factor(shift, levels = c("lower_in_test", "higher_in_test"),
-                        labels = c("Lower ω in virion fusion", "Higher ω in virion fusion")))
+                        labels = c("Lower ω in tail-protein fusion", "Higher ω in tail-protein fusion")))
 
 x_scale <- list(scale_x_continuous(breaks = c(1, 50, 100, 150, 200, 250, 300), expand = c(0, 0)),
                 coord_cartesian(xlim = c(0.5, 318.5), clip = "off"))
@@ -314,12 +314,12 @@ pC_map <- ggplot(iface_long, aes(x = hmm_col, y = model)) + face_layer +
 pC_cf <- ggplot(cf_sites, aes(x = hmm_col, y = shift)) + face_layer +
   geom_segment(aes(xend = hmm_col, y = as.numeric(shift) - 0.35, yend = as.numeric(shift) + 0.35, colour = shift),
                linewidth = 0.45) +
-  scale_colour_manual(values = c("Lower ω in virion fusion" = STATE_COL[["Virion_fusion"]],
-                                 "Higher ω in virion fusion" = ENR_HIGH), guide = "none") +
-  scale_y_discrete(labels = c("Lower ω in virion fusion" = "Lower ω", "Higher ω in virion fusion" = "Higher ω")) +
+  scale_colour_manual(values = c("Lower ω in tail-protein fusion" = STATE_COL[["Virion_fusion"]],
+                                 "Higher ω in tail-protein fusion" = ENR_HIGH), guide = "none") +
+  scale_y_discrete(labels = c("Lower ω in tail-protein fusion" = "Lower ω", "Higher ω in tail-protein fusion" = "Higher ω")) +
   x_scale +
   labs(x = "PF00144 HMM column (SBL domain)", y = NULL,
-       caption = paste0("Bottom: Contrast-FEL sites, virion fusion vs bacterial relatives (q < 0.1).
+       caption = paste0("Bottom: Contrast-FEL sites, tail-protein fusion vs bacterial relatives (q < 0.1).
 ",
                         "Face: 0/10 catalytic-motif columns; 4/15 lower-ω sites vs 51/303 elsewhere (Fisher p = 0.25)")) +
   theme_fig4 + theme(panel.grid = element_blank(), panel.grid.major = element_blank(), plot.margin = margin(0, 30, 1, 2),

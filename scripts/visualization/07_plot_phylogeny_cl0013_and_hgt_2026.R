@@ -93,7 +93,7 @@ PAL_CL0013_RING <- PAL_CL0013_BRANCH[FAM_ORDER]
 
 PAL_ORIGIN_FUNC <- c(
   "Viral PRE / SBL"                  = "#E11D48",
-  "Bacterial Hydrolytic SBL (CARD)"  = "#1E293B",
+  "Bacterial predicted \u03b2-lactamase (CARD)"  = "#1E293B",
   "Bacterial PBP / PRE"              = "#CBD5E1",
   "Non-PRE Outgroup"                 = "#F1F5F9"
 )
@@ -112,7 +112,7 @@ save_multi_format <- function(plot_obj, stem, width, height) {
   pdf_path  <- file.path(OUT_DIR, paste0(stem, ".pdf"))
   tiff_path <- file.path(OUT_DIR, paste0(stem, ".tiff"))
 
-  cairo_pdf(pdf_path, width = width, height = height, family = "sans")
+  cairo_pdf(pdf_path, width = width, height = height, family = "Arial")
   print(plot_obj)
   dev.off()
 
@@ -166,7 +166,7 @@ prepare_cl0013_tree <- function(tree_file, outgroup_file, meta_df) {
       origin_func = case_when(
         functional_tier == "CL0013_NonPRE_Outgroup"            ~ "Non-PRE Outgroup",
         origin == "Viral"                                      ~ "Viral PRE / SBL",
-        functional_tier == "Putative_Hydrolytic_BetaLactamase" ~ "Bacterial Hydrolytic SBL (CARD)",
+        functional_tier == "Putative_Hydrolytic_BetaLactamase" ~ "Bacterial predicted \u03b2-lactamase (CARD)",
         TRUE                                                   ~ "Bacterial PBP / PRE"
       ),
       origin_func = factor(origin_func, levels = names(PAL_ORIGIN_FUNC))
@@ -562,13 +562,13 @@ build_hgt_stratified_bars <- function() {
     mutate(
       family_lbl = factor(FAM_FIVE_LBL[family], levels = rev(FAM_FIVE_LBL[FAM_FIVE])),
       dir_lbl = ifelse(direction == "Bacterial_to_Viral", "Bacterial -> Viral", "Viral -> Bacterial"),
-      func_short = ifelse(functional_category == "Putative_Hydrolytic_BetaLactamase", "Hydrolytic SBL", "PBP / PRE Homolog"),
+      func_short = ifelse(functional_category == "Putative_Hydrolytic_BetaLactamase", "Predicted \u03b2-lactamase", "PBP / PRE Homolog"),
       stratum = factor(
         paste(dir_lbl, func_short, sep = " | "),
         levels = c(
-          "Bacterial -> Viral | Hydrolytic SBL",
+          "Bacterial -> Viral | Predicted \u03b2-lactamase",
           "Bacterial -> Viral | PBP / PRE Homolog",
-          "Viral -> Bacterial | Hydrolytic SBL",
+          "Viral -> Bacterial | Predicted \u03b2-lactamase",
           "Viral -> Bacterial | PBP / PRE Homolog"
         )
       )
@@ -637,7 +637,7 @@ build_event_robustness_scatter <- function() {
     mutate(
       oat_pct = oat_recurrence_rate * 100.0,
       dir_lbl = ifelse(direction == "Bacterial_to_Viral", "Bacterial -> Viral", "Viral -> Bacterial"),
-      func_lbl = ifelse(functional_category == "Putative_Hydrolytic_BetaLactamase", "Hydrolytic SBL", "PBP / PRE Homolog"),
+      func_lbl = ifelse(functional_category == "Putative_Hydrolytic_BetaLactamase", "Predicted \u03b2-lactamase", "PBP / PRE Homolog"),
       is_t1 = as_bool(is_tier1_hgt),
       is_ri = as_bool(root_Invariant),
       size_seqs = ifelse(
@@ -693,7 +693,7 @@ build_event_robustness_scatter <- function() {
       min.segment.length = 0.1, segment.size = 0.25, show.legend = FALSE
     ) +
     scale_color_manual(values = PAL_DIR, name = "HGT Direction") +
-    scale_shape_manual(values = c("Hydrolytic SBL" = 17, "PBP / PRE Homolog" = 16), name = "Function") +
+    scale_shape_manual(values = c("Predicted \u03b2-lactamase" = 17, "PBP / PRE Homolog" = 16), name = "Function") +
     scale_size_continuous(range = c(2.0, 6.2), guide = "none") +
     scale_x_continuous(limits = c(-3, 103), breaks = seq(0, 100, 20)) +
     scale_y_continuous(limits = c(y_min - 1, 108.8), breaks = seq(y_min, 100, 10)) +

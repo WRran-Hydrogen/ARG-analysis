@@ -118,7 +118,7 @@ pA <- ggplot() +
   scale_fill_manual(values = HABG_COL, drop = TRUE, name = "Habitat (grouped)",
                     labels = function(x) sub("Other environmental", "Other env.", sub("Other host-associated", "Other host-assoc.", x))) +
   scale_colour_manual(values = c("Verified hydrolytic SBL" = "black"), name = "Outline",
-                      labels = c("Verified hydrolytic SBL" = "Hydrolytic SBL")) +
+                      labels = c("Verified hydrolytic SBL" = "Predicted \u03b2-lactamase")) +
   scale_size(range = c(1.15, 3.6), breaks = c(1, 5, 15), name = "Samples") +
   coord_sf(crs = robin, xlim = st_bbox(outline)[c(1, 3)] * 1.005, ylim = st_bbox(outline)[c(2, 4)] * 1.01,
            expand = FALSE, datum = NA) +
@@ -188,12 +188,12 @@ ROW_SPEC <- tribble(
   ~row_id,                           ~state_group,           ~heat_phylum,        ~state_key,             ~label_main,                                  ~hc_expected, ~detail,
   "All_SBL__Uroviricota",            "All_SBL",              "Uroviricota",       "All_SBL",              "All SBL — Uroviricota",                      1383L, "",
   "All_SBL__Nucleocytoviricota",     "All_SBL",              "Nucleocytoviricota","All_SBL_Nuc",          "All SBL — Nucleocytoviricota",               45L,   "Megaviricetes",
-  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Verified hydrolytic (CARD-anchored)",        129L,  "127 Uro. + 2 Hof.",
-  "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Virion fusion",                              632L,  "100% Uro.",
-  "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "Envelope-binding / lytic fusion",            70L,   "100% Uro.",
-  "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Complete PBP",                               106L,  "102 Uro. + 4 Hof.",
-  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain, unverified — Uroviricota",    437L,  "",
-  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain, unverified — Nucleocytoviricota", 43L,   "Megaviricetes"
+  "Hydrolytic__All",                 "Hydrolytic",           "Uroviricota",       "Hydrolytic",           "Predicted \u03b2-lactamase (CARD-anchored)",  129L,  "127 Uro. + 2 Hof.",
+  "Virion_fusion__Uroviricota",      "Virion_fusion",        "Uroviricota",       "Virion_fusion",        "Tail-protein fusion",                        632L,  "100% Uro.",
+  "Surface_lysis_fusion__Uroviricota","Surface_lysis_fusion","Uroviricota",       "Surface_lysis_fusion", "SLH/lysin-domain fusion",                    70L,   "100% Uro.",
+  "Complete_PBP__All",               "Complete_PBP",         "Uroviricota",       "Complete_PBP",         "Multidomain PBP",                            106L,  "102 Uro. + 4 Hof.",
+  "SBL_only__Uroviricota",           "SBL_only",             "Uroviricota",       "SBL_only",             "Single-domain SBL — Uroviricota",           437L,  "",
+  "SBL_only__Nucleocytoviricota",    "SBL_only",             "Nucleocytoviricota","SBL_only_Nuc",         "Single-domain SBL — Nucleocytoviricota",        43L,   "Megaviricetes"
 )
 NR <- nrow(ROW_SPEC)
 # counts: phylum-specific rows (All SBL, single-domain) use their phylum stratum; class rows count every sequence of
@@ -423,7 +423,7 @@ stopifnot(all(trk_chk$n <= trk_chk$bubble))
 # Nucleocytoviricota note, in HC UViGs (the heatmap unit): how many carry the SBL domain alone, what the rest carry
 nuc_hc <- function(id) { v <- strat$n_uvig_hc[strat$row_id == id]; stopifnot(length(v) <= 1); if (length(v)) v else 0 }
 nuc_rest <- c("other fusions" = nuc_hc("Other__Nucleocytoviricota"),
-              "complete PBPs" = nuc_hc("Complete_PBP__Nucleocytoviricota"))
+              "multidomain PBPs" = nuc_hc("Complete_PBP__Nucleocytoviricota"))
 stopifnot(nuc_hc("SBL_only__Nucleocytoviricota") + sum(nuc_rest) == nuc_hc("All_SBL__Nucleocytoviricota"))
 nuc_rest <- nuc_rest[nuc_rest > 0]
 nuc_note <- sprintf("Nucleocytoviricota HC UViGs: %s of %s carry\nSBL domain alone%s",
@@ -478,7 +478,7 @@ pC <- ggplot() +
   annotate("segment", x = -0.43, xend = -0.36, y = c(0.62, NR - 2.62), yend = c(0.62, NR - 2.62),
            colour = "grey30", linewidth = 0.3) +
   annotate("text", x = -0.27, y = (0.62 + NR - 2.62) / 2, angle = 90, size = 1.55, fontface = "italic",
-           colour = "grey20", label = "Non-hydrolytic: architecture classes") +
+           colour = "grey20", label = "Other homologs: architecture classes") +
   # step 1 function screen bar
   annotate("text", x = -10.4, y = SCR_Y, hjust = 0, size = 1.6, lineheight = 0.9, fontface = "bold", colour = "grey15",
            label = sprintf("Function screen\n(%s curated SBLs)", comma(sum(screen)))) +
@@ -663,8 +663,8 @@ pE <- ggplot(hyd_bar, aes(n, enz_grp, fill = hab_grp)) +
             inherit.aes = FALSE, hjust = 0, size = 1.9, colour = "grey20") +
   scale_fill_manual(values = HABG_COL, drop = TRUE, name = NULL) +
   scale_x_continuous(limits = c(0, max(enz_tot$tot) * 1.56), expand = expansion(mult = c(0, 0.02))) +
-  labs(x = "Verified hydrolytic viral SBL sequences", y = NULL,
-       title = sprintf("Verified hydrolytic SBL repertoire (n = %s)", comma(nrow(hyd_prof))),
+  labs(x = "Predicted viral \u03b2-lactamase sequences", y = NULL,
+       title = sprintf("Predicted \u03b2-lactamase repertoire (n = %s)", comma(nrow(hyd_prof))),
        subtitle = "CARD family, grouped habitat & primary host") +
   theme_fig +
   theme(legend.position = "none",
@@ -678,9 +678,9 @@ pE <- ggplot(hyd_bar, aes(n, enz_grp, fill = hab_grp)) +
 
 # ---- Assemble full-page Fig 1 (A+B top, C middle, D+E bottom) ----------------------------------------------
 save_fig <- function(fig, stem, h) {
-  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf)
+  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf, family = "Arial")
   ggsave(paste0(stem, ".tiff"), fig, width = 183, height = h, units = "mm", dpi = 300,
-         device = grDevices::tiff, compression = "lzw")
+         device = grDevices::tiff, compression = "lzw", family = "Arial")
   cat("Written:", stem, "{.pdf,.tiff}\n")
 }
 

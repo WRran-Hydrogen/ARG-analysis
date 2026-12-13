@@ -8,10 +8,18 @@
 #        grey thick = all-viral clade, light grey thin = bacterial/mixed. Maximal
 #        all-bacterial clades >= 2 tips collapsed into grey wedges. Rings (inner to
 #        outer): architecture state, habitat (HABG_COL), virus type (VT_COL).
-#        Viral SBL-only tips encoded by partial ORFs (gene runs off the contig, so a
-#        fusion partner may be missing) are blank in the architecture ring: the ASR
-#        treats them as missing data (asr_exclude in <family>_tip_states.tsv). Tips failing the
-#        viral-evidence QC (qc_exclude, also asr_exclude) are blank in the same way.
+#        Tips that the ASR treats as missing data (asr_exclude in <family>_tip_states.tsv) are pruned from the
+#        drawn trees (DROP_ASR_EXCLUDED): viral single-domain tips encoded by partial ORFs (gene runs off the
+#        contig, so a fusion partner may be missing) and tips failing the viral-evidence QC (qc_exclude). A tip
+#        without a state adds nothing to the likelihood, so the reconstruction on the pruned tree is the one
+#        that was run; node states and gains are matched by node label. Tip counts in the panel headers are
+#        the drawn tips.
+#        "Other fusion" tips are white in the architecture ring (Fig. 2 only; Fig. 1 keeps the palette grey), so
+#        the ring shows the four focal classes and single-domain SBL. The "Other fusion" and "Single-domain SBL"
+#        key swatches are split: left half = ring colour, right half = colour of the painted subtree branches.
+#        Class names (2026-12-06): Predicted β-lactamase (state Hydrolytic), Tail-protein fusion (Virion_fusion),
+#        SLH/lysin-domain fusion (Surface_lysis_fusion), Multidomain PBP (Complete_PBP), Single-domain SBL
+#        (SBL_only); the state keys and the class names inside the result tables are unchanged.
 #        Outer event markers distinguish evidence tiers:
 #          - Amber diamond: Tier-1 recent B->V HGT (star in label if AU-rejected)
 #          - Triangle:      Tier-2 recent B->V HGT (filled if SH-aLRT>=80 & UFBoot>=95)
@@ -89,14 +97,16 @@ dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 
 source(file.path(script_dir, "sbl_palette_2026.R"))
 GAIN_STATES <- c("Hydrolytic", "Virion_fusion", "Surface_lysis_fusion", "Complete_PBP")
-GAIN_LAB <- c("Hydrolytic" = "Hydrolytic SBL", "Virion_fusion" = "Virion fusion",
-              "Surface_lysis_fusion" = "Envelope-binding /\nlytic fusion", "Complete_PBP" = "Complete PBP")
+GAIN_LAB <- c("Hydrolytic" = "Predicted \u03b2-lactamase", "Virion_fusion" = "Tail-protein fusion",
+              "Surface_lysis_fusion" = "SLH/lysin-domain\nfusion", "Complete_PBP" = "Multidomain PBP")
 FAM_TITLE <- c("PF00144" = "PF00144 (β-lactamase)", "PF00905" = "PF00905 (Transpeptidase)",
                "PF13354" = "PF13354 (β-lactamase2)")
 PAINT_COL <- c(STATE_COL[c("Hydrolytic", "Virion_fusion", "Surface_lysis_fusion", "Complete_PBP")],
                "Other" = "#6B6B6B", "SBL_only" = "#7B8D9E", "background" = "#DCDCDC", "Partial_ORF" = "#C4C4C4")
 STATE_COL <- c(STATE_COL, "Partial_ORF" = "#FFFFFF")  # architecture unknown: partial ORF, missing data in the ASR
+STATE_COL[["Other"]] <- "#FFFFFF"  # Fig. 2 only: other fusions are left white in the architecture ring
 POST_SURE <- 0.8
+DROP_ASR_EXCLUDED <- TRUE   # prune the tips the ASR treats as missing data (partial ORFs, viral-QC failures)
 SHOW_LINEAGE <- FALSE   # lineage bracket off: panel D already shows that all virion-fusion gains are inside viral clades
 `%||%` <- function(a, b) if (is.null(a) || length(a) == 0 || is.na(a)) b else a
 node_robust <- function(lab) {
@@ -321,12 +331,19 @@ load_family <- function(fam) {
   tips <- read_tsv(file.path(ASR, paste0(fam, "_tip_states.tsv")), show_col_types = FALSE) %>%
     mutate(state = ifelse(as.character(asr_exclude) %in% c("TRUE", "True"), "Partial_ORF", state)) %>%
     filter(!tip %in% MANUAL_EXCL)
+  drop <- MANUAL_EXCL
+  if (DROP_ASR_EXCLUDED) {
+    ex <- tips %>% filter(state == "Partial_ORF")
+    message(sprintf("%s: %d ASR-excluded tips pruned (%d partial ORF, %d viral QC only)", fam, nrow(ex),
+                    sum(grepl("partial_orf", ex$asr_exclude_reason)), sum(!grepl("partial_orf", ex$asr_exclude_reason))))
+    drop <- c(drop, ex$tip); tips <- tips %>% filter(!tip %in% drop)
+  }
   tr <- read.tree(file.path(ASR, paste0(fam, "_asr_tree.nwk")))
-  tr <- reorder(drop.tip(tr, intersect(MANUAL_EXCL, tr$tip.label)), "cladewise")
+  tr <- reorder(drop.tip(tr, intersect(drop, tr$tip.label)), "cladewise")
   nT <- Ntip(tr); nN <- nT + tr$Nnode
   parts <- prop.part(tr)
   pr <- read.tree(file.path(TREES, paste0(fam, ".primary.rooted.treefile")))
-  pr <- drop.tip(pr, intersect(MANUAL_EXCL, pr$tip.label))
+  pr <- drop.tip(pr, intersect(drop, pr$tip.label))
   ckey <- function(pp) vapply(pp, function(s) paste(sort(attr(pp, "labels")[s]), collapse = "\t"), character(1))
   sup <- c(rep(NA, nT), setNames(pr$node.label, ckey(prop.part(pr)))[ckey(parts)])
   sens <- read_tsv(file.path(ASR, paste0(fam, "_branch_changes_sensitivity.tsv")), show_col_types = FALSE) %>%
@@ -334,6 +351,9 @@ load_family <- function(fam) {
   gains <- read_tsv(file.path(ASR, paste0(fam, "_branch_changes.tsv")), show_col_types = FALSE) %>%
     filter(to %in% GAIN_STATES, prob > GAIN_P, child_all_viral %in% c(TRUE, "TRUE")) %>%
     inner_join(sens, by = c("child", "to"))
+  # drop.tip keeps the label of every node that still has two lineages; a gain on a branch that pruning removed
+  # (child label gone) could not be drawn
+  stopifnot(all(gains$child %in% c(tr$tip.label, tr$node.label)))
   list(tips = tips, tr = tr, nT = nT, nN = nN, parts = parts, sup = unname(sup), gains = gains,
        desc = c(as.list(seq_len(nT)), lapply(parts, as.integer)))
 }
@@ -754,7 +774,7 @@ hgt_panel <- function(fam) {
     if (length(t) == 1) match(t, tr$tip.label) else as.integer(getMRCA(tr, t))
   }, integer(1))
   ev$j <- par_node[ev$m]
-  ev$stem <- colnames(pst)[max.col(pst[paste0("n", ev$j), , drop = FALSE], ties.method = "first")]
+  ev$stem <- colnames(pst)[max.col(pst[lab_all[ev$j], , drop = FALSE], ties.method = "first")]
   recip <- unique(unlist(desc[ev$m]))
   K <- recip
   for (k in seq_len(nrow(ev))) {
@@ -949,25 +969,25 @@ hgts <- lapply(names(FAM_TITLE), hgt_panel)
 
 # ---- Shared key --------------------------------------------------------------------------------------------
 # gain dots are coloured by the class gained; the key shows the classes that occur in the trees
-GAIN_SHORT <- c("Hydrolytic" = "hydrolytic", "Virion_fusion" = "virion", "Surface_lysis_fusion" = "envelope-lytic",
-                "Complete_PBP" = "complete PBP")
+GAIN_SHORT <- c("Hydrolytic" = "\u03b2-lactamase", "Virion_fusion" = "tail-protein", "Surface_lysis_fusion" = "SLH/lysin",
+                "Complete_PBP" = "multidomain PBP")
 GAIN_SHOWN <- intersect(GAIN_STATES, unique(unlist(lapply(FD, function(f) f$gains$to))))
 kswatch <- function(labs, cols, x0, y0, ncol, dx, dy = 0.43) {
   i <- seq_along(labs) - 1
   tibble(lab = labs, col = cols, x = x0 + (i %% ncol) * dx, y = y0 - (i %/% ncol) * dy)
 }
-arch_lab <- c("Hydrolytic" = "Hydrolytic SBL", "Virion_fusion" = "Virion fusion",
-              "Surface_lysis_fusion" = "Envelope / lytic fusion", "Complete_PBP" = "Complete PBP",
-              "Other" = "Other fusion", "SBL_only" = "SBL only")
+arch_lab <- STATE_LAB
 # two columns; the long envelope-binding label sits in the right column, next to the habitat block
 ARCH_ORD <- c("Hydrolytic", "Virion_fusion", "Complete_PBP", "Surface_lysis_fusion", "Other", "SBL_only")
-k1 <- kswatch(unname(arch_lab[ARCH_ORD]), unname(STATE_COL[ARCH_ORD]), 0.12, 3.28, 2, 2.45, 0.46)
+k1 <- kswatch(unname(arch_lab[ARCH_ORD]), unname(STATE_COL[ARCH_ORD]), 0.12, 3.28, 2, 2.90, 0.46)
 hab_lab <- sub("Other environmental", "Other env.", sub("Other host-associated", "Other host-assoc.", names(HABG_COL)))
 k2 <- kswatch(hab_lab, unname(HABG_COL), 5.95, 3.28, 2, 1.95, 0.43)
 vt_lab <- sub("Caudoviricetes, free genome", "Caudoviricetes, free", names(VT_COL))
 k3 <- kswatch(vt_lab, unname(VT_COL), 9.67, 3.28, 1, 2.5, 0.43)
-ksw <- bind_rows(k1 %>% filter(lab != "SBL only"), k2, k3)
-sbl_row <- k1 %>% filter(lab == "SBL only")
+ksw <- bind_rows(k1 %>% filter(!lab %in% arch_lab[c("SBL_only", "Other")]), k2, k3)
+sbl_row <- k1 %>% filter(lab == arch_lab[["SBL_only"]])
+# white in the ring, dark grey on the painted subtree branches (a white line would not show): split, outlined swatch
+oth_row <- k1 %>% filter(lab == arch_lab[["Other"]])
 
 khead <- tibble(lab = c("Architecture", "Habitat", "Virus type", "Branches & support", "HGT & clade tiers"),
                 x = c(0.0, 5.83, 9.55, 13.05, 17.60), y = rep(3.72, 5))
@@ -976,11 +996,12 @@ pKey <- ggplot() +
   geom_tile(data = ksw, aes(x, y, fill = I(col)), width = 0.18, height = 0.25) +
   geom_tile(aes(x = sbl_row$x - 0.045, y = sbl_row$y), fill = STATE_COL[["SBL_only"]], width = 0.09, height = 0.25) +
   geom_tile(aes(x = sbl_row$x + 0.045, y = sbl_row$y), fill = PAINT_COL[["SBL_only"]], width = 0.09, height = 0.25) +
-  geom_text(data = bind_rows(ksw, sbl_row), aes(x + 0.18, y, label = lab), hjust = 0, size = 1.65) +
-  annotate("tile", x = 0.12, y = 1.90, width = 0.18, height = 0.25, fill = "white", colour = "grey55", linewidth = 0.2) +
-  annotate("text", x = 0.30, y = 1.90, label = "Partial / QC (uncoded)", hjust = 0, size = 1.65) +
-  annotate("polygon", x = c(2.48, 2.69, 2.69), y = c(1.90, 1.79, 2.01), fill = "#DCDCDC", colour = "#B8B8B8", linewidth = 0.2) +
-  annotate("text", x = 2.75, y = 1.90, label = "Collapsed bacterial", hjust = 0, size = 1.65) +
+  geom_tile(aes(x = oth_row$x - 0.045, y = oth_row$y), fill = STATE_COL[["Other"]], width = 0.09, height = 0.25) +
+  geom_tile(aes(x = oth_row$x + 0.045, y = oth_row$y), fill = PAINT_COL[["Other"]], width = 0.09, height = 0.25) +
+  annotate("tile", x = oth_row$x, y = oth_row$y, width = 0.18, height = 0.25, fill = NA, colour = "grey55", linewidth = 0.2) +
+  geom_text(data = bind_rows(ksw, sbl_row, oth_row), aes(x + 0.18, y, label = lab), hjust = 0, size = 1.65) +
+  annotate("polygon", x = c(0.03, 0.21, 0.21), y = c(1.90, 1.79, 2.01), fill = "#DCDCDC", colour = "#B8B8B8", linewidth = 0.2) +
+  annotate("text", x = 0.30, y = 1.90, label = "Collapsed bacterial", hjust = 0, size = 1.65) +
   # Column 4: Branches & support (charcoal solid vs dashed for ASR P >= 0.8 vs < 0.8)
   annotate("segment", x = 13.08, xend = 13.38, y = 3.28, yend = 3.28, colour = BR_COL[["Viral"]], linewidth = 0.78) +
   annotate("text", x = 13.48, y = 3.28, label = "Viral clade", hjust = 0, size = 1.65) +
@@ -989,7 +1010,7 @@ pKey <- ggplot() +
   annotate("point", x = 13.14 + 0.24 * (seq_along(GAIN_SHOWN) - 1), y = 2.82, shape = 21, size = 1.65, stroke = 0.32, colour = "white",
            fill = unname(STATE_COL[GAIN_SHOWN])) +
   annotate("text", x = 13.14 + 0.24 * length(GAIN_SHOWN), y = 2.82, hjust = 0, size = 1.65,
-           label = paste0("Viral-branch gain: ", paste(GAIN_SHORT[GAIN_SHOWN], collapse = " / "))) +
+           label = paste0("Viral-branch gain: ", paste(GAIN_SHORT[GAIN_SHOWN], collapse = ", "))) +
   annotate("segment", x = 13.08, xend = 13.52, y = 2.36, yend = 2.36, colour = "#3A3A3A", linewidth = 0.75) +
   annotate("text", x = 13.60, y = 2.36, hjust = 0, size = 1.65, label = "ASR P \u2265 0.8") +
   annotate("segment", x = 15.10, xend = 15.60, y = 2.36, yend = 2.36, colour = "#3A3A3A", linewidth = 0.75, linetype = "32") +
@@ -1074,7 +1095,7 @@ ORIGIN <- c("Hydrolytic" = "Host-acquired intact",
             "Surface_lysis_fusion" = "Independent B & V fusions",
             "Complete_PBP" = "Intact capture; module loss in B & V",
             "SBL_only" = "Mostly ancestral stand-alone (unresolved)")
-PATHS <- tibble(lab = c("Path A:\nHitchhiking", "Path B1:\nCo-option", "Path B2:\nPBP capture", "Domain-only"),
+PATHS <- tibble(lab = c("Path A:\nHitchhiking", "Path B1:\nCo-option", "Path B2:\nPBP capture", "Single-domain"),
                 y1 = c(5, 3, 2, 1), y2 = c(5, 4, 2, 1))
 ctx_n <- read_tsv(file.path(ECO, "Architecture_Class_Genomic_Context_2026.tsv"), show_col_types = FALSE) %>%
   filter(unit == "nr85_rep", family == "All_main", context == "virion_structure") %>%
@@ -1083,8 +1104,7 @@ ctx_n <- read_tsv(file.path(ECO, "Architecture_Class_Genomic_Context_2026.tsv"),
 stopifnot(nrow(ctx_n) == NC)
 NX <- CXN[2] + CWN / 2 + 0.07
 OX <- CXN[2] + CWN / 2 + 0.62
-ROW_NAME <- c(STATE_LAB[c("Hydrolytic", "Virion_fusion", "Complete_PBP", "SBL_only")],
-              "Surface_lysis_fusion" = "Envelope / lytic fusion")
+ROW_NAME <- STATE_LAB[ALL_ROWS]
 row_lab <- ev_d %>% transmute(y, fill = ccol[state], lab = sprintf("%s (%s)", ROW_NAME[state], comma(n_viral_sequences)))
 fam_head <- tibble(x = FX, lab = names(FX))
 
@@ -1140,9 +1160,9 @@ pD <- ggplot() +
 # ---- Assemble Main Figure 2 (A-C + shared key + D) ---------------------------------------------------------
 save_fig <- function(fig, stem, h) {
   tmp <- tempfile()
-  ggsave(paste0(tmp, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf)
+  ggsave(paste0(tmp, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf, family = "Arial")
   ggsave(paste0(tmp, ".tiff"), fig, width = 183, height = h, units = "mm", dpi = 300,
-         device = grDevices::tiff, compression = "lzw")
+         device = grDevices::tiff, compression = "lzw", family = "Arial")
   for (ext in c(".pdf", ".tiff")) {
     src <- paste0(tmp, ext); dst <- paste0(stem, ext)
     stopifnot(file.exists(src), file.copy(src, dst, overwrite = TRUE))

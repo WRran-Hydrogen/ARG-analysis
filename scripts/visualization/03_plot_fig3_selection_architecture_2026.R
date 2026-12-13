@@ -172,9 +172,9 @@ n_logo <- resid %>% distinct(family, domain, state, n_tips)
 ROWS <- ROWS %>% left_join(n_logo, by = c("family", "domain", "state")) %>%
   left_join(n_tree, by = c("family", "domain", "state")) %>%
   mutate(has_logo = !is.na(n_tips), n = coalesce(n_tips, n_tree, 0L),
-         SHORT = c("Hydrolytic" = "hydrolytic SBL", "Virion_fusion" = "virion fusion",
-                   "Surface_lysis_fusion" = "envelope / lytic fusion", "Complete_PBP" = "complete PBP",
-                   "SBL_only" = "SBL domain only")[state],
+         SHORT = c("Hydrolytic" = "predicted \u03b2-lactamase", "Virion_fusion" = "tail-protein fusion",
+                   "Surface_lysis_fusion" = "SLH/lysin-domain fusion", "Complete_PBP" = "multidomain PBP",
+                   "SBL_only" = "single-domain SBL")[state],
          lab = sprintf("%s, %s (%s%s)", ifelse(domain == "Viral", "viral", "bact."), SHORT,
                        format(n, big.mark = ",", trim = TRUE), note),
          key = paste(family, domain, state, sep = "|")) %>%
@@ -262,9 +262,9 @@ pB <- wrap_plots(c(fp[[1]], fp[[2]], fp[[3]]), ncol = 2, widths = c(2.6, 1), hei
 # ---- C: RELAX, six tests in two blocks ----------------------------------------------------------------------------
 SET_INFO <- tribble(
   ~set_id,                     ~set_lab,                                   ~state,          ~y,  ~block,
-  "PF13354_Hydrolytic",        "PF13354 hydrolytic SBL",                   "Hydrolytic",    6.6, 1,
-  "PF00905_CompletePBP",       "PF00905 complete PBP",                     "Complete_PBP",  5.6, 1,
-  "PF00144_VirionFusion_bact", "PF00144 virion-fusion clade",              "Virion_fusion", 4.6, 1,
+  "PF13354_Hydrolytic",        "PF13354 predicted \u03b2-lactamase",       "Hydrolytic",    6.6, 1,
+  "PF00905_CompletePBP",       "PF00905 multidomain PBP",                  "Complete_PBP",  5.6, 1,
+  "PF00144_VirionFusion_bact", "PF00144 tail-protein-fusion clade",        "Virion_fusion", 4.6, 1,
   "PF13354_Fused",             "PF13354 fusion clade",                     "Virion_fusion", 3.6, 1,
   "PF00144_VirionFusion",      "PF00144 fused vs unfused",                 "Virion_fusion", 2,   2,
   "PF13354_Fused_viral",       "PF13354 fused vs unfused",                 "Virion_fusion", 1,   2)
@@ -333,7 +333,7 @@ pD <- ggplot(dD, aes(x, y)) +
 
 # ---- assemble ----------------------------------------------------------------------------------------------------
 save_fig <- function(fig, stem, h) {
-  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf)
+  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf, family = "Arial")
   # PDF and TIFF only (project rule: the TIFF replaces the PNG). ragg (if installed) falls back to another font
   # for glyphs the default font lacks (ω, Å, superscripts)
   if (requireNamespace("ragg", quietly = TRUE)) {

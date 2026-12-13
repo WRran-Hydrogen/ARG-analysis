@@ -79,8 +79,8 @@ a_sets <- tribble(
   "PF00144_VirionFusion",      "higher_in_test", "1cef_STREPTOMYCES_PF00144", "PF00144 within viral, higher (3)",     "high",   3,
   "PF13354_Fused",             "lower_in_test",  "1bue_ENTEROBACTER_PF13354", "PF13354 fused, lower (20)",            "low",    2,
   "PF13354_Fused",             "higher_in_test", "1bue_ENTEROBACTER_PF13354", "PF13354 fused, higher (6)",            "high",   1,
-  "PF00905_CompletePBP",       "lower_in_test",  "1k25_pneumoniae_PF00905",   "PF00905 complete PBP, lower (111)",    "low",    0,
-  "PF00905_CompletePBP",       "higher_in_test", "1k25_pneumoniae_PF00905",   "PF00905 complete PBP, higher (5)",     "high",  -1
+  "PF00905_CompletePBP",       "lower_in_test",  "1k25_pneumoniae_PF00905",   "PF00905 multidomain PBP, lower (111)",    "low",    0,
+  "PF00905_CompletePBP",       "higher_in_test", "1k25_pneumoniae_PF00905",   "PF00905 multidomain PBP, higher (5)",     "high",  -1
 )
 dA <- pat_df %>% filter(threshold == "q<0.1", null == "stratified") %>%
   inner_join(a_sets, by = c("set_id", "direction", "reference"))
@@ -138,7 +138,7 @@ pB <- ggplot(dB, aes(inter_domain_pae_median, min_dist_ser_partner_A)) +
   geom_hline(yintercept = 10, linetype = "dotted", linewidth = 0.4, colour = STATE_COL[["Hydrolytic"]]) +
   geom_point(aes(colour = cls, shape = family, alpha = has_iface), size = 1.7, stroke = 0.6) +
   scale_colour_manual(values = STATE_COL[c("Virion_fusion", "Surface_lysis_fusion")],
-                      labels = c(Virion_fusion = "Virion fusion (30)", Surface_lysis_fusion = "Envelope / lytic (9)"),
+                      labels = c(Virion_fusion = "Tail-protein fusion (30)", Surface_lysis_fusion = "SLH/lysin-domain (9)"),
                       name = NULL) +
   scale_shape_manual(values = c(PF00144 = 16, PF13354 = 17), name = NULL) +
   scale_alpha_manual(values = c(`TRUE` = 0.95, `FALSE` = 0.45), guide = "none") +
@@ -214,7 +214,7 @@ pE1 <- ggplot(dE, aes(lddt_scaffold, lddt_pocket)) +
   facet_wrap(~ fam_lab, nrow = 1) +
   scale_colour_manual(values = c(STATE_COL[c("Virion_fusion", "Surface_lysis_fusion")], "Other crystal" = "grey10"),
                       breaks = c("Virion_fusion", "Surface_lysis_fusion"),
-                      labels = c(Virion_fusion = "Virion fusion", Surface_lysis_fusion = "Envelope / lytic"),
+                      labels = c(Virion_fusion = "Tail-protein fusion", Surface_lysis_fusion = "SLH/lysin-domain"),
                       name = NULL) +
   guides(colour = guide_legend(override.aes = list(shape = 16, size = 1.8))) +
   coord_equal(xlim = c(0.25, 0.9), ylim = c(0.25, 0.9)) +
