@@ -1,0 +1,6 @@
+#nexus
+begin sets;
+  charset aa = aa.fa: *;
+  charset tdi = tdi.fa: *;
+  charpartition both = Q.pfam+F+R9: aa, Q.3DI.PF00144+I+R7: tdi;
+end;

@@ -1,0 +1,53 @@
+Pocket against whole-fold similarity for the PF00144 anchor groups (backbone lDDT, residues paired by HMM column)
+References 38 (32 anchors) in 11 groups; motif-2 types: YxN 23, Yx_nonN 15
+Consensus pocket: 30 HMM columns (<= 10 A from Ser OG in >= 50 % of 38 references); scaffold 298 columns
+
+Discrimination among the references (nearest neighbour = anchors whose most similar other reference is in the same group / has the same motif-2 type; within - between = mean similarity difference, permutation p):
+   similarity     grouping  within_minus_between  null_mean  p_perm  nn_correct  nn_n
+  lddt_global anchor_group                0.1931    -0.0000  0.0001          22    32
+  lddt_global  motif2_type                0.0468     0.0001  0.0001          27    32
+  lddt_pocket anchor_group                0.2036     0.0000  0.0001          21    32
+  lddt_pocket  motif2_type                0.0754     0.0002  0.0001          28    32
+lddt_scaffold anchor_group                0.1911    -0.0000  0.0001          22    32
+lddt_scaffold  motif2_type                0.0425     0.0000  0.0001          27    32
+ ident_global anchor_group                0.2343     0.0001  0.0001          20    32
+ ident_global  motif2_type                0.0520    -0.0001  0.0001          29    32
+ ident_pocket anchor_group                0.2787    -0.0002  0.0001          21    32
+ ident_pocket  motif2_type                0.0834     0.0001  0.0001          29    32
+
+Nearest neighbour in the same anchor group, per group:
+similarity                                 ident_global  ident_pocket  lddt_global  lddt_pocket  lddt_scaffold
+group                                                                                                         
+Archaeal_Pab87_type_peptidase                         3             3            3            3              3
+Class_C_lactamase_AmpC                                4             4            4            4              4
+DD_peptidase_LMM_PBP_R61_like                         3             3            3            3              3
+D_aminopeptidase_D_stereospecific_amidase             1             2            1            1              1
+Eukaryotic_LACTB_lactamase_like                       0             0            0            0              0
+Family_VIII_esterase_EstB_like                        2             3            3            2              3
+FmtA_like_teichoic_acid_esterase                      1             0            1            1              1
+Fungal_polyglycine_hydrolase                          2             2            2            2              2
+Fungal_statin_esterase_acyltransferase                3             3            3            3              3
+Nylon_oligomer_hydrolase_NylB                         1             1            2            2              2
+Structure_backed_function_unassigned                  0             0            0            0              0
+
+Viral PF00144 domains: 387 (378 confident)
+  by pocket: median best 0.736, median margin 0.0150, margin >= 0.02 in 151; NCLDV margin >= 0.02 in 40/83
+    DD_peptidase_LMM_PBP_R61_like 125; Structure_backed_function_unassigned 58; Nylon_oligomer_hydrolase_NylB 42; Eukaryotic_LACTB_lactamase_like 35; Fungal_polyglycine_hydrolase 33; Archaeal_Pab87_type_peptidase 23; Family_VIII_esterase_EstB_like 22; D_aminopeptidase_D_stereospecific_amidase 16; FmtA_like_teichoic_acid_esterase 13; Fungal_statin_esterase_acyltransferase 7; Class_C_lactamase_AmpC 4
+  by global: median best 0.629, median margin 0.0141, margin >= 0.02 in 148; NCLDV margin >= 0.02 in 35/83
+    DD_peptidase_LMM_PBP_R61_like 82; Nylon_oligomer_hydrolase_NylB 70; Archaeal_Pab87_type_peptidase 45; Structure_backed_function_unassigned 40; D_aminopeptidase_D_stereospecific_amidase 36; Family_VIII_esterase_EstB_like 27; Eukaryotic_LACTB_lactamase_like 24; FmtA_like_teichoic_acid_esterase 23; Fungal_statin_esterase_acyltransferase 18; Fungal_polyglycine_hydrolase 11; Class_C_lactamase_AmpC 2
+  pocket and global call agree: 201/378
+  pocket best group x motif-2 type of the viral domain (confident):
+motif2                                     NA  YxN  Yx_nonN  other
+pocket_best_group                                                 
+Archaeal_Pab87_type_peptidase               0   13       10      0
+Class_C_lactamase_AmpC                      0    2        2      0
+DD_peptidase_LMM_PBP_R61_like               0   99       23      3
+D_aminopeptidase_D_stereospecific_amidase   0   15        1      0
+Eukaryotic_LACTB_lactamase_like             0   12       23      0
+Family_VIII_esterase_EstB_like              3    1       18      0
+FmtA_like_teichoic_acid_esterase            0   11        2      0
+Fungal_polyglycine_hydrolase                0   30        3      0
+Fungal_statin_esterase_acyltransferase      1    0        6      0
+Nylon_oligomer_hydrolase_NylB               0   15       27      0
+Structure_backed_function_unassigned        0   20       38      0
+  tips resolved on the v2 tree: 220; pocket call equals the v2 group 40, global call equals it 49

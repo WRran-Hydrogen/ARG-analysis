@@ -1,0 +1,174 @@
+Functional hypotheses for 3208 curated viral SBL domains
+input: results/reanalysis_2026/06_structure_and_ecology/esterase_similarity_esmfold2026/per_sequence.tsv
+
+RULE LADDER (first match wins)
+R1 verified beta-lactam hydrolase   enzymatic_validation_class == Verified_Hydrolytic_SBL
+R2 lactam sensor / transducer       BlaR1-type validation class, or Signalling / sensor architecture
+R3 PG hydrolase, lysis module       Lysis / peptidoglycan hydrolysis architecture
+R4 virion structural SBL            Virion structure architecture
+R5 host-surface adhesion module     Cell-surface binding architecture
+R6 PG transpeptidase (cell wall)    Cell-wall synthesis (PBP) architecture + catalytic_competent
+R7 pseudo-PBP, catalysis lost       PBP fold (or PBP architecture), not catalytic_competent
+R8 fold-led call                    everything else, from the fold plus the motif state
+
+catalytic_competent = SXXK present + second motif present + KTG present where the family's KTG
+HMM is informative at all (PF00905, PF13354; not PF00144 -- see ktg_required in the script).
+
+functional_hypothesis
+  Peptidoglycan_transpeptidase_cell_wall                    749   23.3%
+  Virion_structural_module                                  674   21.0%
+  Family_VIII_esterase_candidate                            456   14.2%
+  DD_peptidase_D_amidase_candidate                          435   13.6%
+  Pseudo_PBP_fold_retained_catalysis_lost                   361   11.3%
+  Host_surface_binding_module                               167    5.2%
+  Beta_lactam_hydrolase_verified                            153    4.8%
+  Divergent_lactamase_candidate_unverified                   59    1.8%
+  Lactamase_fold_motif_incomplete                            52    1.6%
+  Unassigned_SBL_nucleophile_lost                            45    1.4%
+  Unassigned_SBL_low_confidence_model                        21    0.7%
+  Free_standing_transpeptidase_candidate                     19    0.6%
+  Peptidoglycan_hydrolase_lysis_module                       12    0.4%
+  Lactam_sensor_signal_transducer                             5    0.2%
+
+hypothesis_rule
+  R1                                                        153    4.8%
+  R2                                                          5    0.2%
+  R3                                                         12    0.4%
+  R4                                                        674   21.0%
+  R5                                                        167    5.2%
+  R6                                                        749   23.3%
+  R7                                                        361   11.3%
+  R8                                                       1087   33.9%
+
+hypothesis_confidence
+  High                                                     2056   64.1%
+  Medium                                                    972   30.3%
+  Low                                                       180    5.6%
+
+resistance_evidence
+  No_support                                               3049   95.0%
+  Verified_hydrolytic                                       153    4.8%
+  CARD_hit_only                                               5    0.2%
+  Plausible_unverified                                        1    0.0%
+
+catalytic_state
+  SXXK_plus_one                                            1456   45.4%
+  Full_triad                                                938   29.2%
+  SXXK_only                                                 412   12.8%
+  Nucleophile_lost                                          402   12.5%
+
+catalytic_competent
+  True                                                     2307   71.9%
+  False                                                     901   28.1%
+
+fold_call
+  PBP_transpeptidase_fold                                  1141   35.6%
+  DD_peptidase_R61_fold                                    1065   33.2%
+  Family_VIII_esterase_fold                                 605   18.9%
+  Class_A_lactamase_fold                                    245    7.6%
+  Class_C_lactamase_fold                                    124    3.9%
+  Low_confidence_model                                       22    0.7%
+  D_aminopeptidase_fold                                       6    0.2%
+
+localisation_source
+  cluster_rep                                              1991   62.1%
+  own                                                      1217   37.9%
+
+anchor_source
+  cluster_rep                                              2558   79.7%
+  own                                                       649   20.2%
+  unavailable                                                 1    0.0%
+
+functional_hypothesis x family
+family                                    PF00144  PF00905  PF13354
+functional_hypothesis                                              
+Beta_lactam_hydrolase_verified                  1        9      143
+DD_peptidase_D_amidase_candidate              435        0        0
+Divergent_lactamase_candidate_unverified       45        0       14
+Family_VIII_esterase_candidate                456        0        0
+Free_standing_transpeptidase_candidate          0       19        0
+Host_surface_binding_module                   166        0        1
+Lactam_sensor_signal_transducer                 2        3        0
+Lactamase_fold_motif_incomplete                32        0       20
+Peptidoglycan_hydrolase_lysis_module            0        0       12
+Peptidoglycan_transpeptidase_cell_wall          0      749        0
+Pseudo_PBP_fold_retained_catalysis_lost         0      361        0
+Unassigned_SBL_low_confidence_model            21        0        0
+Unassigned_SBL_nucleophile_lost                38        0        7
+Virion_structural_module                      626        0       48
+
+catalytic_state x fold_call
+fold_call         Class_A_lactamase_fold  Class_C_lactamase_fold  DD_peptidase_R61_fold  D_aminopeptidase_fold  Family_VIII_esterase_fold  Low_confidence_model  PBP_transpeptidase_fold
+catalytic_state                                                                                                                                                                         
+Full_triad                           157                       1                      0                      0                          0                     0                      780
+Nucleophile_lost                       8                       1                     10                      1                         26                     1                      355
+SXXK_only                              0                      31                     72                      0                        293                    16                        0
+SXXK_plus_one                         80                      91                    983                      5                        286                     5                        6
+
+HMM motif detection rate per family (why ktg_required differs)
+            n   SXXK  motif2    KTG  ktg_required  competent
+family                                                      
+PF00144  1822  0.979   0.759  0.001         False      0.752
+PF00905  1141  0.689   0.835  0.704          True      0.684
+PF13354   245  0.967   0.992  0.657          True      0.641
+
+catalytic_state x family
+family            PF00144  PF00905  PF13354
+catalytic_state                            
+Full_triad              1      780      157
+Nucleophile_lost       39      355        8
+SXXK_only             412        0        0
+SXXK_plus_one        1370        6       80
+
+SBL domain only (1410): functional_hypothesis x group
+group                                     PF00144-NCLDV  PF00144-phage  PF00905  PF13354
+functional_hypothesis                                                                   
+DD_peptidase_D_amidase_candidate                     36            393        0        0
+Divergent_lactamase_candidate_unverified             16             26        0       14
+Family_VIII_esterase_candidate                      103            332        0        0
+Free_standing_transpeptidase_candidate                0              0       19        0
+Lactamase_fold_motif_incomplete                      10             22        0       19
+Pseudo_PBP_fold_retained_catalysis_lost               0              0      357        0
+Unassigned_SBL_low_confidence_model                  13              8        0        0
+Unassigned_SBL_nucleophile_lost                      19             16        0        7
+
+SBL domain only, localisation consensus where known x hypothesis
+consensus_localisation                    Cytoplasmic_globular  Lipoprotein  Membrane_TM  Secreted_SPI  Signal_anchor  Unresolved
+functional_hypothesis                                                                                                            
+DD_peptidase_D_amidase_candidate                           358            4           11            24             32           0
+Divergent_lactamase_candidate_unverified                    29            3            5            12              7           0
+Family_VIII_esterase_candidate                             177           14            2           215             25           2
+Free_standing_transpeptidase_candidate                       7            0            1             2              8           1
+Lactamase_fold_motif_incomplete                             22            8            3            14              4           0
+Pseudo_PBP_fold_retained_catalysis_lost                     23          319            0             5              9           1
+Unassigned_SBL_low_confidence_model                         13            0            0             3              5           0
+Unassigned_SBL_nucleophile_lost                             34            2            1             0              5           0
+
+nr85 representatives only (650): functional_hypothesis
+functional_hypothesis
+Family_VIII_esterase_candidate              165
+Peptidoglycan_transpeptidase_cell_wall      151
+DD_peptidase_D_amidase_candidate            122
+Divergent_lactamase_candidate_unverified     37
+Pseudo_PBP_fold_retained_catalysis_lost      34
+Virion_structural_module                     31
+Lactamase_fold_motif_incomplete              30
+Beta_lactam_hydrolase_verified               26
+Unassigned_SBL_nucleophile_lost              25
+Free_standing_transpeptidase_candidate       10
+Unassigned_SBL_low_confidence_model           8
+Lactam_sensor_signal_transducer               4
+Peptidoglycan_hydrolase_lysis_module          4
+Host_surface_binding_module                   3
+
+columns with incomplete coverage
+                  column  n_non_null  frac_non_null
+             fold_margin        3186         0.9931
+              maxqTM_DAP        3207         0.9997
+          consensus_note         654         0.2039
+       anchor_assignment        3207         0.9997
+        anchor_supported        3207         0.9997
+      anchor_node_UFBoot        3207         0.9997
+       anchor_clade_size        3207         0.9997
+anchor_viral_origin_tier        3207         0.9997
+          anchor_qc_fail        3207         0.9997

@@ -1,0 +1,38 @@
+family	assignment	n	bacterial	viral	NCLDV	viral_qc_pass	supported_UFBoot95
+PF00144	unresolved: Nylon_oligomer_hydrolase_NylB / Structure_backed_function_unassigned	179	73	89	17	103	0
+PF00144	Phage_encoded_PF00144_contrast	94	11	73	10	82	24
+PF00144	FmtA_like_teichoic_acid_esterase	70	11	28	31	48	2
+PF00144	Fungal_statin_esterase_acyltransferase	32	10	7	15	22	14
+PF00144	unresolved: Eukaryotic_LACTB_lactamase_like / Family_VIII_esterase_EstB_like	434	413	19	2	17	0
+PF00144	unresolved: D_aminopeptidase_D_stereospecific_amidase / DD_peptidase_LMM_PBP_R61_like	165	150	14	1	13	0
+PF00144	Eukaryotic_LACTB_lactamase_like	163	148	13	2	13	12
+PF00144	Nylon_oligomer_hydrolase_NylB	25	11	5	9	14	2
+PF00144	Fungal_polyglycine_hydrolase	39	28	7	4	10	0
+PF00144	Structure_backed_function_unassigned	24	13	9	2	11	1
+PF00144	unresolved: D_aminopeptidase_D_stereospecific_amidase / DD_peptidase_LMM_PBP_R61_like / Phage_encoded_PF00144_contrast	51	41	9	1	8	0
+PF00144	unresolved: Family_VIII_esterase_EstB_like / Fungal_statin_esterase_acyltransferase	217	208	9	0	8	0
+PF00144	Archaeal_Pab87_type_peptidase	128	120	7	1	8	16
+PF00144	DD_peptidase_LMM_PBP_R61_like	37	30	7	0	7	11
+PF00144	unresolved: Class_C_lactamase_AmpC / DD_peptidase_LMM_PBP_R61_like	56	50	6	0	5	0
+PF00144	D_aminopeptidase_D_stereospecific_amidase	34	28	6	0	6	3
+PF00144	unresolved: Archaeal_Pab87_type_peptidase / Eukaryotic_LACTB_lactamase_like	46	41	3	2	5	0
+PF00144	Class_C_lactamase_AmpC	70	67	3	0	3	10
+PF00144	Family_VIII_esterase_EstB_like	44	41	3	0	3	1
+PF00144	unresolved: D_aminopeptidase_D_stereospecific_amidase / DD_peptidase_LMM_PBP_R61_like / Eukaryotic_LACTB_lactamase_like	3	1	2	0	2	0
+PF00144	unresolved: Eukaryotic_LACTB_lactamase_like / Family_VIII_esterase_EstB_like / Fungal_statin_esterase_acyltransferase / Structure_backed_function_unassigned	4	4	0	0	0	0
+PF00144	unresolved: Archaeal_Pab87_type_peptidase / Class_C_lactamase_AmpC / D_aminopeptidase_D_stereospecific_amidase / DD_peptidase_LMM_PBP_R61_like / Eukaryotic_LACTB_lactamase_like / Family_VIII_esterase_EstB_like / FmtA_like_teichoic_acid_esterase / Fungal_polyglycine_hydrolase / Fungal_statin_esterase_acyltransferase / Nylon_oligomer_hydrolase_NylB / Phage_encoded_PF00144_contrast / Structure_backed_function_unassigned	1	1	0	0	0	0
+PF00905	Class_A_HMM_PBP_bifunctional	330	159	171	0	161	85
+PF00905	Bacteroidota_class_B_PBP_pseudo_PBP_donor_side	309	280	29	0	25	42
+PF00905	unresolved: Bacteroidota_class_B_PBP_pseudo_PBP_donor_side / Class_A_HMM_PBP_bifunctional / Class_B_HMM_PBP_monofunctional_TPase	265	260	5	0	5	0
+PF00905	Class_D_lactamase_OXA	43	39	4	0	4	17
+PF00905	Class_B_HMM_PBP_monofunctional_TPase	667	664	3	0	3	26
+PF00905	lactam_sensor_BlaR1_MecR1	5	3	2	0	2	4
+PF00905	unresolved: Class_A_HMM_PBP_bifunctional / Class_B_HMM_PBP_monofunctional_TPase	94	94	0	0	0	0
+PF00905	unresolved: Class_D_lactamase_OXA / lactam_sensor_BlaR1_MecR1	1	1	0	0	0	0
+PF13354	unresolved: Class_A1_Gram_negative / Class_A1_Gram_positive_Actinomycetota / Class_A2_PER_VEB_CfxA_type / Phage_encoded_PF13354_contrast	455	430	25	0	25	0
+PF13354	Phage_encoded_PF13354_contrast	686	670	16	0	15	3
+PF13354	Class_A1_Gram_negative	144	135	9	0	9	15
+PF13354	Class_A1_Gram_positive_Actinomycetota	127	120	7	0	7	23
+PF13354	Class_A2_PER_VEB_CfxA_type	73	67	6	0	6	22
+PF13354	unresolved: Class_A1_Gram_negative / Class_A1_Gram_positive_Actinomycetota / Phage_encoded_PF13354_contrast	45	45	0	0	0	0
+PF13354	unresolved: Class_A1_Gram_negative / Phage_encoded_PF13354_contrast	33	33	0	0	0	0

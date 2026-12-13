@@ -1,0 +1,13 @@
+subset	group	n	n_OTHER	n_SP	n_LIPO	n_TAT	n_TATLIPO	n_PILIN	frac_any_SP	median_P_anySP_all	median_P_predclass_SPcalls	plus1_C
+A_Eukarya	NCLDV_all	224	206	18	0	0	0	0	0.08	0.0	0.9774	
+A_Eukarya	NCLDV_PF00144	221	205	16	0	0	0	0	0.072	0.0	0.9774	
+A_Eukarya	NCLDV_PF00768	2	0	2	0	0	0	0	1.0	0.9998	0.9997	
+A_Eukarya	NCLDV_PF00905	1	1	0	0	0	0	0	0.0	0.0		
+B_Other	pseudoPBP	402	33	19	350	0	0	0	0.918	1.0	0.9996	
+B_Other	pseudoPBP_PF00905	402	33	19	350	0	0	0	0.918	1.0	0.9996	
+B_Other	hydrolytic_ctrl	154	61	80	11	2	0	0	0.604	0.9985	0.9715	
+B_Other	hydrolytic_ctrl_PF00144	1	0	1	0	0	0	0	1.0	0.9996	0.9987	
+B_Other	hydrolytic_ctrl_PF00905	9	0	3	5	1	0	0	1.0	0.9997	0.9191	
+B_Other	hydrolytic_ctrl_PF13354	144	61	76	6	1	0	0	0.576	0.9985	0.9715	
+B_Other	pseudoPBP_LIPO_plus1_residue	350										350
+B_Other	hydrolytic_ctrl_LIPO_plus1_residue	11										11

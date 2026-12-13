@@ -1,0 +1,68 @@
+Consensus localisation by group
+consensus_localisation                       n  Lipoprotein  Secreted_SPI  Signal_anchor  Membrane_TM  Cytoplasmic_globular  Unresolved
+grp                                                                                                                                    
+Bacteroidota neighbours (20 nearest)        20            0             1             18            0                     0           1
+Bacteroidota neighbours (ancestor sisters)  14            0             0             14            0                     0           0
+pseudoPBP_n2165                             22           18             1              0            0                     3           0
+random_complete_PBP                         20            0             1             16            0                     0           3
+viral_sister_n2186                           6            0             0              6            0                     0           0
+
+DeepTMHMM class by group
+deeptmhmm_class                             GLOB  SP  TM
+grp                                                     
+Bacteroidota neighbours (20 nearest)           0   2  18
+Bacteroidota neighbours (ancestor sisters)     0   0  14
+pseudoPBP_n2165                                3  19   0
+random_complete_PBP                            0   4  16
+viral_sister_n2186                             0   0   6
+
+PEFT-SP class by group
+peft_class_std                              NO_SP  Sec/SPI  Sec/SPII
+grp                                                                 
+Bacteroidota neighbours (20 nearest)           18        2         0
+Bacteroidota neighbours (ancestor sisters)     14        0         0
+pseudoPBP_n2165                                 3        1        18
+random_complete_PBP                            16        3         1
+viral_sister_n2186                              6        0         0
+
+Bacteroidota neighbours, per protein
+seq_id               group   where                  genus  length  starts_with_M consensus_localisation peft_class_std  peft_cs_after deeptmhmm_class deeptmhmm_tm_positions
+ nb001 neighbour_ancestors   n2191      g__Azobacteroides     715           True          Signal_anchor          NO_SP             -1              TM                  16-36
+ nb002 neighbour_ancestors   n2191        g__Paludibacter     711           True          Signal_anchor          NO_SP             -1              TM                  13-33
+ nb003 neighbour_ancestors   n2192       g__Sinomicrobium     666           True          Signal_anchor          NO_SP             -1              TM                  12-32
+ nb004 neighbour_ancestors   n2192           g__Apibacter     654           True          Signal_anchor          NO_SP             -1              TM                  13-33
+ nb005 neighbour_ancestors   n2192     g__Blattabacterium     654           True          Signal_anchor          NO_SP             -1              TM                  13-33
+ nb006 neighbour_ancestors   n2192         g__Owenweeksia     659           True          Signal_anchor          NO_SP             -1              TM                  12-32
+ nb007 neighbour_ancestors   n2192    g__Ichthyobacterium     657           True          Signal_anchor          NO_SP             -1              TM                  12-32
+ nb008 neighbour_ancestors   n2197         g__Salinivirga     707           True          Signal_anchor          NO_SP             -1              TM                  11-32
+ nb009 neighbour_ancestors   n2197          g__Salibacter     693           True          Signal_anchor          NO_SP             -1              TM                   5-25
+ nb010 neighbour_ancestors   n2197          g__Cryomorpha     704           True          Signal_anchor          NO_SP             -1              TM                  12-32
+ nb011 neighbour_ancestors   n2197          g__Saprospira     719           True          Signal_anchor          NO_SP             -1              TM                  16-32
+ nb012 neighbour_ancestors   n2197            g__JAFMKE01     712           True          Signal_anchor          NO_SP             -1              TM                  15-29
+ nb013 neighbour_ancestors   n2201    g__Sulfidibacterium     704           True          Signal_anchor          NO_SP             -1              TM                  12-31
+ nb014 neighbour_ancestors   n2201      g__Lentimicrobium     699           True          Signal_anchor          NO_SP             -1              TM                  14-35
+ nb015 neighbour_nearest20 d=1.575            g__UBA12170     693           True          Signal_anchor          NO_SP             -1              TM                   4-24
+ nb016 neighbour_nearest20 d=1.600         g__Balneicella     684           True          Signal_anchor          NO_SP             -1              TM                  13-30
+ nb017 neighbour_nearest20 d=1.756      g__Rhodocytophaga     701           True          Signal_anchor          NO_SP             -1              TM                  13-27
+ nb018 neighbour_nearest20 d=1.791         g__Nibribacter     717           True          Signal_anchor          NO_SP             -1              TM                  13-27
+ nb019 neighbour_nearest20 d=1.866            g__JAMZMI01     699           True          Signal_anchor          NO_SP             -1              TM                  13-33
+ nb020 neighbour_nearest20 d=1.913     g__Aurantibacillus     706           True          Signal_anchor          NO_SP             -1              TM                  12-32
+ nb021 neighbour_nearest20 d=1.939          g__Fulvivirga     697           True          Signal_anchor          NO_SP             -1              TM                  13-27
+ nb022 neighbour_nearest20 d=1.949        g__Amoebophilus     704           True          Signal_anchor          NO_SP             -1              TM                  13-30
+ nb023 neighbour_nearest20 d=1.970          g__Thermonema     708           True          Signal_anchor          NO_SP             -1              TM                  13-35
+ nb024 neighbour_nearest20 d=2.031         g__Bernardetia     709           True          Signal_anchor          NO_SP             -1              TM                  16-35
+ nb025 neighbour_nearest20 d=2.158          g__Larkinella     726           True          Signal_anchor          NO_SP             -1              TM                  11-31
+ nb026 neighbour_nearest20 d=2.238          g__G031851795     670           True          Signal_anchor          NO_SP             -1              SP                       
+ nb027 neighbour_nearest20 d=2.603   g__Rhodocaloribacter     698           True             Unresolved        Sec/SPI             27              TM                  12-30
+ nb028 neighbour_nearest20 d=2.636        g__Rhodothermus     689           True          Signal_anchor          NO_SP             -1              TM                   6-26
+ nb029 neighbour_nearest20 d=2.673        g__Gracilimonas     723           True          Signal_anchor          NO_SP             -1              TM                  12-30
+ nb030 neighbour_nearest20 d=2.758 g__Natronogracilivirga     716           True          Signal_anchor          NO_SP             -1              TM                  13-33
+ nb031 neighbour_nearest20 d=2.789       g__Cyclonatronum     719           True          Signal_anchor          NO_SP             -1              TM                  13-28
+ nb032 neighbour_nearest20 d=2.807            g__JABDJZ01     687           True          Signal_anchor          NO_SP             -1              TM                  12-30
+ nb033 neighbour_nearest20 d=2.811          g__Rubrivirga     680           True          Signal_anchor          NO_SP             -1              TM                   2-17
+ nb034 neighbour_nearest20 d=2.855        g__Salinibacter     648           True           Secreted_SPI        Sec/SPI             26              SP                       
+
+Lipoprotein cleavage (PEFT-SP, after residue) by group: pseudoPBP_n2165: median 17 (n=18, range 15-27)
+First TM start for DeepTMHMM TM calls by group: Bacteroidota neighbours (20 nearest): median 13 (n=18); Bacteroidota neighbours (ancestor sisters): median 12 (n=14); random_complete_PBP: median 15 (n=16); viral_sister_n2186: median 21 (n=6)
+
+Viral tips re-run vs main table consensus: same call 28/28

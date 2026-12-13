@@ -1,0 +1,1389 @@
+## gff-version 3
+sbl00001	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00001	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00001	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00003	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00003	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00003	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00004	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00004	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl00004	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl00005	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00005	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00005	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00007	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00007	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00007	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00008	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00008	SignalP-6.0	h-region	9	22	.	.	.	.
+sbl00008	SignalP-6.0	c-region	23	28	.	.	.	.
+sbl00013	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00013	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00013	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00014	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00014	SignalP-6.0	h-region	6	21	.	.	.	.
+sbl00014	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00016	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00016	SignalP-6.0	h-region	6	21	.	.	.	.
+sbl00016	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00017	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00017	SignalP-6.0	h-region	3	36	.	.	.	.
+sbl00017	SignalP-6.0	lipid-modified cysteine	37	37	.	.	.	.
+sbl00018	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00018	SignalP-6.0	h-region	4	20	.	.	.	.
+sbl00018	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00019	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00019	SignalP-6.0	h-region	4	18	.	.	.	.
+sbl00019	SignalP-6.0	c-region	19	23	.	.	.	.
+sbl00021	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00021	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00021	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00022	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00022	SignalP-6.0	h-region	3	36	.	.	.	.
+sbl00022	SignalP-6.0	lipid-modified cysteine	37	37	.	.	.	.
+sbl00025	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00025	SignalP-6.0	h-region	9	24	.	.	.	.
+sbl00025	SignalP-6.0	c-region	25	28	.	.	.	.
+sbl00027	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00027	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00027	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00028	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00028	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00028	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00030	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00030	SignalP-6.0	h-region	9	24	.	.	.	.
+sbl00030	SignalP-6.0	c-region	25	28	.	.	.	.
+sbl00032	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00032	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00032	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00033	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00033	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00033	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00042	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00042	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00042	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00043	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00043	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00043	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00044	SignalP-6.0	n-region	1	7	.	.	.	.
+sbl00044	SignalP-6.0	h-region	8	21	.	.	.	.
+sbl00044	SignalP-6.0	c-region	22	27	.	.	.	.
+sbl00045	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00045	SignalP-6.0	h-region	7	18	.	.	.	.
+sbl00045	SignalP-6.0	c-region	19	21	.	.	.	.
+sbl00046	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00046	SignalP-6.0	h-region	3	36	.	.	.	.
+sbl00046	SignalP-6.0	lipid-modified cysteine	37	37	.	.	.	.
+sbl00050	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00050	SignalP-6.0	h-region	3	36	.	.	.	.
+sbl00050	SignalP-6.0	lipid-modified cysteine	37	37	.	.	.	.
+sbl00052	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00052	SignalP-6.0	h-region	6	25	.	.	.	.
+sbl00052	SignalP-6.0	c-region	26	28	.	.	.	.
+sbl00056	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00056	SignalP-6.0	h-region	9	24	.	.	.	.
+sbl00056	SignalP-6.0	c-region	25	28	.	.	.	.
+sbl00059	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00059	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00059	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00063	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00063	SignalP-6.0	h-region	4	18	.	.	.	.
+sbl00063	SignalP-6.0	c-region	19	23	.	.	.	.
+sbl00074	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00074	SignalP-6.0	h-region	6	25	.	.	.	.
+sbl00074	SignalP-6.0	c-region	26	28	.	.	.	.
+sbl00078	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00078	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00078	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00081	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00081	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00081	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00082	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00082	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00082	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00083	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00083	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00083	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00084	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00084	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00084	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00099	SignalP-6.0	n-region	1	4	.	.	.	.
+sbl00099	SignalP-6.0	h-region	5	17	.	.	.	.
+sbl00099	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00100	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00100	SignalP-6.0	h-region	7	18	.	.	.	.
+sbl00100	SignalP-6.0	c-region	19	21	.	.	.	.
+sbl00101	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00101	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00101	SignalP-6.0	c-region	18	21	.	.	.	.
+sbl00102	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00102	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00102	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00105	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00105	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00105	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00106	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00106	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00106	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00109	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00109	SignalP-6.0	h-region	9	24	.	.	.	.
+sbl00109	SignalP-6.0	c-region	25	28	.	.	.	.
+sbl00110	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00110	SignalP-6.0	h-region	9	24	.	.	.	.
+sbl00110	SignalP-6.0	c-region	25	28	.	.	.	.
+sbl00112	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00112	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00112	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00113	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00113	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00113	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00115	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00115	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00115	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00118	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00118	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl00118	SignalP-6.0	c-region	17	22	.	.	.	.
+sbl00119	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00119	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl00119	SignalP-6.0	c-region	17	22	.	.	.	.
+sbl00120	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00120	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl00120	SignalP-6.0	c-region	17	22	.	.	.	.
+sbl00121	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00121	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00121	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00130	SignalP-6.0	n-region	1	4	.	.	.	.
+sbl00130	SignalP-6.0	h-region	5	19	.	.	.	.
+sbl00130	SignalP-6.0	lipid-modified cysteine	20	20	.	.	.	.
+sbl00133	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00133	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00133	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00142	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00142	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00142	SignalP-6.0	c-region	18	21	.	.	.	.
+sbl00143	SignalP-6.0	n-region	1	8	.	.	.	.
+sbl00143	SignalP-6.0	h-region	9	22	.	.	.	.
+sbl00143	SignalP-6.0	c-region	23	28	.	.	.	.
+sbl00149	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00149	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00149	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00156	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00156	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00156	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00157	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00157	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00157	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00159	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00159	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00159	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00160	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00160	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00160	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00161	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00161	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00161	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00162	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00162	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00162	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00163	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00163	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00163	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00164	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00164	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00164	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00166	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00166	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00166	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00167	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00167	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl00167	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00170	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00170	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00170	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00171	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00171	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00171	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00172	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00172	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00172	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00182	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00182	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00182	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00213	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00213	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00213	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00228	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00228	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00228	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00229	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00229	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00229	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00230	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00230	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00230	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00231	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00231	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00231	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00232	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00232	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00232	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00233	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00233	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00233	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00234	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00234	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00234	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00235	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00235	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00235	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00236	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00236	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00236	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00237	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00237	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00237	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00239	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00239	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00239	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00240	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00240	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00240	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00241	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00241	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00241	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00242	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00242	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00242	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00243	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00243	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00243	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00244	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00244	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00244	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00245	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00245	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00245	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00246	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00246	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00246	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00247	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00247	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00247	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00249	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00249	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00249	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00251	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00251	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00251	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00253	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00253	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00253	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00254	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00254	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00254	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00264	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00264	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00264	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00267	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00267	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00267	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00269	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00269	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00269	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00270	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00270	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00270	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00271	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00271	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00271	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00277	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00277	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00277	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00278	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00278	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00278	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00280	SignalP-6.0	n-region	1	13	.	.	.	.
+sbl00280	SignalP-6.0	h-region	14	27	.	.	.	.
+sbl00280	SignalP-6.0	c-region	28	32	.	.	.	.
+sbl00283	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00283	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00283	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00285	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00285	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00285	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00286	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00286	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00286	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00287	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00287	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00287	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00296	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00296	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00296	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00298	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00298	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00298	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00299	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00299	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00299	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00300	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00300	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00300	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00301	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00301	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00301	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00302	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00302	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00302	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00304	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00304	SignalP-6.0	h-region	4	20	.	.	.	.
+sbl00304	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00306	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00306	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00306	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00307	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00307	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00307	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00308	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00308	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00308	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00310	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00310	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00310	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00311	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00311	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00311	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00312	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00312	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00312	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00313	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00313	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00313	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00319	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00319	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00319	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00331	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00331	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00331	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00338	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00338	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00338	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00339	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00339	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00339	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00340	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00340	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00340	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00341	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00341	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00341	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00342	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00342	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00342	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00343	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00343	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00343	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00346	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00346	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00346	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00347	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00347	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00347	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00348	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00348	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00348	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00352	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00352	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00352	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00355	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00355	SignalP-6.0	h-region	4	15	.	.	.	.
+sbl00355	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00356	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00356	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00356	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00359	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00359	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00359	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00361	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00361	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00361	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00363	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00363	SignalP-6.0	h-region	3	20	.	.	.	.
+sbl00363	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00364	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00364	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00364	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00366	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00366	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00366	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00398	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00398	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00398	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00399	SignalP-6.0	n-region	1	4	.	.	.	.
+sbl00399	SignalP-6.0	h-region	5	21	.	.	.	.
+sbl00399	SignalP-6.0	c-region	22	27	.	.	.	.
+sbl00419	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00419	SignalP-6.0	h-region	4	15	.	.	.	.
+sbl00419	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00448	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00448	SignalP-6.0	h-region	3	20	.	.	.	.
+sbl00448	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00450	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00450	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00450	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00455	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00455	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00455	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00456	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00456	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00456	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00457	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00457	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00457	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00458	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00458	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00458	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00459	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00459	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00459	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00460	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00460	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00460	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00461	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00461	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00461	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00462	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00462	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00462	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00463	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00463	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00463	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00464	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00464	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00464	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00467	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00467	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00467	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00469	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00469	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00469	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00470	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00470	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00470	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00471	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00471	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00471	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00472	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00472	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00472	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00473	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00473	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00473	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00477	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00477	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00477	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00478	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00478	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00478	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00479	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00479	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00479	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00482	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00482	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00482	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00483	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00483	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00483	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00517	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00517	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00517	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00519	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00519	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00519	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00521	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00521	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00521	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00523	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00523	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00523	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00526	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00526	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00526	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00529	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00529	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00529	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00530	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00530	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00530	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00608	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00608	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00608	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00615	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00615	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00615	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00616	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00616	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00616	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00618	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00618	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00618	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00626	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00626	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00626	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00627	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00627	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00627	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00628	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00628	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00628	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00629	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00629	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00629	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00630	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00630	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00630	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00631	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00631	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00631	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00632	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00632	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00632	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00633	SignalP-6.0	n-region	1	11	.	.	.	.
+sbl00633	SignalP-6.0	h-region	12	26	.	.	.	.
+sbl00633	SignalP-6.0	lipid-modified cysteine	27	27	.	.	.	.
+sbl00634	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00634	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00634	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00635	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00635	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00635	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00637	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00637	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00637	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00638	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00638	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00638	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00639	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00639	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00639	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00640	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00640	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00640	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00641	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00641	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00641	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00642	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00642	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00642	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00645	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00645	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00645	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00654	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00654	SignalP-6.0	h-region	6	23	.	.	.	.
+sbl00654	SignalP-6.0	c-region	24	28	.	.	.	.
+sbl00654	SignalP-6.0	twin-arginine motif	3	4	.	.	.	.
+sbl00661	SignalP-6.0	n-region	1	4	.	.	.	.
+sbl00661	SignalP-6.0	h-region	5	21	.	.	.	.
+sbl00661	SignalP-6.0	c-region	22	27	.	.	.	.
+sbl00675	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00675	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00675	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00682	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00682	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00682	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00722	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00722	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00722	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00732	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00732	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00732	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00733	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00733	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00733	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00734	SignalP-6.0	n-region	1	5	.	.	.	.
+sbl00734	SignalP-6.0	h-region	6	19	.	.	.	.
+sbl00734	SignalP-6.0	c-region	20	23	.	.	.	.
+sbl00735	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00735	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00735	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00736	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00736	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00736	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00737	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00737	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00737	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00738	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00738	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00738	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00739	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00739	SignalP-6.0	h-region	4	15	.	.	.	.
+sbl00739	SignalP-6.0	c-region	16	19	.	.	.	.
+sbl00740	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00740	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00740	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00741	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00741	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00741	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00742	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00742	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00742	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00744	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00744	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00744	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00745	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00745	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00745	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00747	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00747	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00747	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00748	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00748	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00748	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00749	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00749	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00749	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00750	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00750	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00750	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00751	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00751	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00751	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00753	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00753	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00753	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00754	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00754	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00754	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00755	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00755	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00755	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00756	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00756	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00756	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00758	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00758	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00758	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00759	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00759	SignalP-6.0	h-region	3	20	.	.	.	.
+sbl00759	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00760	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00760	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00760	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00761	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00761	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00761	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00762	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00762	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00762	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00763	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00763	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00763	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00764	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00764	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00764	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00765	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00765	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00765	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00766	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00766	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00766	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00767	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00767	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00767	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00768	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00768	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00768	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00769	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00769	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00769	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00771	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00771	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00771	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00773	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00773	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00773	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00774	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00774	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00774	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00775	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00775	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00775	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00777	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00777	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00777	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00778	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00778	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl00778	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl00783	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00783	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00783	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00784	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00784	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00784	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00785	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00785	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00785	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00786	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00786	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00786	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00787	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00787	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00787	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00789	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00789	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl00789	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00791	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00791	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00791	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00794	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00794	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00794	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00795	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00795	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00795	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00796	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00796	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00796	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00797	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00797	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00797	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00799	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00799	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00799	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00800	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00800	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00800	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00801	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00801	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00801	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00802	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00802	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00802	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00804	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00804	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00804	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00805	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00805	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00805	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00806	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00806	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00806	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00811	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00811	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00811	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00812	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00812	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00812	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00815	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00815	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00815	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00817	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00817	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00817	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00818	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00818	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00818	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00819	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00819	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00819	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00820	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00820	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00820	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00821	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00821	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00821	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00822	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00822	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00822	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00823	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00823	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00823	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00827	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00827	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00827	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00829	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00829	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00829	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00831	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00831	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00831	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00834	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00834	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00834	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00838	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00838	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00838	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00839	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00839	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00839	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00840	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00840	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00840	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00842	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00842	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00842	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00843	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00843	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00843	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00844	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00844	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00844	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00845	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00845	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00845	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00846	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00846	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00846	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00847	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00847	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00847	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00848	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00848	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00848	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00852	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00852	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00852	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00853	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00853	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00853	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00855	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00855	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00855	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00856	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00856	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00856	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00858	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00858	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00858	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00859	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00859	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00859	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00861	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00861	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00861	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00863	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00863	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00863	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00864	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00864	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00864	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00866	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00866	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00866	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00868	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00868	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00868	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00869	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00869	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00869	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00870	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00870	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00870	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00871	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00871	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl00871	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl00873	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00873	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00873	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00874	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00874	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00874	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00875	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00875	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00875	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00876	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00876	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00876	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00877	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00877	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00877	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00878	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00878	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00878	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00879	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00879	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00879	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00880	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00880	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00880	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00881	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00881	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00881	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00882	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00882	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00882	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00887	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00887	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00887	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00888	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00888	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00888	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00889	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00889	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00889	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00890	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00890	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00890	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00891	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00891	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00891	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00892	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00892	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00892	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00893	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00893	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00893	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00894	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00894	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00894	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00895	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00895	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00895	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00898	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00898	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00898	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00900	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00900	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00900	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00901	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00901	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00901	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00903	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00903	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00903	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00904	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00904	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00904	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00906	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00906	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00906	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00908	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00908	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00908	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00909	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00909	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00909	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00911	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00911	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00911	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00912	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00912	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl00912	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl00914	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00914	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00914	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00915	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00915	SignalP-6.0	h-region	7	21	.	.	.	.
+sbl00915	SignalP-6.0	c-region	22	24	.	.	.	.
+sbl00916	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00916	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00916	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00917	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00917	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00917	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00918	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00918	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00918	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00920	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00920	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00920	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00922	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00922	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00922	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00924	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00924	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00924	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00926	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00926	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00926	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00927	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00927	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00927	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00928	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00928	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00928	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00929	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00929	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00929	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00930	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00930	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00930	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00932	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00932	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00932	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00933	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00933	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00933	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00934	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00934	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00934	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00935	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00935	SignalP-6.0	h-region	3	20	.	.	.	.
+sbl00935	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl00937	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00937	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00937	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00938	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00938	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00938	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00939	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl00939	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl00939	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl00940	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00940	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00940	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00941	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00941	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00941	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00942	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00942	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00942	SignalP-6.0	lipid-modified cysteine	20	20	.	.	.	.
+sbl00944	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00944	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00944	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00945	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00945	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00945	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00946	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00946	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00946	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00947	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00947	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00947	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00948	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00948	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00948	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00949	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00949	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00949	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00952	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00952	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl00952	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl00953	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00953	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00953	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00954	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00954	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00954	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00956	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00956	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00956	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00957	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00957	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl00957	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00960	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00960	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00960	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00961	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00961	SignalP-6.0	h-region	4	15	.	.	.	.
+sbl00961	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl00964	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00964	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00964	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00965	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00965	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00965	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00967	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00967	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00967	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00968	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00968	SignalP-6.0	h-region	3	19	.	.	.	.
+sbl00968	SignalP-6.0	lipid-modified cysteine	20	20	.	.	.	.
+sbl00969	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00969	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00969	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00970	SignalP-6.0	n-region	1	11	.	.	.	.
+sbl00970	SignalP-6.0	h-region	12	26	.	.	.	.
+sbl00970	SignalP-6.0	lipid-modified cysteine	27	27	.	.	.	.
+sbl00971	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00971	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00971	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00973	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl00973	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl00973	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl00974	SignalP-6.0	n-region	1	11	.	.	.	.
+sbl00974	SignalP-6.0	h-region	12	26	.	.	.	.
+sbl00974	SignalP-6.0	lipid-modified cysteine	27	27	.	.	.	.
+sbl00975	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00975	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00975	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00976	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00976	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00976	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00977	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00977	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00977	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00979	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00979	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00979	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00980	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00980	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00980	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00981	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00981	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00981	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00983	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00983	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00983	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00984	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00984	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00984	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00985	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00985	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00985	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00986	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00986	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00986	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00987	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00987	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00987	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00988	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl00988	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl00988	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl00989	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl00989	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl00989	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl00990	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00990	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl00990	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl00991	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00991	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00991	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00992	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00992	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00992	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl00993	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00993	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl00993	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl00994	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl00994	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl00994	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01000	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01000	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl01000	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl01001	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01001	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl01001	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl01002	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01002	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl01002	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl01004	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01004	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01004	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01005	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl01005	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl01005	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl01006	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01006	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01006	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01007	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01007	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01007	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl01008	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01008	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01008	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl01010	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01010	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01010	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01011	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl01011	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl01011	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl01012	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01012	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01012	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01013	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01013	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl01013	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl01014	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01014	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01014	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01015	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01015	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01015	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01016	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01016	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01016	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01017	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01017	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01017	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01018	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01018	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01018	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01019	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01019	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01019	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01020	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01020	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01020	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01021	SignalP-6.0	n-region	1	11	.	.	.	.
+sbl01021	SignalP-6.0	h-region	12	26	.	.	.	.
+sbl01021	SignalP-6.0	lipid-modified cysteine	27	27	.	.	.	.
+sbl01023	SignalP-6.0	n-region	1	11	.	.	.	.
+sbl01023	SignalP-6.0	h-region	12	26	.	.	.	.
+sbl01023	SignalP-6.0	lipid-modified cysteine	27	27	.	.	.	.
+sbl01025	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01025	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01025	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01028	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01028	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01028	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01039	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01039	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01039	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01044	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01044	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01044	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl01048	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01048	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl01048	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl01051	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01051	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01051	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01052	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01052	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01052	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01053	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01053	SignalP-6.0	h-region	4	14	.	.	.	.
+sbl01053	SignalP-6.0	c-region	15	19	.	.	.	.
+sbl01055	SignalP-6.0	n-region	1	6	.	.	.	.
+sbl01055	SignalP-6.0	h-region	7	23	.	.	.	.
+sbl01055	SignalP-6.0	lipid-modified cysteine	24	24	.	.	.	.
+sbl01056	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01056	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01056	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01068	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01068	SignalP-6.0	h-region	3	15	.	.	.	.
+sbl01068	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl01148	SignalP-6.0	n-region	1	4	.	.	.	.
+sbl01148	SignalP-6.0	h-region	5	14	.	.	.	.
+sbl01148	SignalP-6.0	c-region	15	20	.	.	.	.
+sbl01166	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01166	SignalP-6.0	h-region	3	21	.	.	.	.
+sbl01166	SignalP-6.0	lipid-modified cysteine	22	22	.	.	.	.
+sbl01176	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01176	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl01176	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl01225	SignalP-6.0	n-region	1	9	.	.	.	.
+sbl01225	SignalP-6.0	h-region	10	23	.	.	.	.
+sbl01225	SignalP-6.0	c-region	24	29	.	.	.	.
+sbl01225	SignalP-6.0	twin-arginine motif	7	8	.	.	.	.
+sbl01226	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01226	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01226	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01227	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01227	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01227	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01228	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01228	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01228	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01229	SignalP-6.0	n-region	1	15	.	.	.	.
+sbl01229	SignalP-6.0	h-region	16	27	.	.	.	.
+sbl01229	SignalP-6.0	lipid-modified cysteine	28	28	.	.	.	.
+sbl01230	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01230	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01230	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01231	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01231	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01231	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01232	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01232	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01232	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01233	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01233	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01233	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl01339	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01339	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl01339	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl01364	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01364	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl01364	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
+sbl01366	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01366	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01366	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01367	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01367	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01367	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01372	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01372	SignalP-6.0	h-region	4	20	.	.	.	.
+sbl01372	SignalP-6.0	lipid-modified cysteine	21	21	.	.	.	.
+sbl01373	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01373	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01373	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl01451	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01451	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01451	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01452	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01452	SignalP-6.0	h-region	4	19	.	.	.	.
+sbl01452	SignalP-6.0	c-region	20	24	.	.	.	.
+sbl01453	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01453	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01453	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01457	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01457	SignalP-6.0	h-region	3	17	.	.	.	.
+sbl01457	SignalP-6.0	c-region	18	20	.	.	.	.
+sbl01458	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01458	SignalP-6.0	h-region	4	17	.	.	.	.
+sbl01458	SignalP-6.0	c-region	18	22	.	.	.	.
+sbl01460	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01460	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01460	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01463	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01463	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01463	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01464	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01464	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01464	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01465	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01465	SignalP-6.0	h-region	3	14	.	.	.	.
+sbl01465	SignalP-6.0	lipid-modified cysteine	15	15	.	.	.	.
+sbl01466	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01466	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01466	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01467	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01467	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01467	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01468	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01468	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01468	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01474	SignalP-6.0	n-region	1	1	.	.	.	.
+sbl01474	SignalP-6.0	h-region	2	6	.	.	.	.
+sbl01474	SignalP-6.0	lipid-modified cysteine	7	7	.	.	.	.
+sbl01475	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01475	SignalP-6.0	h-region	3	14	.	.	.	.
+sbl01475	SignalP-6.0	lipid-modified cysteine	15	15	.	.	.	.
+sbl01476	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01476	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01476	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01478	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01478	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01478	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01479	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01479	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01479	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01480	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01480	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01480	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01481	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01481	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01481	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01482	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01482	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01482	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01484	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01484	SignalP-6.0	h-region	3	22	.	.	.	.
+sbl01484	SignalP-6.0	lipid-modified cysteine	23	23	.	.	.	.
+sbl01485	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01485	SignalP-6.0	h-region	4	15	.	.	.	.
+sbl01485	SignalP-6.0	lipid-modified cysteine	16	16	.	.	.	.
+sbl01486	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01486	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01486	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01487	SignalP-6.0	n-region	1	3	.	.	.	.
+sbl01487	SignalP-6.0	h-region	4	16	.	.	.	.
+sbl01487	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.
+sbl01488	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01488	SignalP-6.0	h-region	3	19	.	.	.	.
+sbl01488	SignalP-6.0	lipid-modified cysteine	20	20	.	.	.	.
+sbl01489	SignalP-6.0	n-region	1	2	.	.	.	.
+sbl01489	SignalP-6.0	h-region	3	16	.	.	.	.
+sbl01489	SignalP-6.0	lipid-modified cysteine	17	17	.	.	.	.

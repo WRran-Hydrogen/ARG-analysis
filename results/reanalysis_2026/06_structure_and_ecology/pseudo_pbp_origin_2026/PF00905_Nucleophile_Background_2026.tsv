@@ -1,0 +1,3 @@
+set	n	n_scoreable	n_truncated	n_lost	pct_lost_sequence	n_clusters	n_clusters_lost	pct_lost_cluster
+bacterial_nr85	14339	14309	30	105	0.73	14309	105	0.73
+viral_main_text	1141	945	196	159	16.83	190	18	9.47

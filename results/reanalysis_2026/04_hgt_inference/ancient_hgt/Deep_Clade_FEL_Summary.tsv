@@ -1,0 +1,12 @@
+clade_id	family	direction	root_invariant_direction	n_viral_in_clade	n_with_codons	status	n_tested	n_codons	median_dS	pos3_Iss	pos3_Iss_c_sym	pos3_unsaturated_sym	n_sites	n_sites_informative	purifying_sites	purifying_pct	positive_sites	median_site_dN_dS
+BB-PF00144-VC001	PF00144	Not_Nested	False	6	6	skipped_lt_8												
+BB-PF00144-VC004	PF00144	Not_Nested	False	66	66	done	55	326	1.4263	0.9151	0.8665	False	326	325	270	83.1	0	0.081
+BB-PF00144-VC007	PF00144	B->V	True	13	13	done	13	297	1.1998	0.8545	0.8636	True	297	272	97	35.7	1	0.121
+BB-PF00144-VC009	PF00144	B->V	True	37	37	done	37	309	3.0	0.9011	0.8673	False	309	289	224	77.5	0	0.062
+BB-PF00144-VC013	PF00144	Not_Nested	False	3	3	skipped_lt_8												
+BB-PF00144-VC014	PF00144	Not_Nested	False	6	6	skipped_lt_8												
+BB-PF00905-VC002	PF00905	Not_Nested	False	28	28	done	28	299	2.8514	0.8907	0.8652	False	299	292	208	71.2	0	0.021
+BB-PF00905-VC006	PF00905	B->V	True	52	51	done	51	300	2.5323	0.8902	0.8698	False	300	293	245	83.6	0	0.031
+BB-PF13354-VC001	PF13354	B->V	True	20	19	done	19	254	2.2813	0.9079	0.8298	False	254	249	151	60.6	2	0.061
+BB-PF00768-VC001	PF00768	Not_Nested	False	73	70	done	55	236	3.0	0.8727	0.8563	False	236	233	213	91.4	0	0.028
+BB-PF00768-VC004	PF00768	Not_Nested	False	48	48	done	48	234	3.0	0.8598	0.8564	False	234	231	195	84.4	1	0.06

@@ -1,0 +1,21 @@
+consensus_localisation	struct_best6_class	NONE	SXN	YAN	All
+Cytoplasmic_globular	AmpC	13	13	9	35
+Cytoplasmic_globular	DAP	0	2	1	3
+Cytoplasmic_globular	Esterase_VIII	58	15	3	76
+Cytoplasmic_globular	R61	10	24	29	63
+Lipoprotein	AmpC	0	1	0	1
+Lipoprotein	Esterase_VIII	4	0	2	6
+Lipoprotein	R61	0	1	1	2
+Membrane_TM	AmpC	0	1	0	1
+Membrane_TM	Esterase_VIII	1	0	0	1
+Membrane_TM	R61	0	2	2	4
+Secreted_SPI	AmpC	5	2	5	12
+Secreted_SPI	DAP	0	0	2	2
+Secreted_SPI	Esterase_VIII	23	5	8	36
+Secreted_SPI	R61	2	2	7	11
+Signal_anchor	AmpC	0	0	3	3
+Signal_anchor	Esterase_VIII	6	2	0	8
+Signal_anchor	R61	2	4	5	11
+Unresolved	AmpC	1	0	0	1
+Unresolved	Esterase_VIII	1	0	0	1
+All		126	74	77	277

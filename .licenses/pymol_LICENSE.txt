@@ -1,0 +1,4 @@
+PyMOL Open-Source License Notification
+Please check the PyMOL license terms at: https://www.pymol.org/
+Created: 2026-12-01T01:00:00Z
+Note: Used via pymol-open-source-whl (headless OSMesa software rendering) for Figure 4 structural visualizations.

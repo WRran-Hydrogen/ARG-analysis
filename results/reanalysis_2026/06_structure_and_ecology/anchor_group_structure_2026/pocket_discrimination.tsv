@@ -1,0 +1,11 @@
+similarity	grouping	within_minus_between	null_mean	p_perm	nn_correct	nn_n
+lddt_global	anchor_group	0.1931	-0.0	0.0001	22	32
+lddt_global	motif2_type	0.0468	0.0001	0.0001	27	32
+lddt_pocket	anchor_group	0.2036	0.0	0.0001	21	32
+lddt_pocket	motif2_type	0.0754	0.0002	0.0001	28	32
+lddt_scaffold	anchor_group	0.1911	-0.0	0.0001	22	32
+lddt_scaffold	motif2_type	0.0425	0.0	0.0001	27	32
+ident_global	anchor_group	0.2343	0.0001	0.0001	20	32
+ident_global	motif2_type	0.052	-0.0001	0.0001	29	32
+ident_pocket	anchor_group	0.2787	-0.0002	0.0001	21	32
+ident_pocket	motif2_type	0.0834	0.0001	0.0001	29	32

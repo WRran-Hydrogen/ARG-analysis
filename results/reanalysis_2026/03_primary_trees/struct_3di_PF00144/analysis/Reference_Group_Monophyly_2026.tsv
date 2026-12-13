@@ -1,0 +1,56 @@
+group	n_members	tree	exact_bipartition	SH_aLRT	UFBoot	taxon_set
+Archaeal_Pab87_type_peptidase	3	aa	TRUE	90.8	100	all taxa (anchors + crystals)
+Archaeal_Pab87_type_peptidase	3	tdi	TRUE	99.9	100	all taxa (anchors + crystals)
+Class_C_lactamase_AmpC	6	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+Class_C_lactamase_AmpC	6	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+D_aminopeptidase_D_stereospecific_amidase	4	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+D_aminopeptidase_D_stereospecific_amidase	4	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+DD_peptidase_LMM_PBP_R61_like	5	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+DD_peptidase_LMM_PBP_R61_like	5	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+Eukaryotic_LACTB_lactamase_like	3	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+Eukaryotic_LACTB_lactamase_like	3	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+Family_VIII_esterase_EstB_like	6	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+Family_VIII_esterase_EstB_like	6	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+FmtA_like_teichoic_acid_esterase	2	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+FmtA_like_teichoic_acid_esterase	2	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+Fungal_polyglycine_hydrolase	2	aa	TRUE	100	100	all taxa (anchors + crystals)
+Fungal_polyglycine_hydrolase	2	tdi	TRUE	100	100	all taxa (anchors + crystals)
+Fungal_statin_esterase_acyltransferase	3	aa	TRUE	99.9	100	all taxa (anchors + crystals)
+Fungal_statin_esterase_acyltransferase	3	tdi	TRUE	99.9	100	all taxa (anchors + crystals)
+Nylon_oligomer_hydrolase_NylB	2	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+Nylon_oligomer_hydrolase_NylB	2	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+Structure_backed_function_unassigned	2	aa	FALSE	NA	NA	all taxa (anchors + crystals)
+Structure_backed_function_unassigned	2	tdi	FALSE	NA	NA	all taxa (anchors + crystals)
+Archaeal_Pab87_type_peptidase	3	aa	TRUE	90.8	100	viral tips + anchors
+Archaeal_Pab87_type_peptidase	3	tdi	TRUE	99.9	100	viral tips + anchors
+Archaeal_Pab87_type_peptidase	3	v2_pruned	TRUE	100	100	viral tips + anchors
+Class_C_lactamase_AmpC	4	aa	FALSE	NA	NA	viral tips + anchors
+Class_C_lactamase_AmpC	4	tdi	FALSE	NA	NA	viral tips + anchors
+Class_C_lactamase_AmpC	4	v2_pruned	FALSE	NA	NA	viral tips + anchors
+D_aminopeptidase_D_stereospecific_amidase	3	aa	FALSE	NA	NA	viral tips + anchors
+D_aminopeptidase_D_stereospecific_amidase	3	tdi	FALSE	NA	NA	viral tips + anchors
+D_aminopeptidase_D_stereospecific_amidase	3	v2_pruned	FALSE	NA	NA	viral tips + anchors
+DD_peptidase_LMM_PBP_R61_like	4	aa	FALSE	NA	NA	viral tips + anchors
+DD_peptidase_LMM_PBP_R61_like	4	tdi	FALSE	NA	NA	viral tips + anchors
+DD_peptidase_LMM_PBP_R61_like	4	v2_pruned	FALSE	NA	NA	viral tips + anchors
+Eukaryotic_LACTB_lactamase_like	3	aa	FALSE	NA	NA	viral tips + anchors
+Eukaryotic_LACTB_lactamase_like	3	tdi	FALSE	NA	NA	viral tips + anchors
+Eukaryotic_LACTB_lactamase_like	3	v2_pruned	FALSE	NA	NA	viral tips + anchors
+Family_VIII_esterase_EstB_like	4	aa	FALSE	NA	NA	viral tips + anchors
+Family_VIII_esterase_EstB_like	4	tdi	FALSE	NA	NA	viral tips + anchors
+Family_VIII_esterase_EstB_like	4	v2_pruned	FALSE	NA	NA	viral tips + anchors
+FmtA_like_teichoic_acid_esterase	2	aa	FALSE	NA	NA	viral tips + anchors
+FmtA_like_teichoic_acid_esterase	2	tdi	FALSE	NA	NA	viral tips + anchors
+FmtA_like_teichoic_acid_esterase	2	v2_pruned	FALSE	NA	NA	viral tips + anchors
+Fungal_polyglycine_hydrolase	2	aa	TRUE	100	100	viral tips + anchors
+Fungal_polyglycine_hydrolase	2	tdi	TRUE	100	100	viral tips + anchors
+Fungal_polyglycine_hydrolase	2	v2_pruned	TRUE	99.3	100	viral tips + anchors
+Fungal_statin_esterase_acyltransferase	3	aa	TRUE	99.9	100	viral tips + anchors
+Fungal_statin_esterase_acyltransferase	3	tdi	TRUE	99.9	100	viral tips + anchors
+Fungal_statin_esterase_acyltransferase	3	v2_pruned	TRUE	99.9	100	viral tips + anchors
+Nylon_oligomer_hydrolase_NylB	2	aa	FALSE	NA	NA	viral tips + anchors
+Nylon_oligomer_hydrolase_NylB	2	tdi	FALSE	NA	NA	viral tips + anchors
+Nylon_oligomer_hydrolase_NylB	2	v2_pruned	FALSE	NA	NA	viral tips + anchors
+Structure_backed_function_unassigned	2	aa	FALSE	NA	NA	viral tips + anchors
+Structure_backed_function_unassigned	2	tdi	FALSE	NA	NA	viral tips + anchors
+Structure_backed_function_unassigned	2	v2_pruned	FALSE	NA	NA	viral tips + anchors

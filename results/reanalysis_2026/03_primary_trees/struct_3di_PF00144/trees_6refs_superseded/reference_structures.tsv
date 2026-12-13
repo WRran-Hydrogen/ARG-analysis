@@ -1,0 +1,7 @@
+label	ref_class	file	chain
+REF|AmpC|1BLS	AmpC	data/structures/ref_pdbs/1bls_P99.pdb	
+REF|AmpC|1KE4	AmpC	data/structures/ref_pdbs/esterase_refs/1KE4.pdb	A
+REF|R61|3PTE	R61	data/structures/ref_pdbs/esterase_refs/3PTE.pdb	A
+REF|DAP|1EI5	DAP	data/structures/ProteinStructure/1ei5_OCHROBACTRUM_PF00144.pdb	A
+REF|Esterase_VIII|1CI8	Esterase_VIII	data/structures/ref_pdbs/esterase_refs/1CI8.pdb	A
+REF|Esterase_VIII|4IVK	Esterase_VIII	data/structures/ref_pdbs/esterase_refs/4IVK.pdb	A

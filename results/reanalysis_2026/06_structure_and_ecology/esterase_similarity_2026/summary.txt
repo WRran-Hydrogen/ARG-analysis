@@ -1,0 +1,72 @@
+Esterase-likeness of viral 'SBL domain only' SBL domains (Foldseek 10-941cd33, exhaustive, e<=10)
+queries: 429 domain files / 420 sequences; targets: 198
+targets by class: ClassA=83, AmpC=33, ClassD=29, PBP=28, ViralHydrolytic=19, Esterase_VIII=3, R61=2, DAP=1
+unit = sequence (max over its domain files). Missing class hit (no alignment at e<=10) -> qTM 0 for the median/Wilcoxon.
+best_class = best hit over all targets incl. viral verified-hydrolytic models; best_ref_class excludes them;
+best6_class = argmax over the six classes Esterase_VIII, R61, DAP, AmpC, ClassA, PBP.
+
+== PF00144-NCLDV: n = 97 sequences (99 domain files); no hit at all: 0
+  best_class: Esterase_VIII=52, R61=24, AmpC=21
+  best_ref_class: Esterase_VIII=52, R61=24, AmpC=21
+  best6_class: Esterase_VIII=52, R61=24, AmpC=21
+  median max-qTM (n with a hit): Esterase_VIII=0.738 (97), R61=0.693 (97), DAP=0.651 (97), AmpC=0.714 (97), ClassA=0.424 (97), PBP=0.401 (97), ClassD=0.398 (97), ViralHydrolytic=0.683 (97)
+  Esterase_VIII vs AmpC max-qTM: median diff +0.017, Est>AmpC 58/97, paired Wilcoxon W=1534.5, p=0.00245
+  best6_class x motif3_KTG_hmm (HMM flag from Viral_Enzymatic_Function_Verification_2026):
+    motif3_KTG_hmm  False  All
+    best6_class               
+    AmpC               21   21
+    Esterase_VIII      52   52
+    R61                24   24
+    All                97   97
+  best6_class x motif2_class:
+    motif2_class   NONE  SXN_PBP  YAN_ClassC
+    best6_class                             
+    AmpC              5       10           6
+    Esterase_VIII    43        7           2
+    R61               5       11           8
+
+== PF00144-phage: n = 243 sequences (246 domain files); no hit at all: 0
+  best_class: Esterase_VIII=111, R61=88, AmpC=38, DAP=5, ViralHydrolytic=1
+  best_ref_class: Esterase_VIII=111, R61=88, AmpC=39, DAP=5
+  best6_class: Esterase_VIII=111, R61=88, AmpC=39, DAP=5
+  median max-qTM (n with a hit): Esterase_VIII=0.761 (243), R61=0.736 (243), DAP=0.669 (243), AmpC=0.733 (243), ClassA=0.438 (243), PBP=0.408 (243), ClassD=0.413 (243), ViralHydrolytic=0.704 (243)
+  Esterase_VIII vs AmpC max-qTM: median diff +0.016, Est>AmpC 155/243, paired Wilcoxon W=8729.0, p=2.76e-08
+  best6_class x motif3_KTG_hmm (HMM flag from Viral_Enzymatic_Function_Verification_2026):
+    motif3_KTG_hmm  False  True  All
+    best6_class                     
+    AmpC               38     1   39
+    DAP                 5     0    5
+    Esterase_VIII     111     0  111
+    R61                88     0   88
+    All               242     1  243
+  best6_class x motif2_class:
+    motif2_class   NONE  SXN_PBP  YAN_ClassC
+    best6_class                             
+    AmpC             18        9          12
+    DAP               0        2           3
+    Esterase_VIII    76       21          14
+    R61              11       34          43
+
+== PF00905: n = 65 sequences (67 domain files); no hit at all: 0
+  best_class: PBP=65
+  best_ref_class: PBP=65
+  best6_class: PBP=65
+  median max-qTM (n with a hit): Esterase_VIII=0.450 (65), R61=0.403 (65), DAP=0.287 (64), AmpC=0.470 (65), ClassA=0.509 (65), PBP=0.858 (65), ClassD=0.616 (65), ViralHydrolytic=0.579 (65)
+  Esterase_VIII vs AmpC max-qTM: median diff -0.032, Est>AmpC 14/65, paired Wilcoxon W=341.5, p=1.78e-06
+
+== PF13354: n = 15 sequences (17 domain files); no hit at all: 0
+  best_class: ClassA=15
+  best_ref_class: ClassA=15
+  best6_class: ClassA=15
+  median max-qTM (n with a hit): Esterase_VIII=0.466 (15), R61=0.459 (15), DAP=0.338 (15), AmpC=0.524 (15), ClassA=0.853 (15), PBP=0.654 (15), ClassD=0.663 (15), ViralHydrolytic=0.833 (15)
+  Esterase_VIII vs AmpC max-qTM: median diff -0.072, Est>AmpC 2/15, paired Wilcoxon W=7.0, p=0.00116
+
+Notes
+- Query set uses the current (viral-QC) Viral_SBL_Architecture_Classes_2026.tsv: 1410 main-text SBL-domain-only
+  rows in the three families, 420 with an ESMFold model (429 files). The brief's 467 sequences / 477 files
+  reproduce exactly with the pre-QC table (commit 4b69a99); the 47 sequences difference are viral-QC removals.
+- Class sizes are unequal (Esterase_VIII 3 structures, AmpC 33, ClassA 83), so max-qTM favours the larger
+  classes; the Esterase_VIII > AmpC result for PF00144 is therefore conservative.
+- R61 = 1cef (catalogue) + 3PTE chain A; DAP = 1ei5. PF00905 hydrolytic-tier catalogue rows are labelled ClassD,
+  PBP-tier rows PBP; PF13354 rows are ClassA whatever the tier.
+- "phage" = any non-Nucleocytoviricota viral phylum (including unassigned).

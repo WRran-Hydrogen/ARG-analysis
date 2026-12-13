@@ -1,0 +1,307 @@
+Ancient HGT analysis (deep clades, donor lineages, host concordance)
+Support: UFBoot >= 95, SH-aLRT >= 80; purity >= 0.8; deep = size cap / root child / depth ratio >= 0.5; consensus >= 0.7
+IMG/VR host labels: yes
+
+[primary] PF00144 (MAD, MinVar, Outgroup_SisterPRE, Outgroup_CleanGTDB; reference MAD): viral clades 23, deep 9, deep nested in bacteria under every root 1; bacterial clades nested in viruses 2
+    P-PF00144-VC011: 16V/0B, UFBoot 99, B->V (root-invariant False), donor ?/?, host ?/?
+    P-PF00144-VC013: 13V/0B, UFBoot 100, Not_Nested (root-invariant False), donor ?/?, host ?/?
+    P-PF00144-VC014: 6V/0B, UFBoot 96, B->V (root-invariant True), donor Actinomycetota/Actinomycetes, host ?/?
+    P-PF00144-VC015: 66V/0B, UFBoot 100, Not_Nested (root-invariant False), donor Chloroflexota/Chloroflexia, host Actinomycetota/Actinomycetes
+    P-PF00144-VC017: 8V/0B, UFBoot 98, Not_Nested (root-invariant False), donor Desulfobacterota/Desulfobulbia, host ?/?
+    P-PF00144-VC018: 3V/0B, UFBoot 99, Not_Nested (root-invariant False), donor Bacillota/Bacilli, host Bacillota/Bacilli
+    P-PF00144-VC019: 6V/0B, UFBoot 98, Not_Nested (root-invariant False), donor Bacillota/Bacilli, host Pseudomonadota/Alphaproteobacteria
+    P-PF00144-VC021: 3V/0B, UFBoot 100, Not_Nested (root-invariant False), donor Gemmatimonadota/Gemmatimonadetes, host ?/?
+    P-PF00144-VC022: 8V/0B, UFBoot 97, B->V (root-invariant False), donor Myxococcota_A/Polyangia, host ?/?
+[primary] PF00905 (MAD, MinVar, Outgroup_SisterPRE, Outgroup_CleanGTDB; reference MAD): viral clades 8, deep 3, deep nested in bacteria under every root 2; bacterial clades nested in viruses 3
+    P-PF00905-VC001: 28V/2B, UFBoot 100, B->V (root-invariant True), donor Bacteroidota/Bacteroidia, host Bacteroidota/Bacteroidia
+    P-PF00905-VC003: 8V/0B, UFBoot 97, B->V (root-invariant True), donor ?/?, host Bacteroidota/Bacteroidia
+    P-PF00905-VC008: 109V/4B, UFBoot 99, B->V (root-invariant False), donor Deinococcota/Deinococci, host ?/?
+[primary] PF13354 (MAD, MinVar, Outgroup_SisterPRE, Outgroup_CleanGTDB; reference MAD): viral clades 2, deep 0, deep nested in bacteria under every root 0; bacterial clades nested in viruses 2
+[primary] PF00768 (MAD, MinVar, Outgroup_SisterPRE, Outgroup_CleanGTDB; reference MAD): viral clades 1, deep 1, deep nested in bacteria under every root 0; bacterial clades nested in viruses 0
+    P-PF00768-VC001: 158V/20B, UFBoot 95, B->V (root-invariant False), donor ?/?, host ?/?
+[primary] PF13354_PF00768 (MAD, MinVar, Outgroup_SisterPRE, Outgroup_CleanGTDB; reference MAD): viral clades 5, deep 1, deep nested in bacteria under every root 0; bacterial clades nested in viruses 4
+    P-PF13354_PF00768-VC001: 157V/7B, UFBoot 97, Not_Nested (root-invariant False), donor Acidobacteriota/Vicinamibacteria, host ?/?
+[backbone] PF00144 (Outgroup_SisterPRE, MAD, MinVar; reference Outgroup_SisterPRE): viral clades 14, deep 6, deep nested in bacteria under every root 2; bacterial clades nested in viruses 2
+    BB-PF00144-VC001: 6V/0B, UFBoot 100, Not_Nested (root-invariant False), donor ?/?, host ?/?
+    BB-PF00144-VC004: 66V/0B, UFBoot 100, Not_Nested (root-invariant False), donor Actinomycetota/Actinomycetes, host Actinomycetota/Actinomycetes
+    BB-PF00144-VC007: 13V/0B, UFBoot 100, B->V (root-invariant True), donor ?/?, host ?/?
+    BB-PF00144-VC009: 37V/4B, UFBoot 99, B->V (root-invariant True), donor ?/?, host ?/?
+    BB-PF00144-VC013: 3V/0B, UFBoot 100, Not_Nested (root-invariant False), donor ?/?, host ?/?
+    BB-PF00144-VC014: 6V/1B, UFBoot 99, Not_Nested (root-invariant False), donor ?/?, host Pseudomonadota/Alphaproteobacteria
+[backbone] PF00905 (Outgroup_SisterPRE, MAD, MinVar; reference Outgroup_SisterPRE): viral clades 10, deep 2, deep nested in bacteria under every root 1; bacterial clades nested in viruses 1
+    BB-PF00905-VC002: 28V/1B, UFBoot 100, Not_Nested (root-invariant False), donor Bacillota/Bacilli, host Bacillota/Bacilli
+    BB-PF00905-VC006: 52V/13B, UFBoot 100, B->V (root-invariant True), donor Bacillota/Bacilli, host Bacillota_A/Clostridia
+[backbone] PF13354 (Outgroup_SisterPRE, MAD, MinVar; reference Outgroup_SisterPRE): viral clades 1, deep 1, deep nested in bacteria under every root 1; bacterial clades nested in viruses 1
+    BB-PF13354-VC001: 20V/0B, UFBoot 95, B->V (root-invariant True), donor Cyanobacteriota/Cyanobacteriia, host Cyanobacteriota/Cyanobacteriia
+[backbone] PF00768 (Outgroup_SisterPRE, MAD, MinVar; reference Outgroup_SisterPRE): viral clades 4, deep 2, deep nested in bacteria under every root 0; bacterial clades nested in viruses 1
+    BB-PF00768-VC001: 73V/1B, UFBoot 95, Not_Nested (root-invariant False), donor ?/?, host ?/?
+    BB-PF00768-VC004: 48V/0B, UFBoot 99, Not_Nested (root-invariant False), donor ?/?, host ?/?
+
+Host concordance of viral clades with their donor lineage (permutation of host labels):
+  [all_methods] primary PF00144 phylum all_viral_clades: 1/4 (expected 0.202), p = 0.19888
+  [all_methods] primary PF00144 phylum deep_viral_clades: 1/3 (expected 0.201), p = 0.19818
+  [all_methods] primary PF00144 class all_viral_clades: 1/4 (expected 0.203), p = 0.19928
+  [all_methods] primary PF00144 class deep_viral_clades: 1/3 (expected 0.208), p = 0.20358
+  [all_methods] primary PF00144 order all_viral_clades: 1/4 (expected 0.063), p = 0.06309
+  [all_methods] primary PF00144 order deep_viral_clades: 1/3 (expected 0.06), p = 0.06059
+  [non_isolate] primary PF00144 phylum all_viral_clades: 1/2 (expected 0.133), p = 0.13319
+  [non_isolate] primary PF00144 phylum deep_viral_clades: 1/1 (expected 0.138), p = 0.13789
+  [non_isolate] primary PF00144 class all_viral_clades: 1/2 (expected 0.134), p = 0.13429
+  [non_isolate] primary PF00144 class deep_viral_clades: 1/1 (expected 0.136), p = 0.13559
+  [non_isolate] primary PF00144 order all_viral_clades: 1/2 (expected 0.052), p = 0.05199
+  [non_isolate] primary PF00144 order deep_viral_clades: 1/1 (expected 0.051), p = 0.05089
+  [all_methods] primary PF00905 phylum all_viral_clades: 1/2 (expected 0.011), p = 0.0113
+  [all_methods] primary PF00905 phylum deep_viral_clades: 1/1 (expected 0.011), p = 0.0116
+  [all_methods] primary PF00905 class all_viral_clades: 1/2 (expected 0.013), p = 0.0128
+  [all_methods] primary PF00905 class deep_viral_clades: 1/1 (expected 0.015), p = 0.0148
+  [all_methods] primary PF00905 order all_viral_clades: 0/2 (expected 0.0), p = 1.0
+  [all_methods] primary PF00905 order deep_viral_clades: 0/1 (expected 0.0), p = 1.0
+  [non_isolate] primary PF00905 phylum all_viral_clades: 1/3 (expected 0.004), p = 0.0041
+  [non_isolate] primary PF00905 phylum deep_viral_clades: 1/2 (expected 0.003), p = 0.0035
+  [non_isolate] primary PF00905 class all_viral_clades: 1/3 (expected 0.006), p = 0.0058
+  [non_isolate] primary PF00905 class deep_viral_clades: 1/2 (expected 0.005), p = 0.0049
+  [non_isolate] primary PF00905 order all_viral_clades: 0/3 (expected 0.0), p = 1.0
+  [non_isolate] primary PF00905 order deep_viral_clades: 0/2 (expected 0.0), p = 1.0
+  [all_methods] primary PF13354_PF00768 phylum all_viral_clades: 0/2 (expected 0.157), p = 1.0
+  [all_methods] primary PF13354_PF00768 class all_viral_clades: 2/2 (expected 0.253), p = 0.006
+  [all_methods] primary PF13354_PF00768 order all_viral_clades: 2/2 (expected 0.098), p = 0.0009
+  [non_isolate] primary PF13354_PF00768 phylum all_viral_clades: 0/2 (expected 0.092), p = 1.0
+  [non_isolate] primary PF13354_PF00768 class all_viral_clades: 2/2 (expected 0.233), p = 0.0038
+  [non_isolate] primary PF13354_PF00768 order all_viral_clades: 2/2 (expected 0.111), p = 0.0007
+  [all_methods] backbone PF00144 phylum all_viral_clades: 2/2 (expected 0.125), p = 0.0002
+  [all_methods] backbone PF00144 phylum deep_viral_clades: 1/1 (expected 0.0), p = 0.0005
+  [all_methods] backbone PF00144 class all_viral_clades: 2/2 (expected 0.013), p = 0.0001
+  [all_methods] backbone PF00144 class deep_viral_clades: 1/1 (expected 0.001), p = 0.001
+  [all_methods] backbone PF00144 order all_viral_clades: 2/2 (expected 0.005), p = 0.0001
+  [all_methods] backbone PF00144 order deep_viral_clades: 1/1 (expected 0.001), p = 0.0008
+  [non_isolate] backbone PF00144 phylum all_viral_clades: 1/1 (expected 0.274), p = 0.27387
+  [non_isolate] backbone PF00144 class all_viral_clades: 1/1 (expected 0.177), p = 0.17728
+  [non_isolate] backbone PF00144 order all_viral_clades: 1/1 (expected 0.088), p = 0.08839
+  [all_methods] backbone PF00905 phylum all_viral_clades: 4/5 (expected 0.169), p = 0.0001
+  [all_methods] backbone PF00905 phylum deep_viral_clades: 1/2 (expected 0.002), p = 0.0021
+  [all_methods] backbone PF00905 class all_viral_clades: 4/5 (expected 0.159), p = 0.0001
+  [all_methods] backbone PF00905 class deep_viral_clades: 1/2 (expected 0.014), p = 0.0139
+  [all_methods] backbone PF00905 order all_viral_clades: 3/5 (expected 0.144), p = 0.0001
+  [all_methods] backbone PF00905 order deep_viral_clades: 1/2 (expected 0.014), p = 0.0138
+  [non_isolate] backbone PF00905 phylum all_viral_clades: 3/4 (expected 0.018), p = 0.0001
+  [non_isolate] backbone PF00905 phylum deep_viral_clades: 1/2 (expected 0.0), p = 0.0004
+  [non_isolate] backbone PF00905 class all_viral_clades: 3/4 (expected 0.03), p = 0.0001
+  [non_isolate] backbone PF00905 class deep_viral_clades: 1/2 (expected 0.004), p = 0.0043
+  [non_isolate] backbone PF00905 order all_viral_clades: 2/4 (expected 0.005), p = 0.0001
+  [non_isolate] backbone PF00905 order deep_viral_clades: 1/2 (expected 0.005), p = 0.0056
+  [all_methods] backbone PF13354 phylum all_viral_clades: 1/1 (expected 0.001), p = 0.0006
+  [all_methods] backbone PF13354 phylum deep_viral_clades: 1/1 (expected 0.001), p = 0.0008
+  [all_methods] backbone PF13354 class all_viral_clades: 1/1 (expected 0.001), p = 0.0008
+  [all_methods] backbone PF13354 class deep_viral_clades: 1/1 (expected 0.001), p = 0.0007
+  [non_isolate] backbone PF13354 phylum all_viral_clades: 1/1 (expected 0.005), p = 0.0054
+  [non_isolate] backbone PF13354 phylum deep_viral_clades: 1/1 (expected 0.006), p = 0.0058
+  [non_isolate] backbone PF13354 class all_viral_clades: 1/1 (expected 0.008), p = 0.0084
+  [non_isolate] backbone PF13354 class deep_viral_clades: 1/1 (expected 0.007), p = 0.007
+  [all_methods] backbone pooled class all_viral_clades: 7/8 (expected 0.172), p = 0.0001
+  [all_methods] backbone pooled class deep_viral_clades: 3/4 (expected 0.015), p = 0.0001
+  [all_methods] backbone pooled order all_viral_clades: 5/7 (expected 0.149), p = 0.0001
+  [all_methods] backbone pooled order deep_viral_clades: 2/3 (expected 0.014), p = 0.0001
+  [all_methods] backbone pooled phylum all_viral_clades: 7/8 (expected 0.294), p = 0.0001
+  [all_methods] backbone pooled phylum deep_viral_clades: 3/4 (expected 0.003), p = 0.0001
+  [all_methods] primary pooled class all_viral_clades: 4/8 (expected 0.469), p = 0.0002
+  [all_methods] primary pooled class deep_viral_clades: 2/4 (expected 0.223), p = 0.0076
+  [all_methods] primary pooled order all_viral_clades: 3/8 (expected 0.161), p = 0.0001
+  [all_methods] primary pooled order deep_viral_clades: 1/4 (expected 0.06), p = 0.06059
+  [all_methods] primary pooled phylum all_viral_clades: 2/8 (expected 0.371), p = 0.0406
+  [all_methods] primary pooled phylum deep_viral_clades: 2/4 (expected 0.213), p = 0.0056
+  [non_isolate] backbone pooled class all_viral_clades: 5/6 (expected 0.215), p = 0.0001
+  [non_isolate] backbone pooled class deep_viral_clades: 2/3 (expected 0.011), p = 0.0001
+  [non_isolate] backbone pooled order all_viral_clades: 3/5 (expected 0.094), p = 0.0001
+  [non_isolate] backbone pooled phylum all_viral_clades: 5/6 (expected 0.298), p = 0.0001
+  [non_isolate] backbone pooled phylum deep_viral_clades: 2/3 (expected 0.006), p = 0.0001
+  [non_isolate] primary pooled class all_viral_clades: 4/7 (expected 0.373), p = 0.0001
+  [non_isolate] primary pooled class deep_viral_clades: 2/3 (expected 0.14), p = 0.0009
+  [non_isolate] primary pooled order all_viral_clades: 3/7 (expected 0.163), p = 0.0001
+  [non_isolate] primary pooled order deep_viral_clades: 1/3 (expected 0.051), p = 0.05089
+  [non_isolate] primary pooled phylum all_viral_clades: 2/7 (expected 0.229), p = 0.0118
+  [non_isolate] primary pooled phylum deep_viral_clades: 2/3 (expected 0.141), p = 0.0004
+
+Root-free host proximity (3 nearest bacterial tips), by distance quartile:
+  [all_methods] backbone PF00144 class all (d 0.987-4.481): n=40, observed 0.65, expected 0.1514, p = 0.0001
+  [all_methods] backbone PF00144 class Q1 (d 0.987-1.522): n=10, observed 0.6, expected 0.1227, p = 0.0003
+  [all_methods] backbone PF00144 class Q2 (d 1.577-2.152): n=10, observed 0.7, expected 0.1525, p = 0.0003
+  [all_methods] backbone PF00144 class Q3 (d 2.162-2.872): n=10, observed 0.6, expected 0.1372, p = 0.0004
+  [all_methods] backbone PF00144 class Q4 (d 2.937-4.481): n=10, observed 0.7, expected 0.1933, p = 0.0006
+  [all_methods] backbone PF00144 phylum all (d 0.987-4.481): n=40, observed 0.6, expected 0.1996, p = 0.0001
+  [all_methods] backbone PF00144 phylum Q1 (d 0.987-1.522): n=10, observed 0.5, expected 0.1906, p = 0.0228
+  [all_methods] backbone PF00144 phylum Q2 (d 1.577-2.152): n=10, observed 0.6, expected 0.1863, p = 0.0033
+  [all_methods] backbone PF00144 phylum Q3 (d 2.162-2.872): n=10, observed 0.7, expected 0.2279, p = 0.0009
+  [all_methods] backbone PF00144 phylum Q4 (d 2.937-4.481): n=10, observed 0.6, expected 0.1937, p = 0.0028
+  [all_methods] backbone PF00768 class all (d 0.214-2.418): n=8, observed 0.875, expected 0.4389, p = 0.0068
+  [all_methods] backbone PF00768 class Q1 (d 0.214-0.417): n=2, observed 1.0, expected 0.6235, p = 0.35686
+  [all_methods] backbone PF00768 class Q2 (d 0.604-0.704): n=2, observed 1.0, expected 0.4368, p = 0.17518
+  [all_methods] backbone PF00768 class Q3 (d 0.789-1.234): n=2, observed 1.0, expected 0.3791, p = 0.09199
+  [all_methods] backbone PF00768 class Q4 (d 1.510-2.418): n=2, observed 0.5, expected 0.316, p = 0.63214
+  [all_methods] backbone PF00768 phylum all (d 0.214-2.418): n=9, observed 0.2222, expected 0.1102, p = 0.19108
+  [all_methods] backbone PF00768 phylum Q1 (d 0.214-0.417): n=2, observed 0.0, expected 0.1114, p = 1.0
+  [all_methods] backbone PF00768 phylum Q2 (d 0.604-0.704): n=2, observed 0.5, expected 0.1633, p = 0.30027
+  [all_methods] backbone PF00768 phylum Q3 (d 0.789-0.873): n=2, observed 0.0, expected 0.1095, p = 1.0
+  [all_methods] backbone PF00768 phylum Q4 (d 1.234-2.418): n=3, observed 0.3333, expected 0.0745, p = 0.22358
+  [all_methods] backbone PF00905 class all (d 0.194-2.977): n=32, observed 0.9062, expected 0.191, p = 0.0001
+  [all_methods] backbone PF00905 class Q1 (d 0.194-0.779): n=8, observed 1.0, expected 0.2266, p = 0.0001
+  [all_methods] backbone PF00905 class Q2 (d 0.783-1.218): n=8, observed 1.0, expected 0.206, p = 0.0001
+  [all_methods] backbone PF00905 class Q3 (d 1.244-1.710): n=8, observed 0.625, expected 0.1409, p = 0.0003
+  [all_methods] backbone PF00905 class Q4 (d 1.890-2.977): n=8, observed 1.0, expected 0.1904, p = 0.0001
+  [all_methods] backbone PF00905 phylum all (d 0.194-2.977): n=34, observed 0.5882, expected 0.1458, p = 0.0001
+  [all_methods] backbone PF00905 phylum Q1 (d 0.194-0.779): n=9, observed 0.5556, expected 0.1663, p = 0.0065
+  [all_methods] backbone PF00905 phylum Q2 (d 0.783-1.218): n=8, observed 0.625, expected 0.1694, p = 0.0045
+  [all_methods] backbone PF00905 phylum Q3 (d 1.244-1.650): n=8, observed 0.5, expected 0.1174, p = 0.0042
+  [all_methods] backbone PF00905 phylum Q4 (d 1.710-2.977): n=9, observed 0.6667, expected 0.1296, p = 0.0001
+  [all_methods] backbone PF13354 class all (d 0.649-3.927): n=25, observed 0.96, expected 0.2071, p = 0.0001
+  [all_methods] backbone PF13354 class Q1 (d 0.649-0.753): n=6, observed 1.0, expected 0.1728, p = 0.0001
+  [all_methods] backbone PF13354 class Q2 (d 0.901-1.117): n=6, observed 1.0, expected 0.2479, p = 0.0001
+  [all_methods] backbone PF13354 class Q3 (d 1.153-1.731): n=6, observed 0.8333, expected 0.1735, p = 0.0007
+  [all_methods] backbone PF13354 class Q4 (d 2.633-3.927): n=7, observed 1.0, expected 0.2302, p = 0.0001
+  [all_methods] backbone PF13354 phylum all (d 0.649-3.927): n=26, observed 0.8077, expected 0.2255, p = 0.0001
+  [all_methods] backbone PF13354 phylum Q1 (d 0.649-0.901): n=7, observed 0.4286, expected 0.2103, p = 0.15378
+  [all_methods] backbone PF13354 phylum Q2 (d 0.903-1.117): n=6, observed 1.0, expected 0.3052, p = 0.0005
+  [all_methods] backbone PF13354 phylum Q3 (d 1.153-1.731): n=6, observed 0.8333, expected 0.1724, p = 0.0005
+  [all_methods] backbone PF13354 phylum Q4 (d 2.633-3.927): n=7, observed 1.0, expected 0.2178, p = 0.0001
+  [all_methods] primary PF00144 class all (d 0.358-4.377): n=52, observed 0.3077, expected 0.0854, p = 0.0001
+  [all_methods] primary PF00144 class Q1 (d 0.358-1.316): n=13, observed 0.4615, expected 0.1056, p = 0.0003
+  [all_methods] primary PF00144 class Q2 (d 1.344-2.135): n=13, observed 0.4615, expected 0.11, p = 0.0006
+  [all_methods] primary PF00144 class Q3 (d 2.167-2.735): n=13, observed 0.0769, expected 0.0491, p = 0.50025
+  [all_methods] primary PF00144 class Q4 (d 2.754-4.377): n=13, observed 0.2308, expected 0.0768, p = 0.05969
+  [all_methods] primary PF00144 phylum all (d 0.358-4.377): n=52, observed 0.3462, expected 0.126, p = 0.0001
+  [all_methods] primary PF00144 phylum Q1 (d 0.358-1.316): n=13, observed 0.4615, expected 0.1463, p = 0.0032
+  [all_methods] primary PF00144 phylum Q2 (d 1.344-2.135): n=13, observed 0.3077, expected 0.1451, p = 0.09439
+  [all_methods] primary PF00144 phylum Q3 (d 2.167-2.735): n=13, observed 0.3846, expected 0.131, p = 0.0108
+  [all_methods] primary PF00144 phylum Q4 (d 2.754-4.377): n=13, observed 0.2308, expected 0.0814, p = 0.06459
+  [all_methods] primary PF00768 class all (d 0.359-1.858): n=8, observed 0.625, expected 0.2796, p = 0.0181
+  [all_methods] primary PF00768 class Q1 (d 0.359-0.572): n=2, observed 1.0, expected 0.6205, p = 0.34997
+  [all_methods] primary PF00768 class Q2 (d 0.621-1.217): n=2, observed 1.0, expected 0.4375, p = 0.17808
+  [all_methods] primary PF00768 class Q3 (d 1.288-1.426): n=2, observed 0.0, expected 0.0, p = 1.0
+  [all_methods] primary PF00768 class Q4 (d 1.831-1.858): n=2, observed 0.5, expected 0.0604, p = 0.12089
+  [all_methods] primary PF00768 phylum all (d 0.359-1.858): n=9, observed 0.2222, expected 0.0741, p = 0.11139
+  [all_methods] primary PF00768 phylum Q1 (d 0.359-0.572): n=2, observed 0.0, expected 0.1109, p = 1.0
+  [all_methods] primary PF00768 phylum Q2 (d 0.621-1.180): n=2, observed 0.0, expected 0.055, p = 1.0
+  [all_methods] primary PF00768 phylum Q3 (d 1.217-1.288): n=2, observed 0.5, expected 0.1116, p = 0.22328
+  [all_methods] primary PF00768 phylum Q4 (d 1.426-1.858): n=3, observed 0.3333, expected 0.0372, p = 0.11179
+  [all_methods] primary PF00905 class all (d 1.394-3.770): n=32, observed 0.375, expected 0.1017, p = 0.0001
+  [all_methods] primary PF00905 class Q1 (d 1.394-1.953): n=8, observed 0.25, expected 0.0479, p = 0.0325
+  [all_methods] primary PF00905 class Q2 (d 2.027-2.461): n=8, observed 0.625, expected 0.1644, p = 0.001
+  [all_methods] primary PF00905 class Q3 (d 2.491-2.752): n=8, observed 0.5, expected 0.1558, p = 0.0073
+  [all_methods] primary PF00905 class Q4 (d 2.811-3.770): n=8, observed 0.125, expected 0.0388, p = 0.31067
+  [all_methods] primary PF00905 phylum all (d 0.381-3.770): n=34, observed 0.2059, expected 0.0516, p = 0.0003
+  [all_methods] primary PF00905 phylum Q1 (d 0.381-1.790): n=9, observed 0.4444, expected 0.0884, p = 0.0012
+  [all_methods] primary PF00905 phylum Q2 (d 1.850-2.184): n=8, observed 0.25, expected 0.0438, p = 0.0273
+  [all_methods] primary PF00905 phylum Q3 (d 2.213-2.752): n=8, observed 0.125, expected 0.076, p = 0.48705
+  [all_methods] primary PF00905 phylum Q4 (d 2.811-3.770): n=9, observed 0.0, expected 0.0, p = 1.0
+  [all_methods] primary PF13354 class all (d 0.553-3.214): n=25, observed 0.76, expected 0.1851, p = 0.0001
+  [all_methods] primary PF13354 class Q1 (d 0.553-0.684): n=6, observed 1.0, expected 0.1745, p = 0.0001
+  [all_methods] primary PF13354 class Q2 (d 0.819-0.973): n=6, observed 0.5, expected 0.1867, p = 0.06099
+  [all_methods] primary PF13354 class Q3 (d 0.995-1.753): n=6, observed 0.6667, expected 0.1557, p = 0.0053
+  [all_methods] primary PF13354 class Q4 (d 2.644-3.214): n=7, observed 0.8571, expected 0.218, p = 0.0001
+  [all_methods] primary PF13354 phylum all (d 0.117-3.214): n=26, observed 0.6923, expected 0.2126, p = 0.0001
+  [all_methods] primary PF13354 phylum Q1 (d 0.117-0.548): n=7, observed 1.0, expected 0.3195, p = 0.0002
+  [all_methods] primary PF13354 phylum Q2 (d 0.595-0.719): n=6, observed 0.1667, expected 0.1612, p = 0.67953
+  [all_methods] primary PF13354 phylum Q3 (d 0.734-1.293): n=6, observed 0.5, expected 0.1285, p = 0.0191
+  [all_methods] primary PF13354 phylum Q4 (d 2.644-3.214): n=7, observed 1.0, expected 0.2217, p = 0.0001
+  [all_methods] primary PF13354_PF00768 class all (d 0.701-3.364): n=33, observed 0.6061, expected 0.1054, p = 0.0001
+  [all_methods] primary PF13354_PF00768 class Q1 (d 0.701-0.973): n=8, observed 0.5, expected 0.1087, p = 0.0023
+  [all_methods] primary PF13354_PF00768 class Q2 (d 0.999-1.192): n=8, observed 0.5, expected 0.0986, p = 0.0007
+  [all_methods] primary PF13354_PF00768 class Q3 (d 1.216-1.650): n=8, observed 0.5, expected 0.052, p = 0.0001
+  [all_methods] primary PF13354_PF00768 class Q4 (d 1.668-3.364): n=9, observed 0.8889, expected 0.1561, p = 0.0001
+  [all_methods] primary PF13354_PF00768 phylum all (d 0.093-3.364): n=35, observed 0.5714, expected 0.1465, p = 0.0001
+  [all_methods] primary PF13354_PF00768 phylum Q1 (d 0.093-0.603): n=9, observed 0.8889, expected 0.2796, p = 0.0001
+  [all_methods] primary PF13354_PF00768 phylum Q2 (d 0.642-0.880): n=8, observed 0.0, expected 0.0541, p = 1.0
+  [all_methods] primary PF13354_PF00768 phylum Q3 (d 0.887-1.650): n=9, observed 0.4444, expected 0.0955, p = 0.0015
+  [all_methods] primary PF13354_PF00768 phylum Q4 (d 1.668-3.364): n=9, observed 0.8889, expected 0.1465, p = 0.0001
+  [non_isolate] backbone PF00144 class all (d 1.351-3.008): n=11, observed 0.7273, expected 0.2229, p = 0.0002
+  [non_isolate] backbone PF00144 class Q1 (d 1.351-1.432): n=3, observed 0.6667, expected 0.3029, p = 0.18398
+  [non_isolate] backbone PF00144 class Q2 (d 1.441-1.577): n=2, observed 0.5, expected 0.0926, p = 0.17678
+  [non_isolate] backbone PF00144 class Q3 (d 1.682-2.162): n=3, observed 1.0, expected 0.2407, p = 0.0102
+  [non_isolate] backbone PF00144 class Q4 (d 2.368-3.008): n=3, observed 0.6667, expected 0.2118, p = 0.08799
+  [non_isolate] backbone PF00144 phylum all (d 1.351-3.008): n=11, observed 0.3636, expected 0.1237, p = 0.0135
+  [non_isolate] backbone PF00144 phylum Q1 (d 1.351-1.432): n=3, observed 0.0, expected 0.0622, p = 1.0
+  [non_isolate] backbone PF00144 phylum Q2 (d 1.441-1.577): n=2, observed 0.5, expected 0.0917, p = 0.17498
+  [non_isolate] backbone PF00144 phylum Q3 (d 1.682-2.162): n=3, observed 0.6667, expected 0.2086, p = 0.09459
+  [non_isolate] backbone PF00144 phylum Q4 (d 2.368-3.008): n=3, observed 0.3333, expected 0.1217, p = 0.33977
+  [non_isolate] backbone PF00768 class all (d 0.214-0.789): n=4, observed 1.0, expected 1.0, p = 1.0
+  [non_isolate] backbone PF00768 phylum all (d 0.214-0.873): n=5, observed 0.0, expected 0.0, p = 1.0
+  [non_isolate] backbone PF00905 class all (d 0.194-2.977): n=23, observed 1.0, expected 0.2404, p = 0.0001
+  [non_isolate] backbone PF00905 class Q1 (d 0.194-0.712): n=6, observed 1.0, expected 0.2713, p = 0.0005
+  [non_isolate] backbone PF00905 class Q2 (d 0.764-1.218): n=5, observed 1.0, expected 0.2364, p = 0.0006
+  [non_isolate] backbone PF00905 class Q3 (d 1.367-2.014): n=6, observed 1.0, expected 0.2575, p = 0.0002
+  [non_isolate] backbone PF00905 class Q4 (d 2.169-2.977): n=6, observed 1.0, expected 0.1959, p = 0.0001
+  [non_isolate] backbone PF00905 phylum all (d 0.194-2.977): n=25, observed 0.64, expected 0.1551, p = 0.0001
+  [non_isolate] backbone PF00905 phylum Q1 (d 0.194-0.709): n=6, observed 0.3333, expected 0.1459, p = 0.21038
+  [non_isolate] backbone PF00905 phylum Q2 (d 0.712-1.218): n=6, observed 0.6667, expected 0.1342, p = 0.0031
+  [non_isolate] backbone PF00905 phylum Q3 (d 1.367-1.650): n=6, observed 0.6667, expected 0.1467, p = 0.0032
+  [non_isolate] backbone PF00905 phylum Q4 (d 2.014-2.977): n=7, observed 0.8571, expected 0.1882, p = 0.0001
+  [non_isolate] backbone PF13354 class all (d 0.649-3.927): n=16, observed 1.0, expected 0.2402, p = 0.0001
+  [non_isolate] backbone PF13354 class Q1 (d 0.649-1.015): n=4, observed 1.0, expected 0.1557, p = 0.0005
+  [non_isolate] backbone PF13354 class Q2 (d 1.057-1.390): n=4, observed 1.0, expected 0.1884, p = 0.0007
+  [non_isolate] backbone PF13354 class Q3 (d 1.731-3.740): n=4, observed 1.0, expected 0.2455, p = 0.0013
+  [non_isolate] backbone PF13354 class Q4 (d 3.839-3.927): n=4, observed 1.0, expected 0.3714, p = 0.0076
+  [non_isolate] backbone PF13354 phylum all (d 0.649-3.927): n=17, observed 0.8824, expected 0.2373, p = 0.0001
+  [non_isolate] backbone PF13354 phylum Q1 (d 0.649-1.015): n=4, observed 0.5, expected 0.1749, p = 0.13779
+  [non_isolate] backbone PF13354 phylum Q2 (d 1.057-1.242): n=4, observed 1.0, expected 0.2068, p = 0.0009
+  [non_isolate] backbone PF13354 phylum Q3 (d 1.390-3.721): n=4, observed 1.0, expected 0.1867, p = 0.001
+  [non_isolate] backbone PF13354 phylum Q4 (d 3.740-3.927): n=5, observed 1.0, expected 0.352, p = 0.0008
+  [non_isolate] primary PF00144 class all (d 0.920-3.513): n=22, observed 0.2273, expected 0.1115, p = 0.05309
+  [non_isolate] primary PF00144 class Q1 (d 0.920-1.114): n=6, observed 0.3333, expected 0.1061, p = 0.08639
+  [non_isolate] primary PF00144 class Q2 (d 1.316-1.653): n=5, observed 0.2, expected 0.1177, p = 0.52035
+  [non_isolate] primary PF00144 class Q3 (d 1.732-2.478): n=5, observed 0.2, expected 0.1182, p = 0.52575
+  [non_isolate] primary PF00144 class Q4 (d 2.505-3.513): n=6, observed 0.1667, expected 0.1061, p = 0.54765
+  [non_isolate] primary PF00144 phylum all (d 0.920-3.513): n=22, observed 0.1818, expected 0.0879, p = 0.08799
+  [non_isolate] primary PF00144 phylum Q1 (d 0.920-1.114): n=6, observed 0.1667, expected 0.0747, p = 0.40526
+  [non_isolate] primary PF00144 phylum Q2 (d 1.316-1.653): n=5, observed 0.2, expected 0.0891, p = 0.39906
+  [non_isolate] primary PF00144 phylum Q3 (d 1.732-2.478): n=5, observed 0.0, expected 0.091, p = 1.0
+  [non_isolate] primary PF00144 phylum Q4 (d 2.505-3.513): n=6, observed 0.3333, expected 0.0975, p = 0.09259
+  [non_isolate] primary PF00768 class all (d 0.359-1.288): n=4, observed 0.75, expected 0.75, p = 1.0
+  [non_isolate] primary PF00768 phylum all (d 0.359-1.288): n=5, observed 0.0, expected 0.0, p = 1.0
+  [non_isolate] primary PF00905 class all (d 1.394-3.770): n=23, observed 0.4348, expected 0.1356, p = 0.0001
+  [non_isolate] primary PF00905 class Q1 (d 1.394-2.027): n=6, observed 0.1667, expected 0.0367, p = 0.22058
+  [non_isolate] primary PF00905 class Q2 (d 2.042-2.461): n=5, observed 0.8, expected 0.2298, p = 0.0051
+  [non_isolate] primary PF00905 class Q3 (d 2.590-2.941): n=6, observed 0.8333, expected 0.2914, p = 0.0018
+  [non_isolate] primary PF00905 class Q4 (d 3.283-3.770): n=6, observed 0.0, expected 0.0, p = 1.0
+  [non_isolate] primary PF00905 phylum all (d 1.389-3.770): n=25, observed 0.12, expected 0.0336, p = 0.0326
+  [non_isolate] primary PF00905 phylum Q1 (d 1.389-1.918): n=6, observed 0.1667, expected 0.0329, p = 0.19758
+  [non_isolate] primary PF00905 phylum Q2 (d 2.027-2.461): n=6, observed 0.3333, expected 0.107, p = 0.12049
+  [non_isolate] primary PF00905 phylum Q3 (d 2.590-2.866): n=6, observed 0.0, expected 0.0, p = 1.0
+  [non_isolate] primary PF00905 phylum Q4 (d 2.902-3.770): n=7, observed 0.0, expected 0.0, p = 1.0
+  [non_isolate] primary PF13354 class all (d 0.680-3.214): n=16, observed 0.8125, expected 0.2104, p = 0.0001
+  [non_isolate] primary PF13354 class Q1 (d 0.680-0.819): n=4, observed 0.75, expected 0.1087, p = 0.0021
+  [non_isolate] primary PF13354 class Q2 (d 0.861-1.374): n=4, observed 0.75, expected 0.1252, p = 0.0039
+  [non_isolate] primary PF13354 class Q3 (d 1.388-3.046): n=4, observed 0.75, expected 0.2341, p = 0.028
+  [non_isolate] primary PF13354 class Q4 (d 3.175-3.214): n=4, observed 1.0, expected 0.3734, p = 0.0079
+  [non_isolate] primary PF13354 phylum all (d 0.121-3.214): n=17, observed 0.7647, expected 0.2182, p = 0.0001
+  [non_isolate] primary PF13354 phylum Q1 (d 0.121-0.515): n=4, observed 1.0, expected 0.2366, p = 0.0003
+  [non_isolate] primary PF13354 phylum Q2 (d 0.634-0.734): n=4, observed 0.0, expected 0.0565, p = 1.0
+  [non_isolate] primary PF13354 phylum Q3 (d 1.040-3.016): n=4, observed 1.0, expected 0.1907, p = 0.0005
+  [non_isolate] primary PF13354 phylum Q4 (d 3.046-3.214): n=5, observed 1.0, expected 0.355, p = 0.0016
+  [non_isolate] primary PF13354_PF00768 class all (d 0.701-3.364): n=20, observed 0.8, expected 0.1676, p = 0.0001
+  [non_isolate] primary PF13354_PF00768 class Q1 (d 0.701-1.162): n=5, observed 0.8, expected 0.1486, p = 0.0005
+  [non_isolate] primary PF13354_PF00768 class Q2 (d 1.188-1.333): n=5, observed 0.6, expected 0.0894, p = 0.0036
+  [non_isolate] primary PF13354_PF00768 class Q3 (d 1.343-2.976): n=5, observed 0.8, expected 0.1285, p = 0.0005
+  [non_isolate] primary PF13354_PF00768 class Q4 (d 3.006-3.364): n=5, observed 1.0, expected 0.3041, p = 0.0005
+  [non_isolate] primary PF13354_PF00768 phylum all (d 0.100-3.364): n=22, observed 0.5909, expected 0.1346, p = 0.0001
+  [non_isolate] primary PF13354_PF00768 phylum Q1 (d 0.100-0.673): n=6, observed 0.6667, expected 0.1198, p = 0.0003
+  [non_isolate] primary PF13354_PF00768 phylum Q2 (d 0.701-1.192): n=5, observed 0.0, expected 0.0548, p = 1.0
+  [non_isolate] primary PF13354_PF00768 phylum Q3 (d 1.214-2.788): n=5, observed 0.6, expected 0.0646, p = 0.0003
+  [non_isolate] primary PF13354_PF00768 phylum Q4 (d 2.976-3.364): n=6, observed 1.0, expected 0.2744, p = 0.0001
+
+AU test tasks written: 12 (ancient_au_test_tasks.tsv)
+
+--- AU tests of deep viral clades (backbone, outgroup root) ---
+basal: bacterial ingroup forced to exclude the viral clade; host: viral clade forced sister to its host phylum
+deltaL = logL(ML tree) - logL(constrained tree); ml_tree_suboptimal = constrained tree more likely
+Tasks: 12, finished: 12, alternative rejected (p-AU < 0.05): 1, ml_tree_suboptimal: 3
+  BB-PF00144-VC001.basal (basal): done p-AU=0.329 deltaL=26.945
+  BB-PF00144-VC004.basal (basal): done p-AU=0.265 deltaL=41.4641
+  BB-PF00144-VC007.basal (basal): done p-AU=0.168 deltaL=49.7415
+  BB-PF00144-VC009.basal (basal): ml_tree_suboptimal p-AU=0.539 deltaL=-6.1837
+  BB-PF00144-VC013.basal (basal): done p-AU=0.215 deltaL=49.2513
+  BB-PF00144-VC014.basal (basal): ml_tree_suboptimal p-AU=0.522 deltaL=-4.5135
+  BB-PF00144-VC014.host (host:Pseudomonadota): done p-AU=0.0121 deltaL=119.8211
+  BB-PF00905-VC002.basal (basal): done p-AU=0.48 deltaL=2.315
+  BB-PF00905-VC006.basal (basal): done p-AU=0.227 deltaL=43.9514
+  BB-PF13354-VC001.basal (basal): ml_tree_suboptimal p-AU=0.593 deltaL=-11.8696
+  BB-PF00768-VC001.basal (basal): done p-AU=0.455 deltaL=5.8031
+  BB-PF00768-VC004.basal (basal): done p-AU=0.371 deltaL=22.3439

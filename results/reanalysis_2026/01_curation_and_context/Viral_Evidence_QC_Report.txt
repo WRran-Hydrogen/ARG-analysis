@@ -1,0 +1,2 @@
+Viral-evidence QC (results\reanalysis_2026\01_curation_and_context); manual exclusions: 4
+Final_Viral_SBL_Catalog.tsv: 4,592 rows {'pass': 4382, 'manual': 4, 'no_viral_gene': 205, 'host_region': 1}; cov65 & FIMO 1e-5 rows {'pass': 4018, 'manual': 4, 'no_viral_gene': 180, 'host_region': 1}; backup Final_Viral_SBL_Catalog.tsv.before_viral_qc

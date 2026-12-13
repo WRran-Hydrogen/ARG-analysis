@@ -1,0 +1,44 @@
+PF00905 catalytic nucleophile (SXXK, HMM match states 44-47) on PF00905.primary.rooted.treefile
+tips 1715 (1500 bacterial, 215 viral); nodes 1714; simmap 200 maps, seed 20261207
+
+tip states (NA = unscoreable motif window or viral-evidence QC failure)
+           
+              NA no_SxxK SxxK
+  Bacterial    1       0 1499
+  Viral       28      17  170
+
+SAMPLING LIMIT: 0 bacterial tips carry no_SxxK. The 105 bacterial nr85 representatives that do
+are absent from this tree, so a bacterial loss cannot be reconstructed here; see the donor tree.
+
+Mk model fit (root prior fitzjohn)
+ model    logLik npar      AIC   dAIC
+    ER -43.28041    1 88.56082 13.299
+   ARD -35.63070    2 75.26140  0.000
+best model: ARD
+Q (per unit branch length):
+         no_SxxK     SxxK
+no_SxxK -0.27427  0.27427
+SxxK     0.00120 -0.00120
+
+expected number of changes over the maps
+  SxxK -> no_SxxK : 1.10   (1.01 on branches with only viral tips below, 0.10 elsewhere)
+  no_SxxK -> SxxK : 2.52   (2.42 viral-only, 0.10 elsewhere)
+
+where the losses sit (branches with expected loss >= 0.5)
+  1 such branches; 0 lead to a single tip, 1 to a clade (sizes 28)
+  all of them have only viral tips below: TRUE
+  total expected loss on those branches: 0.98 of 1.10
+
+maximal all-viral clades that contain a no_SxxK tip
+ clade_node clade_size n_no_SxxK n_SxxK n_NA stem_node stem_post_SxxK
+       2164         28        17      2    9      2163           0.98
+ stem_post_no_SxxK crown_post_no_SxxK       phyla
+              0.02                  1 Uroviricota
+                                                                                                                                                                                                                                                                                                                                                                                                                                        clusters
+ PF00905_v85_00002,PF00905_v85_00003,PF00905_v85_00016,PF00905_v85_00017,PF00905_v85_00018,PF00905_v85_00019,PF00905_v85_00041,PF00905_v85_00042,PF00905_v85_00043,PF00905_v85_00048,PF00905_v85_00062,PF00905_v85_00065,PF00905_v85_00071,PF00905_v85_00082,PF00905_v85_00084,PF00905_v85_00111,PF00905_v85_00115,PF00905_v85_00117,PF00905_v85_00124,PF00905_v85_00132,PF00905_v85_00139,PF00905_v85_00175,PF00905_v85_00177,PF00905_v85_00206
+
+viral tips: state at the bacterial-viral junction vs the tip's own state
+         
+          changed_after_junction inherited undetermined
+  no_SxxK                     17         0            0
+  SxxK                         0       170            0

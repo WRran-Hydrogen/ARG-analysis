@@ -1,0 +1,12 @@
+group	n	struct_correct	seq_correct	median_same_qTM	median_other_qTM
+Archaeal_Pab87_type_peptidase	3	3	3	0.9668	0.8303
+Class_C_lactamase_AmpC	6	6	4	0.99745	0.78035
+DD_peptidase_LMM_PBP_R61_like	5	4	2	0.9808	0.8103
+D_aminopeptidase_D_stereospecific_amidase	4	2	0	0.92195	0.8345499999999999
+Eukaryotic_LACTB_lactamase_like	3	0	0	0.6296	0.7646
+Family_VIII_esterase_EstB_like	6	3	2	0.903	0.7778
+FmtA_like_teichoic_acid_esterase	2	0	1	0.8128	0.8567499999999999
+Fungal_polyglycine_hydrolase	2	2	2	0.9565	0.71515
+Fungal_statin_esterase_acyltransferase	3	3	3	0.9331	0.7866
+Nylon_oligomer_hydrolase_NylB	2	2	1	0.9085000000000001	0.8765000000000001
+Structure_backed_function_unassigned	2	0	0	0.71855	0.8219

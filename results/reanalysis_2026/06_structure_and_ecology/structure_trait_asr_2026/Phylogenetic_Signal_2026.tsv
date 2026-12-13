@@ -1,0 +1,6 @@
+trait	n_tips	n_states	state_counts	fitch_steps	null_mean	null_lo95	null_hi95	min_steps	max_steps	retention_index	p_fewer_steps
+struct_best6_class (viral tips with a model)	250	4	AmpC:49;DAP:5;Esterase_VIII:109;R61:87	38	112.7	104	121	3	141	0.746	1e-04
+Esterase_VIII vs other class (viral tips with a model)	250	2	Esterase_VIII:109;not_Esterase_VIII:141	18	81.5	73	89	1	109	0.843	1e-04
+motif2_state (same tips as the structure class)	246	3	no_Tyr:3;Yx_nonN:103;YxN:140	29	81.3	73	89	2	106	0.74	1e-04
+localisation (viral tips, Unresolved dropped)	385	5	Cytoplasmic_globular:235;Lipoprotein:15;Membrane_TM:7;Secreted_SPI:96;Signal_anchor:32	95	136.2	129	143	4	150	0.377	1e-04
+motif2_state (all viral tips)	382	3	no_Tyr:5;Yx_nonN:159;YxN:218	39	126.1	116	135	2	164	0.772	1e-04

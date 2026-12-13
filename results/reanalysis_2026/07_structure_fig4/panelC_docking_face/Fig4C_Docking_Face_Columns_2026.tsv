@@ -1,0 +1,319 @@
+hmm_col	n_models_interface	face	motif_role	ref_dist_ser_A	ser_codon_box_switch	shift	q
+1	0	False	Background	23.99	False		
+2	0	False	Background	25.86	False		
+3	0	False	Background	27.27	False		
+4	0	False	Background	23.82	False		
+5	0	False	Background	21.7	False		
+6	0	False	Background	24.69	False		
+7	0	False	Background	25.34	False		
+8	0	False	Background	21.65	False		
+9	0	False	Background	21.32	False	lower_in_test	0.002183
+10	0	False	Background	24.55	False		
+11	0	False	Background	23.79	False	lower_in_test	0.09258
+12	0	False	Background	20.34	False		
+13	0	False	Background	21.65	False		
+14	0	False	Background	19.19	False		
+15	0	False	Background	20.61	False	lower_in_test	0.02418
+16	0	False	Background	19.24	False		
+17	0	False	Background	17.53	False		
+18	0	False	Background	17.47	False		
+19	0	False	Background	17.88	False		
+20	0	False	Background	18.63	False		
+21	0	False	Background	20.28	False		
+22	0	False	Background	21.43	False	lower_in_test	0.01992
+23	0	False	Background	24.9	False		
+24	0	False	Background	27.8	False		
+25	0	False	Background	25.88	False		
+26	0	False	Background	25.28	False	lower_in_test	0.004509
+27	0	False	Background	22.54	False		
+28	0	False	Background	23.71	False	lower_in_test	0.0009691
+29	0	False	Background	22.26	False		
+30	0	False	Background	22.54	False		
+31	0	False	Background	21.98	False	lower_in_test	0.0406
+32	0	False	Background	22.58	False		
+33	0	False	Background		False		
+34	0	False	Background	23.27	False	higher_in_test	0.02904
+35	0	False	Background	22.67	False		
+36	0	False	Background	20.25	False		
+37	0	False	Background	22.46	False		
+38	0	False	Background	24.79	False		
+39	0	False	Background	27.15	False		
+40	0	False	Background	27.61	False		
+41	0	False	Background	27.83	False	higher_in_test	0.08826
+42	0	False	Background	25.55	False		
+43	0	False	Background	24.65	False		
+44	0	False	Background	21.55	False		
+45	0	False	Background	22.31	False	lower_in_test	0.003199
+46	0	False	Background	20.92	False		
+47	0	False	Background	20.52	False	lower_in_test	0.02148
+48	0	False	Background	18.56	False		
+49	0	False	Background	15.45	False	lower_in_test	0.09344
+50	0	False	Background	12.36	False		
+51	0	False	Background	9.291	False	lower_in_test	0.01373
+52	0	False	Background	6.223	False		
+53	0	False	Background	3.82	False	lower_in_test	0.02141
+54	0	False	Motif1_SXXK	0.0	True		
+55	0	False	Motif1_SXXK	3.838	False		
+56	0	False	Motif1_SXXK	4.789	False		
+57	0	False	Motif1_SXXK	5.534	False		
+58	0	False	Background	7.96	False		
+59	0	False	Background	9.783	False		
+60	0	False	Background	10.05	False		
+61	0	False	Background	11.46	False		
+62	0	False	Background	13.76	False		
+63	0	False	Background	14.89	False	lower_in_test	0.0139
+64	0	False	Background	15.67	False		
+65	0	False	Background	17.45	False		
+66	0	False	Background	19.5	False	higher_in_test	0.09881
+67	0	False	Background	20.51	False	higher_in_test	0.004641
+68	1	False	Background	21.77	False		
+69	2	True	Background	23.61	False		
+70	7	True	Background	25.34	False		
+71	8	True	Background	26.45	False	lower_in_test	0.007737
+72	8	True	Background	24.91	False	lower_in_test	0.002999
+73	7	True	Background	23.19	False		
+74	2	True	Background	23.54	False	lower_in_test	0.02892
+75	0	False	Background	21.33	False		
+76	0	False	Background	24.45	False		
+77	7	True	Background	24.92	False		
+78	0	False	Background	25.15	False		
+79	0	False	Background	22.65	False		
+80	3	True	Background	25.73	False		
+81	3	True	Background	26.58	False		
+82	1	False	Background	24.13	False		
+83	1	False	Background	24.37	False	higher_in_test	0.04116
+84	0	False	Background	27.95	False		
+85	0	False	Background	27.99	False	lower_in_test	0.07496
+86	0	False	Background	26.09	False		
+87	0	False	Background	29.49	False		
+88	0	False	Background	28.69	False		
+89	0	False	Background	30.27	False	lower_in_test	0.05964
+90	0	False	Background	27.17	False		
+91	0	False	Background	25.43	False		
+92	0	False	Background	28.02	False		
+93	0	False	Background	26.82	False		
+94	0	False	Background	23.08	False		
+95	0	False	Background	22.07	False		
+96	0	False	Background	19.34	False		
+97	0	False	Background	18.42	False		
+98	0	False	Background	18.0	False		
+99	0	False	Background	15.47	False		
+100	0	False	Background	13.44	False		
+101	0	False	Background	13.67	False		
+102	0	False	Background	13.75	False		
+103	0	False	Background	17.55	False		
+104	0	False	Background	18.94	False		
+105	0	False	Background	20.41	False		
+106	0	False	Background	18.37	False		
+107	0	False	Background	16.43	False		
+108	0	False	Background	14.96	False		
+109	0	False	Background	11.71	False	higher_in_test	0.04195
+110	0	False	Background	11.83	False		
+111	0	False	Background	14.2	False	lower_in_test	0.08931
+112	0	False	Background	17.23	False	lower_in_test	0.01458
+113	0	False	Background	18.14	False		
+114	0	False	Background	21.36	False		
+115	0	False	Background	19.9	False		
+116	0	False	Background	20.5	False		
+117	0	False	Background	21.98	False		
+118	0	False	Background	22.86	False		
+119	0	False	Background	25.54	False		
+120	0	False	Background		False		
+121	0	False	Background		False		
+122	0	False	Background		False	higher_in_test	0.03098
+123	0	False	Background		False		
+124	0	False	Background	23.51	False		
+125	0	False	Background	20.56	False		
+126	0	False	Background	23.17	False		
+127	0	False	Background	24.91	False		
+128	0	False	Background	21.82	False		
+129	0	False	Background	21.38	False		
+130	0	False	Background	25.16	False	lower_in_test	0.009919
+131	0	False	Background	25.72	False		
+132	0	False	Background	23.01	False		
+133	0	False	Background	24.74	False		
+134	0	False	Background	23.2	False	higher_in_test	0.0975
+135	0	False	Background	23.83	False		
+136	1	False	Background	24.12	False		
+137	0	False	Background	25.39	False		
+138	0	False	Background	23.1	False		
+139	0	False	Background	22.24	False		
+140	0	False	Background	23.12	False	lower_in_test	0.0009023
+141	0	False	Background	20.22	False		
+142	0	False	Background	16.53	False	lower_in_test	0.06172
+143	0	False	Background	14.5	False		
+144	0	False	Motif2_SDN_YAN_SXN	10.69	False		
+145	0	False	Motif2_SDN_YAN_SXN	10.16	False		
+146	0	False	Motif2_SDN_YAN_SXN	8.521	False		
+147	0	False	Background	12.24	False		
+148	0	False	Background	12.69	False	lower_in_test	0.05597
+149	0	False	Background	10.43	False		
+150	0	False	Background	10.67	False		
+151	0	False	Background	14.43	False		
+152	0	False	Background	14.34	False		
+153	0	False	Background	13.23	False		
+154	0	False	Background	15.71	False		
+155	0	False	Background	18.47	False		
+156	0	False	Background	18.1	False		
+157	2	True	Background	19.02	False		
+158	7	True	Background	22.16	False		
+159	8	True	Background	24.7	False		
+160	6	True	Background	23.97	False		
+161	4	True	Background	25.25	False		
+162	3	True	Background	22.76	False	lower_in_test	0.0007022
+163	0	False	Background	20.33	False		
+164	0	False	Background	16.66	False		
+165	0	False	Background	16.48	False	lower_in_test	0.01418
+166	0	False	Background	19.72	False		
+167	0	False	Background	19.02	False		
+168	0	False	Background	15.92	False		
+169	0	False	Background	18.1	False		
+170	0	False	Background	21.16	False	lower_in_test	0.006256
+171	0	False	Background	20.03	False		
+172	0	False	Background	17.39	False		
+173	0	False	Background	17.35	False		
+174	0	False	Background	21.16	False		
+175	0	False	Background	22.23	False		
+176	0	False	Background	20.21	False		
+177	0	False	Background	21.41	False	lower_in_test	0.0005965
+178	0	False	Background	18.08	False		
+179	0	False	Background	20.04	False	lower_in_test	0.007466
+180	0	False	Background	17.93	False		
+181	0	False	Background	14.58	False		
+182	0	False	Background	14.33	False		
+183	0	False	Background	12.95	False		
+184	0	False	Background	16.1	False		
+185	0	False	Background	17.49	False		
+186	0	False	Background	21.23	False		
+187	0	False	Background	23.85	False		
+188	0	False	Background	25.13	False		
+189	0	False	Background	21.94	False	lower_in_test	0.03946
+190	0	False	Background	21.53	False	lower_in_test	0.02402
+191	0	False	Background	23.58	False		
+192	0	False	Background	20.85	False	lower_in_test	0.007631
+193	0	False	Background	18.03	False		
+194	0	False	Background	17.81	False		
+195	0	False	Background	17.71	False	higher_in_test	0.03434
+196	0	False	Background	15.36	False		
+197	0	False	Background	17.44	False		
+198	0	False	Background		False		
+199	0	False	Background	17.27	False	lower_in_test	0.02828
+200	0	False	Background	20.98	False	lower_in_test	0.004911
+201	0	False	Background	23.17	False		
+202	0	False	Background	21.61	False	lower_in_test	0.0007005
+203	0	False	Background	19.96	False		
+204	0	False	Background	16.99	False	higher_in_test	0.09411
+205	0	False	Background	14.64	False		
+206	0	False	Background	12.1	False		
+207	0	False	Background	14.28	False		
+208	0	False	Background	14.66	False		
+209	0	False	Background	13.88	False		
+210	0	False	Background	14.62	False		
+211	0	False	Background	12.2	False	lower_in_test	0.06493
+212	0	False	Background	10.04	False	lower_in_test	0.09884
+213	0	False	Background	10.21	False		
+214	0	False	Background	9.254	False		
+215	0	False	Background	6.075	False		
+216	0	False	Background	4.824	False		
+217	0	False	Background		False		
+218	0	False	Background		False	lower_in_test	0.05552
+219	0	False	Background		False		
+220	0	False	Background	8.103	False		
+221	0	False	Background	8.744	False		
+222	0	False	Background	10.94	False		
+223	0	False	Background	12.89	False		
+224	0	False	Background	15.3	False		
+225	0	False	Background	15.94	False	lower_in_test	0.01445
+226	0	False	Background	18.54	False		
+227	0	False	Background	16.38	False		
+228	0	False	Background	13.7	False		
+229	0	False	Background	16.82	False	lower_in_test	0.05455
+230	0	False	Background	18.03	False	lower_in_test	0.02366
+231	0	False	Background	14.84	False		
+232	0	False	Background	15.15	False		
+233	0	False	Background	18.88	False		
+234	0	False	Background	18.73	False		
+235	0	False	Background	16.71	False	higher_in_test	0.001056
+236	0	False	Background	18.99	False		
+237	0	False	Background	22.14	False		
+238	0	False	Background	21.81	False	higher_in_test	0.005757
+239	0	False	Background	25.6	False		
+240	0	False	Background	25.71	False	higher_in_test	0.003961
+241	0	False	Background	23.9	False		
+242	0	False	Background	26.66	False		
+243	0	False	Background	25.29	False		
+244	0	False	Background	26.25	False		
+245	0	False	Background	23.71	False		
+246	0	False	Background	20.78	False	higher_in_test	0.0006175
+247	0	False	Background	22.24	False		
+248	0	False	Background	22.42	False		
+249	0	False	Background	19.0	False	higher_in_test	0.0007285
+250	0	False	Background	17.6	False		
+251	0	False	Background	19.92	False	higher_in_test	0.09652
+252	0	False	Background	18.83	False		
+253	0	False	Background	15.11	False	higher_in_test	0.05466
+254	0	False	Background	16.42	False		
+255	0	False	Background	18.96	False		
+256	0	False	Background	19.18	False		
+257	0	False	Background	19.45	False		
+258	0	False	Background	19.51	False		
+259	0	False	Background	20.6	False		
+260	0	False	Background	19.32	False		
+261	0	False	Background	21.55	False		
+262	0	False	Background	20.94	False		
+263	0	False	Background	17.55	False		
+264	0	False	Background	17.2	False		
+265	0	False	Background	14.63	False		
+266	0	False	Background	14.23	False		
+267	0	False	Background	12.37	False	higher_in_test	0.004577
+268	0	False	Background	15.4	False	higher_in_test	0.003341
+269	0	False	Background	18.33	False		
+270	0	False	Background	21.91	False		
+271	0	False	Background	23.17	False		
+272	0	False	Background	24.94	False		
+273	0	False	Background	23.05	False		
+274	0	False	Background	24.01	False		
+275	0	False	Background	21.89	False		
+276	0	False	Background	22.33	False		
+277	0	False	Background	20.76	False		
+278	0	False	Background	17.43	False		
+279	0	False	Background	17.4	False		
+280	0	False	Background	23.99	False	lower_in_test	0.01539
+281	0	False	Background	20.36	False		
+282	0	False	Background	17.82	False	lower_in_test	0.006427
+283	0	False	Background	14.58	False		
+284	0	False	Background	11.38	False		
+285	0	False	Motif3_KTG	7.715	False		
+286	0	False	Motif3_KTG	6.539	False	lower_in_test	0.05408
+287	0	False	Motif3_KTG	4.04	False		
+288	0	False	Background	11.63	False		
+289	0	False	Background	13.0	False		
+290	0	False	Background	10.66	False		
+291	0	False	Background	9.682	False	lower_in_test	0.003203
+292	0	False	Background	8.807	False		
+293	0	False	Background	9.431	False	lower_in_test	0.004507
+294	0	False	Background	10.96	False		
+295	0	False	Background	13.78	False		
+296	0	False	Background	16.75	False		
+297	0	False	Background	19.9	False	lower_in_test	0.0006082
+298	0	False	Background	21.44	False		
+299	0	False	Background	24.86	False		
+300	0	False	Background	25.14	False	lower_in_test	0.08694
+301	0	False	Background	23.47	False	lower_in_test	0.05416
+302	0	False	Background	21.81	False	lower_in_test	0.05724
+303	0	False	Background	18.21	False		
+304	0	False	Background	16.45	False		
+305	0	False	Background	13.96	False		
+306	0	False	Background	13.46	False		
+307	0	False	Background	12.44	False		
+308	0	False	Background	13.75	False	lower_in_test	6.769e-06
+309	0	False	Background	14.58	False		
+310	0	False	Background	14.51	False		
+311	0	False	Background	12.18	False	lower_in_test	0.0008235
+312	0	False	Background	14.29	False	lower_in_test	0.0009803
+313	0	False	Background	14.32	False	lower_in_test	0.006883
+314	0	False	Background	12.18	False		
+315	0	False	Background	15.51	False		
+316	0	False	Background	16.87	False	lower_in_test	0.01444
+317	0	False	Background	14.27	False		
+318	0	False	Background	14.99	False		

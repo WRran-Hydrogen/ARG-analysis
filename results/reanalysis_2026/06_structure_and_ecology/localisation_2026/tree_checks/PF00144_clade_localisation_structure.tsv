@@ -1,0 +1,8 @@
+clade	n_tips	n_viral	n_loc	n_struct	loc_Secreted_SPI	loc_Cytoplasmic_globular	struct_AmpC	loc_Signal_anchor	struct_Esterase_VIII	loc_Lipoprotein	loc_Unresolved	loc_Membrane_TM	struct_R61	struct_DAP
+Node1956	66	2	2	1	1.0	1	1	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+Node1935	136	13	13	7	4.0	8	6	1.0	1.0	0.0	0.0	0.0	0.0	0.0
+Node451	740	60	60	38	8.0	42	6	4.0	32.0	3.0	2.0	1.0	0.0	0.0
+Node11	203	118	118	75	51.0	56	6	4.0	69.0	7.0	0.0	0.0	0.0	0.0
+Node2207	489	165	165	91	24.0	107	10	23.0	3.0	5.0	1.0	5.0	74.0	4.0
+Node417	16	16	16	11	0.0	15	5	1.0	0.0	0.0	0.0	0.0	6.0	0.0
+Node1935_minus_1956	70	11	11	6	3.0	7	5	1.0	1.0	0.0	0.0	0.0	0.0	0.0

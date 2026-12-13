@@ -1,0 +1,63 @@
+Fold similarity and the PF00144 functional anchor groups (Foldseek 10-941cd33, exhaustive, e <= 10)
+References: 38 (32 AlphaFold anchors, 6 crystals) in 11 groups, cut to the PF00144 domain
+
+1 Leave-one-out: is the nearest other reference in the same group?
+  all references: structure 25/38
+  anchors only  : structure 20/32, sequence (v2 alignment identity) 18/32
+                                    group  n  struct_correct  seq_correct  median_same_qTM  median_other_qTM
+            Archaeal_Pab87_type_peptidase  3               3            3          0.96680           0.83030
+                   Class_C_lactamase_AmpC  6               6            4          0.99745           0.78035
+            DD_peptidase_LMM_PBP_R61_like  5               4            2          0.98080           0.81030
+D_aminopeptidase_D_stereospecific_amidase  4               2            0          0.92195           0.83455
+          Eukaryotic_LACTB_lactamase_like  3               0            0          0.62960           0.76460
+           Family_VIII_esterase_EstB_like  6               3            2          0.90300           0.77780
+         FmtA_like_teichoic_acid_esterase  2               0            1          0.81280           0.85675
+             Fungal_polyglycine_hydrolase  2               2            2          0.95650           0.71515
+   Fungal_statin_esterase_acyltransferase  3               3            3          0.93310           0.78660
+            Nylon_oligomer_hydrolase_NylB  2               2            1          0.90850           0.87650
+     Structure_backed_function_unassigned  2               0            0          0.71855           0.82190
+  structure misses (nearest group, its qTM, best same-group qTM):
+                                                      reference                        struct_nn_group  struct_nn_qTM  best_same_qTM
+                                         REF|Esterase_VIII|4IVK Fungal_statin_esterase_acyltransferase         0.8311         0.8289
+            ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P32959          Archaeal_Pab87_type_peptidase         0.8103         0.8102
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|Q9LCC8          DD_peptidase_LMM_PBP_R61_like         0.8420         0.8354
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|P94288          DD_peptidase_LMM_PBP_R61_like         0.9153         0.8477
+           ANCHOR|PF00144|Family_VIII_esterase_EstB_like|K4DIE4        Eukaryotic_LACTB_lactamase_like         0.8480         0.7703
+           ANCHOR|PF00144|Family_VIII_esterase_EstB_like|P71778        Eukaryotic_LACTB_lactamase_like         0.7632         0.7430
+         ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|O50608          Archaeal_Pab87_type_peptidase         0.8472         0.8343
+         ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|Q7A3Q5          Archaeal_Pab87_type_peptidase         0.8663         0.7913
+          ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|P83111       FmtA_like_teichoic_acid_esterase         0.6728         0.5509
+          ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q7KWX1       FmtA_like_teichoic_acid_esterase         0.7646         0.6776
+          ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q09621         Family_VIII_esterase_EstB_like         0.7978         0.6296
+     ANCHOR|PF00144|Structure_backed_function_unassigned|B6VTD5         Family_VIII_esterase_EstB_like         0.7976         0.7299
+     ANCHOR|PF00144|Structure_backed_function_unassigned|Q9HT32          Nylon_oligomer_hydrolase_NylB         0.8462         0.7072
+
+2 Viral PF00144 domains (uniform ESMFold models; 387 tips, 378 confident)
+  all (n = 387): Structure_backed_function_unassigned 90; DD_peptidase_LMM_PBP_R61_like 74; D_aminopeptidase_D_stereospecific_amidase 70; Family_VIII_esterase_EstB_like 44; Archaeal_Pab87_type_peptidase 42; Nylon_oligomer_hydrolase_NylB 18; FmtA_like_teichoic_acid_esterase 15; Eukaryotic_LACTB_lactamase_like 12; Fungal_statin_esterase_acyltransferase 11; Class_C_lactamase_AmpC 10; Fungal_polyglycine_hydrolase 1
+    median best qTM 0.796, median margin to next group 0.016; margin >= 0.05 in 32
+  confident (n = 378): Structure_backed_function_unassigned 89; DD_peptidase_LMM_PBP_R61_like 74; D_aminopeptidase_D_stereospecific_amidase 70; Archaeal_Pab87_type_peptidase 42; Family_VIII_esterase_EstB_like 40; Nylon_oligomer_hydrolase_NylB 18; FmtA_like_teichoic_acid_esterase 15; Eukaryotic_LACTB_lactamase_like 12; Class_C_lactamase_AmpC 10; Fungal_statin_esterase_acyltransferase 7; Fungal_polyglycine_hydrolase 1
+    median best qTM 0.797, median margin to next group 0.016; margin >= 0.05 in 32
+  confident NCLDV (n = 83): Structure_backed_function_unassigned 19; DD_peptidase_LMM_PBP_R61_like 13; Family_VIII_esterase_EstB_like 12; Archaeal_Pab87_type_peptidase 11; D_aminopeptidase_D_stereospecific_amidase 8; Nylon_oligomer_hydrolase_NylB 8; FmtA_like_teichoic_acid_esterase 6; Fungal_statin_esterase_acyltransferase 2; Eukaryotic_LACTB_lactamase_like 2; Class_C_lactamase_AmpC 2
+    median best qTM 0.775, median margin to next group 0.014; margin >= 0.05 in 2
+  confident phage/other (n = 295): Structure_backed_function_unassigned 70; D_aminopeptidase_D_stereospecific_amidase 62; DD_peptidase_LMM_PBP_R61_like 61; Archaeal_Pab87_type_peptidase 31; Family_VIII_esterase_EstB_like 28; Eukaryotic_LACTB_lactamase_like 10; Nylon_oligomer_hydrolase_NylB 10; FmtA_like_teichoic_acid_esterase 9; Class_C_lactamase_AmpC 8; Fungal_statin_esterase_acyltransferase 5; Fungal_polyglycine_hydrolase 1
+    median best qTM 0.802, median margin to next group 0.017; margin >= 0.05 in 30
+  best anchor group x best6_class (script 46), confident:
+best6_class                                AmpC  DAP  Esterase_VIII  R61
+best_group                                                              
+Archaeal_Pab87_type_peptidase                17    1             11   13
+Class_C_lactamase_AmpC                       10    0              0    0
+DD_peptidase_LMM_PBP_R61_like                 7    4              6   57
+D_aminopeptidase_D_stereospecific_amidase     2    1              3   64
+Eukaryotic_LACTB_lactamase_like               0    0              8    4
+Family_VIII_esterase_EstB_like                1    0             36    3
+FmtA_like_teichoic_acid_esterase              6    0              6    3
+Fungal_polyglycine_hydrolase                  0    0              1    0
+Fungal_statin_esterase_acyltransferase        0    0              7    0
+Nylon_oligomer_hydrolase_NylB                 1    0             17    0
+Structure_backed_function_unassigned          5    0             83    1
+  against the v2 anchor-tree assignment (structure group equal to, or one of, the v2 groups):
+ ncldv  v2_resolved   n  struct_group_equals_or_within_v2
+ False        False 139                               114
+ False         True 160                                41
+  True        False  21                                21
+  True         True  67                                17

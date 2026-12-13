@@ -1,0 +1,17 @@
+Ancient HGT step 1: host and bacterial lineages
+
+Viral catalog: 4,592 sequences on 4,524 IMG/VR UViGs
+IMG/VR tables:
+  IMGVR_all_Host_information-high_confidence.tsv: UViG='UVIG', host='Host taxonomy prediction', method='Prediction method'
+    rows read 5,576,197; host predictions for our UViGs 912
+
+Viral sequences with an IMG/VR host prediction: 920 / 4,592 (20.0%)
+  PF00144: 606/2105 with host phylum (116 from non-isolate methods); hydrolytic 0/1
+  PF00905: 125/1331 with host phylum (105 from non-isolate methods); hydrolytic 8/9
+  PF13354: 167/261 with host phylum (124 from non-isolate methods); hydrolytic 117/145
+  PF00768: 22/895 with host phylum (16 from non-isolate methods); hydrolytic 0/0
+Deepest rank on which all predictions of a UViG agree (sequences): genus=728, family=83, class=48, order=33, phylum=28
+Prediction methods (sequences): Isolate taxonomy=559, CRISPR spacer match=210, k-mer match=151
+Host phyla (sequences): Actinomycetota=482, Bacillota_A=149, Pseudomonadota=76, Bacteroidota=58, Bacillota=55, Bacillota_C=51, Cyanobacteriota=45, Chloroflexota=1, Chlamydiota=1, Patescibacteria=1, Halobacteriota=1
+
+Bacterial lineage sources: GTDB_reference_genome=37,239, GTDB-Tk_marine_MAG=2,496, NCBI_phylum_only=1,198, none=21

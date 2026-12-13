@@ -1,0 +1,108 @@
+PF00144 structure-set trees in /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/03_primary_trees/struct_3di_PF00144/trees: aa, tdi
+Taxa 312: 274 viral tips, 38 references (32 AlphaFold anchor models, 6 crystals)
+
+=== 1 Branch support (all taxa) ===
+ tree internal_branches median_UFBoot mean_UFBoot n_UFBoot_ge95
+   aa               309            80        74.2           100
+  tdi               309            77        73.5            79
+ share_UFBoot_ge95 n_alrt80_UFBoot95 share_alrt80_UFBoot95 tree_length
+             0.324               100                 0.324      332.87
+             0.256                79                 0.256      137.86
+
+=== 2 Topology on the 274 viral tips (supported = UFBoot >= 95; primary_pruned has no support values; v2_pruned carries the labels of the full v2 tree) ===
+         tree_x         tree_y normalised_RF x_supported_splits present_in_y
+            tdi             aa         0.631                 64           53
+ primary_pruned             aa         0.483                 NA           NA
+      v2_pruned             aa         0.476                 68           63
+             aa            tdi         0.631                 86           64
+ primary_pruned            tdi         0.679                 NA           NA
+      v2_pruned            tdi         0.694                 68           47
+             aa primary_pruned         0.483                 86           79
+            tdi primary_pruned         0.679                 64           50
+      v2_pruned primary_pruned         0.295                 68           66
+             aa      v2_pruned         0.476                 86           78
+            tdi      v2_pruned         0.694                 64           49
+ primary_pruned      v2_pruned         0.295                 NA           NA
+ share_present_in_y conflict_with_supported_y
+              0.828                         5
+                 NA                        NA
+              0.926                         1
+              0.744                         7
+                 NA                        NA
+              0.691                        10
+              0.919                        NA
+              0.781                        NA
+              0.971                        NA
+              0.907                         1
+              0.766                         5
+                 NA                        NA
+
+=== 3 Fitch steps of viral tip traits (fewer = more clustered) ===
+              trait n_tips n_states aa tdi primary_pruned v2_pruned null_mean
+ struct_best6_class    250        4 37  35             38        37     112.7
+       motif2_state    270        3 31  35             32        34      88.2
+       motif3_state    236        4 30  34             28        27     103.5
+       viral_phylum    242        3 31  35             29        28      64.9
+       localisation    272        5 70  70             71        70      95.0
+ null_tree max_steps
+        aa       141
+        aa       114
+        aa       126
+        aa        75
+        aa       104
+
+=== 4 Functional groups with >= 2 references: exact bipartition and its support ===
+Anchors only (viral tips + anchors; UFBoot of the exact bipartition, NA = not a clade):
+                                     group n_members  aa tdi v2_pruned
+             Archaeal_Pab87_type_peptidase         3 100 100       100
+                    Class_C_lactamase_AmpC         4  NA  NA        NA
+ D_aminopeptidase_D_stereospecific_amidase         3  NA  NA        NA
+             DD_peptidase_LMM_PBP_R61_like         4  NA  NA        NA
+           Eukaryotic_LACTB_lactamase_like         3  NA  NA        NA
+            Family_VIII_esterase_EstB_like         4  NA  NA        NA
+          FmtA_like_teichoic_acid_esterase         2  NA  NA        NA
+              Fungal_polyglycine_hydrolase         2 100 100       100
+    Fungal_statin_esterase_acyltransferase         3 100 100       100
+             Nylon_oligomer_hydrolase_NylB         2  NA  NA        NA
+      Structure_backed_function_unassigned         2  NA  NA        NA
+Groups that are a clade: aa 3/11, tdi 3/11, v2_pruned 3/11
+Same, all references (crystals in their anchor group): aa 3/11, tdi 3/11
+
+=== 5 Nearest reference by patristic distance vs Foldseek best6_class (tips with a class) ===
+ tree n_tips nearest_has_best6_class agree_with_best6 share NCLDV_n NCLDV_agree
+   aa    250                      95               39 0.156      73          20
+  tdi    250                     124               91 0.364      73          27
+Nearest-reference group per tree (all 274 viral tips):
+                                           
+                                            aa tdi
+  Archaeal_Pab87_type_peptidase             24  39
+  Class_C_lactamase_AmpC                     3  14
+  D_aminopeptidase_D_stereospecific_amidase 61   3
+  DD_peptidase_LMM_PBP_R61_like              8  90
+  Eukaryotic_LACTB_lactamase_like           10   2
+  Family_VIII_esterase_EstB_like            40  32
+  FmtA_like_teichoic_acid_esterase          52   5
+  Fungal_polyglycine_hydrolase               1   4
+  Fungal_statin_esterase_acyltransferase     2   3
+  Nylon_oligomer_hydrolase_NylB             41  60
+  Structure_backed_function_unassigned      32  22
+
+=== 6 Anchor-group assignment of the viral tips (root-free smallest side with >= 1 anchor; supported = UFBoot >= 95) ===
+          tree viral_tips resolved supported median_UFBoot NCLDV NCLDV_resolved
+            aa        274       86         5          40.0    73             11
+           tdi        274      149        17          56.0    73             42
+     v2_pruned        274      114         7          55.5    73             47
+ v2_full_table        274      164        22          68.0    73             55
+ NCLDV_supported NCLDV_median_UFBoot NCLDV_AmpC
+               0                  43          0
+               4                  57          0
+               0                  57          0
+               0                  65          0
+Agreement with the pruned v2 tree on tips resolved in both:
+          tree    versus both_resolved same_group
+            aa v2_pruned            53         42
+           tdi v2_pruned            64         26
+ v2_full_table v2_pruned           114        114
+NCLDV resolved on aa: Eukaryotic_LACTB_lactamase_like 1; Fungal_polyglycine_hydrolase 3; Nylon_oligomer_hydrolase_NylB 6; Structure_backed_function_unassigned 1
+NCLDV resolved on tdi: D_aminopeptidase_D_stereospecific_amidase 1; DD_peptidase_LMM_PBP_R61_like 4; Eukaryotic_LACTB_lactamase_like 2; Fungal_polyglycine_hydrolase 15; Nylon_oligomer_hydrolase_NylB 6; Structure_backed_function_unassigned 14
+NCLDV resolved on v2_pruned: Archaeal_Pab87_type_peptidase 1; Eukaryotic_LACTB_lactamase_like 1; FmtA_like_teichoic_acid_esterase 21; Fungal_polyglycine_hydrolase 3; Fungal_statin_esterase_acyltransferase 14; Nylon_oligomer_hydrolase_NylB 6; Structure_backed_function_unassigned 1

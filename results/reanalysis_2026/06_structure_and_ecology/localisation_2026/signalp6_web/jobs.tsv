@@ -1,0 +1,3 @@
+subset	jobid	organism	n_seqs	submitted_utc	fasta
+A	6B108864000C190F5207C066	Eukarya	224	2026-12-02T21:06:57Z	A_eukarya_NCLDV_first70aa.faa
+B	6B1088D4000C1993A3AD3593	Other	556	2026-12-02T21:08:36Z	B_other_pseudoPBP_hydrolytic_first70aa.faa

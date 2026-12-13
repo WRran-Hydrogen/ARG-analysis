@@ -1,0 +1,5 @@
+ncldv	v2_resolved	n	struct_group_equals_or_within_v2
+False	False	139	114
+False	True	160	41
+True	False	21	21
+True	True	67	17

@@ -1,0 +1,7379 @@
+##gff-version 3
+# sbl00001 Length: 286
+# sbl00001 Number of predicted TMRs: 0
+sbl00001	signal	1	16				
+sbl00001	outside	17	286				
+//
+# sbl00002 Length: 749
+# sbl00002 Number of predicted TMRs: 1
+sbl00002	inside	1	14				
+sbl00002	TMhelix	15	36				
+sbl00002	outside	37	749				
+//
+# sbl00003 Length: 286
+# sbl00003 Number of predicted TMRs: 0
+sbl00003	signal	1	16				
+sbl00003	outside	17	286				
+//
+# sbl00004 Length: 353
+# sbl00004 Number of predicted TMRs: 0
+sbl00004	signal	1	23				
+sbl00004	outside	24	353				
+//
+# sbl00005 Length: 357
+# sbl00005 Number of predicted TMRs: 0
+sbl00005	signal	1	21				
+sbl00005	outside	22	357				
+//
+# sbl00006 Length: 505
+# sbl00006 Number of predicted TMRs: 3
+sbl00006	signal	1	54				
+sbl00006	outside	55	409				
+sbl00006	TMhelix	410	434				
+sbl00006	inside	435	449				
+sbl00006	TMhelix	450	470				
+sbl00006	outside	471	480				
+sbl00006	TMhelix	481	501				
+sbl00006	inside	502	505				
+//
+# sbl00007 Length: 284
+# sbl00007 Number of predicted TMRs: 0
+sbl00007	signal	1	24				
+sbl00007	outside	25	284				
+//
+# sbl00008 Length: 291
+# sbl00008 Number of predicted TMRs: 0
+sbl00008	signal	1	28				
+sbl00008	outside	29	291				
+//
+# sbl00009 Length: 719
+# sbl00009 Number of predicted TMRs: 1
+sbl00009	inside	1	4				
+sbl00009	TMhelix	5	26				
+sbl00009	outside	27	719				
+//
+# sbl00010 Length: 337
+# sbl00010 Number of predicted TMRs: 0
+sbl00010	outside	1	337				
+//
+# sbl00011 Length: 926
+# sbl00011 Number of predicted TMRs: 1
+sbl00011	inside	1	27				
+sbl00011	TMhelix	28	48				
+sbl00011	outside	49	926				
+//
+# sbl00012 Length: 983
+# sbl00012 Number of predicted TMRs: 0
+sbl00012	outside	1	983				
+//
+# sbl00013 Length: 286
+# sbl00013 Number of predicted TMRs: 0
+sbl00013	signal	1	23				
+sbl00013	outside	24	286				
+//
+# sbl00014 Length: 297
+# sbl00014 Number of predicted TMRs: 0
+sbl00014	signal	1	21				
+sbl00014	outside	22	297				
+//
+# sbl00015 Length: 598
+# sbl00015 Number of predicted TMRs: 4
+sbl00015	outside	1	3				
+sbl00015	TMhelix	4	25				
+sbl00015	inside	26	40				
+sbl00015	TMhelix	41	54				
+sbl00015	outside	55	112				
+sbl00015	TMhelix	113	133				
+sbl00015	inside	134	326				
+sbl00015	TMhelix	327	336				
+sbl00015	outside	337	598				
+//
+# sbl00016 Length: 297
+# sbl00016 Number of predicted TMRs: 0
+sbl00016	signal	1	21				
+sbl00016	outside	22	297				
+//
+# sbl00017 Length: 292
+# sbl00017 Number of predicted TMRs: 0
+sbl00017	signal	1	36				
+sbl00017	outside	37	292				
+//
+# sbl00018 Length: 362
+# sbl00018 Number of predicted TMRs: 0
+sbl00018	signal	1	20				
+sbl00018	outside	21	362				
+//
+# sbl00019 Length: 285
+# sbl00019 Number of predicted TMRs: 0
+sbl00019	signal	1	23				
+sbl00019	outside	24	285				
+//
+# sbl00020 Length: 509
+# sbl00020 Number of predicted TMRs: 0
+sbl00020	outside	1	509				
+//
+# sbl00021 Length: 286
+# sbl00021 Number of predicted TMRs: 0
+sbl00021	signal	1	23				
+sbl00021	outside	24	286				
+//
+# sbl00022 Length: 292
+# sbl00022 Number of predicted TMRs: 0
+sbl00022	signal	1	36				
+sbl00022	outside	37	292				
+//
+# sbl00023 Length: 1392
+# sbl00023 Number of predicted TMRs: 0
+sbl00023	outside	1	1392				
+//
+# sbl00024 Length: 758
+# sbl00024 Number of predicted TMRs: 0
+sbl00024	outside	1	758				
+//
+# sbl00025 Length: 291
+# sbl00025 Number of predicted TMRs: 0
+sbl00025	signal	1	28				
+sbl00025	outside	29	291				
+//
+# sbl00026 Length: 674
+# sbl00026 Number of predicted TMRs: 0
+sbl00026	outside	1	674				
+//
+# sbl00027 Length: 286
+# sbl00027 Number of predicted TMRs: 0
+sbl00027	signal	1	23				
+sbl00027	outside	24	286				
+//
+# sbl00028 Length: 286
+# sbl00028 Number of predicted TMRs: 0
+sbl00028	signal	1	23				
+sbl00028	outside	24	286				
+//
+# sbl00029 Length: 391
+# sbl00029 Number of predicted TMRs: 0
+sbl00029	signal	1	32				
+sbl00029	outside	33	391				
+//
+# sbl00030 Length: 291
+# sbl00030 Number of predicted TMRs: 0
+sbl00030	signal	1	28				
+sbl00030	outside	29	291				
+//
+# sbl00031 Length: 657
+# sbl00031 Number of predicted TMRs: 1
+sbl00031	inside	1	12				
+sbl00031	TMhelix	13	33				
+sbl00031	outside	34	657				
+//
+# sbl00032 Length: 286
+# sbl00032 Number of predicted TMRs: 0
+sbl00032	signal	1	16				
+sbl00032	outside	17	286				
+//
+# sbl00033 Length: 286
+# sbl00033 Number of predicted TMRs: 0
+sbl00033	signal	1	16				
+sbl00033	outside	17	286				
+//
+# sbl00034 Length: 323
+# sbl00034 Number of predicted TMRs: 0
+sbl00034	signal	1	55				
+sbl00034	outside	56	323				
+//
+# sbl00035 Length: 651
+# sbl00035 Number of predicted TMRs: 0
+sbl00035	outside	1	651				
+//
+# sbl00036 Length: 946
+# sbl00036 Number of predicted TMRs: 0
+sbl00036	outside	1	946				
+//
+# sbl00037 Length: 496
+# sbl00037 Number of predicted TMRs: 0
+sbl00037	outside	1	496				
+//
+# sbl00038 Length: 501
+# sbl00038 Number of predicted TMRs: 0
+sbl00038	outside	1	501				
+//
+# sbl00039 Length: 324
+# sbl00039 Number of predicted TMRs: 0
+sbl00039	signal	1	51				
+sbl00039	outside	52	324				
+//
+# sbl00040 Length: 721
+# sbl00040 Number of predicted TMRs: 1
+sbl00040	inside	1	15				
+sbl00040	TMhelix	16	37				
+sbl00040	outside	38	721				
+//
+# sbl00041 Length: 724
+# sbl00041 Number of predicted TMRs: 1
+sbl00041	inside	1	71				
+sbl00041	TMhelix	72	92				
+sbl00041	outside	93	724				
+//
+# sbl00042 Length: 286
+# sbl00042 Number of predicted TMRs: 0
+sbl00042	signal	1	23				
+sbl00042	outside	24	286				
+//
+# sbl00043 Length: 286
+# sbl00043 Number of predicted TMRs: 0
+sbl00043	signal	1	16				
+sbl00043	outside	17	286				
+//
+# sbl00044 Length: 295
+# sbl00044 Number of predicted TMRs: 0
+sbl00044	signal	1	27				
+sbl00044	outside	28	295				
+//
+# sbl00045 Length: 293
+# sbl00045 Number of predicted TMRs: 0
+sbl00045	signal	1	21				
+sbl00045	outside	22	293				
+//
+# sbl00046 Length: 292
+# sbl00046 Number of predicted TMRs: 0
+sbl00046	signal	1	36				
+sbl00046	outside	37	292				
+//
+# sbl00047 Length: 352
+# sbl00047 Number of predicted TMRs: 0
+sbl00047	outside	1	352				
+//
+# sbl00048 Length: 691
+# sbl00048 Number of predicted TMRs: 0
+sbl00048	signal	1	25				
+sbl00048	outside	26	691				
+//
+# sbl00049 Length: 376
+# sbl00049 Number of predicted TMRs: 0
+sbl00049	outside	1	376				
+//
+# sbl00050 Length: 292
+# sbl00050 Number of predicted TMRs: 0
+sbl00050	signal	1	36				
+sbl00050	outside	37	292				
+//
+# sbl00051 Length: 226
+# sbl00051 Number of predicted TMRs: 0
+sbl00051	inside	1	226				
+//
+# sbl00052 Length: 327
+# sbl00052 Number of predicted TMRs: 0
+sbl00052	signal	1	28				
+sbl00052	outside	29	327				
+//
+# sbl00053 Length: 1289
+# sbl00053 Number of predicted TMRs: 0
+sbl00053	outside	1	1289				
+//
+# sbl00054 Length: 389
+# sbl00054 Number of predicted TMRs: 0
+sbl00054	inside	1	389				
+//
+# sbl00055 Length: 390
+# sbl00055 Number of predicted TMRs: 0
+sbl00055	signal	1	29				
+sbl00055	outside	30	390				
+//
+# sbl00056 Length: 291
+# sbl00056 Number of predicted TMRs: 0
+sbl00056	signal	1	28				
+sbl00056	outside	29	291				
+//
+# sbl00057 Length: 389
+# sbl00057 Number of predicted TMRs: 0
+sbl00057	signal	1	32				
+sbl00057	outside	33	389				
+//
+# sbl00058 Length: 411
+# sbl00058 Number of predicted TMRs: 0
+sbl00058	signal	1	20				
+sbl00058	outside	21	411				
+//
+# sbl00059 Length: 281
+# sbl00059 Number of predicted TMRs: 0
+sbl00059	signal	1	16				
+sbl00059	outside	17	281				
+//
+# sbl00060 Length: 407
+# sbl00060 Number of predicted TMRs: 0
+sbl00060	inside	1	407				
+//
+# sbl00061 Length: 402
+# sbl00061 Number of predicted TMRs: 0
+sbl00061	outside	1	402				
+//
+# sbl00062 Length: 502
+# sbl00062 Number of predicted TMRs: 0
+sbl00062	outside	1	502				
+//
+# sbl00063 Length: 285
+# sbl00063 Number of predicted TMRs: 0
+sbl00063	signal	1	23				
+sbl00063	outside	24	285				
+//
+# sbl00064 Length: 492
+# sbl00064 Number of predicted TMRs: 0
+sbl00064	outside	1	492				
+//
+# sbl00065 Length: 496
+# sbl00065 Number of predicted TMRs: 0
+sbl00065	outside	1	496				
+//
+# sbl00066 Length: 626
+# sbl00066 Number of predicted TMRs: 0
+sbl00066	outside	1	626				
+//
+# sbl00067 Length: 948
+# sbl00067 Number of predicted TMRs: 0
+sbl00067	outside	1	948				
+//
+# sbl00068 Length: 628
+# sbl00068 Number of predicted TMRs: 0
+sbl00068	outside	1	628				
+//
+# sbl00069 Length: 358
+# sbl00069 Number of predicted TMRs: 0
+sbl00069	outside	1	358				
+//
+# sbl00070 Length: 946
+# sbl00070 Number of predicted TMRs: 0
+sbl00070	outside	1	946				
+//
+# sbl00071 Length: 436
+# sbl00071 Number of predicted TMRs: 0
+sbl00071	outside	1	436				
+//
+# sbl00072 Length: 407
+# sbl00072 Number of predicted TMRs: 0
+sbl00072	signal	1	35				
+sbl00072	outside	36	407				
+//
+# sbl00073 Length: 629
+# sbl00073 Number of predicted TMRs: 0
+sbl00073	outside	1	629				
+//
+# sbl00074 Length: 327
+# sbl00074 Number of predicted TMRs: 0
+sbl00074	signal	1	28				
+sbl00074	outside	29	327				
+//
+# sbl00075 Length: 225
+# sbl00075 Number of predicted TMRs: 0
+sbl00075	outside	1	225				
+//
+# sbl00076 Length: 400
+# sbl00076 Number of predicted TMRs: 0
+sbl00076	signal	1	23				
+sbl00076	outside	24	400				
+//
+# sbl00077 Length: 482
+# sbl00077 Number of predicted TMRs: 0
+sbl00077	signal	1	30				
+sbl00077	outside	31	482				
+//
+# sbl00078 Length: 286
+# sbl00078 Number of predicted TMRs: 0
+sbl00078	signal	1	23				
+sbl00078	outside	24	286				
+//
+# sbl00079 Length: 276
+# sbl00079 Number of predicted TMRs: 0
+sbl00079	inside	1	276				
+//
+# sbl00080 Length: 437
+# sbl00080 Number of predicted TMRs: 0
+sbl00080	outside	1	437				
+//
+# sbl00081 Length: 286
+# sbl00081 Number of predicted TMRs: 0
+sbl00081	signal	1	23				
+sbl00081	outside	24	286				
+//
+# sbl00082 Length: 286
+# sbl00082 Number of predicted TMRs: 0
+sbl00082	signal	1	23				
+sbl00082	outside	24	286				
+//
+# sbl00083 Length: 286
+# sbl00083 Number of predicted TMRs: 0
+sbl00083	signal	1	23				
+sbl00083	outside	24	286				
+//
+# sbl00084 Length: 286
+# sbl00084 Number of predicted TMRs: 0
+sbl00084	signal	1	23				
+sbl00084	outside	24	286				
+//
+# sbl00085 Length: 980
+# sbl00085 Number of predicted TMRs: 1
+sbl00085	inside	1	74				
+sbl00085	TMhelix	75	93				
+sbl00085	outside	94	980				
+//
+# sbl00086 Length: 349
+# sbl00086 Number of predicted TMRs: 0
+sbl00086	signal	1	37				
+sbl00086	outside	38	349				
+//
+# sbl00087 Length: 335
+# sbl00087 Number of predicted TMRs: 0
+sbl00087	inside	1	335				
+//
+# sbl00088 Length: 413
+# sbl00088 Number of predicted TMRs: 0
+sbl00088	signal	1	10				
+sbl00088	outside	11	413				
+//
+# sbl00089 Length: 391
+# sbl00089 Number of predicted TMRs: 0
+sbl00089	inside	1	391				
+//
+# sbl00090 Length: 432
+# sbl00090 Number of predicted TMRs: 0
+sbl00090	outside	1	432				
+//
+# sbl00091 Length: 513
+# sbl00091 Number of predicted TMRs: 0
+sbl00091	outside	1	513				
+//
+# sbl00092 Length: 496
+# sbl00092 Number of predicted TMRs: 0
+sbl00092	outside	1	496				
+//
+# sbl00093 Length: 364
+# sbl00093 Number of predicted TMRs: 0
+sbl00093	signal	1	23				
+sbl00093	outside	24	364				
+//
+# sbl00094 Length: 300
+# sbl00094 Number of predicted TMRs: 0
+sbl00094	inside	1	300				
+//
+# sbl00095 Length: 259
+# sbl00095 Number of predicted TMRs: 0
+sbl00095	outside	1	259				
+//
+# sbl00096 Length: 389
+# sbl00096 Number of predicted TMRs: 0
+sbl00096	signal	1	51				
+sbl00096	outside	52	389				
+//
+# sbl00097 Length: 476
+# sbl00097 Number of predicted TMRs: 0
+sbl00097	signal	1	17				
+sbl00097	outside	18	476				
+//
+# sbl00098 Length: 732
+# sbl00098 Number of predicted TMRs: 0
+sbl00098	signal	1	28				
+sbl00098	outside	29	732				
+//
+# sbl00099 Length: 305
+# sbl00099 Number of predicted TMRs: 0
+sbl00099	signal	1	17				
+sbl00099	outside	18	305				
+//
+# sbl00100 Length: 293
+# sbl00100 Number of predicted TMRs: 0
+sbl00100	signal	1	21				
+sbl00100	outside	22	293				
+//
+# sbl00101 Length: 286
+# sbl00101 Number of predicted TMRs: 0
+sbl00101	signal	1	21				
+sbl00101	outside	22	286				
+//
+# sbl00102 Length: 286
+# sbl00102 Number of predicted TMRs: 0
+sbl00102	signal	1	23				
+sbl00102	outside	24	286				
+//
+# sbl00103 Length: 1373
+# sbl00103 Number of predicted TMRs: 0
+sbl00103	outside	1	1373				
+//
+# sbl00104 Length: 1934
+# sbl00104 Number of predicted TMRs: 0
+sbl00104	outside	1	1934				
+//
+# sbl00105 Length: 284
+# sbl00105 Number of predicted TMRs: 0
+sbl00105	signal	1	24				
+sbl00105	outside	25	284				
+//
+# sbl00106 Length: 286
+# sbl00106 Number of predicted TMRs: 0
+sbl00106	signal	1	23				
+sbl00106	outside	24	286				
+//
+# sbl00107 Length: 508
+# sbl00107 Number of predicted TMRs: 3
+sbl00107	signal	1	30				
+sbl00107	outside	31	394				
+sbl00107	TMhelix	395	417				
+sbl00107	inside	418	433				
+sbl00107	TMhelix	434	457				
+sbl00107	outside	458	471				
+sbl00107	TMhelix	472	492				
+sbl00107	inside	493	508				
+//
+# sbl00108 Length: 295
+# sbl00108 Number of predicted TMRs: 0
+sbl00108	outside	1	295				
+//
+# sbl00109 Length: 291
+# sbl00109 Number of predicted TMRs: 0
+sbl00109	signal	1	28				
+sbl00109	outside	29	291				
+//
+# sbl00110 Length: 291
+# sbl00110 Number of predicted TMRs: 0
+sbl00110	signal	1	28				
+sbl00110	outside	29	291				
+//
+# sbl00111 Length: 432
+# sbl00111 Number of predicted TMRs: 0
+sbl00111	signal	1	19				
+sbl00111	outside	20	432				
+//
+# sbl00112 Length: 286
+# sbl00112 Number of predicted TMRs: 0
+sbl00112	signal	1	16				
+sbl00112	outside	17	286				
+//
+# sbl00113 Length: 348
+# sbl00113 Number of predicted TMRs: 0
+sbl00113	signal	1	10				
+sbl00113	outside	11	348				
+//
+# sbl00114 Length: 388
+# sbl00114 Number of predicted TMRs: 0
+sbl00114	inside	1	388				
+//
+# sbl00115 Length: 286
+# sbl00115 Number of predicted TMRs: 0
+sbl00115	signal	1	16				
+sbl00115	outside	17	286				
+//
+# sbl00116 Length: 443
+# sbl00116 Number of predicted TMRs: 0
+sbl00116	inside	1	443				
+//
+# sbl00117 Length: 497
+# sbl00117 Number of predicted TMRs: 0
+sbl00117	outside	1	497				
+//
+# sbl00118 Length: 265
+# sbl00118 Number of predicted TMRs: 0
+sbl00118	signal	1	22				
+sbl00118	outside	23	265				
+//
+# sbl00119 Length: 265
+# sbl00119 Number of predicted TMRs: 0
+sbl00119	signal	1	22				
+sbl00119	outside	23	265				
+//
+# sbl00120 Length: 265
+# sbl00120 Number of predicted TMRs: 0
+sbl00120	signal	1	22				
+sbl00120	outside	23	265				
+//
+# sbl00121 Length: 286
+# sbl00121 Number of predicted TMRs: 0
+sbl00121	signal	1	16				
+sbl00121	outside	17	286				
+//
+# sbl00122 Length: 491
+# sbl00122 Number of predicted TMRs: 0
+sbl00122	signal	1	34				
+sbl00122	outside	35	491				
+//
+# sbl00123 Length: 321
+# sbl00123 Number of predicted TMRs: 0
+sbl00123	signal	1	26				
+sbl00123	outside	27	321				
+//
+# sbl00124 Length: 321
+# sbl00124 Number of predicted TMRs: 0
+sbl00124	signal	1	26				
+sbl00124	outside	27	321				
+//
+# sbl00125 Length: 403
+# sbl00125 Number of predicted TMRs: 0
+sbl00125	signal	1	25				
+sbl00125	outside	26	403				
+//
+# sbl00126 Length: 321
+# sbl00126 Number of predicted TMRs: 0
+sbl00126	signal	1	26				
+sbl00126	outside	27	321				
+//
+# sbl00127 Length: 321
+# sbl00127 Number of predicted TMRs: 0
+sbl00127	signal	1	26				
+sbl00127	outside	27	321				
+//
+# sbl00128 Length: 321
+# sbl00128 Number of predicted TMRs: 0
+sbl00128	signal	1	26				
+sbl00128	outside	27	321				
+//
+# sbl00129 Length: 298
+# sbl00129 Number of predicted TMRs: 0
+sbl00129	outside	1	298				
+//
+# sbl00130 Length: 276
+# sbl00130 Number of predicted TMRs: 0
+sbl00130	signal	1	19				
+sbl00130	outside	20	276				
+//
+# sbl00131 Length: 321
+# sbl00131 Number of predicted TMRs: 0
+sbl00131	signal	1	26				
+sbl00131	outside	27	321				
+//
+# sbl00132 Length: 262
+# sbl00132 Number of predicted TMRs: 0
+sbl00132	signal	1	10				
+sbl00132	outside	11	262				
+//
+# sbl00133 Length: 348
+# sbl00133 Number of predicted TMRs: 0
+sbl00133	signal	1	16				
+sbl00133	outside	17	348				
+//
+# sbl00134 Length: 321
+# sbl00134 Number of predicted TMRs: 0
+sbl00134	signal	1	26				
+sbl00134	outside	27	321				
+//
+# sbl00135 Length: 321
+# sbl00135 Number of predicted TMRs: 0
+sbl00135	signal	1	26				
+sbl00135	outside	27	321				
+//
+# sbl00136 Length: 321
+# sbl00136 Number of predicted TMRs: 0
+sbl00136	signal	1	26				
+sbl00136	outside	27	321				
+//
+# sbl00137 Length: 321
+# sbl00137 Number of predicted TMRs: 0
+sbl00137	signal	1	26				
+sbl00137	outside	27	321				
+//
+# sbl00138 Length: 1318
+# sbl00138 Number of predicted TMRs: 0
+sbl00138	outside	1	1318				
+//
+# sbl00139 Length: 946
+# sbl00139 Number of predicted TMRs: 0
+sbl00139	outside	1	946				
+//
+# sbl00140 Length: 626
+# sbl00140 Number of predicted TMRs: 0
+sbl00140	outside	1	626				
+//
+# sbl00141 Length: 940
+# sbl00141 Number of predicted TMRs: 0
+sbl00141	outside	1	940				
+//
+# sbl00142 Length: 286
+# sbl00142 Number of predicted TMRs: 0
+sbl00142	signal	1	21				
+sbl00142	outside	22	286				
+//
+# sbl00143 Length: 291
+# sbl00143 Number of predicted TMRs: 0
+sbl00143	signal	1	28				
+sbl00143	outside	29	291				
+//
+# sbl00144 Length: 404
+# sbl00144 Number of predicted TMRs: 0
+sbl00144	outside	1	404				
+//
+# sbl00145 Length: 944
+# sbl00145 Number of predicted TMRs: 0
+sbl00145	outside	1	944				
+//
+# sbl00146 Length: 936
+# sbl00146 Number of predicted TMRs: 0
+sbl00146	outside	1	936				
+//
+# sbl00147 Length: 496
+# sbl00147 Number of predicted TMRs: 0
+sbl00147	outside	1	496				
+//
+# sbl00148 Length: 657
+# sbl00148 Number of predicted TMRs: 0
+sbl00148	outside	1	657				
+//
+# sbl00149 Length: 286
+# sbl00149 Number of predicted TMRs: 0
+sbl00149	signal	1	23				
+sbl00149	outside	24	286				
+//
+# sbl00150 Length: 406
+# sbl00150 Number of predicted TMRs: 0
+sbl00150	signal	1	34				
+sbl00150	outside	35	406				
+//
+# sbl00151 Length: 358
+# sbl00151 Number of predicted TMRs: 0
+sbl00151	outside	1	358				
+//
+# sbl00152 Length: 406
+# sbl00152 Number of predicted TMRs: 0
+sbl00152	outside	1	406				
+//
+# sbl00153 Length: 698
+# sbl00153 Number of predicted TMRs: 0
+sbl00153	outside	1	698				
+//
+# sbl00154 Length: 2228
+# sbl00154 Number of predicted TMRs: 1
+sbl00154	inside	1	796				
+sbl00154	TMhelix	797	806				
+sbl00154	outside	807	2228				
+//
+# sbl00155 Length: 259
+# sbl00155 Number of predicted TMRs: 0
+sbl00155	signal	1	16				
+sbl00155	outside	17	259				
+//
+# sbl00156 Length: 357
+# sbl00156 Number of predicted TMRs: 0
+sbl00156	signal	1	16				
+sbl00156	outside	17	357				
+//
+# sbl00157 Length: 286
+# sbl00157 Number of predicted TMRs: 0
+sbl00157	signal	1	16				
+sbl00157	outside	17	286				
+//
+# sbl00158 Length: 298
+# sbl00158 Number of predicted TMRs: 0
+sbl00158	outside	1	298				
+//
+# sbl00159 Length: 286
+# sbl00159 Number of predicted TMRs: 0
+sbl00159	signal	1	16				
+sbl00159	outside	17	286				
+//
+# sbl00160 Length: 286
+# sbl00160 Number of predicted TMRs: 0
+sbl00160	signal	1	16				
+sbl00160	outside	17	286				
+//
+# sbl00161 Length: 286
+# sbl00161 Number of predicted TMRs: 0
+sbl00161	signal	1	16				
+sbl00161	outside	17	286				
+//
+# sbl00162 Length: 361
+# sbl00162 Number of predicted TMRs: 0
+sbl00162	signal	1	27				
+sbl00162	outside	28	361				
+//
+# sbl00163 Length: 284
+# sbl00163 Number of predicted TMRs: 0
+sbl00163	signal	1	16				
+sbl00163	outside	17	284				
+//
+# sbl00164 Length: 284
+# sbl00164 Number of predicted TMRs: 0
+sbl00164	signal	1	16				
+sbl00164	outside	17	284				
+//
+# sbl00165 Length: 258
+# sbl00165 Number of predicted TMRs: 0
+sbl00165	outside	1	258				
+//
+# sbl00166 Length: 286
+# sbl00166 Number of predicted TMRs: 0
+sbl00166	signal	1	16				
+sbl00166	outside	17	286				
+//
+# sbl00167 Length: 286
+# sbl00167 Number of predicted TMRs: 0
+sbl00167	signal	1	16				
+sbl00167	outside	17	286				
+//
+# sbl00168 Length: 230
+# sbl00168 Number of predicted TMRs: 0
+sbl00168	outside	1	230				
+//
+# sbl00169 Length: 258
+# sbl00169 Number of predicted TMRs: 0
+sbl00169	inside	1	258				
+//
+# sbl00170 Length: 286
+# sbl00170 Number of predicted TMRs: 0
+sbl00170	signal	1	16				
+sbl00170	outside	17	286				
+//
+# sbl00171 Length: 286
+# sbl00171 Number of predicted TMRs: 0
+sbl00171	signal	1	16				
+sbl00171	outside	17	286				
+//
+# sbl00172 Length: 357
+# sbl00172 Number of predicted TMRs: 0
+sbl00172	signal	1	17				
+sbl00172	outside	18	357				
+//
+# sbl00173 Length: 432
+# sbl00173 Number of predicted TMRs: 0
+sbl00173	inside	1	432				
+//
+# sbl00174 Length: 437
+# sbl00174 Number of predicted TMRs: 0
+sbl00174	inside	1	437				
+//
+# sbl00175 Length: 232
+# sbl00175 Number of predicted TMRs: 0
+sbl00175	signal	1	14				
+sbl00175	outside	15	232				
+//
+# sbl00176 Length: 349
+# sbl00176 Number of predicted TMRs: 0
+sbl00176	signal	1	36				
+sbl00176	outside	37	349				
+//
+# sbl00177 Length: 383
+# sbl00177 Number of predicted TMRs: 0
+sbl00177	signal	1	25				
+sbl00177	outside	26	383				
+//
+# sbl00178 Length: 424
+# sbl00178 Number of predicted TMRs: 1
+sbl00178	inside	1	18				
+sbl00178	TMhelix	19	39				
+sbl00178	outside	40	424				
+//
+# sbl00179 Length: 421
+# sbl00179 Number of predicted TMRs: 1
+sbl00179	inside	1	20				
+sbl00179	TMhelix	21	37				
+sbl00179	outside	38	421				
+//
+# sbl00180 Length: 818
+# sbl00180 Number of predicted TMRs: 1
+sbl00180	inside	1	32				
+sbl00180	TMhelix	33	52				
+sbl00180	outside	53	818				
+//
+# sbl00181 Length: 258
+# sbl00181 Number of predicted TMRs: 0
+sbl00181	signal	1	18				
+sbl00181	outside	19	258				
+//
+# sbl00182 Length: 286
+# sbl00182 Number of predicted TMRs: 0
+sbl00182	signal	1	16				
+sbl00182	outside	17	286				
+//
+# sbl00183 Length: 752
+# sbl00183 Number of predicted TMRs: 1
+sbl00183	inside	1	32				
+sbl00183	TMhelix	33	56				
+sbl00183	outside	57	752				
+//
+# sbl00184 Length: 887
+# sbl00184 Number of predicted TMRs: 1
+sbl00184	inside	1	22				
+sbl00184	TMhelix	23	43				
+sbl00184	outside	44	887				
+//
+# sbl00185 Length: 946
+# sbl00185 Number of predicted TMRs: 1
+sbl00185	inside	1	22				
+sbl00185	TMhelix	23	43				
+sbl00185	outside	44	946				
+//
+# sbl00186 Length: 743
+# sbl00186 Number of predicted TMRs: 0
+sbl00186	signal	1	35				
+sbl00186	outside	36	743				
+//
+# sbl00187 Length: 609
+# sbl00187 Number of predicted TMRs: 0
+sbl00187	signal	1	16				
+sbl00187	outside	17	609				
+//
+# sbl00188 Length: 423
+# sbl00188 Number of predicted TMRs: 0
+sbl00188	inside	1	423				
+//
+# sbl00189 Length: 354
+# sbl00189 Number of predicted TMRs: 0
+sbl00189	outside	1	354				
+//
+# sbl00190 Length: 504
+# sbl00190 Number of predicted TMRs: 0
+sbl00190	inside	1	504				
+//
+# sbl00191 Length: 340
+# sbl00191 Number of predicted TMRs: 0
+sbl00191	outside	1	340				
+//
+# sbl00192 Length: 424
+# sbl00192 Number of predicted TMRs: 1
+sbl00192	inside	1	18				
+sbl00192	TMhelix	19	39				
+sbl00192	outside	40	424				
+//
+# sbl00193 Length: 247
+# sbl00193 Number of predicted TMRs: 0
+sbl00193	signal	1	18				
+sbl00193	outside	19	247				
+//
+# sbl00194 Length: 3414
+# sbl00194 Number of predicted TMRs: 1
+sbl00194	inside	1	1136				
+sbl00194	TMhelix	1137	1146				
+sbl00194	outside	1147	3414				
+//
+# sbl00195 Length: 655
+# sbl00195 Number of predicted TMRs: 4
+sbl00195	signal	1	36				
+sbl00195	outside	37	516				
+sbl00195	TMhelix	517	539				
+sbl00195	inside	540	553				
+sbl00195	TMhelix	554	576				
+sbl00195	outside	577	589				
+sbl00195	TMhelix	590	615				
+sbl00195	inside	616	627				
+sbl00195	TMhelix	628	647				
+sbl00195	outside	648	655				
+//
+# sbl00196 Length: 218
+# sbl00196 Number of predicted TMRs: 0
+sbl00196	outside	1	218				
+//
+# sbl00197 Length: 383
+# sbl00197 Number of predicted TMRs: 0
+sbl00197	inside	1	383				
+//
+# sbl00198 Length: 402
+# sbl00198 Number of predicted TMRs: 0
+sbl00198	signal	1	24				
+sbl00198	outside	25	402				
+//
+# sbl00199 Length: 1194
+# sbl00199 Number of predicted TMRs: 1
+sbl00199	inside	1	273				
+sbl00199	TMhelix	274	283				
+sbl00199	outside	284	1194				
+//
+# sbl00200 Length: 292
+# sbl00200 Number of predicted TMRs: 0
+sbl00200	outside	1	292				
+//
+# sbl00201 Length: 383
+# sbl00201 Number of predicted TMRs: 0
+sbl00201	inside	1	383				
+//
+# sbl00202 Length: 383
+# sbl00202 Number of predicted TMRs: 0
+sbl00202	inside	1	383				
+//
+# sbl00203 Length: 394
+# sbl00203 Number of predicted TMRs: 0
+sbl00203	signal	1	10				
+sbl00203	outside	11	394				
+//
+# sbl00204 Length: 259
+# sbl00204 Number of predicted TMRs: 0
+sbl00204	signal	1	17				
+sbl00204	outside	18	259				
+//
+# sbl00205 Length: 796
+# sbl00205 Number of predicted TMRs: 1
+sbl00205	inside	1	24				
+sbl00205	TMhelix	25	44				
+sbl00205	outside	45	796				
+//
+# sbl00206 Length: 380
+# sbl00206 Number of predicted TMRs: 0
+sbl00206	signal	1	27				
+sbl00206	outside	28	380				
+//
+# sbl00207 Length: 349
+# sbl00207 Number of predicted TMRs: 0
+sbl00207	inside	1	349				
+//
+# sbl00208 Length: 602
+# sbl00208 Number of predicted TMRs: 0
+sbl00208	inside	1	602				
+//
+# sbl00209 Length: 352
+# sbl00209 Number of predicted TMRs: 0
+sbl00209	outside	1	352				
+//
+# sbl00210 Length: 770
+# sbl00210 Number of predicted TMRs: 1
+sbl00210	inside	1	7				
+sbl00210	TMhelix	8	26				
+sbl00210	outside	27	770				
+//
+# sbl00211 Length: 237
+# sbl00211 Number of predicted TMRs: 0
+sbl00211	signal	1	18				
+sbl00211	outside	19	237				
+//
+# sbl00212 Length: 428
+# sbl00212 Number of predicted TMRs: 0
+sbl00212	signal	1	27				
+sbl00212	outside	28	428				
+//
+# sbl00213 Length: 284
+# sbl00213 Number of predicted TMRs: 0
+sbl00213	signal	1	16				
+sbl00213	outside	17	284				
+//
+# sbl00214 Length: 654
+# sbl00214 Number of predicted TMRs: 0
+sbl00214	outside	1	654				
+//
+# sbl00215 Length: 489
+# sbl00215 Number of predicted TMRs: 0
+sbl00215	inside	1	489				
+//
+# sbl00216 Length: 264
+# sbl00216 Number of predicted TMRs: 0
+sbl00216	signal	1	25				
+sbl00216	outside	26	264				
+//
+# sbl00217 Length: 379
+# sbl00217 Number of predicted TMRs: 0
+sbl00217	signal	1	17				
+sbl00217	outside	18	379				
+//
+# sbl00218 Length: 252
+# sbl00218 Number of predicted TMRs: 0
+sbl00218	signal	1	16				
+sbl00218	outside	17	252				
+//
+# sbl00219 Length: 306
+# sbl00219 Number of predicted TMRs: 0
+sbl00219	signal	1	12				
+sbl00219	outside	13	306				
+//
+# sbl00220 Length: 335
+# sbl00220 Number of predicted TMRs: 0
+sbl00220	inside	1	335				
+//
+# sbl00221 Length: 271
+# sbl00221 Number of predicted TMRs: 0
+sbl00221	signal	1	56				
+sbl00221	outside	57	271				
+//
+# sbl00222 Length: 248
+# sbl00222 Number of predicted TMRs: 0
+sbl00222	signal	1	17				
+sbl00222	outside	18	248				
+//
+# sbl00223 Length: 1538
+# sbl00223 Number of predicted TMRs: 0
+sbl00223	outside	1	1538				
+//
+# sbl00224 Length: 366
+# sbl00224 Number of predicted TMRs: 0
+sbl00224	signal	1	20				
+sbl00224	outside	21	366				
+//
+# sbl00225 Length: 313
+# sbl00225 Number of predicted TMRs: 0
+sbl00225	outside	1	313				
+//
+# sbl00226 Length: 526
+# sbl00226 Number of predicted TMRs: 0
+sbl00226	outside	1	526				
+//
+# sbl00227 Length: 247
+# sbl00227 Number of predicted TMRs: 0
+sbl00227	signal	1	18				
+sbl00227	outside	19	247				
+//
+# sbl00228 Length: 361
+# sbl00228 Number of predicted TMRs: 0
+sbl00228	signal	1	21				
+sbl00228	outside	22	361				
+//
+# sbl00229 Length: 361
+# sbl00229 Number of predicted TMRs: 0
+sbl00229	signal	1	21				
+sbl00229	outside	22	361				
+//
+# sbl00230 Length: 361
+# sbl00230 Number of predicted TMRs: 0
+sbl00230	signal	1	21				
+sbl00230	outside	22	361				
+//
+# sbl00231 Length: 361
+# sbl00231 Number of predicted TMRs: 0
+sbl00231	signal	1	21				
+sbl00231	outside	22	361				
+//
+# sbl00232 Length: 361
+# sbl00232 Number of predicted TMRs: 0
+sbl00232	signal	1	21				
+sbl00232	outside	22	361				
+//
+# sbl00233 Length: 361
+# sbl00233 Number of predicted TMRs: 0
+sbl00233	signal	1	21				
+sbl00233	outside	22	361				
+//
+# sbl00234 Length: 361
+# sbl00234 Number of predicted TMRs: 0
+sbl00234	signal	1	21				
+sbl00234	outside	22	361				
+//
+# sbl00235 Length: 361
+# sbl00235 Number of predicted TMRs: 0
+sbl00235	signal	1	21				
+sbl00235	outside	22	361				
+//
+# sbl00236 Length: 361
+# sbl00236 Number of predicted TMRs: 0
+sbl00236	signal	1	21				
+sbl00236	outside	22	361				
+//
+# sbl00237 Length: 361
+# sbl00237 Number of predicted TMRs: 0
+sbl00237	signal	1	21				
+sbl00237	outside	22	361				
+//
+# sbl00238 Length: 920
+# sbl00238 Number of predicted TMRs: 3
+sbl00238	inside	1	40				
+sbl00238	TMhelix	41	56				
+sbl00238	outside	57	59				
+sbl00238	TMhelix	60	77				
+sbl00238	inside	78	95				
+sbl00238	TMhelix	96	116				
+sbl00238	outside	117	920				
+//
+# sbl00239 Length: 361
+# sbl00239 Number of predicted TMRs: 0
+sbl00239	signal	1	21				
+sbl00239	outside	22	361				
+//
+# sbl00240 Length: 361
+# sbl00240 Number of predicted TMRs: 0
+sbl00240	signal	1	21				
+sbl00240	outside	22	361				
+//
+# sbl00241 Length: 361
+# sbl00241 Number of predicted TMRs: 0
+sbl00241	signal	1	21				
+sbl00241	outside	22	361				
+//
+# sbl00242 Length: 361
+# sbl00242 Number of predicted TMRs: 0
+sbl00242	signal	1	21				
+sbl00242	outside	22	361				
+//
+# sbl00243 Length: 361
+# sbl00243 Number of predicted TMRs: 0
+sbl00243	signal	1	21				
+sbl00243	outside	22	361				
+//
+# sbl00244 Length: 361
+# sbl00244 Number of predicted TMRs: 0
+sbl00244	signal	1	21				
+sbl00244	outside	22	361				
+//
+# sbl00245 Length: 361
+# sbl00245 Number of predicted TMRs: 0
+sbl00245	signal	1	21				
+sbl00245	outside	22	361				
+//
+# sbl00246 Length: 361
+# sbl00246 Number of predicted TMRs: 0
+sbl00246	signal	1	21				
+sbl00246	outside	22	361				
+//
+# sbl00247 Length: 361
+# sbl00247 Number of predicted TMRs: 0
+sbl00247	signal	1	21				
+sbl00247	outside	22	361				
+//
+# sbl00248 Length: 335
+# sbl00248 Number of predicted TMRs: 0
+sbl00248	inside	1	335				
+//
+# sbl00249 Length: 361
+# sbl00249 Number of predicted TMRs: 0
+sbl00249	signal	1	21				
+sbl00249	outside	22	361				
+//
+# sbl00250 Length: 321
+# sbl00250 Number of predicted TMRs: 0
+sbl00250	signal	1	27				
+sbl00250	outside	28	321				
+//
+# sbl00251 Length: 346
+# sbl00251 Number of predicted TMRs: 0
+sbl00251	signal	1	10				
+sbl00251	outside	11	346				
+//
+# sbl00252 Length: 321
+# sbl00252 Number of predicted TMRs: 0
+sbl00252	signal	1	27				
+sbl00252	outside	28	321				
+//
+# sbl00253 Length: 286
+# sbl00253 Number of predicted TMRs: 0
+sbl00253	signal	1	16				
+sbl00253	outside	17	286				
+//
+# sbl00254 Length: 286
+# sbl00254 Number of predicted TMRs: 0
+sbl00254	signal	1	16				
+sbl00254	outside	17	286				
+//
+# sbl00255 Length: 946
+# sbl00255 Number of predicted TMRs: 1
+sbl00255	inside	1	24				
+sbl00255	TMhelix	25	45				
+sbl00255	outside	46	946				
+//
+# sbl00256 Length: 769
+# sbl00256 Number of predicted TMRs: 1
+sbl00256	inside	1	40				
+sbl00256	TMhelix	41	61				
+sbl00256	outside	62	769				
+//
+# sbl00257 Length: 741
+# sbl00257 Number of predicted TMRs: 1
+sbl00257	inside	1	19				
+sbl00257	TMhelix	20	40				
+sbl00257	outside	41	741				
+//
+# sbl00258 Length: 360
+# sbl00258 Number of predicted TMRs: 0
+sbl00258	outside	1	360				
+//
+# sbl00259 Length: 764
+# sbl00259 Number of predicted TMRs: 1
+sbl00259	inside	1	32				
+sbl00259	TMhelix	33	56				
+sbl00259	outside	57	764				
+//
+# sbl00260 Length: 321
+# sbl00260 Number of predicted TMRs: 0
+sbl00260	signal	1	27				
+sbl00260	outside	28	321				
+//
+# sbl00261 Length: 743
+# sbl00261 Number of predicted TMRs: 1
+sbl00261	inside	1	13				
+sbl00261	TMhelix	14	36				
+sbl00261	outside	37	743				
+//
+# sbl00262 Length: 473
+# sbl00262 Number of predicted TMRs: 1
+sbl00262	inside	1	9				
+sbl00262	TMhelix	10	30				
+sbl00262	outside	31	473				
+//
+# sbl00263 Length: 727
+# sbl00263 Number of predicted TMRs: 1
+sbl00263	inside	1	14				
+sbl00263	TMhelix	15	35				
+sbl00263	outside	36	727				
+//
+# sbl00264 Length: 294
+# sbl00264 Number of predicted TMRs: 0
+sbl00264	signal	1	17				
+sbl00264	outside	18	294				
+//
+# sbl00265 Length: 269
+# sbl00265 Number of predicted TMRs: 0
+sbl00265	signal	1	17				
+sbl00265	outside	18	269				
+//
+# sbl00266 Length: 244
+# sbl00266 Number of predicted TMRs: 0
+sbl00266	outside	1	244				
+//
+# sbl00267 Length: 359
+# sbl00267 Number of predicted TMRs: 0
+sbl00267	signal	1	17				
+sbl00267	outside	18	359				
+//
+# sbl00268 Length: 321
+# sbl00268 Number of predicted TMRs: 0
+sbl00268	signal	1	26				
+sbl00268	outside	27	321				
+//
+# sbl00269 Length: 286
+# sbl00269 Number of predicted TMRs: 0
+sbl00269	signal	1	16				
+sbl00269	outside	17	286				
+//
+# sbl00270 Length: 356
+# sbl00270 Number of predicted TMRs: 0
+sbl00270	signal	1	16				
+sbl00270	outside	17	356				
+//
+# sbl00271 Length: 286
+# sbl00271 Number of predicted TMRs: 0
+sbl00271	signal	1	16				
+sbl00271	outside	17	286				
+//
+# sbl00272 Length: 377
+# sbl00272 Number of predicted TMRs: 0
+sbl00272	inside	1	377				
+//
+# sbl00273 Length: 392
+# sbl00273 Number of predicted TMRs: 0
+sbl00273	outside	1	392				
+//
+# sbl00274 Length: 442
+# sbl00274 Number of predicted TMRs: 0
+sbl00274	signal	1	19				
+sbl00274	outside	20	442				
+//
+# sbl00275 Length: 383
+# sbl00275 Number of predicted TMRs: 0
+sbl00275	signal	1	22				
+sbl00275	outside	23	383				
+//
+# sbl00276 Length: 506
+# sbl00276 Number of predicted TMRs: 0
+sbl00276	signal	1	52				
+sbl00276	outside	53	506				
+//
+# sbl00277 Length: 358
+# sbl00277 Number of predicted TMRs: 0
+sbl00277	signal	1	16				
+sbl00277	outside	17	358				
+//
+# sbl00278 Length: 338
+# sbl00278 Number of predicted TMRs: 0
+sbl00278	signal	1	17				
+sbl00278	outside	18	338				
+//
+# sbl00279 Length: 366
+# sbl00279 Number of predicted TMRs: 0
+sbl00279	signal	1	19				
+sbl00279	outside	20	366				
+//
+# sbl00280 Length: 349
+# sbl00280 Number of predicted TMRs: 0
+sbl00280	signal	1	32				
+sbl00280	outside	33	349				
+//
+# sbl00281 Length: 239
+# sbl00281 Number of predicted TMRs: 0
+sbl00281	signal	1	20				
+sbl00281	outside	21	239				
+//
+# sbl00282 Length: 923
+# sbl00282 Number of predicted TMRs: 0
+sbl00282	outside	1	923				
+//
+# sbl00283 Length: 359
+# sbl00283 Number of predicted TMRs: 0
+sbl00283	signal	1	19				
+sbl00283	outside	20	359				
+//
+# sbl00284 Length: 392
+# sbl00284 Number of predicted TMRs: 0
+sbl00284	signal	1	27				
+sbl00284	outside	28	392				
+//
+# sbl00285 Length: 286
+# sbl00285 Number of predicted TMRs: 0
+sbl00285	signal	1	16				
+sbl00285	outside	17	286				
+//
+# sbl00286 Length: 286
+# sbl00286 Number of predicted TMRs: 0
+sbl00286	signal	1	16				
+sbl00286	outside	17	286				
+//
+# sbl00287 Length: 346
+# sbl00287 Number of predicted TMRs: 0
+sbl00287	signal	1	10				
+sbl00287	outside	11	346				
+//
+# sbl00288 Length: 780
+# sbl00288 Number of predicted TMRs: 1
+sbl00288	inside	1	40				
+sbl00288	TMhelix	41	62				
+sbl00288	outside	63	780				
+//
+# sbl00289 Length: 953
+# sbl00289 Number of predicted TMRs: 1
+sbl00289	inside	1	42				
+sbl00289	TMhelix	43	65				
+sbl00289	outside	66	953				
+//
+# sbl00290 Length: 321
+# sbl00290 Number of predicted TMRs: 0
+sbl00290	signal	1	26				
+sbl00290	outside	27	321				
+//
+# sbl00291 Length: 357
+# sbl00291 Number of predicted TMRs: 0
+sbl00291	outside	1	357				
+//
+# sbl00292 Length: 663
+# sbl00292 Number of predicted TMRs: 1
+sbl00292	inside	1	423				
+sbl00292	TMhelix	424	433				
+sbl00292	outside	434	663				
+//
+# sbl00293 Length: 836
+# sbl00293 Number of predicted TMRs: 1
+sbl00293	inside	1	19				
+sbl00293	TMhelix	20	41				
+sbl00293	outside	42	836				
+//
+# sbl00294 Length: 944
+# sbl00294 Number of predicted TMRs: 0
+sbl00294	inside	1	944				
+//
+# sbl00295 Length: 401
+# sbl00295 Number of predicted TMRs: 0
+sbl00295	outside	1	401				
+//
+# sbl00296 Length: 359
+# sbl00296 Number of predicted TMRs: 0
+sbl00296	signal	1	17				
+sbl00296	outside	18	359				
+//
+# sbl00297 Length: 321
+# sbl00297 Number of predicted TMRs: 0
+sbl00297	signal	1	26				
+sbl00297	outside	27	321				
+//
+# sbl00298 Length: 329
+# sbl00298 Number of predicted TMRs: 0
+sbl00298	signal	1	17				
+sbl00298	outside	18	329				
+//
+# sbl00299 Length: 309
+# sbl00299 Number of predicted TMRs: 0
+sbl00299	signal	1	17				
+sbl00299	outside	18	309				
+//
+# sbl00300 Length: 359
+# sbl00300 Number of predicted TMRs: 0
+sbl00300	signal	1	17				
+sbl00300	outside	18	359				
+//
+# sbl00301 Length: 289
+# sbl00301 Number of predicted TMRs: 0
+sbl00301	signal	1	16				
+sbl00301	outside	17	289				
+//
+# sbl00302 Length: 358
+# sbl00302 Number of predicted TMRs: 0
+sbl00302	signal	1	16				
+sbl00302	outside	17	358				
+//
+# sbl00303 Length: 717
+# sbl00303 Number of predicted TMRs: 1
+sbl00303	inside	1	6				
+sbl00303	TMhelix	7	27				
+sbl00303	outside	28	717				
+//
+# sbl00304 Length: 360
+# sbl00304 Number of predicted TMRs: 0
+sbl00304	signal	1	20				
+sbl00304	outside	21	360				
+//
+# sbl00305 Length: 584
+# sbl00305 Number of predicted TMRs: 0
+sbl00305	signal	1	25				
+sbl00305	outside	26	584				
+//
+# sbl00306 Length: 356
+# sbl00306 Number of predicted TMRs: 0
+sbl00306	signal	1	16				
+sbl00306	outside	17	356				
+//
+# sbl00307 Length: 359
+# sbl00307 Number of predicted TMRs: 0
+sbl00307	signal	1	17				
+sbl00307	outside	18	359				
+//
+# sbl00308 Length: 338
+# sbl00308 Number of predicted TMRs: 0
+sbl00308	signal	1	10				
+sbl00308	outside	11	338				
+//
+# sbl00309 Length: 771
+# sbl00309 Number of predicted TMRs: 0
+sbl00309	signal	1	32				
+sbl00309	outside	33	771				
+//
+# sbl00310 Length: 346
+# sbl00310 Number of predicted TMRs: 0
+sbl00310	signal	1	10				
+sbl00310	outside	11	346				
+//
+# sbl00311 Length: 287
+# sbl00311 Number of predicted TMRs: 0
+sbl00311	signal	1	16				
+sbl00311	outside	17	287				
+//
+# sbl00312 Length: 359
+# sbl00312 Number of predicted TMRs: 0
+sbl00312	signal	1	19				
+sbl00312	outside	20	359				
+//
+# sbl00313 Length: 346
+# sbl00313 Number of predicted TMRs: 0
+sbl00313	signal	1	10				
+sbl00313	outside	11	346				
+//
+# sbl00314 Length: 700
+# sbl00314 Number of predicted TMRs: 1
+sbl00314	inside	1	13				
+sbl00314	TMhelix	14	34				
+sbl00314	outside	35	700				
+//
+# sbl00315 Length: 349
+# sbl00315 Number of predicted TMRs: 0
+sbl00315	outside	1	349				
+//
+# sbl00316 Length: 822
+# sbl00316 Number of predicted TMRs: 1
+sbl00316	inside	1	13				
+sbl00316	TMhelix	14	35				
+sbl00316	outside	36	822				
+//
+# sbl00317 Length: 558
+# sbl00317 Number of predicted TMRs: 1
+sbl00317	inside	1	24				
+sbl00317	TMhelix	25	45				
+sbl00317	outside	46	558				
+//
+# sbl00318 Length: 663
+# sbl00318 Number of predicted TMRs: 0
+sbl00318	inside	1	663				
+//
+# sbl00319 Length: 319
+# sbl00319 Number of predicted TMRs: 0
+sbl00319	signal	1	17				
+sbl00319	outside	18	319				
+//
+# sbl00320 Length: 625
+# sbl00320 Number of predicted TMRs: 0
+sbl00320	outside	1	625				
+//
+# sbl00321 Length: 748
+# sbl00321 Number of predicted TMRs: 1
+sbl00321	inside	1	1				
+sbl00321	TMhelix	2	16				
+sbl00321	outside	17	748				
+//
+# sbl00322 Length: 434
+# sbl00322 Number of predicted TMRs: 0
+sbl00322	signal	1	29				
+sbl00322	outside	30	434				
+//
+# sbl00323 Length: 729
+# sbl00323 Number of predicted TMRs: 1
+sbl00323	inside	1	18				
+sbl00323	TMhelix	19	39				
+sbl00323	outside	40	729				
+//
+# sbl00324 Length: 247
+# sbl00324 Number of predicted TMRs: 0
+sbl00324	signal	1	18				
+sbl00324	outside	19	247				
+//
+# sbl00325 Length: 256
+# sbl00325 Number of predicted TMRs: 0
+sbl00325	signal	1	17				
+sbl00325	outside	18	256				
+//
+# sbl00326 Length: 267
+# sbl00326 Number of predicted TMRs: 0
+sbl00326	signal	1	19				
+sbl00326	outside	20	267				
+//
+# sbl00327 Length: 269
+# sbl00327 Number of predicted TMRs: 0
+sbl00327	signal	1	18				
+sbl00327	outside	19	269				
+//
+# sbl00328 Length: 729
+# sbl00328 Number of predicted TMRs: 0
+sbl00328	inside	1	729				
+//
+# sbl00329 Length: 377
+# sbl00329 Number of predicted TMRs: 0
+sbl00329	inside	1	377				
+//
+# sbl00330 Length: 817
+# sbl00330 Number of predicted TMRs: 1
+sbl00330	inside	1	86				
+sbl00330	TMhelix	87	107				
+sbl00330	outside	108	817				
+//
+# sbl00331 Length: 359
+# sbl00331 Number of predicted TMRs: 0
+sbl00331	signal	1	17				
+sbl00331	outside	18	359				
+//
+# sbl00332 Length: 929
+# sbl00332 Number of predicted TMRs: 1
+sbl00332	inside	1	41				
+sbl00332	TMhelix	42	62				
+sbl00332	outside	63	929				
+//
+# sbl00333 Length: 587
+# sbl00333 Number of predicted TMRs: 0
+sbl00333	signal	1	19				
+sbl00333	outside	20	587				
+//
+# sbl00334 Length: 705
+# sbl00334 Number of predicted TMRs: 1
+sbl00334	inside	1	53				
+sbl00334	TMhelix	54	76				
+sbl00334	outside	77	705				
+//
+# sbl00335 Length: 340
+# sbl00335 Number of predicted TMRs: 0
+sbl00335	outside	1	340				
+//
+# sbl00336 Length: 751
+# sbl00336 Number of predicted TMRs: 1
+sbl00336	inside	1	25				
+sbl00336	TMhelix	26	46				
+sbl00336	outside	47	751				
+//
+# sbl00337 Length: 763
+# sbl00337 Number of predicted TMRs: 1
+sbl00337	inside	1	54				
+sbl00337	TMhelix	55	75				
+sbl00337	outside	76	763				
+//
+# sbl00338 Length: 359
+# sbl00338 Number of predicted TMRs: 0
+sbl00338	signal	1	17				
+sbl00338	outside	18	359				
+//
+# sbl00339 Length: 356
+# sbl00339 Number of predicted TMRs: 0
+sbl00339	signal	1	16				
+sbl00339	outside	17	356				
+//
+# sbl00340 Length: 286
+# sbl00340 Number of predicted TMRs: 0
+sbl00340	signal	1	16				
+sbl00340	outside	17	286				
+//
+# sbl00341 Length: 356
+# sbl00341 Number of predicted TMRs: 0
+sbl00341	signal	1	16				
+sbl00341	outside	17	356				
+//
+# sbl00342 Length: 345
+# sbl00342 Number of predicted TMRs: 0
+sbl00342	signal	1	16				
+sbl00342	outside	17	345				
+//
+# sbl00343 Length: 356
+# sbl00343 Number of predicted TMRs: 0
+sbl00343	signal	1	16				
+sbl00343	outside	17	356				
+//
+# sbl00344 Length: 769
+# sbl00344 Number of predicted TMRs: 0
+sbl00344	signal	1	28				
+sbl00344	outside	29	769				
+//
+# sbl00345 Length: 266
+# sbl00345 Number of predicted TMRs: 0
+sbl00345	signal	1	18				
+sbl00345	outside	19	266				
+//
+# sbl00346 Length: 356
+# sbl00346 Number of predicted TMRs: 0
+sbl00346	signal	1	16				
+sbl00346	outside	17	356				
+//
+# sbl00347 Length: 359
+# sbl00347 Number of predicted TMRs: 0
+sbl00347	signal	1	17				
+sbl00347	outside	18	359				
+//
+# sbl00348 Length: 356
+# sbl00348 Number of predicted TMRs: 0
+sbl00348	signal	1	16				
+sbl00348	outside	17	356				
+//
+# sbl00349 Length: 731
+# sbl00349 Number of predicted TMRs: 0
+sbl00349	signal	1	29				
+sbl00349	outside	30	731				
+//
+# sbl00350 Length: 756
+# sbl00350 Number of predicted TMRs: 1
+sbl00350	inside	1	23				
+sbl00350	TMhelix	24	44				
+sbl00350	outside	45	756				
+//
+# sbl00351 Length: 725
+# sbl00351 Number of predicted TMRs: 1
+sbl00351	inside	1	13				
+sbl00351	TMhelix	14	34				
+sbl00351	outside	35	725				
+//
+# sbl00352 Length: 348
+# sbl00352 Number of predicted TMRs: 0
+sbl00352	signal	1	10				
+sbl00352	outside	11	348				
+//
+# sbl00353 Length: 742
+# sbl00353 Number of predicted TMRs: 1
+sbl00353	inside	1	19				
+sbl00353	TMhelix	20	41				
+sbl00353	outside	42	742				
+//
+# sbl00354 Length: 330
+# sbl00354 Number of predicted TMRs: 0
+sbl00354	signal	1	12				
+sbl00354	outside	13	330				
+//
+# sbl00355 Length: 581
+# sbl00355 Number of predicted TMRs: 0
+sbl00355	signal	1	15				
+sbl00355	outside	16	581				
+//
+# sbl00356 Length: 287
+# sbl00356 Number of predicted TMRs: 0
+sbl00356	signal	1	16				
+sbl00356	outside	17	287				
+//
+# sbl00357 Length: 774
+# sbl00357 Number of predicted TMRs: 1
+sbl00357	inside	1	39				
+sbl00357	TMhelix	40	63				
+sbl00357	outside	64	774				
+//
+# sbl00358 Length: 744
+# sbl00358 Number of predicted TMRs: 1
+sbl00358	inside	1	18				
+sbl00358	TMhelix	19	33				
+sbl00358	outside	34	744				
+//
+# sbl00359 Length: 346
+# sbl00359 Number of predicted TMRs: 0
+sbl00359	signal	1	10				
+sbl00359	outside	11	346				
+//
+# sbl00360 Length: 321
+# sbl00360 Number of predicted TMRs: 0
+sbl00360	signal	1	26				
+sbl00360	outside	27	321				
+//
+# sbl00361 Length: 284
+# sbl00361 Number of predicted TMRs: 0
+sbl00361	signal	1	16				
+sbl00361	outside	17	284				
+//
+# sbl00362 Length: 732
+# sbl00362 Number of predicted TMRs: 0
+sbl00362	signal	1	34				
+sbl00362	outside	35	732				
+//
+# sbl00363 Length: 362
+# sbl00363 Number of predicted TMRs: 0
+sbl00363	signal	1	20				
+sbl00363	outside	21	362				
+//
+# sbl00364 Length: 357
+# sbl00364 Number of predicted TMRs: 0
+sbl00364	signal	1	17				
+sbl00364	outside	18	357				
+//
+# sbl00365 Length: 256
+# sbl00365 Number of predicted TMRs: 0
+sbl00365	outside	1	256				
+//
+# sbl00366 Length: 359
+# sbl00366 Number of predicted TMRs: 0
+sbl00366	signal	1	19				
+sbl00366	outside	20	359				
+//
+# sbl00367 Length: 259
+# sbl00367 Number of predicted TMRs: 0
+sbl00367	signal	1	18				
+sbl00367	outside	19	259				
+//
+# sbl00368 Length: 741
+# sbl00368 Number of predicted TMRs: 0
+sbl00368	signal	1	41				
+sbl00368	outside	42	741				
+//
+# sbl00369 Length: 416
+# sbl00369 Number of predicted TMRs: 0
+sbl00369	signal	1	25				
+sbl00369	outside	26	416				
+//
+# sbl00370 Length: 360
+# sbl00370 Number of predicted TMRs: 0
+sbl00370	outside	1	360				
+//
+# sbl00371 Length: 356
+# sbl00371 Number of predicted TMRs: 0
+sbl00371	inside	1	356				
+//
+# sbl00372 Length: 263
+# sbl00372 Number of predicted TMRs: 0
+sbl00372	signal	1	17				
+sbl00372	outside	18	263				
+//
+# sbl00373 Length: 260
+# sbl00373 Number of predicted TMRs: 0
+sbl00373	signal	1	18				
+sbl00373	outside	19	260				
+//
+# sbl00374 Length: 363
+# sbl00374 Number of predicted TMRs: 0
+sbl00374	inside	1	363				
+//
+# sbl00375 Length: 248
+# sbl00375 Number of predicted TMRs: 0
+sbl00375	signal	1	17				
+sbl00375	outside	18	248				
+//
+# sbl00376 Length: 268
+# sbl00376 Number of predicted TMRs: 0
+sbl00376	signal	1	18				
+sbl00376	outside	19	268				
+//
+# sbl00377 Length: 285
+# sbl00377 Number of predicted TMRs: 0
+sbl00377	signal	1	50				
+sbl00377	outside	51	285				
+//
+# sbl00378 Length: 347
+# sbl00378 Number of predicted TMRs: 0
+sbl00378	outside	1	347				
+//
+# sbl00379 Length: 499
+# sbl00379 Number of predicted TMRs: 0
+sbl00379	outside	1	499				
+//
+# sbl00380 Length: 615
+# sbl00380 Number of predicted TMRs: 0
+sbl00380	signal	1	27				
+sbl00380	outside	28	615				
+//
+# sbl00381 Length: 320
+# sbl00381 Number of predicted TMRs: 0
+sbl00381	inside	1	320				
+//
+# sbl00382 Length: 692
+# sbl00382 Number of predicted TMRs: 0
+sbl00382	outside	1	692				
+//
+# sbl00383 Length: 266
+# sbl00383 Number of predicted TMRs: 0
+sbl00383	signal	1	19				
+sbl00383	outside	20	266				
+//
+# sbl00384 Length: 375
+# sbl00384 Number of predicted TMRs: 0
+sbl00384	signal	1	20				
+sbl00384	outside	21	375				
+//
+# sbl00385 Length: 406
+# sbl00385 Number of predicted TMRs: 0
+sbl00385	inside	1	406				
+//
+# sbl00386 Length: 549
+# sbl00386 Number of predicted TMRs: 0
+sbl00386	signal	1	25				
+sbl00386	outside	26	549				
+//
+# sbl00387 Length: 349
+# sbl00387 Number of predicted TMRs: 0
+sbl00387	inside	1	349				
+//
+# sbl00388 Length: 340
+# sbl00388 Number of predicted TMRs: 0
+sbl00388	inside	1	340				
+//
+# sbl00389 Length: 338
+# sbl00389 Number of predicted TMRs: 0
+sbl00389	outside	1	338				
+//
+# sbl00390 Length: 427
+# sbl00390 Number of predicted TMRs: 0
+sbl00390	signal	1	25				
+sbl00390	outside	26	427				
+//
+# sbl00391 Length: 392
+# sbl00391 Number of predicted TMRs: 0
+sbl00391	inside	1	392				
+//
+# sbl00392 Length: 815
+# sbl00392 Number of predicted TMRs: 1
+sbl00392	inside	1	26				
+sbl00392	TMhelix	27	51				
+sbl00392	outside	52	815				
+//
+# sbl00393 Length: 347
+# sbl00393 Number of predicted TMRs: 0
+sbl00393	outside	1	347				
+//
+# sbl00394 Length: 312
+# sbl00394 Number of predicted TMRs: 0
+sbl00394	inside	1	312				
+//
+# sbl00395 Length: 285
+# sbl00395 Number of predicted TMRs: 0
+sbl00395	outside	1	285				
+//
+# sbl00396 Length: 434
+# sbl00396 Number of predicted TMRs: 0
+sbl00396	inside	1	434				
+//
+# sbl00397 Length: 393
+# sbl00397 Number of predicted TMRs: 0
+sbl00397	signal	1	31				
+sbl00397	outside	32	393				
+//
+# sbl00398 Length: 286
+# sbl00398 Number of predicted TMRs: 0
+sbl00398	signal	1	16				
+sbl00398	outside	17	286				
+//
+# sbl00399 Length: 294
+# sbl00399 Number of predicted TMRs: 0
+sbl00399	signal	1	27				
+sbl00399	outside	28	294				
+//
+# sbl00400 Length: 261
+# sbl00400 Number of predicted TMRs: 0
+sbl00400	signal	1	30				
+sbl00400	outside	31	261				
+//
+# sbl00401 Length: 234
+# sbl00401 Number of predicted TMRs: 0
+sbl00401	signal	1	19				
+sbl00401	outside	20	234				
+//
+# sbl00402 Length: 276
+# sbl00402 Number of predicted TMRs: 0
+sbl00402	signal	1	19				
+sbl00402	outside	20	276				
+//
+# sbl00403 Length: 462
+# sbl00403 Number of predicted TMRs: 1
+sbl00403	signal	1	10				
+sbl00403	outside	11	409				
+sbl00403	TMhelix	410	432				
+sbl00403	inside	433	462				
+//
+# sbl00404 Length: 222
+# sbl00404 Number of predicted TMRs: 0
+sbl00404	signal	1	10				
+sbl00404	outside	11	222				
+//
+# sbl00405 Length: 337
+# sbl00405 Number of predicted TMRs: 0
+sbl00405	inside	1	337				
+//
+# sbl00406 Length: 374
+# sbl00406 Number of predicted TMRs: 0
+sbl00406	signal	1	18				
+sbl00406	outside	19	374				
+//
+# sbl00407 Length: 485
+# sbl00407 Number of predicted TMRs: 0
+sbl00407	outside	1	485				
+//
+# sbl00408 Length: 340
+# sbl00408 Number of predicted TMRs: 0
+sbl00408	inside	1	340				
+//
+# sbl00409 Length: 417
+# sbl00409 Number of predicted TMRs: 0
+sbl00409	outside	1	417				
+//
+# sbl00410 Length: 350
+# sbl00410 Number of predicted TMRs: 0
+sbl00410	inside	1	350				
+//
+# sbl00411 Length: 353
+# sbl00411 Number of predicted TMRs: 0
+sbl00411	inside	1	353				
+//
+# sbl00412 Length: 266
+# sbl00412 Number of predicted TMRs: 0
+sbl00412	signal	1	18				
+sbl00412	outside	19	266				
+//
+# sbl00413 Length: 538
+# sbl00413 Number of predicted TMRs: 0
+sbl00413	signal	1	10				
+sbl00413	outside	11	538				
+//
+# sbl00414 Length: 296
+# sbl00414 Number of predicted TMRs: 0
+sbl00414	signal	1	39				
+sbl00414	outside	40	296				
+//
+# sbl00415 Length: 663
+# sbl00415 Number of predicted TMRs: 1
+sbl00415	inside	1	19				
+sbl00415	TMhelix	20	39				
+sbl00415	outside	40	663				
+//
+# sbl00416 Length: 259
+# sbl00416 Number of predicted TMRs: 0
+sbl00416	signal	1	18				
+sbl00416	outside	19	259				
+//
+# sbl00417 Length: 340
+# sbl00417 Number of predicted TMRs: 0
+sbl00417	inside	1	340				
+//
+# sbl00418 Length: 324
+# sbl00418 Number of predicted TMRs: 0
+sbl00418	signal	1	20				
+sbl00418	outside	21	324				
+//
+# sbl00419 Length: 559
+# sbl00419 Number of predicted TMRs: 0
+sbl00419	signal	1	15				
+sbl00419	outside	16	559				
+//
+# sbl00420 Length: 275
+# sbl00420 Number of predicted TMRs: 0
+sbl00420	signal	1	21				
+sbl00420	outside	22	275				
+//
+# sbl00421 Length: 348
+# sbl00421 Number of predicted TMRs: 0
+sbl00421	inside	1	348				
+//
+# sbl00422 Length: 391
+# sbl00422 Number of predicted TMRs: 0
+sbl00422	inside	1	391				
+//
+# sbl00423 Length: 314
+# sbl00423 Number of predicted TMRs: 0
+sbl00423	inside	1	314				
+//
+# sbl00424 Length: 366
+# sbl00424 Number of predicted TMRs: 0
+sbl00424	outside	1	366				
+//
+# sbl00425 Length: 248
+# sbl00425 Number of predicted TMRs: 0
+sbl00425	inside	1	248				
+//
+# sbl00426 Length: 829
+# sbl00426 Number of predicted TMRs: 1
+sbl00426	inside	1	53				
+sbl00426	TMhelix	54	63				
+sbl00426	outside	64	829				
+//
+# sbl00427 Length: 238
+# sbl00427 Number of predicted TMRs: 0
+sbl00427	signal	1	18				
+sbl00427	outside	19	238				
+//
+# sbl00428 Length: 284
+# sbl00428 Number of predicted TMRs: 0
+sbl00428	signal	1	19				
+sbl00428	outside	20	284				
+//
+# sbl00429 Length: 235
+# sbl00429 Number of predicted TMRs: 0
+sbl00429	signal	1	18				
+sbl00429	outside	19	235				
+//
+# sbl00430 Length: 250
+# sbl00430 Number of predicted TMRs: 0
+sbl00430	signal	1	17				
+sbl00430	outside	18	250				
+//
+# sbl00431 Length: 333
+# sbl00431 Number of predicted TMRs: 0
+sbl00431	outside	1	333				
+//
+# sbl00432 Length: 402
+# sbl00432 Number of predicted TMRs: 0
+sbl00432	signal	1	20				
+sbl00432	outside	21	402				
+//
+# sbl00433 Length: 251
+# sbl00433 Number of predicted TMRs: 0
+sbl00433	signal	1	18				
+sbl00433	outside	19	251				
+//
+# sbl00434 Length: 251
+# sbl00434 Number of predicted TMRs: 0
+sbl00434	signal	1	18				
+sbl00434	outside	19	251				
+//
+# sbl00435 Length: 285
+# sbl00435 Number of predicted TMRs: 0
+sbl00435	signal	1	12				
+sbl00435	outside	13	285				
+//
+# sbl00436 Length: 499
+# sbl00436 Number of predicted TMRs: 0
+sbl00436	outside	1	499				
+//
+# sbl00437 Length: 570
+# sbl00437 Number of predicted TMRs: 0
+sbl00437	signal	1	10				
+sbl00437	outside	11	570				
+//
+# sbl00438 Length: 708
+# sbl00438 Number of predicted TMRs: 0
+sbl00438	outside	1	708				
+//
+# sbl00439 Length: 372
+# sbl00439 Number of predicted TMRs: 0
+sbl00439	signal	1	20				
+sbl00439	outside	21	372				
+//
+# sbl00440 Length: 267
+# sbl00440 Number of predicted TMRs: 0
+sbl00440	signal	1	20				
+sbl00440	outside	21	267				
+//
+# sbl00441 Length: 237
+# sbl00441 Number of predicted TMRs: 0
+sbl00441	signal	1	18				
+sbl00441	outside	19	237				
+//
+# sbl00442 Length: 244
+# sbl00442 Number of predicted TMRs: 0
+sbl00442	signal	1	22				
+sbl00442	outside	23	244				
+//
+# sbl00443 Length: 313
+# sbl00443 Number of predicted TMRs: 0
+sbl00443	inside	1	313				
+//
+# sbl00444 Length: 752
+# sbl00444 Number of predicted TMRs: 1
+sbl00444	inside	1	493				
+sbl00444	TMhelix	494	503				
+sbl00444	outside	504	752				
+//
+# sbl00445 Length: 749
+# sbl00445 Number of predicted TMRs: 0
+sbl00445	signal	1	39				
+sbl00445	outside	40	749				
+//
+# sbl00446 Length: 281
+# sbl00446 Number of predicted TMRs: 0
+sbl00446	inside	1	281				
+//
+# sbl00447 Length: 393
+# sbl00447 Number of predicted TMRs: 0
+sbl00447	inside	1	393				
+//
+# sbl00448 Length: 362
+# sbl00448 Number of predicted TMRs: 0
+sbl00448	signal	1	20				
+sbl00448	outside	21	362				
+//
+# sbl00449 Length: 867
+# sbl00449 Number of predicted TMRs: 1
+sbl00449	inside	1	84				
+sbl00449	TMhelix	85	102				
+sbl00449	outside	103	867				
+//
+# sbl00450 Length: 284
+# sbl00450 Number of predicted TMRs: 0
+sbl00450	signal	1	24				
+sbl00450	outside	25	284				
+//
+# sbl00451 Length: 314
+# sbl00451 Number of predicted TMRs: 0
+sbl00451	inside	1	314				
+//
+# sbl00452 Length: 371
+# sbl00452 Number of predicted TMRs: 0
+sbl00452	inside	1	371				
+//
+# sbl00453 Length: 477
+# sbl00453 Number of predicted TMRs: 0
+sbl00453	signal	1	19				
+sbl00453	outside	20	477				
+//
+# sbl00454 Length: 306
+# sbl00454 Number of predicted TMRs: 0
+sbl00454	signal	1	29				
+sbl00454	outside	30	306				
+//
+# sbl00455 Length: 286
+# sbl00455 Number of predicted TMRs: 0
+sbl00455	signal	1	16				
+sbl00455	outside	17	286				
+//
+# sbl00456 Length: 286
+# sbl00456 Number of predicted TMRs: 0
+sbl00456	signal	1	16				
+sbl00456	outside	17	286				
+//
+# sbl00457 Length: 286
+# sbl00457 Number of predicted TMRs: 0
+sbl00457	signal	1	16				
+sbl00457	outside	17	286				
+//
+# sbl00458 Length: 286
+# sbl00458 Number of predicted TMRs: 0
+sbl00458	signal	1	16				
+sbl00458	outside	17	286				
+//
+# sbl00459 Length: 286
+# sbl00459 Number of predicted TMRs: 0
+sbl00459	signal	1	16				
+sbl00459	outside	17	286				
+//
+# sbl00460 Length: 286
+# sbl00460 Number of predicted TMRs: 0
+sbl00460	signal	1	16				
+sbl00460	outside	17	286				
+//
+# sbl00461 Length: 356
+# sbl00461 Number of predicted TMRs: 0
+sbl00461	signal	1	16				
+sbl00461	outside	17	356				
+//
+# sbl00462 Length: 286
+# sbl00462 Number of predicted TMRs: 0
+sbl00462	signal	1	16				
+sbl00462	outside	17	286				
+//
+# sbl00463 Length: 286
+# sbl00463 Number of predicted TMRs: 0
+sbl00463	signal	1	16				
+sbl00463	outside	17	286				
+//
+# sbl00464 Length: 286
+# sbl00464 Number of predicted TMRs: 0
+sbl00464	signal	1	16				
+sbl00464	outside	17	286				
+//
+# sbl00465 Length: 412
+# sbl00465 Number of predicted TMRs: 0
+sbl00465	signal	1	28				
+sbl00465	outside	29	412				
+//
+# sbl00466 Length: 262
+# sbl00466 Number of predicted TMRs: 0
+sbl00466	outside	1	262				
+//
+# sbl00467 Length: 286
+# sbl00467 Number of predicted TMRs: 0
+sbl00467	signal	1	16				
+sbl00467	outside	17	286				
+//
+# sbl00468 Length: 726
+# sbl00468 Number of predicted TMRs: 1
+sbl00468	inside	1	22				
+sbl00468	TMhelix	23	43				
+sbl00468	outside	44	726				
+//
+# sbl00469 Length: 359
+# sbl00469 Number of predicted TMRs: 0
+sbl00469	signal	1	17				
+sbl00469	outside	18	359				
+//
+# sbl00470 Length: 286
+# sbl00470 Number of predicted TMRs: 0
+sbl00470	signal	1	16				
+sbl00470	outside	17	286				
+//
+# sbl00471 Length: 286
+# sbl00471 Number of predicted TMRs: 0
+sbl00471	signal	1	16				
+sbl00471	outside	17	286				
+//
+# sbl00472 Length: 358
+# sbl00472 Number of predicted TMRs: 0
+sbl00472	signal	1	16				
+sbl00472	outside	17	358				
+//
+# sbl00473 Length: 286
+# sbl00473 Number of predicted TMRs: 0
+sbl00473	signal	1	16				
+sbl00473	outside	17	286				
+//
+# sbl00474 Length: 270
+# sbl00474 Number of predicted TMRs: 0
+sbl00474	signal	1	10				
+sbl00474	outside	11	270				
+//
+# sbl00475 Length: 549
+# sbl00475 Number of predicted TMRs: 0
+sbl00475	outside	1	549				
+//
+# sbl00476 Length: 321
+# sbl00476 Number of predicted TMRs: 0
+sbl00476	signal	1	27				
+sbl00476	outside	28	321				
+//
+# sbl00477 Length: 349
+# sbl00477 Number of predicted TMRs: 0
+sbl00477	signal	1	17				
+sbl00477	outside	18	349				
+//
+# sbl00478 Length: 359
+# sbl00478 Number of predicted TMRs: 0
+sbl00478	signal	1	19				
+sbl00478	outside	20	359				
+//
+# sbl00479 Length: 286
+# sbl00479 Number of predicted TMRs: 0
+sbl00479	signal	1	16				
+sbl00479	outside	17	286				
+//
+# sbl00480 Length: 321
+# sbl00480 Number of predicted TMRs: 0
+sbl00480	signal	1	26				
+sbl00480	outside	27	321				
+//
+# sbl00481 Length: 804
+# sbl00481 Number of predicted TMRs: 1
+sbl00481	inside	1	15				
+sbl00481	TMhelix	16	34				
+sbl00481	outside	35	804				
+//
+# sbl00482 Length: 286
+# sbl00482 Number of predicted TMRs: 0
+sbl00482	signal	1	16				
+sbl00482	outside	17	286				
+//
+# sbl00483 Length: 284
+# sbl00483 Number of predicted TMRs: 0
+sbl00483	signal	1	24				
+sbl00483	outside	25	284				
+//
+# sbl00484 Length: 419
+# sbl00484 Number of predicted TMRs: 0
+sbl00484	outside	1	419				
+//
+# sbl00485 Length: 408
+# sbl00485 Number of predicted TMRs: 0
+sbl00485	inside	1	408				
+//
+# sbl00486 Length: 270
+# sbl00486 Number of predicted TMRs: 0
+sbl00486	signal	1	10				
+sbl00486	outside	11	270				
+//
+# sbl00487 Length: 270
+# sbl00487 Number of predicted TMRs: 0
+sbl00487	signal	1	10				
+sbl00487	outside	11	270				
+//
+# sbl00488 Length: 704
+# sbl00488 Number of predicted TMRs: 0
+sbl00488	outside	1	704				
+//
+# sbl00489 Length: 495
+# sbl00489 Number of predicted TMRs: 0
+sbl00489	outside	1	495				
+//
+# sbl00490 Length: 278
+# sbl00490 Number of predicted TMRs: 0
+sbl00490	signal	1	18				
+sbl00490	outside	19	278				
+//
+# sbl00491 Length: 312
+# sbl00491 Number of predicted TMRs: 0
+sbl00491	outside	1	312				
+//
+# sbl00492 Length: 338
+# sbl00492 Number of predicted TMRs: 0
+sbl00492	signal	1	20				
+sbl00492	outside	21	338				
+//
+# sbl00493 Length: 488
+# sbl00493 Number of predicted TMRs: 0
+sbl00493	outside	1	488				
+//
+# sbl00494 Length: 272
+# sbl00494 Number of predicted TMRs: 0
+sbl00494	signal	1	17				
+sbl00494	outside	18	272				
+//
+# sbl00495 Length: 328
+# sbl00495 Number of predicted TMRs: 0
+sbl00495	signal	1	25				
+sbl00495	outside	26	328				
+//
+# sbl00496 Length: 915
+# sbl00496 Number of predicted TMRs: 1
+sbl00496	inside	1	38				
+sbl00496	TMhelix	39	48				
+sbl00496	outside	49	915				
+//
+# sbl00497 Length: 852
+# sbl00497 Number of predicted TMRs: 0
+sbl00497	inside	1	852				
+//
+# sbl00498 Length: 1222
+# sbl00498 Number of predicted TMRs: 0
+sbl00498	outside	1	1222				
+//
+# sbl00499 Length: 337
+# sbl00499 Number of predicted TMRs: 0
+sbl00499	outside	1	337				
+//
+# sbl00500 Length: 353
+# sbl00500 Number of predicted TMRs: 0
+sbl00500	outside	1	353				
+//
+# sbl00501 Length: 281
+# sbl00501 Number of predicted TMRs: 0
+sbl00501	signal	1	20				
+sbl00501	outside	21	281				
+//
+# sbl00502 Length: 377
+# sbl00502 Number of predicted TMRs: 0
+sbl00502	signal	1	28				
+sbl00502	outside	29	377				
+//
+# sbl00503 Length: 333
+# sbl00503 Number of predicted TMRs: 0
+sbl00503	signal	1	20				
+sbl00503	outside	21	333				
+//
+# sbl00504 Length: 286
+# sbl00504 Number of predicted TMRs: 0
+sbl00504	outside	1	286				
+//
+# sbl00505 Length: 252
+# sbl00505 Number of predicted TMRs: 0
+sbl00505	signal	1	17				
+sbl00505	outside	18	252				
+//
+# sbl00506 Length: 378
+# sbl00506 Number of predicted TMRs: 0
+sbl00506	signal	1	22				
+sbl00506	outside	23	378				
+//
+# sbl00507 Length: 277
+# sbl00507 Number of predicted TMRs: 0
+sbl00507	signal	1	19				
+sbl00507	outside	20	277				
+//
+# sbl00508 Length: 341
+# sbl00508 Number of predicted TMRs: 0
+sbl00508	signal	1	12				
+sbl00508	outside	13	341				
+//
+# sbl00509 Length: 252
+# sbl00509 Number of predicted TMRs: 0
+sbl00509	signal	1	19				
+sbl00509	outside	20	252				
+//
+# sbl00510 Length: 249
+# sbl00510 Number of predicted TMRs: 0
+sbl00510	signal	1	19				
+sbl00510	outside	20	249				
+//
+# sbl00511 Length: 268
+# sbl00511 Number of predicted TMRs: 0
+sbl00511	signal	1	19				
+sbl00511	outside	20	268				
+//
+# sbl00512 Length: 248
+# sbl00512 Number of predicted TMRs: 0
+sbl00512	signal	1	17				
+sbl00512	outside	18	248				
+//
+# sbl00513 Length: 688
+# sbl00513 Number of predicted TMRs: 1
+sbl00513	inside	1	50				
+sbl00513	TMhelix	51	60				
+sbl00513	outside	61	688				
+//
+# sbl00514 Length: 262
+# sbl00514 Number of predicted TMRs: 0
+sbl00514	signal	1	22				
+sbl00514	outside	23	262				
+//
+# sbl00515 Length: 349
+# sbl00515 Number of predicted TMRs: 0
+sbl00515	inside	1	349				
+//
+# sbl00516 Length: 329
+# sbl00516 Number of predicted TMRs: 0
+sbl00516	signal	1	30				
+sbl00516	outside	31	329				
+//
+# sbl00517 Length: 340
+# sbl00517 Number of predicted TMRs: 0
+sbl00517	signal	1	15				
+sbl00517	outside	16	340				
+//
+# sbl00518 Length: 332
+# sbl00518 Number of predicted TMRs: 0
+sbl00518	signal	1	10				
+sbl00518	outside	11	332				
+//
+# sbl00519 Length: 340
+# sbl00519 Number of predicted TMRs: 0
+sbl00519	signal	1	15				
+sbl00519	outside	16	340				
+//
+# sbl00520 Length: 1012
+# sbl00520 Number of predicted TMRs: 1
+sbl00520	inside	1	32				
+sbl00520	TMhelix	33	53				
+sbl00520	outside	54	1012				
+//
+# sbl00521 Length: 346
+# sbl00521 Number of predicted TMRs: 0
+sbl00521	signal	1	10				
+sbl00521	outside	11	346				
+//
+# sbl00522 Length: 223
+# sbl00522 Number of predicted TMRs: 0
+sbl00522	outside	1	223				
+//
+# sbl00523 Length: 341
+# sbl00523 Number of predicted TMRs: 0
+sbl00523	signal	1	16				
+sbl00523	outside	17	341				
+//
+# sbl00524 Length: 378
+# sbl00524 Number of predicted TMRs: 0
+sbl00524	inside	1	378				
+//
+# sbl00525 Length: 384
+# sbl00525 Number of predicted TMRs: 0
+sbl00525	signal	1	32				
+sbl00525	outside	33	384				
+//
+# sbl00526 Length: 341
+# sbl00526 Number of predicted TMRs: 0
+sbl00526	signal	1	16				
+sbl00526	outside	17	341				
+//
+# sbl00527 Length: 509
+# sbl00527 Number of predicted TMRs: 0
+sbl00527	inside	1	509				
+//
+# sbl00528 Length: 781
+# sbl00528 Number of predicted TMRs: 0
+sbl00528	signal	1	21				
+sbl00528	outside	22	781				
+//
+# sbl00529 Length: 341
+# sbl00529 Number of predicted TMRs: 0
+sbl00529	signal	1	16				
+sbl00529	outside	17	341				
+//
+# sbl00530 Length: 340
+# sbl00530 Number of predicted TMRs: 0
+sbl00530	signal	1	15				
+sbl00530	outside	16	340				
+//
+# sbl00531 Length: 932
+# sbl00531 Number of predicted TMRs: 1
+sbl00531	inside	1	39				
+sbl00531	TMhelix	40	60				
+sbl00531	outside	61	932				
+//
+# sbl00532 Length: 261
+# sbl00532 Number of predicted TMRs: 0
+sbl00532	signal	1	17				
+sbl00532	outside	18	261				
+//
+# sbl00533 Length: 249
+# sbl00533 Number of predicted TMRs: 0
+sbl00533	signal	1	15				
+sbl00533	outside	16	249				
+//
+# sbl00534 Length: 841
+# sbl00534 Number of predicted TMRs: 1
+sbl00534	inside	1	38				
+sbl00534	TMhelix	39	59				
+sbl00534	outside	60	841				
+//
+# sbl00535 Length: 1087
+# sbl00535 Number of predicted TMRs: 0
+sbl00535	outside	1	1087				
+//
+# sbl00536 Length: 294
+# sbl00536 Number of predicted TMRs: 1
+sbl00536	inside	1	17				
+sbl00536	TMhelix	18	34				
+sbl00536	outside	35	294				
+//
+# sbl00537 Length: 303
+# sbl00537 Number of predicted TMRs: 0
+sbl00537	outside	1	303				
+//
+# sbl00538 Length: 439
+# sbl00538 Number of predicted TMRs: 0
+sbl00538	signal	1	26				
+sbl00538	outside	27	439				
+//
+# sbl00539 Length: 407
+# sbl00539 Number of predicted TMRs: 0
+sbl00539	signal	1	21				
+sbl00539	outside	22	407				
+//
+# sbl00540 Length: 398
+# sbl00540 Number of predicted TMRs: 0
+sbl00540	inside	1	398				
+//
+# sbl00541 Length: 242
+# sbl00541 Number of predicted TMRs: 0
+sbl00541	signal	1	21				
+sbl00541	outside	22	242				
+//
+# sbl00542 Length: 785
+# sbl00542 Number of predicted TMRs: 1
+sbl00542	inside	1	44				
+sbl00542	TMhelix	45	65				
+sbl00542	outside	66	785				
+//
+# sbl00543 Length: 377
+# sbl00543 Number of predicted TMRs: 0
+sbl00543	inside	1	377				
+//
+# sbl00544 Length: 273
+# sbl00544 Number of predicted TMRs: 0
+sbl00544	signal	1	17				
+sbl00544	outside	18	273				
+//
+# sbl00545 Length: 263
+# sbl00545 Number of predicted TMRs: 0
+sbl00545	signal	1	16				
+sbl00545	outside	17	263				
+//
+# sbl00546 Length: 248
+# sbl00546 Number of predicted TMRs: 0
+sbl00546	signal	1	19				
+sbl00546	outside	20	248				
+//
+# sbl00547 Length: 568
+# sbl00547 Number of predicted TMRs: 1
+sbl00547	inside	1	273				
+sbl00547	TMhelix	274	283				
+sbl00547	outside	284	568				
+//
+# sbl00548 Length: 707
+# sbl00548 Number of predicted TMRs: 1
+sbl00548	inside	1	56				
+sbl00548	TMhelix	57	77				
+sbl00548	outside	78	707				
+//
+# sbl00549 Length: 439
+# sbl00549 Number of predicted TMRs: 0
+sbl00549	signal	1	26				
+sbl00549	outside	27	439				
+//
+# sbl00550 Length: 303
+# sbl00550 Number of predicted TMRs: 0
+sbl00550	outside	1	303				
+//
+# sbl00551 Length: 407
+# sbl00551 Number of predicted TMRs: 0
+sbl00551	signal	1	21				
+sbl00551	outside	22	407				
+//
+# sbl00552 Length: 439
+# sbl00552 Number of predicted TMRs: 0
+sbl00552	signal	1	26				
+sbl00552	outside	27	439				
+//
+# sbl00553 Length: 568
+# sbl00553 Number of predicted TMRs: 1
+sbl00553	inside	1	273				
+sbl00553	TMhelix	274	283				
+sbl00553	outside	284	568				
+//
+# sbl00554 Length: 391
+# sbl00554 Number of predicted TMRs: 0
+sbl00554	outside	1	391				
+//
+# sbl00555 Length: 643
+# sbl00555 Number of predicted TMRs: 0
+sbl00555	signal	1	29				
+sbl00555	outside	30	643				
+//
+# sbl00556 Length: 407
+# sbl00556 Number of predicted TMRs: 0
+sbl00556	signal	1	21				
+sbl00556	outside	22	407				
+//
+# sbl00557 Length: 530
+# sbl00557 Number of predicted TMRs: 0
+sbl00557	signal	1	10				
+sbl00557	outside	11	530				
+//
+# sbl00558 Length: 439
+# sbl00558 Number of predicted TMRs: 0
+sbl00558	signal	1	26				
+sbl00558	outside	27	439				
+//
+# sbl00559 Length: 981
+# sbl00559 Number of predicted TMRs: 1
+sbl00559	inside	1	30				
+sbl00559	TMhelix	31	52				
+sbl00559	outside	53	981				
+//
+# sbl00560 Length: 303
+# sbl00560 Number of predicted TMRs: 0
+sbl00560	outside	1	303				
+//
+# sbl00561 Length: 426
+# sbl00561 Number of predicted TMRs: 0
+sbl00561	outside	1	426				
+//
+# sbl00562 Length: 315
+# sbl00562 Number of predicted TMRs: 0
+sbl00562	signal	1	21				
+sbl00562	outside	22	315				
+//
+# sbl00563 Length: 351
+# sbl00563 Number of predicted TMRs: 0
+sbl00563	inside	1	351				
+//
+# sbl00564 Length: 893
+# sbl00564 Number of predicted TMRs: 0
+sbl00564	outside	1	893				
+//
+# sbl00565 Length: 386
+# sbl00565 Number of predicted TMRs: 0
+sbl00565	inside	1	386				
+//
+# sbl00566 Length: 313
+# sbl00566 Number of predicted TMRs: 0
+sbl00566	signal	1	21				
+sbl00566	outside	22	313				
+//
+# sbl00567 Length: 532
+# sbl00567 Number of predicted TMRs: 0
+sbl00567	signal	1	17				
+sbl00567	outside	18	532				
+//
+# sbl00568 Length: 423
+# sbl00568 Number of predicted TMRs: 0
+sbl00568	outside	1	423				
+//
+# sbl00569 Length: 304
+# sbl00569 Number of predicted TMRs: 0
+sbl00569	outside	1	304				
+//
+# sbl00570 Length: 289
+# sbl00570 Number of predicted TMRs: 0
+sbl00570	outside	1	289				
+//
+# sbl00571 Length: 568
+# sbl00571 Number of predicted TMRs: 1
+sbl00571	inside	1	273				
+sbl00571	TMhelix	274	283				
+sbl00571	outside	284	568				
+//
+# sbl00572 Length: 304
+# sbl00572 Number of predicted TMRs: 0
+sbl00572	outside	1	304				
+//
+# sbl00573 Length: 758
+# sbl00573 Number of predicted TMRs: 0
+sbl00573	signal	1	30				
+sbl00573	outside	31	758				
+//
+# sbl00574 Length: 390
+# sbl00574 Number of predicted TMRs: 0
+sbl00574	signal	1	26				
+sbl00574	outside	27	390				
+//
+# sbl00575 Length: 768
+# sbl00575 Number of predicted TMRs: 1
+sbl00575	inside	1	33				
+sbl00575	TMhelix	34	54				
+sbl00575	outside	55	768				
+//
+# sbl00576 Length: 383
+# sbl00576 Number of predicted TMRs: 0
+sbl00576	signal	1	23				
+sbl00576	outside	24	383				
+//
+# sbl00577 Length: 424
+# sbl00577 Number of predicted TMRs: 0
+sbl00577	signal	1	27				
+sbl00577	outside	28	424				
+//
+# sbl00578 Length: 257
+# sbl00578 Number of predicted TMRs: 0
+sbl00578	signal	1	16				
+sbl00578	outside	17	257				
+//
+# sbl00579 Length: 333
+# sbl00579 Number of predicted TMRs: 0
+sbl00579	outside	1	333				
+//
+# sbl00580 Length: 303
+# sbl00580 Number of predicted TMRs: 0
+sbl00580	outside	1	303				
+//
+# sbl00581 Length: 373
+# sbl00581 Number of predicted TMRs: 0
+sbl00581	signal	1	20				
+sbl00581	outside	21	373				
+//
+# sbl00582 Length: 284
+# sbl00582 Number of predicted TMRs: 0
+sbl00582	signal	1	47				
+sbl00582	outside	48	284				
+//
+# sbl00583 Length: 275
+# sbl00583 Number of predicted TMRs: 0
+sbl00583	signal	1	55				
+sbl00583	outside	56	275				
+//
+# sbl00584 Length: 270
+# sbl00584 Number of predicted TMRs: 0
+sbl00584	outside	1	270				
+//
+# sbl00585 Length: 238
+# sbl00585 Number of predicted TMRs: 0
+sbl00585	signal	1	17				
+sbl00585	outside	18	238				
+//
+# sbl00586 Length: 391
+# sbl00586 Number of predicted TMRs: 1
+sbl00586	inside	1	20				
+sbl00586	TMhelix	21	37				
+sbl00586	outside	38	391				
+//
+# sbl00587 Length: 388
+# sbl00587 Number of predicted TMRs: 0
+sbl00587	signal	1	15				
+sbl00587	outside	16	388				
+//
+# sbl00588 Length: 770
+# sbl00588 Number of predicted TMRs: 0
+sbl00588	inside	1	770				
+//
+# sbl00589 Length: 367
+# sbl00589 Number of predicted TMRs: 0
+sbl00589	signal	1	17				
+sbl00589	outside	18	367				
+//
+# sbl00590 Length: 333
+# sbl00590 Number of predicted TMRs: 0
+sbl00590	outside	1	333				
+//
+# sbl00591 Length: 324
+# sbl00591 Number of predicted TMRs: 0
+sbl00591	outside	1	324				
+//
+# sbl00592 Length: 244
+# sbl00592 Number of predicted TMRs: 0
+sbl00592	inside	1	244				
+//
+# sbl00593 Length: 824
+# sbl00593 Number of predicted TMRs: 0
+sbl00593	signal	1	36				
+sbl00593	outside	37	824				
+//
+# sbl00594 Length: 277
+# sbl00594 Number of predicted TMRs: 0
+sbl00594	outside	1	277				
+//
+# sbl00595 Length: 944
+# sbl00595 Number of predicted TMRs: 1
+sbl00595	inside	1	35				
+sbl00595	TMhelix	36	56				
+sbl00595	outside	57	944				
+//
+# sbl00596 Length: 369
+# sbl00596 Number of predicted TMRs: 0
+sbl00596	outside	1	369				
+//
+# sbl00597 Length: 371
+# sbl00597 Number of predicted TMRs: 0
+sbl00597	signal	1	26				
+sbl00597	outside	27	371				
+//
+# sbl00598 Length: 251
+# sbl00598 Number of predicted TMRs: 0
+sbl00598	signal	1	18				
+sbl00598	outside	19	251				
+//
+# sbl00599 Length: 555
+# sbl00599 Number of predicted TMRs: 0
+sbl00599	signal	1	17				
+sbl00599	outside	18	555				
+//
+# sbl00600 Length: 250
+# sbl00600 Number of predicted TMRs: 0
+sbl00600	signal	1	18				
+sbl00600	outside	19	250				
+//
+# sbl00601 Length: 683
+# sbl00601 Number of predicted TMRs: 1
+sbl00601	inside	1	46				
+sbl00601	TMhelix	47	67				
+sbl00601	outside	68	683				
+//
+# sbl00602 Length: 281
+# sbl00602 Number of predicted TMRs: 0
+sbl00602	signal	1	17				
+sbl00602	outside	18	281				
+//
+# sbl00603 Length: 284
+# sbl00603 Number of predicted TMRs: 0
+sbl00603	signal	1	19				
+sbl00603	outside	20	284				
+//
+# sbl00604 Length: 613
+# sbl00604 Number of predicted TMRs: 0
+sbl00604	outside	1	613				
+//
+# sbl00605 Length: 284
+# sbl00605 Number of predicted TMRs: 0
+sbl00605	outside	1	284				
+//
+# sbl00606 Length: 584
+# sbl00606 Number of predicted TMRs: 0
+sbl00606	inside	1	584				
+//
+# sbl00607 Length: 262
+# sbl00607 Number of predicted TMRs: 0
+sbl00607	signal	1	20				
+sbl00607	outside	21	262				
+//
+# sbl00608 Length: 340
+# sbl00608 Number of predicted TMRs: 0
+sbl00608	signal	1	15				
+sbl00608	outside	16	340				
+//
+# sbl00609 Length: 237
+# sbl00609 Number of predicted TMRs: 0
+sbl00609	signal	1	18				
+sbl00609	outside	19	237				
+//
+# sbl00610 Length: 266
+# sbl00610 Number of predicted TMRs: 0
+sbl00610	signal	1	22				
+sbl00610	outside	23	266				
+//
+# sbl00611 Length: 274
+# sbl00611 Number of predicted TMRs: 0
+sbl00611	signal	1	17				
+sbl00611	outside	18	274				
+//
+# sbl00612 Length: 266
+# sbl00612 Number of predicted TMRs: 0
+sbl00612	signal	1	22				
+sbl00612	outside	23	266				
+//
+# sbl00613 Length: 251
+# sbl00613 Number of predicted TMRs: 0
+sbl00613	signal	1	23				
+sbl00613	outside	24	251				
+//
+# sbl00614 Length: 251
+# sbl00614 Number of predicted TMRs: 0
+sbl00614	outside	1	251				
+//
+# sbl00615 Length: 341
+# sbl00615 Number of predicted TMRs: 0
+sbl00615	signal	1	16				
+sbl00615	outside	17	341				
+//
+# sbl00616 Length: 341
+# sbl00616 Number of predicted TMRs: 0
+sbl00616	signal	1	16				
+sbl00616	outside	17	341				
+//
+# sbl00617 Length: 359
+# sbl00617 Number of predicted TMRs: 0
+sbl00617	signal	1	23				
+sbl00617	outside	24	359				
+//
+# sbl00618 Length: 340
+# sbl00618 Number of predicted TMRs: 0
+sbl00618	signal	1	15				
+sbl00618	outside	16	340				
+//
+# sbl00619 Length: 346
+# sbl00619 Number of predicted TMRs: 0
+sbl00619	outside	1	346				
+//
+# sbl00620 Length: 314
+# sbl00620 Number of predicted TMRs: 0
+sbl00620	inside	1	314				
+//
+# sbl00621 Length: 366
+# sbl00621 Number of predicted TMRs: 0
+sbl00621	inside	1	366				
+//
+# sbl00622 Length: 777
+# sbl00622 Number of predicted TMRs: 0
+sbl00622	inside	1	777				
+//
+# sbl00623 Length: 334
+# sbl00623 Number of predicted TMRs: 0
+sbl00623	outside	1	334				
+//
+# sbl00624 Length: 285
+# sbl00624 Number of predicted TMRs: 0
+sbl00624	outside	1	285				
+//
+# sbl00625 Length: 453
+# sbl00625 Number of predicted TMRs: 0
+sbl00625	signal	1	17				
+sbl00625	outside	18	453				
+//
+# sbl00626 Length: 340
+# sbl00626 Number of predicted TMRs: 0
+sbl00626	signal	1	15				
+sbl00626	outside	16	340				
+//
+# sbl00627 Length: 356
+# sbl00627 Number of predicted TMRs: 0
+sbl00627	signal	1	16				
+sbl00627	outside	17	356				
+//
+# sbl00628 Length: 286
+# sbl00628 Number of predicted TMRs: 0
+sbl00628	signal	1	16				
+sbl00628	outside	17	286				
+//
+# sbl00629 Length: 286
+# sbl00629 Number of predicted TMRs: 0
+sbl00629	signal	1	16				
+sbl00629	outside	17	286				
+//
+# sbl00630 Length: 286
+# sbl00630 Number of predicted TMRs: 0
+sbl00630	signal	1	16				
+sbl00630	outside	17	286				
+//
+# sbl00631 Length: 346
+# sbl00631 Number of predicted TMRs: 0
+sbl00631	signal	1	10				
+sbl00631	outside	11	346				
+//
+# sbl00632 Length: 286
+# sbl00632 Number of predicted TMRs: 0
+sbl00632	signal	1	16				
+sbl00632	outside	17	286				
+//
+# sbl00633 Length: 368
+# sbl00633 Number of predicted TMRs: 0
+sbl00633	signal	1	26				
+sbl00633	outside	27	368				
+//
+# sbl00634 Length: 287
+# sbl00634 Number of predicted TMRs: 0
+sbl00634	signal	1	16				
+sbl00634	outside	17	287				
+//
+# sbl00635 Length: 286
+# sbl00635 Number of predicted TMRs: 0
+sbl00635	signal	1	16				
+sbl00635	outside	17	286				
+//
+# sbl00636 Length: 484
+# sbl00636 Number of predicted TMRs: 0
+sbl00636	signal	1	24				
+sbl00636	outside	25	484				
+//
+# sbl00637 Length: 284
+# sbl00637 Number of predicted TMRs: 0
+sbl00637	signal	1	24				
+sbl00637	outside	25	284				
+//
+# sbl00638 Length: 286
+# sbl00638 Number of predicted TMRs: 0
+sbl00638	signal	1	16				
+sbl00638	outside	17	286				
+//
+# sbl00639 Length: 341
+# sbl00639 Number of predicted TMRs: 0
+sbl00639	signal	1	16				
+sbl00639	outside	17	341				
+//
+# sbl00640 Length: 341
+# sbl00640 Number of predicted TMRs: 0
+sbl00640	signal	1	16				
+sbl00640	outside	17	341				
+//
+# sbl00641 Length: 340
+# sbl00641 Number of predicted TMRs: 0
+sbl00641	signal	1	15				
+sbl00641	outside	16	340				
+//
+# sbl00642 Length: 340
+# sbl00642 Number of predicted TMRs: 0
+sbl00642	signal	1	15				
+sbl00642	outside	16	340				
+//
+# sbl00643 Length: 530
+# sbl00643 Number of predicted TMRs: 0
+sbl00643	outside	1	530				
+//
+# sbl00644 Length: 407
+# sbl00644 Number of predicted TMRs: 0
+sbl00644	signal	1	20				
+sbl00644	outside	21	407				
+//
+# sbl00645 Length: 340
+# sbl00645 Number of predicted TMRs: 0
+sbl00645	signal	1	15				
+sbl00645	outside	16	340				
+//
+# sbl00646 Length: 530
+# sbl00646 Number of predicted TMRs: 0
+sbl00646	outside	1	530				
+//
+# sbl00647 Length: 530
+# sbl00647 Number of predicted TMRs: 0
+sbl00647	outside	1	530				
+//
+# sbl00648 Length: 633
+# sbl00648 Number of predicted TMRs: 0
+sbl00648	outside	1	633				
+//
+# sbl00649 Length: 345
+# sbl00649 Number of predicted TMRs: 0
+sbl00649	outside	1	345				
+//
+# sbl00650 Length: 345
+# sbl00650 Number of predicted TMRs: 0
+sbl00650	outside	1	345				
+//
+# sbl00651 Length: 409
+# sbl00651 Number of predicted TMRs: 0
+sbl00651	inside	1	409				
+//
+# sbl00652 Length: 350
+# sbl00652 Number of predicted TMRs: 0
+sbl00652	inside	1	350				
+//
+# sbl00653 Length: 546
+# sbl00653 Number of predicted TMRs: 0
+sbl00653	signal	1	18				
+sbl00653	outside	19	546				
+//
+# sbl00654 Length: 299
+# sbl00654 Number of predicted TMRs: 0
+sbl00654	signal	1	28				
+sbl00654	outside	29	299				
+//
+# sbl00655 Length: 770
+# sbl00655 Number of predicted TMRs: 0
+sbl00655	outside	1	770				
+//
+# sbl00656 Length: 931
+# sbl00656 Number of predicted TMRs: 1
+sbl00656	inside	1	40				
+sbl00656	TMhelix	41	61				
+sbl00656	outside	62	931				
+//
+# sbl00657 Length: 361
+# sbl00657 Number of predicted TMRs: 0
+sbl00657	outside	1	361				
+//
+# sbl00658 Length: 438
+# sbl00658 Number of predicted TMRs: 0
+sbl00658	outside	1	438				
+//
+# sbl00659 Length: 345
+# sbl00659 Number of predicted TMRs: 0
+sbl00659	signal	1	25				
+sbl00659	outside	26	345				
+//
+# sbl00660 Length: 427
+# sbl00660 Number of predicted TMRs: 0
+sbl00660	signal	1	24				
+sbl00660	outside	25	427				
+//
+# sbl00661 Length: 294
+# sbl00661 Number of predicted TMRs: 0
+sbl00661	signal	1	27				
+sbl00661	outside	28	294				
+//
+# sbl00662 Length: 970
+# sbl00662 Number of predicted TMRs: 1
+sbl00662	inside	1	99				
+sbl00662	TMhelix	100	120				
+sbl00662	outside	121	970				
+//
+# sbl00663 Length: 377
+# sbl00663 Number of predicted TMRs: 0
+sbl00663	inside	1	377				
+//
+# sbl00664 Length: 380
+# sbl00664 Number of predicted TMRs: 0
+sbl00664	signal	1	21				
+sbl00664	outside	22	380				
+//
+# sbl00665 Length: 374
+# sbl00665 Number of predicted TMRs: 0
+sbl00665	signal	1	15				
+sbl00665	outside	16	374				
+//
+# sbl00666 Length: 520
+# sbl00666 Number of predicted TMRs: 0
+sbl00666	signal	1	23				
+sbl00666	outside	24	520				
+//
+# sbl00667 Length: 473
+# sbl00667 Number of predicted TMRs: 0
+sbl00667	signal	1	15				
+sbl00667	outside	16	473				
+//
+# sbl00668 Length: 417
+# sbl00668 Number of predicted TMRs: 0
+sbl00668	signal	1	19				
+sbl00668	outside	20	417				
+//
+# sbl00669 Length: 394
+# sbl00669 Number of predicted TMRs: 0
+sbl00669	inside	1	394				
+//
+# sbl00670 Length: 774
+# sbl00670 Number of predicted TMRs: 1
+sbl00670	inside	1	27				
+sbl00670	TMhelix	28	49				
+sbl00670	outside	50	774				
+//
+# sbl00671 Length: 942
+# sbl00671 Number of predicted TMRs: 1
+sbl00671	inside	1	78				
+sbl00671	TMhelix	79	102				
+sbl00671	outside	103	942				
+//
+# sbl00672 Length: 875
+# sbl00672 Number of predicted TMRs: 1
+sbl00672	inside	1	7				
+sbl00672	TMhelix	8	28				
+sbl00672	outside	29	875				
+//
+# sbl00673 Length: 942
+# sbl00673 Number of predicted TMRs: 1
+sbl00673	inside	1	47				
+sbl00673	TMhelix	48	66				
+sbl00673	outside	67	942				
+//
+# sbl00674 Length: 308
+# sbl00674 Number of predicted TMRs: 0
+sbl00674	signal	1	10				
+sbl00674	outside	11	308				
+//
+# sbl00675 Length: 284
+# sbl00675 Number of predicted TMRs: 0
+sbl00675	signal	1	24				
+sbl00675	outside	25	284				
+//
+# sbl00676 Length: 431
+# sbl00676 Number of predicted TMRs: 1
+sbl00676	inside	1	20				
+sbl00676	TMhelix	21	41				
+sbl00676	outside	42	431				
+//
+# sbl00677 Length: 771
+# sbl00677 Number of predicted TMRs: 1
+sbl00677	inside	1	11				
+sbl00677	TMhelix	12	32				
+sbl00677	outside	33	771				
+//
+# sbl00678 Length: 933
+# sbl00678 Number of predicted TMRs: 1
+sbl00678	inside	1	149				
+sbl00678	TMhelix	150	170				
+sbl00678	outside	171	933				
+//
+# sbl00679 Length: 749
+# sbl00679 Number of predicted TMRs: 0
+sbl00679	signal	1	20				
+sbl00679	outside	21	749				
+//
+# sbl00680 Length: 530
+# sbl00680 Number of predicted TMRs: 0
+sbl00680	outside	1	530				
+//
+# sbl00681 Length: 530
+# sbl00681 Number of predicted TMRs: 0
+sbl00681	outside	1	530				
+//
+# sbl00682 Length: 284
+# sbl00682 Number of predicted TMRs: 0
+sbl00682	signal	1	16				
+sbl00682	outside	17	284				
+//
+# sbl00683 Length: 388
+# sbl00683 Number of predicted TMRs: 0
+sbl00683	inside	1	388				
+//
+# sbl00684 Length: 378
+# sbl00684 Number of predicted TMRs: 0
+sbl00684	signal	1	23				
+sbl00684	outside	24	378				
+//
+# sbl00685 Length: 253
+# sbl00685 Number of predicted TMRs: 0
+sbl00685	signal	1	18				
+sbl00685	outside	19	253				
+//
+# sbl00686 Length: 256
+# sbl00686 Number of predicted TMRs: 0
+sbl00686	signal	1	16				
+sbl00686	outside	17	256				
+//
+# sbl00687 Length: 247
+# sbl00687 Number of predicted TMRs: 0
+sbl00687	signal	1	18				
+sbl00687	outside	19	247				
+//
+# sbl00688 Length: 662
+# sbl00688 Number of predicted TMRs: 0
+sbl00688	signal	1	30				
+sbl00688	outside	31	662				
+//
+# sbl00689 Length: 338
+# sbl00689 Number of predicted TMRs: 0
+sbl00689	outside	1	338				
+//
+# sbl00690 Length: 340
+# sbl00690 Number of predicted TMRs: 0
+sbl00690	inside	1	340				
+//
+# sbl00691 Length: 751
+# sbl00691 Number of predicted TMRs: 1
+sbl00691	inside	1	100				
+sbl00691	TMhelix	101	121				
+sbl00691	outside	122	751				
+//
+# sbl00692 Length: 385
+# sbl00692 Number of predicted TMRs: 0
+sbl00692	signal	1	20				
+sbl00692	outside	21	385				
+//
+# sbl00693 Length: 294
+# sbl00693 Number of predicted TMRs: 0
+sbl00693	signal	1	19				
+sbl00693	outside	20	294				
+//
+# sbl00694 Length: 729
+# sbl00694 Number of predicted TMRs: 0
+sbl00694	outside	1	729				
+//
+# sbl00695 Length: 363
+# sbl00695 Number of predicted TMRs: 0
+sbl00695	inside	1	363				
+//
+# sbl00696 Length: 280
+# sbl00696 Number of predicted TMRs: 0
+sbl00696	signal	1	19				
+sbl00696	outside	20	280				
+//
+# sbl00697 Length: 309
+# sbl00697 Number of predicted TMRs: 0
+sbl00697	outside	1	309				
+//
+# sbl00698 Length: 355
+# sbl00698 Number of predicted TMRs: 0
+sbl00698	inside	1	355				
+//
+# sbl00699 Length: 383
+# sbl00699 Number of predicted TMRs: 0
+sbl00699	inside	1	383				
+//
+# sbl00700 Length: 362
+# sbl00700 Number of predicted TMRs: 0
+sbl00700	signal	1	19				
+sbl00700	outside	20	362				
+//
+# sbl00701 Length: 361
+# sbl00701 Number of predicted TMRs: 0
+sbl00701	signal	1	20				
+sbl00701	outside	21	361				
+//
+# sbl00702 Length: 371
+# sbl00702 Number of predicted TMRs: 0
+sbl00702	inside	1	371				
+//
+# sbl00703 Length: 383
+# sbl00703 Number of predicted TMRs: 0
+sbl00703	inside	1	383				
+//
+# sbl00704 Length: 289
+# sbl00704 Number of predicted TMRs: 0
+sbl00704	signal	1	26				
+sbl00704	outside	27	289				
+//
+# sbl00705 Length: 349
+# sbl00705 Number of predicted TMRs: 0
+sbl00705	inside	1	349				
+//
+# sbl00706 Length: 383
+# sbl00706 Number of predicted TMRs: 0
+sbl00706	inside	1	383				
+//
+# sbl00707 Length: 399
+# sbl00707 Number of predicted TMRs: 0
+sbl00707	inside	1	399				
+//
+# sbl00708 Length: 383
+# sbl00708 Number of predicted TMRs: 0
+sbl00708	inside	1	383				
+//
+# sbl00709 Length: 382
+# sbl00709 Number of predicted TMRs: 0
+sbl00709	signal	1	18				
+sbl00709	outside	19	382				
+//
+# sbl00710 Length: 406
+# sbl00710 Number of predicted TMRs: 0
+sbl00710	inside	1	406				
+//
+# sbl00711 Length: 1585
+# sbl00711 Number of predicted TMRs: 2
+sbl00711	inside	1	25				
+sbl00711	TMhelix	26	47				
+sbl00711	outside	48	713				
+sbl00711	TMhelix	714	723				
+sbl00711	inside	724	1585				
+//
+# sbl00712 Length: 257
+# sbl00712 Number of predicted TMRs: 0
+sbl00712	signal	1	19				
+sbl00712	outside	20	257				
+//
+# sbl00713 Length: 258
+# sbl00713 Number of predicted TMRs: 0
+sbl00713	signal	1	20				
+sbl00713	outside	21	258				
+//
+# sbl00714 Length: 743
+# sbl00714 Number of predicted TMRs: 1
+sbl00714	inside	1	87				
+sbl00714	TMhelix	88	108				
+sbl00714	outside	109	743				
+//
+# sbl00715 Length: 389
+# sbl00715 Number of predicted TMRs: 0
+sbl00715	signal	1	37				
+sbl00715	outside	38	389				
+//
+# sbl00716 Length: 472
+# sbl00716 Number of predicted TMRs: 0
+sbl00716	signal	1	30				
+sbl00716	outside	31	472				
+//
+# sbl00717 Length: 373
+# sbl00717 Number of predicted TMRs: 0
+sbl00717	signal	1	22				
+sbl00717	outside	23	373				
+//
+# sbl00718 Length: 379
+# sbl00718 Number of predicted TMRs: 0
+sbl00718	inside	1	379				
+//
+# sbl00719 Length: 886
+# sbl00719 Number of predicted TMRs: 1
+sbl00719	inside	1	123				
+sbl00719	TMhelix	124	144				
+sbl00719	outside	145	886				
+//
+# sbl00720 Length: 398
+# sbl00720 Number of predicted TMRs: 0
+sbl00720	signal	1	21				
+sbl00720	outside	22	398				
+//
+# sbl00721 Length: 323
+# sbl00721 Number of predicted TMRs: 0
+sbl00721	inside	1	323				
+//
+# sbl00722 Length: 340
+# sbl00722 Number of predicted TMRs: 0
+sbl00722	signal	1	15				
+sbl00722	outside	16	340				
+//
+# sbl00723 Length: 251
+# sbl00723 Number of predicted TMRs: 0
+sbl00723	signal	1	18				
+sbl00723	outside	19	251				
+//
+# sbl00724 Length: 383
+# sbl00724 Number of predicted TMRs: 0
+sbl00724	signal	1	19				
+sbl00724	outside	20	383				
+//
+# sbl00725 Length: 378
+# sbl00725 Number of predicted TMRs: 0
+sbl00725	signal	1	22				
+sbl00725	outside	23	378				
+//
+# sbl00726 Length: 471
+# sbl00726 Number of predicted TMRs: 0
+sbl00726	signal	1	10				
+sbl00726	outside	11	471				
+//
+# sbl00727 Length: 423
+# sbl00727 Number of predicted TMRs: 1
+sbl00727	inside	1	18				
+sbl00727	TMhelix	19	39				
+sbl00727	outside	40	423				
+//
+# sbl00728 Length: 230
+# sbl00728 Number of predicted TMRs: 0
+sbl00728	outside	1	230				
+//
+# sbl00729 Length: 630
+# sbl00729 Number of predicted TMRs: 0
+sbl00729	outside	1	630				
+//
+# sbl00730 Length: 336
+# sbl00730 Number of predicted TMRs: 0
+sbl00730	outside	1	336				
+//
+# sbl00731 Length: 419
+# sbl00731 Number of predicted TMRs: 0
+sbl00731	outside	1	419				
+//
+# sbl00732 Length: 286
+# sbl00732 Number of predicted TMRs: 0
+sbl00732	signal	1	16				
+sbl00732	outside	17	286				
+//
+# sbl00733 Length: 286
+# sbl00733 Number of predicted TMRs: 0
+sbl00733	signal	1	16				
+sbl00733	outside	17	286				
+//
+# sbl00734 Length: 286
+# sbl00734 Number of predicted TMRs: 0
+sbl00734	signal	1	23				
+sbl00734	outside	24	286				
+//
+# sbl00735 Length: 286
+# sbl00735 Number of predicted TMRs: 0
+sbl00735	signal	1	16				
+sbl00735	outside	17	286				
+//
+# sbl00736 Length: 286
+# sbl00736 Number of predicted TMRs: 0
+sbl00736	signal	1	16				
+sbl00736	outside	17	286				
+//
+# sbl00737 Length: 286
+# sbl00737 Number of predicted TMRs: 0
+sbl00737	signal	1	16				
+sbl00737	outside	17	286				
+//
+# sbl00738 Length: 286
+# sbl00738 Number of predicted TMRs: 0
+sbl00738	signal	1	16				
+sbl00738	outside	17	286				
+//
+# sbl00739 Length: 348
+# sbl00739 Number of predicted TMRs: 0
+sbl00739	signal	1	16				
+sbl00739	outside	17	348				
+//
+# sbl00740 Length: 286
+# sbl00740 Number of predicted TMRs: 0
+sbl00740	signal	1	16				
+sbl00740	outside	17	286				
+//
+# sbl00741 Length: 286
+# sbl00741 Number of predicted TMRs: 0
+sbl00741	signal	1	16				
+sbl00741	outside	17	286				
+//
+# sbl00742 Length: 349
+# sbl00742 Number of predicted TMRs: 0
+sbl00742	signal	1	17				
+sbl00742	outside	18	349				
+//
+# sbl00743 Length: 321
+# sbl00743 Number of predicted TMRs: 0
+sbl00743	signal	1	27				
+sbl00743	outside	28	321				
+//
+# sbl00744 Length: 349
+# sbl00744 Number of predicted TMRs: 0
+sbl00744	signal	1	17				
+sbl00744	outside	18	349				
+//
+# sbl00745 Length: 286
+# sbl00745 Number of predicted TMRs: 0
+sbl00745	signal	1	16				
+sbl00745	outside	17	286				
+//
+# sbl00746 Length: 1003
+# sbl00746 Number of predicted TMRs: 0
+sbl00746	signal	1	23				
+sbl00746	outside	24	1003				
+//
+# sbl00747 Length: 359
+# sbl00747 Number of predicted TMRs: 0
+sbl00747	signal	1	17				
+sbl00747	outside	18	359				
+//
+# sbl00748 Length: 286
+# sbl00748 Number of predicted TMRs: 0
+sbl00748	signal	1	16				
+sbl00748	outside	17	286				
+//
+# sbl00749 Length: 359
+# sbl00749 Number of predicted TMRs: 0
+sbl00749	signal	1	17				
+sbl00749	outside	18	359				
+//
+# sbl00750 Length: 359
+# sbl00750 Number of predicted TMRs: 0
+sbl00750	signal	1	17				
+sbl00750	outside	18	359				
+//
+# sbl00751 Length: 356
+# sbl00751 Number of predicted TMRs: 0
+sbl00751	signal	1	16				
+sbl00751	outside	17	356				
+//
+# sbl00752 Length: 321
+# sbl00752 Number of predicted TMRs: 0
+sbl00752	signal	1	26				
+sbl00752	outside	27	321				
+//
+# sbl00753 Length: 289
+# sbl00753 Number of predicted TMRs: 0
+sbl00753	signal	1	16				
+sbl00753	outside	17	289				
+//
+# sbl00754 Length: 349
+# sbl00754 Number of predicted TMRs: 0
+sbl00754	signal	1	17				
+sbl00754	outside	18	349				
+//
+# sbl00755 Length: 359
+# sbl00755 Number of predicted TMRs: 0
+sbl00755	signal	1	19				
+sbl00755	outside	20	359				
+//
+# sbl00756 Length: 287
+# sbl00756 Number of predicted TMRs: 0
+sbl00756	signal	1	16				
+sbl00756	outside	17	287				
+//
+# sbl00757 Length: 298
+# sbl00757 Number of predicted TMRs: 0
+sbl00757	outside	1	298				
+//
+# sbl00758 Length: 284
+# sbl00758 Number of predicted TMRs: 0
+sbl00758	signal	1	24				
+sbl00758	outside	25	284				
+//
+# sbl00759 Length: 362
+# sbl00759 Number of predicted TMRs: 0
+sbl00759	signal	1	20				
+sbl00759	outside	21	362				
+//
+# sbl00760 Length: 286
+# sbl00760 Number of predicted TMRs: 0
+sbl00760	signal	1	16				
+sbl00760	outside	17	286				
+//
+# sbl00761 Length: 289
+# sbl00761 Number of predicted TMRs: 0
+sbl00761	signal	1	16				
+sbl00761	outside	17	289				
+//
+# sbl00762 Length: 284
+# sbl00762 Number of predicted TMRs: 0
+sbl00762	signal	1	16				
+sbl00762	outside	17	284				
+//
+# sbl00763 Length: 286
+# sbl00763 Number of predicted TMRs: 0
+sbl00763	signal	1	16				
+sbl00763	outside	17	286				
+//
+# sbl00764 Length: 286
+# sbl00764 Number of predicted TMRs: 0
+sbl00764	signal	1	16				
+sbl00764	outside	17	286				
+//
+# sbl00765 Length: 356
+# sbl00765 Number of predicted TMRs: 0
+sbl00765	signal	1	16				
+sbl00765	outside	17	356				
+//
+# sbl00766 Length: 286
+# sbl00766 Number of predicted TMRs: 0
+sbl00766	signal	1	16				
+sbl00766	outside	17	286				
+//
+# sbl00767 Length: 286
+# sbl00767 Number of predicted TMRs: 0
+sbl00767	signal	1	16				
+sbl00767	outside	17	286				
+//
+# sbl00768 Length: 286
+# sbl00768 Number of predicted TMRs: 0
+sbl00768	signal	1	16				
+sbl00768	outside	17	286				
+//
+# sbl00769 Length: 286
+# sbl00769 Number of predicted TMRs: 0
+sbl00769	signal	1	16				
+sbl00769	outside	17	286				
+//
+# sbl00770 Length: 314
+# sbl00770 Number of predicted TMRs: 0
+sbl00770	signal	1	28				
+sbl00770	outside	29	314				
+//
+# sbl00771 Length: 357
+# sbl00771 Number of predicted TMRs: 0
+sbl00771	signal	1	17				
+sbl00771	outside	18	357				
+//
+# sbl00772 Length: 230
+# sbl00772 Number of predicted TMRs: 0
+sbl00772	outside	1	230				
+//
+# sbl00773 Length: 284
+# sbl00773 Number of predicted TMRs: 0
+sbl00773	signal	1	16				
+sbl00773	outside	17	284				
+//
+# sbl00774 Length: 286
+# sbl00774 Number of predicted TMRs: 0
+sbl00774	signal	1	16				
+sbl00774	outside	17	286				
+//
+# sbl00775 Length: 284
+# sbl00775 Number of predicted TMRs: 0
+sbl00775	signal	1	24				
+sbl00775	outside	25	284				
+//
+# sbl00776 Length: 832
+# sbl00776 Number of predicted TMRs: 1
+sbl00776	inside	1	101				
+sbl00776	TMhelix	102	123				
+sbl00776	outside	124	832				
+//
+# sbl00777 Length: 359
+# sbl00777 Number of predicted TMRs: 0
+sbl00777	signal	1	17				
+sbl00777	outside	18	359				
+//
+# sbl00778 Length: 365
+# sbl00778 Number of predicted TMRs: 0
+sbl00778	signal	1	23				
+sbl00778	outside	24	365				
+//
+# sbl00779 Length: 847
+# sbl00779 Number of predicted TMRs: 1
+sbl00779	inside	1	7				
+sbl00779	TMhelix	8	28				
+sbl00779	outside	29	847				
+//
+# sbl00780 Length: 439
+# sbl00780 Number of predicted TMRs: 1
+sbl00780	signal	1	28				
+sbl00780	outside	29	413				
+sbl00780	TMhelix	414	434				
+sbl00780	inside	435	439				
+//
+# sbl00781 Length: 385
+# sbl00781 Number of predicted TMRs: 0
+sbl00781	signal	1	21				
+sbl00781	outside	22	385				
+//
+# sbl00782 Length: 234
+# sbl00782 Number of predicted TMRs: 0
+sbl00782	outside	1	234				
+//
+# sbl00783 Length: 284
+# sbl00783 Number of predicted TMRs: 0
+sbl00783	signal	1	24				
+sbl00783	outside	25	284				
+//
+# sbl00784 Length: 291
+# sbl00784 Number of predicted TMRs: 0
+sbl00784	signal	1	20				
+sbl00784	outside	21	291				
+//
+# sbl00785 Length: 359
+# sbl00785 Number of predicted TMRs: 0
+sbl00785	signal	1	17				
+sbl00785	outside	18	359				
+//
+# sbl00786 Length: 286
+# sbl00786 Number of predicted TMRs: 0
+sbl00786	signal	1	16				
+sbl00786	outside	17	286				
+//
+# sbl00787 Length: 359
+# sbl00787 Number of predicted TMRs: 0
+sbl00787	signal	1	17				
+sbl00787	outside	18	359				
+//
+# sbl00788 Length: 598
+# sbl00788 Number of predicted TMRs: 4
+sbl00788	outside	1	7				
+sbl00788	TMhelix	8	25				
+sbl00788	inside	26	38				
+sbl00788	TMhelix	39	59				
+sbl00788	outside	60	115				
+sbl00788	TMhelix	116	133				
+sbl00788	inside	134	326				
+sbl00788	TMhelix	327	341				
+sbl00788	outside	342	598				
+//
+# sbl00789 Length: 294
+# sbl00789 Number of predicted TMRs: 0
+sbl00789	signal	1	16				
+sbl00789	outside	17	294				
+//
+# sbl00790 Length: 305
+# sbl00790 Number of predicted TMRs: 0
+sbl00790	outside	1	305				
+//
+# sbl00791 Length: 284
+# sbl00791 Number of predicted TMRs: 0
+sbl00791	signal	1	16				
+sbl00791	outside	17	284				
+//
+# sbl00792 Length: 321
+# sbl00792 Number of predicted TMRs: 0
+sbl00792	signal	1	27				
+sbl00792	outside	28	321				
+//
+# sbl00793 Length: 900
+# sbl00793 Number of predicted TMRs: 1
+sbl00793	inside	1	18				
+sbl00793	TMhelix	19	40				
+sbl00793	outside	41	900				
+//
+# sbl00794 Length: 356
+# sbl00794 Number of predicted TMRs: 0
+sbl00794	signal	1	16				
+sbl00794	outside	17	356				
+//
+# sbl00795 Length: 286
+# sbl00795 Number of predicted TMRs: 0
+sbl00795	signal	1	16				
+sbl00795	outside	17	286				
+//
+# sbl00796 Length: 358
+# sbl00796 Number of predicted TMRs: 0
+sbl00796	signal	1	16				
+sbl00796	outside	17	358				
+//
+# sbl00797 Length: 286
+# sbl00797 Number of predicted TMRs: 0
+sbl00797	signal	1	16				
+sbl00797	outside	17	286				
+//
+# sbl00798 Length: 351
+# sbl00798 Number of predicted TMRs: 1
+sbl00798	inside	1	17				
+sbl00798	TMhelix	18	35				
+sbl00798	outside	36	351				
+//
+# sbl00799 Length: 346
+# sbl00799 Number of predicted TMRs: 0
+sbl00799	signal	1	10				
+sbl00799	outside	11	346				
+//
+# sbl00800 Length: 357
+# sbl00800 Number of predicted TMRs: 0
+sbl00800	signal	1	17				
+sbl00800	outside	18	357				
+//
+# sbl00801 Length: 284
+# sbl00801 Number of predicted TMRs: 0
+sbl00801	signal	1	16				
+sbl00801	outside	17	284				
+//
+# sbl00802 Length: 284
+# sbl00802 Number of predicted TMRs: 0
+sbl00802	signal	1	16				
+sbl00802	outside	17	284				
+//
+# sbl00803 Length: 402
+# sbl00803 Number of predicted TMRs: 0
+sbl00803	signal	1	28				
+sbl00803	outside	29	402				
+//
+# sbl00804 Length: 356
+# sbl00804 Number of predicted TMRs: 0
+sbl00804	signal	1	16				
+sbl00804	outside	17	356				
+//
+# sbl00805 Length: 348
+# sbl00805 Number of predicted TMRs: 0
+sbl00805	signal	1	10				
+sbl00805	outside	11	348				
+//
+# sbl00806 Length: 286
+# sbl00806 Number of predicted TMRs: 0
+sbl00806	signal	1	16				
+sbl00806	outside	17	286				
+//
+# sbl00807 Length: 729
+# sbl00807 Number of predicted TMRs: 1
+sbl00807	inside	1	7				
+sbl00807	TMhelix	8	28				
+sbl00807	outside	29	729				
+//
+# sbl00808 Length: 910
+# sbl00808 Number of predicted TMRs: 1
+sbl00808	inside	1	35				
+sbl00808	TMhelix	36	45				
+sbl00808	outside	46	910				
+//
+# sbl00809 Length: 365
+# sbl00809 Number of predicted TMRs: 0
+sbl00809	signal	1	45				
+sbl00809	outside	46	365				
+//
+# sbl00810 Length: 550
+# sbl00810 Number of predicted TMRs: 0
+sbl00810	inside	1	550				
+//
+# sbl00811 Length: 284
+# sbl00811 Number of predicted TMRs: 0
+sbl00811	signal	1	16				
+sbl00811	outside	17	284				
+//
+# sbl00812 Length: 284
+# sbl00812 Number of predicted TMRs: 0
+sbl00812	signal	1	24				
+sbl00812	outside	25	284				
+//
+# sbl00813 Length: 321
+# sbl00813 Number of predicted TMRs: 0
+sbl00813	signal	1	27				
+sbl00813	outside	28	321				
+//
+# sbl00814 Length: 321
+# sbl00814 Number of predicted TMRs: 0
+sbl00814	signal	1	27				
+sbl00814	outside	28	321				
+//
+# sbl00815 Length: 359
+# sbl00815 Number of predicted TMRs: 0
+sbl00815	signal	1	19				
+sbl00815	outside	20	359				
+//
+# sbl00816 Length: 235
+# sbl00816 Number of predicted TMRs: 0
+sbl00816	outside	1	235				
+//
+# sbl00817 Length: 284
+# sbl00817 Number of predicted TMRs: 0
+sbl00817	signal	1	16				
+sbl00817	outside	17	284				
+//
+# sbl00818 Length: 349
+# sbl00818 Number of predicted TMRs: 0
+sbl00818	signal	1	17				
+sbl00818	outside	18	349				
+//
+# sbl00819 Length: 284
+# sbl00819 Number of predicted TMRs: 0
+sbl00819	signal	1	16				
+sbl00819	outside	17	284				
+//
+# sbl00820 Length: 286
+# sbl00820 Number of predicted TMRs: 0
+sbl00820	signal	1	16				
+sbl00820	outside	17	286				
+//
+# sbl00821 Length: 359
+# sbl00821 Number of predicted TMRs: 0
+sbl00821	signal	1	17				
+sbl00821	outside	18	359				
+//
+# sbl00822 Length: 284
+# sbl00822 Number of predicted TMRs: 0
+sbl00822	signal	1	24				
+sbl00822	outside	25	284				
+//
+# sbl00823 Length: 284
+# sbl00823 Number of predicted TMRs: 0
+sbl00823	signal	1	24				
+sbl00823	outside	25	284				
+//
+# sbl00824 Length: 932
+# sbl00824 Number of predicted TMRs: 1
+sbl00824	inside	1	38				
+sbl00824	TMhelix	39	63				
+sbl00824	outside	64	932				
+//
+# sbl00825 Length: 270
+# sbl00825 Number of predicted TMRs: 0
+sbl00825	signal	1	10				
+sbl00825	outside	11	270				
+//
+# sbl00826 Length: 554
+# sbl00826 Number of predicted TMRs: 1
+sbl00826	inside	1	359				
+sbl00826	TMhelix	360	369				
+sbl00826	outside	370	554				
+//
+# sbl00827 Length: 286
+# sbl00827 Number of predicted TMRs: 0
+sbl00827	signal	1	16				
+sbl00827	outside	17	286				
+//
+# sbl00828 Length: 270
+# sbl00828 Number of predicted TMRs: 0
+sbl00828	signal	1	10				
+sbl00828	outside	11	270				
+//
+# sbl00829 Length: 284
+# sbl00829 Number of predicted TMRs: 0
+sbl00829	signal	1	24				
+sbl00829	outside	25	284				
+//
+# sbl00830 Length: 320
+# sbl00830 Number of predicted TMRs: 0
+sbl00830	signal	1	27				
+sbl00830	outside	28	320				
+//
+# sbl00831 Length: 286
+# sbl00831 Number of predicted TMRs: 0
+sbl00831	signal	1	16				
+sbl00831	outside	17	286				
+//
+# sbl00832 Length: 321
+# sbl00832 Number of predicted TMRs: 0
+sbl00832	signal	1	27				
+sbl00832	outside	28	321				
+//
+# sbl00833 Length: 188
+# sbl00833 Number of predicted TMRs: 0
+sbl00833	outside	1	188				
+//
+# sbl00834 Length: 284
+# sbl00834 Number of predicted TMRs: 0
+sbl00834	signal	1	24				
+sbl00834	outside	25	284				
+//
+# sbl00835 Length: 270
+# sbl00835 Number of predicted TMRs: 0
+sbl00835	signal	1	10				
+sbl00835	outside	11	270				
+//
+# sbl00836 Length: 441
+# sbl00836 Number of predicted TMRs: 1
+sbl00836	signal	1	26				
+sbl00836	outside	27	415				
+sbl00836	TMhelix	416	436				
+sbl00836	inside	437	441				
+//
+# sbl00837 Length: 268
+# sbl00837 Number of predicted TMRs: 0
+sbl00837	inside	1	268				
+//
+# sbl00838 Length: 286
+# sbl00838 Number of predicted TMRs: 0
+sbl00838	signal	1	16				
+sbl00838	outside	17	286				
+//
+# sbl00839 Length: 284
+# sbl00839 Number of predicted TMRs: 0
+sbl00839	signal	1	24				
+sbl00839	outside	25	284				
+//
+# sbl00840 Length: 284
+# sbl00840 Number of predicted TMRs: 0
+sbl00840	signal	1	16				
+sbl00840	outside	17	284				
+//
+# sbl00841 Length: 270
+# sbl00841 Number of predicted TMRs: 0
+sbl00841	signal	1	10				
+sbl00841	outside	11	270				
+//
+# sbl00842 Length: 284
+# sbl00842 Number of predicted TMRs: 0
+sbl00842	signal	1	24				
+sbl00842	outside	25	284				
+//
+# sbl00843 Length: 286
+# sbl00843 Number of predicted TMRs: 0
+sbl00843	signal	1	16				
+sbl00843	outside	17	286				
+//
+# sbl00844 Length: 284
+# sbl00844 Number of predicted TMRs: 0
+sbl00844	signal	1	24				
+sbl00844	outside	25	284				
+//
+# sbl00845 Length: 284
+# sbl00845 Number of predicted TMRs: 0
+sbl00845	signal	1	24				
+sbl00845	outside	25	284				
+//
+# sbl00846 Length: 286
+# sbl00846 Number of predicted TMRs: 0
+sbl00846	signal	1	16				
+sbl00846	outside	17	286				
+//
+# sbl00847 Length: 357
+# sbl00847 Number of predicted TMRs: 0
+sbl00847	signal	1	17				
+sbl00847	outside	18	357				
+//
+# sbl00848 Length: 286
+# sbl00848 Number of predicted TMRs: 0
+sbl00848	signal	1	16				
+sbl00848	outside	17	286				
+//
+# sbl00849 Length: 776
+# sbl00849 Number of predicted TMRs: 1
+sbl00849	inside	1	4				
+sbl00849	TMhelix	5	25				
+sbl00849	outside	26	776				
+//
+# sbl00850 Length: 418
+# sbl00850 Number of predicted TMRs: 0
+sbl00850	signal	1	25				
+sbl00850	outside	26	418				
+//
+# sbl00851 Length: 399
+# sbl00851 Number of predicted TMRs: 0
+sbl00851	signal	1	32				
+sbl00851	outside	33	399				
+//
+# sbl00852 Length: 356
+# sbl00852 Number of predicted TMRs: 0
+sbl00852	signal	1	16				
+sbl00852	outside	17	356				
+//
+# sbl00853 Length: 284
+# sbl00853 Number of predicted TMRs: 0
+sbl00853	signal	1	24				
+sbl00853	outside	25	284				
+//
+# sbl00854 Length: 253
+# sbl00854 Number of predicted TMRs: 0
+sbl00854	signal	1	25				
+sbl00854	outside	26	253				
+//
+# sbl00855 Length: 286
+# sbl00855 Number of predicted TMRs: 0
+sbl00855	signal	1	16				
+sbl00855	outside	17	286				
+//
+# sbl00856 Length: 284
+# sbl00856 Number of predicted TMRs: 0
+sbl00856	signal	1	24				
+sbl00856	outside	25	284				
+//
+# sbl00857 Length: 270
+# sbl00857 Number of predicted TMRs: 0
+sbl00857	signal	1	10				
+sbl00857	outside	11	270				
+//
+# sbl00858 Length: 284
+# sbl00858 Number of predicted TMRs: 0
+sbl00858	signal	1	24				
+sbl00858	outside	25	284				
+//
+# sbl00859 Length: 284
+# sbl00859 Number of predicted TMRs: 0
+sbl00859	signal	1	24				
+sbl00859	outside	25	284				
+//
+# sbl00860 Length: 346
+# sbl00860 Number of predicted TMRs: 0
+sbl00860	signal	1	27				
+sbl00860	outside	28	346				
+//
+# sbl00861 Length: 286
+# sbl00861 Number of predicted TMRs: 0
+sbl00861	signal	1	16				
+sbl00861	outside	17	286				
+//
+# sbl00862 Length: 270
+# sbl00862 Number of predicted TMRs: 0
+sbl00862	signal	1	10				
+sbl00862	outside	11	270				
+//
+# sbl00863 Length: 357
+# sbl00863 Number of predicted TMRs: 0
+sbl00863	signal	1	17				
+sbl00863	outside	18	357				
+//
+# sbl00864 Length: 284
+# sbl00864 Number of predicted TMRs: 0
+sbl00864	signal	1	24				
+sbl00864	outside	25	284				
+//
+# sbl00865 Length: 235
+# sbl00865 Number of predicted TMRs: 0
+sbl00865	outside	1	235				
+//
+# sbl00866 Length: 284
+# sbl00866 Number of predicted TMRs: 0
+sbl00866	signal	1	16				
+sbl00866	outside	17	284				
+//
+# sbl00867 Length: 321
+# sbl00867 Number of predicted TMRs: 0
+sbl00867	signal	1	27				
+sbl00867	outside	28	321				
+//
+# sbl00868 Length: 358
+# sbl00868 Number of predicted TMRs: 0
+sbl00868	signal	1	16				
+sbl00868	outside	17	358				
+//
+# sbl00869 Length: 284
+# sbl00869 Number of predicted TMRs: 0
+sbl00869	signal	1	24				
+sbl00869	outside	25	284				
+//
+# sbl00870 Length: 286
+# sbl00870 Number of predicted TMRs: 0
+sbl00870	signal	1	16				
+sbl00870	outside	17	286				
+//
+# sbl00871 Length: 365
+# sbl00871 Number of predicted TMRs: 0
+sbl00871	signal	1	23				
+sbl00871	outside	24	365				
+//
+# sbl00872 Length: 886
+# sbl00872 Number of predicted TMRs: 1
+sbl00872	inside	1	30				
+sbl00872	TMhelix	31	51				
+sbl00872	outside	52	886				
+//
+# sbl00873 Length: 284
+# sbl00873 Number of predicted TMRs: 0
+sbl00873	signal	1	24				
+sbl00873	outside	25	284				
+//
+# sbl00874 Length: 286
+# sbl00874 Number of predicted TMRs: 0
+sbl00874	signal	1	16				
+sbl00874	outside	17	286				
+//
+# sbl00875 Length: 356
+# sbl00875 Number of predicted TMRs: 0
+sbl00875	signal	1	16				
+sbl00875	outside	17	356				
+//
+# sbl00876 Length: 286
+# sbl00876 Number of predicted TMRs: 0
+sbl00876	signal	1	16				
+sbl00876	outside	17	286				
+//
+# sbl00877 Length: 357
+# sbl00877 Number of predicted TMRs: 0
+sbl00877	signal	1	17				
+sbl00877	outside	18	357				
+//
+# sbl00878 Length: 346
+# sbl00878 Number of predicted TMRs: 0
+sbl00878	signal	1	10				
+sbl00878	outside	11	346				
+//
+# sbl00879 Length: 284
+# sbl00879 Number of predicted TMRs: 0
+sbl00879	signal	1	24				
+sbl00879	outside	25	284				
+//
+# sbl00880 Length: 353
+# sbl00880 Number of predicted TMRs: 0
+sbl00880	signal	1	17				
+sbl00880	outside	18	353				
+//
+# sbl00881 Length: 284
+# sbl00881 Number of predicted TMRs: 0
+sbl00881	signal	1	24				
+sbl00881	outside	25	284				
+//
+# sbl00882 Length: 284
+# sbl00882 Number of predicted TMRs: 0
+sbl00882	signal	1	24				
+sbl00882	outside	25	284				
+//
+# sbl00883 Length: 321
+# sbl00883 Number of predicted TMRs: 0
+sbl00883	signal	1	26				
+sbl00883	outside	27	321				
+//
+# sbl00884 Length: 318
+# sbl00884 Number of predicted TMRs: 0
+sbl00884	outside	1	318				
+//
+# sbl00885 Length: 497
+# sbl00885 Number of predicted TMRs: 0
+sbl00885	signal	1	37				
+sbl00885	outside	38	497				
+//
+# sbl00886 Length: 473
+# sbl00886 Number of predicted TMRs: 0
+sbl00886	signal	1	26				
+sbl00886	outside	27	473				
+//
+# sbl00887 Length: 284
+# sbl00887 Number of predicted TMRs: 0
+sbl00887	signal	1	24				
+sbl00887	outside	25	284				
+//
+# sbl00888 Length: 284
+# sbl00888 Number of predicted TMRs: 0
+sbl00888	signal	1	24				
+sbl00888	outside	25	284				
+//
+# sbl00889 Length: 286
+# sbl00889 Number of predicted TMRs: 0
+sbl00889	signal	1	16				
+sbl00889	outside	17	286				
+//
+# sbl00890 Length: 284
+# sbl00890 Number of predicted TMRs: 0
+sbl00890	signal	1	24				
+sbl00890	outside	25	284				
+//
+# sbl00891 Length: 359
+# sbl00891 Number of predicted TMRs: 0
+sbl00891	signal	1	17				
+sbl00891	outside	18	359				
+//
+# sbl00892 Length: 286
+# sbl00892 Number of predicted TMRs: 0
+sbl00892	signal	1	16				
+sbl00892	outside	17	286				
+//
+# sbl00893 Length: 288
+# sbl00893 Number of predicted TMRs: 0
+sbl00893	signal	1	16				
+sbl00893	outside	17	288				
+//
+# sbl00894 Length: 348
+# sbl00894 Number of predicted TMRs: 0
+sbl00894	signal	1	10				
+sbl00894	outside	11	348				
+//
+# sbl00895 Length: 286
+# sbl00895 Number of predicted TMRs: 0
+sbl00895	signal	1	16				
+sbl00895	outside	17	286				
+//
+# sbl00896 Length: 321
+# sbl00896 Number of predicted TMRs: 0
+sbl00896	signal	1	27				
+sbl00896	outside	28	321				
+//
+# sbl00897 Length: 777
+# sbl00897 Number of predicted TMRs: 1
+sbl00897	inside	1	29				
+sbl00897	TMhelix	30	51				
+sbl00897	outside	52	777				
+//
+# sbl00898 Length: 347
+# sbl00898 Number of predicted TMRs: 0
+sbl00898	signal	1	17				
+sbl00898	outside	18	347				
+//
+# sbl00899 Length: 399
+# sbl00899 Number of predicted TMRs: 0
+sbl00899	inside	1	399				
+//
+# sbl00900 Length: 359
+# sbl00900 Number of predicted TMRs: 0
+sbl00900	signal	1	17				
+sbl00900	outside	18	359				
+//
+# sbl00901 Length: 286
+# sbl00901 Number of predicted TMRs: 0
+sbl00901	signal	1	16				
+sbl00901	outside	17	286				
+//
+# sbl00902 Length: 321
+# sbl00902 Number of predicted TMRs: 0
+sbl00902	signal	1	27				
+sbl00902	outside	28	321				
+//
+# sbl00903 Length: 353
+# sbl00903 Number of predicted TMRs: 0
+sbl00903	signal	1	17				
+sbl00903	outside	18	353				
+//
+# sbl00904 Length: 357
+# sbl00904 Number of predicted TMRs: 0
+sbl00904	signal	1	17				
+sbl00904	outside	18	357				
+//
+# sbl00905 Length: 566
+# sbl00905 Number of predicted TMRs: 0
+sbl00905	outside	1	566				
+//
+# sbl00906 Length: 284
+# sbl00906 Number of predicted TMRs: 0
+sbl00906	signal	1	24				
+sbl00906	outside	25	284				
+//
+# sbl00907 Length: 994
+# sbl00907 Number of predicted TMRs: 1
+sbl00907	inside	1	88				
+sbl00907	TMhelix	89	109				
+sbl00907	outside	110	994				
+//
+# sbl00908 Length: 361
+# sbl00908 Number of predicted TMRs: 0
+sbl00908	signal	1	27				
+sbl00908	outside	28	361				
+//
+# sbl00909 Length: 356
+# sbl00909 Number of predicted TMRs: 0
+sbl00909	signal	1	16				
+sbl00909	outside	17	356				
+//
+# sbl00910 Length: 817
+# sbl00910 Number of predicted TMRs: 1
+sbl00910	inside	1	63				
+sbl00910	TMhelix	64	81				
+sbl00910	outside	82	817				
+//
+# sbl00911 Length: 357
+# sbl00911 Number of predicted TMRs: 0
+sbl00911	signal	1	17				
+sbl00911	outside	18	357				
+//
+# sbl00912 Length: 363
+# sbl00912 Number of predicted TMRs: 0
+sbl00912	signal	1	23				
+sbl00912	outside	24	363				
+//
+# sbl00913 Length: 298
+# sbl00913 Number of predicted TMRs: 0
+sbl00913	outside	1	298				
+//
+# sbl00914 Length: 361
+# sbl00914 Number of predicted TMRs: 0
+sbl00914	signal	1	27				
+sbl00914	outside	28	361				
+//
+# sbl00915 Length: 365
+# sbl00915 Number of predicted TMRs: 0
+sbl00915	signal	1	23				
+sbl00915	outside	24	365				
+//
+# sbl00916 Length: 346
+# sbl00916 Number of predicted TMRs: 0
+sbl00916	signal	1	10				
+sbl00916	outside	11	346				
+//
+# sbl00917 Length: 286
+# sbl00917 Number of predicted TMRs: 0
+sbl00917	signal	1	16				
+sbl00917	outside	17	286				
+//
+# sbl00918 Length: 356
+# sbl00918 Number of predicted TMRs: 0
+sbl00918	signal	1	16				
+sbl00918	outside	17	356				
+//
+# sbl00919 Length: 262
+# sbl00919 Number of predicted TMRs: 0
+sbl00919	outside	1	262				
+//
+# sbl00920 Length: 359
+# sbl00920 Number of predicted TMRs: 0
+sbl00920	signal	1	17				
+sbl00920	outside	18	359				
+//
+# sbl00921 Length: 321
+# sbl00921 Number of predicted TMRs: 0
+sbl00921	signal	1	27				
+sbl00921	outside	28	321				
+//
+# sbl00922 Length: 580
+# sbl00922 Number of predicted TMRs: 0
+sbl00922	signal	1	16				
+sbl00922	outside	17	580				
+//
+# sbl00923 Length: 439
+# sbl00923 Number of predicted TMRs: 1
+sbl00923	signal	1	23				
+sbl00923	outside	24	407				
+sbl00923	TMhelix	408	432				
+sbl00923	inside	433	439				
+//
+# sbl00924 Length: 346
+# sbl00924 Number of predicted TMRs: 0
+sbl00924	signal	1	10				
+sbl00924	outside	11	346				
+//
+# sbl00925 Length: 893
+# sbl00925 Number of predicted TMRs: 1
+sbl00925	inside	1	26				
+sbl00925	TMhelix	27	47				
+sbl00925	outside	48	893				
+//
+# sbl00926 Length: 361
+# sbl00926 Number of predicted TMRs: 0
+sbl00926	signal	1	27				
+sbl00926	outside	28	361				
+//
+# sbl00927 Length: 358
+# sbl00927 Number of predicted TMRs: 0
+sbl00927	signal	1	16				
+sbl00927	outside	17	358				
+//
+# sbl00928 Length: 580
+# sbl00928 Number of predicted TMRs: 0
+sbl00928	signal	1	16				
+sbl00928	outside	17	580				
+//
+# sbl00929 Length: 284
+# sbl00929 Number of predicted TMRs: 0
+sbl00929	signal	1	24				
+sbl00929	outside	25	284				
+//
+# sbl00930 Length: 361
+# sbl00930 Number of predicted TMRs: 0
+sbl00930	signal	1	19				
+sbl00930	outside	20	361				
+//
+# sbl00931 Length: 326
+# sbl00931 Number of predicted TMRs: 0
+sbl00931	outside	1	326				
+//
+# sbl00932 Length: 286
+# sbl00932 Number of predicted TMRs: 0
+sbl00932	signal	1	16				
+sbl00932	outside	17	286				
+//
+# sbl00933 Length: 285
+# sbl00933 Number of predicted TMRs: 0
+sbl00933	signal	1	10				
+sbl00933	outside	11	285				
+//
+# sbl00934 Length: 361
+# sbl00934 Number of predicted TMRs: 0
+sbl00934	signal	1	27				
+sbl00934	outside	28	361				
+//
+# sbl00935 Length: 362
+# sbl00935 Number of predicted TMRs: 0
+sbl00935	signal	1	20				
+sbl00935	outside	21	362				
+//
+# sbl00936 Length: 283
+# sbl00936 Number of predicted TMRs: 0
+sbl00936	signal	1	28				
+sbl00936	outside	29	283				
+//
+# sbl00937 Length: 358
+# sbl00937 Number of predicted TMRs: 0
+sbl00937	signal	1	16				
+sbl00937	outside	17	358				
+//
+# sbl00938 Length: 286
+# sbl00938 Number of predicted TMRs: 0
+sbl00938	signal	1	16				
+sbl00938	outside	17	286				
+//
+# sbl00939 Length: 348
+# sbl00939 Number of predicted TMRs: 0
+sbl00939	signal	1	10				
+sbl00939	outside	11	348				
+//
+# sbl00940 Length: 359
+# sbl00940 Number of predicted TMRs: 0
+sbl00940	signal	1	17				
+sbl00940	outside	18	359				
+//
+# sbl00941 Length: 286
+# sbl00941 Number of predicted TMRs: 0
+sbl00941	signal	1	16				
+sbl00941	outside	17	286				
+//
+# sbl00942 Length: 329
+# sbl00942 Number of predicted TMRs: 0
+sbl00942	signal	1	19				
+sbl00942	outside	20	329				
+//
+# sbl00943 Length: 295
+# sbl00943 Number of predicted TMRs: 0
+sbl00943	outside	1	295				
+//
+# sbl00944 Length: 359
+# sbl00944 Number of predicted TMRs: 0
+sbl00944	signal	1	19				
+sbl00944	outside	20	359				
+//
+# sbl00945 Length: 284
+# sbl00945 Number of predicted TMRs: 0
+sbl00945	signal	1	16				
+sbl00945	outside	17	284				
+//
+# sbl00946 Length: 361
+# sbl00946 Number of predicted TMRs: 0
+sbl00946	signal	1	27				
+sbl00946	outside	28	361				
+//
+# sbl00947 Length: 284
+# sbl00947 Number of predicted TMRs: 0
+sbl00947	signal	1	24				
+sbl00947	outside	25	284				
+//
+# sbl00948 Length: 359
+# sbl00948 Number of predicted TMRs: 0
+sbl00948	signal	1	17				
+sbl00948	outside	18	359				
+//
+# sbl00949 Length: 286
+# sbl00949 Number of predicted TMRs: 0
+sbl00949	signal	1	16				
+sbl00949	outside	17	286				
+//
+# sbl00950 Length: 294
+# sbl00950 Number of predicted TMRs: 0
+sbl00950	outside	1	294				
+//
+# sbl00951 Length: 321
+# sbl00951 Number of predicted TMRs: 0
+sbl00951	signal	1	27				
+sbl00951	outside	28	321				
+//
+# sbl00952 Length: 360
+# sbl00952 Number of predicted TMRs: 0
+sbl00952	signal	1	21				
+sbl00952	outside	22	360				
+//
+# sbl00953 Length: 356
+# sbl00953 Number of predicted TMRs: 0
+sbl00953	signal	1	16				
+sbl00953	outside	17	356				
+//
+# sbl00954 Length: 286
+# sbl00954 Number of predicted TMRs: 0
+sbl00954	signal	1	16				
+sbl00954	outside	17	286				
+//
+# sbl00955 Length: 373
+# sbl00955 Number of predicted TMRs: 0
+sbl00955	signal	1	20				
+sbl00955	outside	21	373				
+//
+# sbl00956 Length: 284
+# sbl00956 Number of predicted TMRs: 0
+sbl00956	signal	1	16				
+sbl00956	outside	17	284				
+//
+# sbl00957 Length: 340
+# sbl00957 Number of predicted TMRs: 0
+sbl00957	signal	1	15				
+sbl00957	outside	16	340				
+//
+# sbl00958 Length: 756
+# sbl00958 Number of predicted TMRs: 1
+sbl00958	inside	1	19				
+sbl00958	TMhelix	20	40				
+sbl00958	outside	41	756				
+//
+# sbl00959 Length: 609
+# sbl00959 Number of predicted TMRs: 0
+sbl00959	outside	1	609				
+//
+# sbl00960 Length: 361
+# sbl00960 Number of predicted TMRs: 0
+sbl00960	signal	1	27				
+sbl00960	outside	28	361				
+//
+# sbl00961 Length: 581
+# sbl00961 Number of predicted TMRs: 0
+sbl00961	signal	1	15				
+sbl00961	outside	16	581				
+//
+# sbl00962 Length: 381
+# sbl00962 Number of predicted TMRs: 0
+sbl00962	signal	1	24				
+sbl00962	outside	25	381				
+//
+# sbl00963 Length: 764
+# sbl00963 Number of predicted TMRs: 1
+sbl00963	inside	1	28				
+sbl00963	TMhelix	29	47				
+sbl00963	outside	48	764				
+//
+# sbl00964 Length: 359
+# sbl00964 Number of predicted TMRs: 0
+sbl00964	signal	1	19				
+sbl00964	outside	20	359				
+//
+# sbl00965 Length: 357
+# sbl00965 Number of predicted TMRs: 0
+sbl00965	signal	1	17				
+sbl00965	outside	18	357				
+//
+# sbl00966 Length: 521
+# sbl00966 Number of predicted TMRs: 0
+sbl00966	outside	1	521				
+//
+# sbl00967 Length: 357
+# sbl00967 Number of predicted TMRs: 0
+sbl00967	signal	1	17				
+sbl00967	outside	18	357				
+//
+# sbl00968 Length: 358
+# sbl00968 Number of predicted TMRs: 0
+sbl00968	signal	1	19				
+sbl00968	outside	20	358				
+//
+# sbl00969 Length: 286
+# sbl00969 Number of predicted TMRs: 0
+sbl00969	signal	1	16				
+sbl00969	outside	17	286				
+//
+# sbl00970 Length: 368
+# sbl00970 Number of predicted TMRs: 0
+sbl00970	signal	1	26				
+sbl00970	outside	27	368				
+//
+# sbl00971 Length: 284
+# sbl00971 Number of predicted TMRs: 0
+sbl00971	signal	1	16				
+sbl00971	outside	17	284				
+//
+# sbl00972 Length: 942
+# sbl00972 Number of predicted TMRs: 1
+sbl00972	inside	1	5				
+sbl00972	TMhelix	6	25				
+sbl00972	outside	26	942				
+//
+# sbl00973 Length: 361
+# sbl00973 Number of predicted TMRs: 0
+sbl00973	signal	1	27				
+sbl00973	outside	28	361				
+//
+# sbl00974 Length: 368
+# sbl00974 Number of predicted TMRs: 0
+sbl00974	signal	1	26				
+sbl00974	outside	27	368				
+//
+# sbl00975 Length: 284
+# sbl00975 Number of predicted TMRs: 0
+sbl00975	signal	1	16				
+sbl00975	outside	17	284				
+//
+# sbl00976 Length: 359
+# sbl00976 Number of predicted TMRs: 0
+sbl00976	signal	1	17				
+sbl00976	outside	18	359				
+//
+# sbl00977 Length: 286
+# sbl00977 Number of predicted TMRs: 0
+sbl00977	signal	1	16				
+sbl00977	outside	17	286				
+//
+# sbl00978 Length: 235
+# sbl00978 Number of predicted TMRs: 0
+sbl00978	outside	1	235				
+//
+# sbl00979 Length: 284
+# sbl00979 Number of predicted TMRs: 0
+sbl00979	signal	1	24				
+sbl00979	outside	25	284				
+//
+# sbl00980 Length: 356
+# sbl00980 Number of predicted TMRs: 0
+sbl00980	signal	1	16				
+sbl00980	outside	17	356				
+//
+# sbl00981 Length: 286
+# sbl00981 Number of predicted TMRs: 0
+sbl00981	signal	1	16				
+sbl00981	outside	17	286				
+//
+# sbl00982 Length: 235
+# sbl00982 Number of predicted TMRs: 0
+sbl00982	outside	1	235				
+//
+# sbl00983 Length: 284
+# sbl00983 Number of predicted TMRs: 0
+sbl00983	signal	1	16				
+sbl00983	outside	17	284				
+//
+# sbl00984 Length: 356
+# sbl00984 Number of predicted TMRs: 0
+sbl00984	signal	1	16				
+sbl00984	outside	17	356				
+//
+# sbl00985 Length: 284
+# sbl00985 Number of predicted TMRs: 0
+sbl00985	signal	1	24				
+sbl00985	outside	25	284				
+//
+# sbl00986 Length: 356
+# sbl00986 Number of predicted TMRs: 0
+sbl00986	signal	1	16				
+sbl00986	outside	17	356				
+//
+# sbl00987 Length: 357
+# sbl00987 Number of predicted TMRs: 0
+sbl00987	signal	1	17				
+sbl00987	outside	18	357				
+//
+# sbl00988 Length: 365
+# sbl00988 Number of predicted TMRs: 0
+sbl00988	signal	1	23				
+sbl00988	outside	24	365				
+//
+# sbl00989 Length: 359
+# sbl00989 Number of predicted TMRs: 0
+sbl00989	signal	1	19				
+sbl00989	outside	20	359				
+//
+# sbl00990 Length: 284
+# sbl00990 Number of predicted TMRs: 0
+sbl00990	signal	1	24				
+sbl00990	outside	25	284				
+//
+# sbl00991 Length: 356
+# sbl00991 Number of predicted TMRs: 0
+sbl00991	signal	1	16				
+sbl00991	outside	17	356				
+//
+# sbl00992 Length: 356
+# sbl00992 Number of predicted TMRs: 0
+sbl00992	signal	1	16				
+sbl00992	outside	17	356				
+//
+# sbl00993 Length: 294
+# sbl00993 Number of predicted TMRs: 0
+sbl00993	signal	1	17				
+sbl00993	outside	18	294				
+//
+# sbl00994 Length: 286
+# sbl00994 Number of predicted TMRs: 0
+sbl00994	signal	1	16				
+sbl00994	outside	17	286				
+//
+# sbl00995 Length: 542
+# sbl00995 Number of predicted TMRs: 1
+sbl00995	inside	1	54				
+sbl00995	TMhelix	55	76				
+sbl00995	outside	77	542				
+//
+# sbl00996 Length: 479
+# sbl00996 Number of predicted TMRs: 3
+sbl00996	signal	1	27				
+sbl00996	outside	28	374				
+sbl00996	TMhelix	375	396				
+sbl00996	inside	397	412				
+sbl00996	TMhelix	413	434				
+sbl00996	outside	435	450				
+sbl00996	TMhelix	451	471				
+sbl00996	inside	472	479				
+//
+# sbl00997 Length: 321
+# sbl00997 Number of predicted TMRs: 0
+sbl00997	signal	1	26				
+sbl00997	outside	27	321				
+//
+# sbl00998 Length: 646
+# sbl00998 Number of predicted TMRs: 0
+sbl00998	outside	1	646				
+//
+# sbl00999 Length: 1009
+# sbl00999 Number of predicted TMRs: 1
+sbl00999	inside	1	194				
+sbl00999	TMhelix	195	219				
+sbl00999	outside	220	1009				
+//
+# sbl01000 Length: 284
+# sbl01000 Number of predicted TMRs: 0
+sbl01000	signal	1	24				
+sbl01000	outside	25	284				
+//
+# sbl01001 Length: 284
+# sbl01001 Number of predicted TMRs: 0
+sbl01001	signal	1	24				
+sbl01001	outside	25	284				
+//
+# sbl01002 Length: 284
+# sbl01002 Number of predicted TMRs: 0
+sbl01002	signal	1	24				
+sbl01002	outside	25	284				
+//
+# sbl01003 Length: 653
+# sbl01003 Number of predicted TMRs: 1
+sbl01003	inside	1	16				
+sbl01003	TMhelix	17	37				
+sbl01003	outside	38	653				
+//
+# sbl01004 Length: 286
+# sbl01004 Number of predicted TMRs: 0
+sbl01004	signal	1	16				
+sbl01004	outside	17	286				
+//
+# sbl01005 Length: 361
+# sbl01005 Number of predicted TMRs: 0
+sbl01005	signal	1	23				
+sbl01005	outside	24	361				
+//
+# sbl01006 Length: 348
+# sbl01006 Number of predicted TMRs: 0
+sbl01006	signal	1	16				
+sbl01006	outside	17	348				
+//
+# sbl01007 Length: 294
+# sbl01007 Number of predicted TMRs: 0
+sbl01007	signal	1	17				
+sbl01007	outside	18	294				
+//
+# sbl01008 Length: 357
+# sbl01008 Number of predicted TMRs: 0
+sbl01008	signal	1	17				
+sbl01008	outside	18	357				
+//
+# sbl01009 Length: 262
+# sbl01009 Number of predicted TMRs: 0
+sbl01009	outside	1	262				
+//
+# sbl01010 Length: 286
+# sbl01010 Number of predicted TMRs: 0
+sbl01010	signal	1	16				
+sbl01010	outside	17	286				
+//
+# sbl01011 Length: 361
+# sbl01011 Number of predicted TMRs: 0
+sbl01011	signal	1	27				
+sbl01011	outside	28	361				
+//
+# sbl01012 Length: 286
+# sbl01012 Number of predicted TMRs: 0
+sbl01012	signal	1	16				
+sbl01012	outside	17	286				
+//
+# sbl01013 Length: 359
+# sbl01013 Number of predicted TMRs: 0
+sbl01013	signal	1	19				
+sbl01013	outside	20	359				
+//
+# sbl01014 Length: 286
+# sbl01014 Number of predicted TMRs: 0
+sbl01014	signal	1	16				
+sbl01014	outside	17	286				
+//
+# sbl01015 Length: 284
+# sbl01015 Number of predicted TMRs: 0
+sbl01015	signal	1	16				
+sbl01015	outside	17	284				
+//
+# sbl01016 Length: 286
+# sbl01016 Number of predicted TMRs: 0
+sbl01016	signal	1	16				
+sbl01016	outside	17	286				
+//
+# sbl01017 Length: 345
+# sbl01017 Number of predicted TMRs: 0
+sbl01017	signal	1	16				
+sbl01017	outside	17	345				
+//
+# sbl01018 Length: 286
+# sbl01018 Number of predicted TMRs: 0
+sbl01018	signal	1	16				
+sbl01018	outside	17	286				
+//
+# sbl01019 Length: 286
+# sbl01019 Number of predicted TMRs: 0
+sbl01019	signal	1	16				
+sbl01019	outside	17	286				
+//
+# sbl01020 Length: 284
+# sbl01020 Number of predicted TMRs: 0
+sbl01020	signal	1	16				
+sbl01020	outside	17	284				
+//
+# sbl01021 Length: 368
+# sbl01021 Number of predicted TMRs: 0
+sbl01021	signal	1	26				
+sbl01021	outside	27	368				
+//
+# sbl01022 Length: 543
+# sbl01022 Number of predicted TMRs: 0
+sbl01022	outside	1	543				
+//
+# sbl01023 Length: 368
+# sbl01023 Number of predicted TMRs: 0
+sbl01023	signal	1	26				
+sbl01023	outside	27	368				
+//
+# sbl01024 Length: 321
+# sbl01024 Number of predicted TMRs: 0
+sbl01024	signal	1	27				
+sbl01024	outside	28	321				
+//
+# sbl01025 Length: 286
+# sbl01025 Number of predicted TMRs: 0
+sbl01025	signal	1	16				
+sbl01025	outside	17	286				
+//
+# sbl01026 Length: 255
+# sbl01026 Number of predicted TMRs: 0
+sbl01026	outside	1	255				
+//
+# sbl01027 Length: 320
+# sbl01027 Number of predicted TMRs: 0
+sbl01027	inside	1	320				
+//
+# sbl01028 Length: 358
+# sbl01028 Number of predicted TMRs: 0
+sbl01028	signal	1	16				
+sbl01028	outside	17	358				
+//
+# sbl01029 Length: 656
+# sbl01029 Number of predicted TMRs: 0
+sbl01029	outside	1	656				
+//
+# sbl01030 Length: 376
+# sbl01030 Number of predicted TMRs: 0
+sbl01030	inside	1	376				
+//
+# sbl01031 Length: 376
+# sbl01031 Number of predicted TMRs: 0
+sbl01031	inside	1	376				
+//
+# sbl01032 Length: 376
+# sbl01032 Number of predicted TMRs: 0
+sbl01032	inside	1	376				
+//
+# sbl01033 Length: 376
+# sbl01033 Number of predicted TMRs: 0
+sbl01033	inside	1	376				
+//
+# sbl01034 Length: 414
+# sbl01034 Number of predicted TMRs: 1
+sbl01034	inside	1	7				
+sbl01034	TMhelix	8	28				
+sbl01034	outside	29	414				
+//
+# sbl01035 Length: 359
+# sbl01035 Number of predicted TMRs: 0
+sbl01035	inside	1	359				
+//
+# sbl01036 Length: 376
+# sbl01036 Number of predicted TMRs: 0
+sbl01036	inside	1	376				
+//
+# sbl01037 Length: 429
+# sbl01037 Number of predicted TMRs: 0
+sbl01037	signal	1	23				
+sbl01037	outside	24	429				
+//
+# sbl01038 Length: 519
+# sbl01038 Number of predicted TMRs: 0
+sbl01038	signal	1	31				
+sbl01038	outside	32	519				
+//
+# sbl01039 Length: 286
+# sbl01039 Number of predicted TMRs: 0
+sbl01039	signal	1	16				
+sbl01039	outside	17	286				
+//
+# sbl01040 Length: 355
+# sbl01040 Number of predicted TMRs: 0
+sbl01040	outside	1	355				
+//
+# sbl01041 Length: 376
+# sbl01041 Number of predicted TMRs: 0
+sbl01041	inside	1	376				
+//
+# sbl01042 Length: 376
+# sbl01042 Number of predicted TMRs: 0
+sbl01042	inside	1	376				
+//
+# sbl01043 Length: 414
+# sbl01043 Number of predicted TMRs: 1
+sbl01043	inside	1	7				
+sbl01043	TMhelix	8	28				
+sbl01043	outside	29	414				
+//
+# sbl01044 Length: 359
+# sbl01044 Number of predicted TMRs: 0
+sbl01044	signal	1	17				
+sbl01044	outside	18	359				
+//
+# sbl01045 Length: 376
+# sbl01045 Number of predicted TMRs: 0
+sbl01045	inside	1	376				
+//
+# sbl01046 Length: 958
+# sbl01046 Number of predicted TMRs: 3
+sbl01046	inside	1	29				
+sbl01046	TMhelix	30	48				
+sbl01046	outside	49	49				
+sbl01046	TMhelix	50	67				
+sbl01046	inside	68	85				
+sbl01046	TMhelix	86	110				
+sbl01046	outside	111	958				
+//
+# sbl01047 Length: 262
+# sbl01047 Number of predicted TMRs: 0
+sbl01047	signal	1	10				
+sbl01047	outside	11	262				
+//
+# sbl01048 Length: 361
+# sbl01048 Number of predicted TMRs: 0
+sbl01048	signal	1	19				
+sbl01048	outside	20	361				
+//
+# sbl01049 Length: 429
+# sbl01049 Number of predicted TMRs: 0
+sbl01049	signal	1	31				
+sbl01049	outside	32	429				
+//
+# sbl01050 Length: 376
+# sbl01050 Number of predicted TMRs: 0
+sbl01050	inside	1	376				
+//
+# sbl01051 Length: 286
+# sbl01051 Number of predicted TMRs: 0
+sbl01051	signal	1	16				
+sbl01051	outside	17	286				
+//
+# sbl01052 Length: 284
+# sbl01052 Number of predicted TMRs: 0
+sbl01052	signal	1	16				
+sbl01052	outside	17	284				
+//
+# sbl01053 Length: 348
+# sbl01053 Number of predicted TMRs: 0
+sbl01053	signal	1	16				
+sbl01053	outside	17	348				
+//
+# sbl01054 Length: 731
+# sbl01054 Number of predicted TMRs: 0
+sbl01054	outside	1	731				
+//
+# sbl01055 Length: 365
+# sbl01055 Number of predicted TMRs: 0
+sbl01055	signal	1	23				
+sbl01055	outside	24	365				
+//
+# sbl01056 Length: 286
+# sbl01056 Number of predicted TMRs: 0
+sbl01056	signal	1	16				
+sbl01056	outside	17	286				
+//
+# sbl01057 Length: 570
+# sbl01057 Number of predicted TMRs: 1
+sbl01057	signal	1	16				
+sbl01057	outside	17	432				
+sbl01057	TMhelix	433	442				
+sbl01057	inside	443	570				
+//
+# sbl01058 Length: 783
+# sbl01058 Number of predicted TMRs: 1
+sbl01058	inside	1	42				
+sbl01058	TMhelix	43	65				
+sbl01058	outside	66	783				
+//
+# sbl01059 Length: 779
+# sbl01059 Number of predicted TMRs: 1
+sbl01059	inside	1	40				
+sbl01059	TMhelix	41	61				
+sbl01059	outside	62	779				
+//
+# sbl01060 Length: 781
+# sbl01060 Number of predicted TMRs: 1
+sbl01060	inside	1	41				
+sbl01060	TMhelix	42	62				
+sbl01060	outside	63	781				
+//
+# sbl01061 Length: 778
+# sbl01061 Number of predicted TMRs: 1
+sbl01061	inside	1	38				
+sbl01061	TMhelix	39	59				
+sbl01061	outside	60	778				
+//
+# sbl01062 Length: 780
+# sbl01062 Number of predicted TMRs: 1
+sbl01062	inside	1	45				
+sbl01062	TMhelix	46	58				
+sbl01062	outside	59	780				
+//
+# sbl01063 Length: 417
+# sbl01063 Number of predicted TMRs: 0
+sbl01063	signal	1	22				
+sbl01063	outside	23	417				
+//
+# sbl01064 Length: 485
+# sbl01064 Number of predicted TMRs: 0
+sbl01064	signal	1	11				
+sbl01064	outside	12	485				
+//
+# sbl01065 Length: 398
+# sbl01065 Number of predicted TMRs: 0
+sbl01065	outside	1	398				
+//
+# sbl01066 Length: 778
+# sbl01066 Number of predicted TMRs: 1
+sbl01066	inside	1	45				
+sbl01066	TMhelix	46	55				
+sbl01066	outside	56	778				
+//
+# sbl01067 Length: 274
+# sbl01067 Number of predicted TMRs: 0
+sbl01067	inside	1	274				
+//
+# sbl01068 Length: 340
+# sbl01068 Number of predicted TMRs: 0
+sbl01068	signal	1	15				
+sbl01068	outside	16	340				
+//
+# sbl01069 Length: 366
+# sbl01069 Number of predicted TMRs: 0
+sbl01069	signal	1	16				
+sbl01069	outside	17	366				
+//
+# sbl01070 Length: 387
+# sbl01070 Number of predicted TMRs: 0
+sbl01070	signal	1	23				
+sbl01070	outside	24	387				
+//
+# sbl01071 Length: 264
+# sbl01071 Number of predicted TMRs: 0
+sbl01071	signal	1	20				
+sbl01071	outside	21	264				
+//
+# sbl01072 Length: 342
+# sbl01072 Number of predicted TMRs: 0
+sbl01072	signal	1	35				
+sbl01072	outside	36	342				
+//
+# sbl01073 Length: 374
+# sbl01073 Number of predicted TMRs: 0
+sbl01073	inside	1	374				
+//
+# sbl01074 Length: 499
+# sbl01074 Number of predicted TMRs: 0
+sbl01074	signal	1	29				
+sbl01074	outside	30	499				
+//
+# sbl01075 Length: 358
+# sbl01075 Number of predicted TMRs: 0
+sbl01075	signal	1	20				
+sbl01075	outside	21	358				
+//
+# sbl01076 Length: 260
+# sbl01076 Number of predicted TMRs: 0
+sbl01076	signal	1	22				
+sbl01076	outside	23	260				
+//
+# sbl01077 Length: 298
+# sbl01077 Number of predicted TMRs: 0
+sbl01077	signal	1	22				
+sbl01077	outside	23	298				
+//
+# sbl01078 Length: 279
+# sbl01078 Number of predicted TMRs: 0
+sbl01078	signal	1	18				
+sbl01078	outside	19	279				
+//
+# sbl01079 Length: 388
+# sbl01079 Number of predicted TMRs: 0
+sbl01079	signal	1	17				
+sbl01079	outside	18	388				
+//
+# sbl01080 Length: 813
+# sbl01080 Number of predicted TMRs: 1
+sbl01080	inside	1	29				
+sbl01080	TMhelix	30	50				
+sbl01080	outside	51	813				
+//
+# sbl01081 Length: 323
+# sbl01081 Number of predicted TMRs: 0
+sbl01081	signal	1	27				
+sbl01081	outside	28	323				
+//
+# sbl01082 Length: 717
+# sbl01082 Number of predicted TMRs: 1
+sbl01082	inside	1	11				
+sbl01082	TMhelix	12	33				
+sbl01082	outside	34	717				
+//
+# sbl01083 Length: 367
+# sbl01083 Number of predicted TMRs: 0
+sbl01083	signal	1	25				
+sbl01083	outside	26	367				
+//
+# sbl01084 Length: 406
+# sbl01084 Number of predicted TMRs: 0
+sbl01084	inside	1	406				
+//
+# sbl01085 Length: 431
+# sbl01085 Number of predicted TMRs: 1
+sbl01085	inside	1	132				
+sbl01085	TMhelix	133	142				
+sbl01085	outside	143	431				
+//
+# sbl01086 Length: 256
+# sbl01086 Number of predicted TMRs: 0
+sbl01086	signal	1	20				
+sbl01086	outside	21	256				
+//
+# sbl01087 Length: 744
+# sbl01087 Number of predicted TMRs: 1
+sbl01087	inside	1	382				
+sbl01087	TMhelix	383	392				
+sbl01087	outside	393	744				
+//
+# sbl01088 Length: 343
+# sbl01088 Number of predicted TMRs: 0
+sbl01088	inside	1	343				
+//
+# sbl01089 Length: 314
+# sbl01089 Number of predicted TMRs: 0
+sbl01089	inside	1	314				
+//
+# sbl01090 Length: 285
+# sbl01090 Number of predicted TMRs: 0
+sbl01090	outside	1	285				
+//
+# sbl01091 Length: 306
+# sbl01091 Number of predicted TMRs: 0
+sbl01091	outside	1	306				
+//
+# sbl01092 Length: 307
+# sbl01092 Number of predicted TMRs: 0
+sbl01092	outside	1	307				
+//
+# sbl01093 Length: 1022
+# sbl01093 Number of predicted TMRs: 1
+sbl01093	inside	1	114				
+sbl01093	TMhelix	115	135				
+sbl01093	outside	136	1022				
+//
+# sbl01094 Length: 273
+# sbl01094 Number of predicted TMRs: 0
+sbl01094	signal	1	18				
+sbl01094	outside	19	273				
+//
+# sbl01095 Length: 271
+# sbl01095 Number of predicted TMRs: 0
+sbl01095	signal	1	18				
+sbl01095	outside	19	271				
+//
+# sbl01096 Length: 253
+# sbl01096 Number of predicted TMRs: 0
+sbl01096	signal	1	18				
+sbl01096	outside	19	253				
+//
+# sbl01097 Length: 353
+# sbl01097 Number of predicted TMRs: 0
+sbl01097	inside	1	353				
+//
+# sbl01098 Length: 268
+# sbl01098 Number of predicted TMRs: 0
+sbl01098	signal	1	18				
+sbl01098	outside	19	268				
+//
+# sbl01099 Length: 236
+# sbl01099 Number of predicted TMRs: 0
+sbl01099	signal	1	18				
+sbl01099	outside	19	236				
+//
+# sbl01100 Length: 235
+# sbl01100 Number of predicted TMRs: 0
+sbl01100	signal	1	18				
+sbl01100	outside	19	235				
+//
+# sbl01101 Length: 273
+# sbl01101 Number of predicted TMRs: 0
+sbl01101	signal	1	35				
+sbl01101	outside	36	273				
+//
+# sbl01102 Length: 260
+# sbl01102 Number of predicted TMRs: 0
+sbl01102	signal	1	30				
+sbl01102	outside	31	260				
+//
+# sbl01103 Length: 252
+# sbl01103 Number of predicted TMRs: 0
+sbl01103	signal	1	18				
+sbl01103	outside	19	252				
+//
+# sbl01104 Length: 385
+# sbl01104 Number of predicted TMRs: 0
+sbl01104	signal	1	20				
+sbl01104	outside	21	385				
+//
+# sbl01105 Length: 337
+# sbl01105 Number of predicted TMRs: 0
+sbl01105	outside	1	337				
+//
+# sbl01106 Length: 478
+# sbl01106 Number of predicted TMRs: 0
+sbl01106	signal	1	19				
+sbl01106	outside	20	478				
+//
+# sbl01107 Length: 231
+# sbl01107 Number of predicted TMRs: 0
+sbl01107	signal	1	14				
+sbl01107	outside	15	231				
+//
+# sbl01108 Length: 236
+# sbl01108 Number of predicted TMRs: 0
+sbl01108	signal	1	18				
+sbl01108	outside	19	236				
+//
+# sbl01109 Length: 345
+# sbl01109 Number of predicted TMRs: 0
+sbl01109	outside	1	345				
+//
+# sbl01110 Length: 242
+# sbl01110 Number of predicted TMRs: 0
+sbl01110	signal	1	21				
+sbl01110	outside	22	242				
+//
+# sbl01111 Length: 240
+# sbl01111 Number of predicted TMRs: 0
+sbl01111	signal	1	22				
+sbl01111	outside	23	240				
+//
+# sbl01112 Length: 242
+# sbl01112 Number of predicted TMRs: 0
+sbl01112	signal	1	18				
+sbl01112	outside	19	242				
+//
+# sbl01113 Length: 379
+# sbl01113 Number of predicted TMRs: 0
+sbl01113	signal	1	24				
+sbl01113	outside	25	379				
+//
+# sbl01114 Length: 261
+# sbl01114 Number of predicted TMRs: 0
+sbl01114	signal	1	16				
+sbl01114	outside	17	261				
+//
+# sbl01115 Length: 280
+# sbl01115 Number of predicted TMRs: 0
+sbl01115	signal	1	20				
+sbl01115	outside	21	280				
+//
+# sbl01116 Length: 251
+# sbl01116 Number of predicted TMRs: 0
+sbl01116	signal	1	19				
+sbl01116	outside	20	251				
+//
+# sbl01117 Length: 381
+# sbl01117 Number of predicted TMRs: 0
+sbl01117	inside	1	381				
+//
+# sbl01118 Length: 269
+# sbl01118 Number of predicted TMRs: 0
+sbl01118	signal	1	18				
+sbl01118	outside	19	269				
+//
+# sbl01119 Length: 365
+# sbl01119 Number of predicted TMRs: 0
+sbl01119	signal	1	18				
+sbl01119	outside	19	365				
+//
+# sbl01120 Length: 272
+# sbl01120 Number of predicted TMRs: 0
+sbl01120	signal	1	26				
+sbl01120	outside	27	272				
+//
+# sbl01121 Length: 367
+# sbl01121 Number of predicted TMRs: 0
+sbl01121	signal	1	20				
+sbl01121	outside	21	367				
+//
+# sbl01122 Length: 264
+# sbl01122 Number of predicted TMRs: 0
+sbl01122	outside	1	264				
+//
+# sbl01123 Length: 397
+# sbl01123 Number of predicted TMRs: 0
+sbl01123	signal	1	29				
+sbl01123	outside	30	397				
+//
+# sbl01124 Length: 520
+# sbl01124 Number of predicted TMRs: 0
+sbl01124	outside	1	520				
+//
+# sbl01125 Length: 522
+# sbl01125 Number of predicted TMRs: 0
+sbl01125	outside	1	522				
+//
+# sbl01126 Length: 250
+# sbl01126 Number of predicted TMRs: 0
+sbl01126	signal	1	18				
+sbl01126	outside	19	250				
+//
+# sbl01127 Length: 356
+# sbl01127 Number of predicted TMRs: 0
+sbl01127	outside	1	356				
+//
+# sbl01128 Length: 256
+# sbl01128 Number of predicted TMRs: 0
+sbl01128	signal	1	21				
+sbl01128	outside	22	256				
+//
+# sbl01129 Length: 275
+# sbl01129 Number of predicted TMRs: 0
+sbl01129	signal	1	20				
+sbl01129	outside	21	275				
+//
+# sbl01130 Length: 504
+# sbl01130 Number of predicted TMRs: 0
+sbl01130	outside	1	504				
+//
+# sbl01131 Length: 319
+# sbl01131 Number of predicted TMRs: 0
+sbl01131	signal	1	13				
+sbl01131	outside	14	319				
+//
+# sbl01132 Length: 319
+# sbl01132 Number of predicted TMRs: 0
+sbl01132	signal	1	27				
+sbl01132	outside	28	319				
+//
+# sbl01133 Length: 797
+# sbl01133 Number of predicted TMRs: 1
+sbl01133	inside	1	37				
+sbl01133	TMhelix	38	59				
+sbl01133	outside	60	797				
+//
+# sbl01134 Length: 354
+# sbl01134 Number of predicted TMRs: 0
+sbl01134	outside	1	354				
+//
+# sbl01135 Length: 233
+# sbl01135 Number of predicted TMRs: 0
+sbl01135	outside	1	233				
+//
+# sbl01136 Length: 292
+# sbl01136 Number of predicted TMRs: 0
+sbl01136	signal	1	32				
+sbl01136	outside	33	292				
+//
+# sbl01137 Length: 337
+# sbl01137 Number of predicted TMRs: 0
+sbl01137	outside	1	337				
+//
+# sbl01138 Length: 381
+# sbl01138 Number of predicted TMRs: 0
+sbl01138	signal	1	26				
+sbl01138	outside	27	381				
+//
+# sbl01139 Length: 375
+# sbl01139 Number of predicted TMRs: 0
+sbl01139	signal	1	26				
+sbl01139	outside	27	375				
+//
+# sbl01140 Length: 240
+# sbl01140 Number of predicted TMRs: 0
+sbl01140	outside	1	240				
+//
+# sbl01141 Length: 362
+# sbl01141 Number of predicted TMRs: 0
+sbl01141	signal	1	17				
+sbl01141	outside	18	362				
+//
+# sbl01142 Length: 379
+# sbl01142 Number of predicted TMRs: 0
+sbl01142	inside	1	379				
+//
+# sbl01143 Length: 371
+# sbl01143 Number of predicted TMRs: 0
+sbl01143	signal	1	21				
+sbl01143	outside	22	371				
+//
+# sbl01144 Length: 342
+# sbl01144 Number of predicted TMRs: 0
+sbl01144	inside	1	342				
+//
+# sbl01145 Length: 314
+# sbl01145 Number of predicted TMRs: 0
+sbl01145	inside	1	314				
+//
+# sbl01146 Length: 599
+# sbl01146 Number of predicted TMRs: 0
+sbl01146	inside	1	599				
+//
+# sbl01147 Length: 280
+# sbl01147 Number of predicted TMRs: 0
+sbl01147	outside	1	280				
+//
+# sbl01148 Length: 381
+# sbl01148 Number of predicted TMRs: 0
+sbl01148	signal	1	20				
+sbl01148	outside	21	381				
+//
+# sbl01149 Length: 345
+# sbl01149 Number of predicted TMRs: 0
+sbl01149	inside	1	345				
+//
+# sbl01150 Length: 254
+# sbl01150 Number of predicted TMRs: 0
+sbl01150	signal	1	16				
+sbl01150	outside	17	254				
+//
+# sbl01151 Length: 254
+# sbl01151 Number of predicted TMRs: 0
+sbl01151	signal	1	18				
+sbl01151	outside	19	254				
+//
+# sbl01152 Length: 291
+# sbl01152 Number of predicted TMRs: 0
+sbl01152	signal	1	21				
+sbl01152	outside	22	291				
+//
+# sbl01153 Length: 271
+# sbl01153 Number of predicted TMRs: 0
+sbl01153	signal	1	17				
+sbl01153	outside	18	271				
+//
+# sbl01154 Length: 337
+# sbl01154 Number of predicted TMRs: 0
+sbl01154	signal	1	33				
+sbl01154	outside	34	337				
+//
+# sbl01155 Length: 2127
+# sbl01155 Number of predicted TMRs: 1
+sbl01155	inside	1	100				
+sbl01155	TMhelix	101	110				
+sbl01155	outside	111	2127				
+//
+# sbl01156 Length: 635
+# sbl01156 Number of predicted TMRs: 0
+sbl01156	outside	1	635				
+//
+# sbl01157 Length: 390
+# sbl01157 Number of predicted TMRs: 0
+sbl01157	signal	1	22				
+sbl01157	outside	23	390				
+//
+# sbl01158 Length: 424
+# sbl01158 Number of predicted TMRs: 0
+sbl01158	signal	1	23				
+sbl01158	outside	24	424				
+//
+# sbl01159 Length: 253
+# sbl01159 Number of predicted TMRs: 0
+sbl01159	signal	1	19				
+sbl01159	outside	20	253				
+//
+# sbl01160 Length: 293
+# sbl01160 Number of predicted TMRs: 0
+sbl01160	signal	1	18				
+sbl01160	outside	19	293				
+//
+# sbl01161 Length: 424
+# sbl01161 Number of predicted TMRs: 0
+sbl01161	signal	1	23				
+sbl01161	outside	24	424				
+//
+# sbl01162 Length: 490
+# sbl01162 Number of predicted TMRs: 0
+sbl01162	signal	1	24				
+sbl01162	outside	25	490				
+//
+# sbl01163 Length: 881
+# sbl01163 Number of predicted TMRs: 0
+sbl01163	outside	1	881				
+//
+# sbl01164 Length: 799
+# sbl01164 Number of predicted TMRs: 1
+sbl01164	inside	1	23				
+sbl01164	TMhelix	24	33				
+sbl01164	outside	34	799				
+//
+# sbl01165 Length: 749
+# sbl01165 Number of predicted TMRs: 1
+sbl01165	inside	1	28				
+sbl01165	TMhelix	29	52				
+sbl01165	outside	53	749				
+//
+# sbl01166 Length: 361
+# sbl01166 Number of predicted TMRs: 0
+sbl01166	signal	1	21				
+sbl01166	outside	22	361				
+//
+# sbl01167 Length: 609
+# sbl01167 Number of predicted TMRs: 0
+sbl01167	signal	1	16				
+sbl01167	outside	17	609				
+//
+# sbl01168 Length: 902
+# sbl01168 Number of predicted TMRs: 1
+sbl01168	inside	1	16				
+sbl01168	TMhelix	17	40				
+sbl01168	outside	41	902				
+//
+# sbl01169 Length: 784
+# sbl01169 Number of predicted TMRs: 1
+sbl01169	inside	1	17				
+sbl01169	TMhelix	18	38				
+sbl01169	outside	39	784				
+//
+# sbl01170 Length: 446
+# sbl01170 Number of predicted TMRs: 0
+sbl01170	outside	1	446				
+//
+# sbl01171 Length: 840
+# sbl01171 Number of predicted TMRs: 1
+sbl01171	inside	1	18				
+sbl01171	TMhelix	19	41				
+sbl01171	outside	42	840				
+//
+# sbl01172 Length: 979
+# sbl01172 Number of predicted TMRs: 1
+sbl01172	inside	1	212				
+sbl01172	TMhelix	213	233				
+sbl01172	outside	234	979				
+//
+# sbl01173 Length: 879
+# sbl01173 Number of predicted TMRs: 1
+sbl01173	inside	1	48				
+sbl01173	TMhelix	49	76				
+sbl01173	outside	77	879				
+//
+# sbl01174 Length: 918
+# sbl01174 Number of predicted TMRs: 1
+sbl01174	inside	1	153				
+sbl01174	TMhelix	154	175				
+sbl01174	outside	176	918				
+//
+# sbl01175 Length: 1154
+# sbl01175 Number of predicted TMRs: 1
+sbl01175	inside	1	174				
+sbl01175	TMhelix	175	197				
+sbl01175	outside	198	1154				
+//
+# sbl01176 Length: 359
+# sbl01176 Number of predicted TMRs: 0
+sbl01176	signal	1	19				
+sbl01176	outside	20	359				
+//
+# sbl01177 Length: 424
+# sbl01177 Number of predicted TMRs: 0
+sbl01177	signal	1	23				
+sbl01177	outside	24	424				
+//
+# sbl01178 Length: 599
+# sbl01178 Number of predicted TMRs: 0
+sbl01178	inside	1	599				
+//
+# sbl01179 Length: 379
+# sbl01179 Number of predicted TMRs: 0
+sbl01179	inside	1	379				
+//
+# sbl01180 Length: 236
+# sbl01180 Number of predicted TMRs: 0
+sbl01180	inside	1	236				
+//
+# sbl01181 Length: 258
+# sbl01181 Number of predicted TMRs: 0
+sbl01181	signal	1	20				
+sbl01181	outside	21	258				
+//
+# sbl01182 Length: 391
+# sbl01182 Number of predicted TMRs: 1
+sbl01182	outside	1	370				
+sbl01182	TMhelix	371	380				
+sbl01182	inside	381	391				
+//
+# sbl01183 Length: 473
+# sbl01183 Number of predicted TMRs: 0
+sbl01183	signal	1	17				
+sbl01183	outside	18	473				
+//
+# sbl01184 Length: 772
+# sbl01184 Number of predicted TMRs: 1
+sbl01184	inside	1	8				
+sbl01184	TMhelix	9	26				
+sbl01184	outside	27	772				
+//
+# sbl01185 Length: 274
+# sbl01185 Number of predicted TMRs: 0
+sbl01185	signal	1	16				
+sbl01185	outside	17	274				
+//
+# sbl01186 Length: 342
+# sbl01186 Number of predicted TMRs: 0
+sbl01186	inside	1	342				
+//
+# sbl01187 Length: 372
+# sbl01187 Number of predicted TMRs: 0
+sbl01187	signal	1	20				
+sbl01187	outside	21	372				
+//
+# sbl01188 Length: 280
+# sbl01188 Number of predicted TMRs: 0
+sbl01188	outside	1	280				
+//
+# sbl01189 Length: 2000
+# sbl01189 Number of predicted TMRs: 0
+sbl01189	signal	1	11				
+sbl01189	outside	12	2000				
+//
+# sbl01190 Length: 377
+# sbl01190 Number of predicted TMRs: 0
+sbl01190	inside	1	377				
+//
+# sbl01191 Length: 778
+# sbl01191 Number of predicted TMRs: 1
+sbl01191	inside	1	43				
+sbl01191	TMhelix	44	57				
+sbl01191	outside	58	778				
+//
+# sbl01192 Length: 547
+# sbl01192 Number of predicted TMRs: 0
+sbl01192	inside	1	547				
+//
+# sbl01193 Length: 363
+# sbl01193 Number of predicted TMRs: 0
+sbl01193	inside	1	363				
+//
+# sbl01194 Length: 384
+# sbl01194 Number of predicted TMRs: 0
+sbl01194	inside	1	384				
+//
+# sbl01195 Length: 364
+# sbl01195 Number of predicted TMRs: 0
+sbl01195	inside	1	364				
+//
+# sbl01196 Length: 260
+# sbl01196 Number of predicted TMRs: 0
+sbl01196	signal	1	20				
+sbl01196	outside	21	260				
+//
+# sbl01197 Length: 398
+# sbl01197 Number of predicted TMRs: 0
+sbl01197	inside	1	398				
+//
+# sbl01198 Length: 352
+# sbl01198 Number of predicted TMRs: 0
+sbl01198	signal	1	19				
+sbl01198	outside	20	352				
+//
+# sbl01199 Length: 441
+# sbl01199 Number of predicted TMRs: 0
+sbl01199	signal	1	21				
+sbl01199	outside	22	441				
+//
+# sbl01200 Length: 237
+# sbl01200 Number of predicted TMRs: 0
+sbl01200	signal	1	19				
+sbl01200	outside	20	237				
+//
+# sbl01201 Length: 394
+# sbl01201 Number of predicted TMRs: 0
+sbl01201	signal	1	25				
+sbl01201	outside	26	394				
+//
+# sbl01202 Length: 315
+# sbl01202 Number of predicted TMRs: 0
+sbl01202	signal	1	24				
+sbl01202	outside	25	315				
+//
+# sbl01203 Length: 380
+# sbl01203 Number of predicted TMRs: 0
+sbl01203	inside	1	380				
+//
+# sbl01204 Length: 521
+# sbl01204 Number of predicted TMRs: 0
+sbl01204	outside	1	521				
+//
+# sbl01205 Length: 272
+# sbl01205 Number of predicted TMRs: 0
+sbl01205	signal	1	19				
+sbl01205	outside	20	272				
+//
+# sbl01206 Length: 373
+# sbl01206 Number of predicted TMRs: 0
+sbl01206	signal	1	24				
+sbl01206	outside	25	373				
+//
+# sbl01207 Length: 765
+# sbl01207 Number of predicted TMRs: 0
+sbl01207	outside	1	765				
+//
+# sbl01208 Length: 826
+# sbl01208 Number of predicted TMRs: 1
+sbl01208	inside	1	27				
+sbl01208	TMhelix	28	46				
+sbl01208	outside	47	826				
+//
+# sbl01209 Length: 397
+# sbl01209 Number of predicted TMRs: 1
+sbl01209	inside	1	21				
+sbl01209	TMhelix	22	42				
+sbl01209	outside	43	397				
+//
+# sbl01210 Length: 352
+# sbl01210 Number of predicted TMRs: 0
+sbl01210	outside	1	352				
+//
+# sbl01211 Length: 482
+# sbl01211 Number of predicted TMRs: 0
+sbl01211	inside	1	482				
+//
+# sbl01212 Length: 359
+# sbl01212 Number of predicted TMRs: 0
+sbl01212	outside	1	359				
+//
+# sbl01213 Length: 354
+# sbl01213 Number of predicted TMRs: 0
+sbl01213	signal	1	18				
+sbl01213	outside	19	354				
+//
+# sbl01214 Length: 256
+# sbl01214 Number of predicted TMRs: 0
+sbl01214	signal	1	20				
+sbl01214	outside	21	256				
+//
+# sbl01215 Length: 387
+# sbl01215 Number of predicted TMRs: 0
+sbl01215	inside	1	387				
+//
+# sbl01216 Length: 363
+# sbl01216 Number of predicted TMRs: 0
+sbl01216	inside	1	363				
+//
+# sbl01217 Length: 547
+# sbl01217 Number of predicted TMRs: 0
+sbl01217	inside	1	547				
+//
+# sbl01218 Length: 268
+# sbl01218 Number of predicted TMRs: 0
+sbl01218	signal	1	18				
+sbl01218	outside	19	268				
+//
+# sbl01219 Length: 275
+# sbl01219 Number of predicted TMRs: 0
+sbl01219	signal	1	19				
+sbl01219	outside	20	275				
+//
+# sbl01220 Length: 427
+# sbl01220 Number of predicted TMRs: 1
+sbl01220	inside	1	22				
+sbl01220	TMhelix	23	42				
+sbl01220	outside	43	427				
+//
+# sbl01221 Length: 599
+# sbl01221 Number of predicted TMRs: 0
+sbl01221	inside	1	599				
+//
+# sbl01222 Length: 384
+# sbl01222 Number of predicted TMRs: 0
+sbl01222	inside	1	384				
+//
+# sbl01223 Length: 352
+# sbl01223 Number of predicted TMRs: 0
+sbl01223	signal	1	14				
+sbl01223	outside	15	352				
+//
+# sbl01224 Length: 4517
+# sbl01224 Number of predicted TMRs: 1
+sbl01224	inside	1	1674				
+sbl01224	TMhelix	1675	1684				
+sbl01224	outside	1685	4517				
+//
+# sbl01225 Length: 271
+# sbl01225 Number of predicted TMRs: 0
+sbl01225	signal	1	29				
+sbl01225	outside	30	271				
+//
+# sbl01226 Length: 344
+# sbl01226 Number of predicted TMRs: 0
+sbl01226	signal	1	16				
+sbl01226	outside	17	344				
+//
+# sbl01227 Length: 350
+# sbl01227 Number of predicted TMRs: 0
+sbl01227	signal	1	16				
+sbl01227	outside	17	350				
+//
+# sbl01228 Length: 355
+# sbl01228 Number of predicted TMRs: 0
+sbl01228	signal	1	16				
+sbl01228	outside	17	355				
+//
+# sbl01229 Length: 361
+# sbl01229 Number of predicted TMRs: 0
+sbl01229	signal	1	27				
+sbl01229	outside	28	361				
+//
+# sbl01230 Length: 286
+# sbl01230 Number of predicted TMRs: 0
+sbl01230	signal	1	16				
+sbl01230	outside	17	286				
+//
+# sbl01231 Length: 356
+# sbl01231 Number of predicted TMRs: 0
+sbl01231	signal	1	16				
+sbl01231	outside	17	356				
+//
+# sbl01232 Length: 286
+# sbl01232 Number of predicted TMRs: 0
+sbl01232	signal	1	16				
+sbl01232	outside	17	286				
+//
+# sbl01233 Length: 349
+# sbl01233 Number of predicted TMRs: 0
+sbl01233	signal	1	17				
+sbl01233	outside	18	349				
+//
+# sbl01234 Length: 536
+# sbl01234 Number of predicted TMRs: 1
+sbl01234	signal	1	32				
+sbl01234	outside	33	511				
+sbl01234	TMhelix	512	532				
+sbl01234	inside	533	536				
+//
+# sbl01235 Length: 971
+# sbl01235 Number of predicted TMRs: 1
+sbl01235	inside	1	43				
+sbl01235	TMhelix	44	64				
+sbl01235	outside	65	971				
+//
+# sbl01236 Length: 477
+# sbl01236 Number of predicted TMRs: 1
+sbl01236	signal	1	39				
+sbl01236	outside	40	434				
+sbl01236	TMhelix	435	456				
+sbl01236	inside	457	477				
+//
+# sbl01237 Length: 3257
+# sbl01237 Number of predicted TMRs: 2
+sbl01237	inside	1	539				
+sbl01237	TMhelix	540	549				
+sbl01237	outside	550	2159				
+sbl01237	TMhelix	2160	2169				
+sbl01237	inside	2170	3257				
+//
+# sbl01238 Length: 340
+# sbl01238 Number of predicted TMRs: 0
+sbl01238	inside	1	340				
+//
+# sbl01239 Length: 317
+# sbl01239 Number of predicted TMRs: 0
+sbl01239	outside	1	317				
+//
+# sbl01240 Length: 317
+# sbl01240 Number of predicted TMRs: 0
+sbl01240	outside	1	317				
+//
+# sbl01241 Length: 310
+# sbl01241 Number of predicted TMRs: 0
+sbl01241	outside	1	310				
+//
+# sbl01242 Length: 298
+# sbl01242 Number of predicted TMRs: 0
+sbl01242	outside	1	298				
+//
+# sbl01243 Length: 317
+# sbl01243 Number of predicted TMRs: 0
+sbl01243	outside	1	317				
+//
+# sbl01244 Length: 310
+# sbl01244 Number of predicted TMRs: 0
+sbl01244	outside	1	310				
+//
+# sbl01245 Length: 376
+# sbl01245 Number of predicted TMRs: 0
+sbl01245	signal	1	13				
+sbl01245	outside	14	376				
+//
+# sbl01246 Length: 317
+# sbl01246 Number of predicted TMRs: 0
+sbl01246	outside	1	317				
+//
+# sbl01247 Length: 339
+# sbl01247 Number of predicted TMRs: 0
+sbl01247	outside	1	339				
+//
+# sbl01248 Length: 382
+# sbl01248 Number of predicted TMRs: 0
+sbl01248	inside	1	382				
+//
+# sbl01249 Length: 553
+# sbl01249 Number of predicted TMRs: 0
+sbl01249	signal	1	10				
+sbl01249	outside	11	553				
+//
+# sbl01250 Length: 377
+# sbl01250 Number of predicted TMRs: 0
+sbl01250	inside	1	377				
+//
+# sbl01251 Length: 235
+# sbl01251 Number of predicted TMRs: 0
+sbl01251	signal	1	17				
+sbl01251	outside	18	235				
+//
+# sbl01252 Length: 377
+# sbl01252 Number of predicted TMRs: 0
+sbl01252	inside	1	377				
+//
+# sbl01253 Length: 391
+# sbl01253 Number of predicted TMRs: 0
+sbl01253	signal	1	39				
+sbl01253	outside	40	391				
+//
+# sbl01254 Length: 240
+# sbl01254 Number of predicted TMRs: 0
+sbl01254	signal	1	11				
+sbl01254	outside	12	240				
+//
+# sbl01255 Length: 353
+# sbl01255 Number of predicted TMRs: 0
+sbl01255	inside	1	353				
+//
+# sbl01256 Length: 247
+# sbl01256 Number of predicted TMRs: 0
+sbl01256	signal	1	18				
+sbl01256	outside	19	247				
+//
+# sbl01257 Length: 382
+# sbl01257 Number of predicted TMRs: 0
+sbl01257	inside	1	382				
+//
+# sbl01258 Length: 253
+# sbl01258 Number of predicted TMRs: 0
+sbl01258	signal	1	20				
+sbl01258	outside	21	253				
+//
+# sbl01259 Length: 242
+# sbl01259 Number of predicted TMRs: 0
+sbl01259	signal	1	21				
+sbl01259	outside	22	242				
+//
+# sbl01260 Length: 738
+# sbl01260 Number of predicted TMRs: 0
+sbl01260	inside	1	738				
+//
+# sbl01261 Length: 238
+# sbl01261 Number of predicted TMRs: 0
+sbl01261	signal	1	19				
+sbl01261	outside	20	238				
+//
+# sbl01262 Length: 729
+# sbl01262 Number of predicted TMRs: 0
+sbl01262	inside	1	729				
+//
+# sbl01263 Length: 254
+# sbl01263 Number of predicted TMRs: 0
+sbl01263	signal	1	19				
+sbl01263	outside	20	254				
+//
+# sbl01264 Length: 436
+# sbl01264 Number of predicted TMRs: 0
+sbl01264	signal	1	21				
+sbl01264	outside	22	436				
+//
+# sbl01265 Length: 487
+# sbl01265 Number of predicted TMRs: 0
+sbl01265	inside	1	487				
+//
+# sbl01266 Length: 824
+# sbl01266 Number of predicted TMRs: 0
+sbl01266	inside	1	824				
+//
+# sbl01267 Length: 491
+# sbl01267 Number of predicted TMRs: 0
+sbl01267	inside	1	491				
+//
+# sbl01268 Length: 377
+# sbl01268 Number of predicted TMRs: 0
+sbl01268	inside	1	377				
+//
+# sbl01269 Length: 703
+# sbl01269 Number of predicted TMRs: 1
+sbl01269	inside	1	51				
+sbl01269	TMhelix	52	72				
+sbl01269	outside	73	703				
+//
+# sbl01270 Length: 530
+# sbl01270 Number of predicted TMRs: 0
+sbl01270	signal	1	60				
+sbl01270	outside	61	530				
+//
+# sbl01271 Length: 528
+# sbl01271 Number of predicted TMRs: 0
+sbl01271	outside	1	528				
+//
+# sbl01272 Length: 347
+# sbl01272 Number of predicted TMRs: 0
+sbl01272	signal	1	11				
+sbl01272	outside	12	347				
+//
+# sbl01273 Length: 374
+# sbl01273 Number of predicted TMRs: 0
+sbl01273	inside	1	374				
+//
+# sbl01274 Length: 337
+# sbl01274 Number of predicted TMRs: 0
+sbl01274	inside	1	337				
+//
+# sbl01275 Length: 566
+# sbl01275 Number of predicted TMRs: 0
+sbl01275	signal	1	21				
+sbl01275	outside	22	566				
+//
+# sbl01276 Length: 379
+# sbl01276 Number of predicted TMRs: 0
+sbl01276	inside	1	379				
+//
+# sbl01277 Length: 396
+# sbl01277 Number of predicted TMRs: 0
+sbl01277	outside	1	396				
+//
+# sbl01278 Length: 417
+# sbl01278 Number of predicted TMRs: 0
+sbl01278	inside	1	417				
+//
+# sbl01279 Length: 387
+# sbl01279 Number of predicted TMRs: 0
+sbl01279	signal	1	25				
+sbl01279	outside	26	387				
+//
+# sbl01280 Length: 553
+# sbl01280 Number of predicted TMRs: 0
+sbl01280	signal	1	15				
+sbl01280	outside	16	553				
+//
+# sbl01281 Length: 568
+# sbl01281 Number of predicted TMRs: 0
+sbl01281	signal	1	33				
+sbl01281	outside	34	568				
+//
+# sbl01282 Length: 268
+# sbl01282 Number of predicted TMRs: 0
+sbl01282	signal	1	17				
+sbl01282	outside	18	268				
+//
+# sbl01283 Length: 473
+# sbl01283 Number of predicted TMRs: 0
+sbl01283	inside	1	473				
+//
+# sbl01284 Length: 553
+# sbl01284 Number of predicted TMRs: 0
+sbl01284	signal	1	15				
+sbl01284	outside	16	553				
+//
+# sbl01285 Length: 235
+# sbl01285 Number of predicted TMRs: 0
+sbl01285	signal	1	17				
+sbl01285	outside	18	235				
+//
+# sbl01286 Length: 568
+# sbl01286 Number of predicted TMRs: 0
+sbl01286	signal	1	33				
+sbl01286	outside	34	568				
+//
+# sbl01287 Length: 396
+# sbl01287 Number of predicted TMRs: 0
+sbl01287	inside	1	396				
+//
+# sbl01288 Length: 313
+# sbl01288 Number of predicted TMRs: 0
+sbl01288	inside	1	313				
+//
+# sbl01289 Length: 262
+# sbl01289 Number of predicted TMRs: 0
+sbl01289	inside	1	262				
+//
+# sbl01290 Length: 518
+# sbl01290 Number of predicted TMRs: 0
+sbl01290	inside	1	518				
+//
+# sbl01291 Length: 373
+# sbl01291 Number of predicted TMRs: 0
+sbl01291	signal	1	21				
+sbl01291	outside	22	373				
+//
+# sbl01292 Length: 313
+# sbl01292 Number of predicted TMRs: 0
+sbl01292	inside	1	313				
+//
+# sbl01293 Length: 313
+# sbl01293 Number of predicted TMRs: 0
+sbl01293	inside	1	313				
+//
+# sbl01294 Length: 382
+# sbl01294 Number of predicted TMRs: 0
+sbl01294	inside	1	382				
+//
+# sbl01295 Length: 368
+# sbl01295 Number of predicted TMRs: 0
+sbl01295	inside	1	368				
+//
+# sbl01296 Length: 789
+# sbl01296 Number of predicted TMRs: 1
+sbl01296	inside	1	44				
+sbl01296	TMhelix	45	60				
+sbl01296	outside	61	789				
+//
+# sbl01297 Length: 366
+# sbl01297 Number of predicted TMRs: 0
+sbl01297	signal	1	20				
+sbl01297	outside	21	366				
+//
+# sbl01298 Length: 238
+# sbl01298 Number of predicted TMRs: 0
+sbl01298	signal	1	10				
+sbl01298	outside	11	238				
+//
+# sbl01299 Length: 267
+# sbl01299 Number of predicted TMRs: 0
+sbl01299	signal	1	19				
+sbl01299	outside	20	267				
+//
+# sbl01300 Length: 363
+# sbl01300 Number of predicted TMRs: 0
+sbl01300	inside	1	363				
+//
+# sbl01301 Length: 248
+# sbl01301 Number of predicted TMRs: 0
+sbl01301	signal	1	17				
+sbl01301	outside	18	248				
+//
+# sbl01302 Length: 251
+# sbl01302 Number of predicted TMRs: 0
+sbl01302	signal	1	18				
+sbl01302	outside	19	251				
+//
+# sbl01303 Length: 267
+# sbl01303 Number of predicted TMRs: 0
+sbl01303	inside	1	267				
+//
+# sbl01304 Length: 267
+# sbl01304 Number of predicted TMRs: 0
+sbl01304	inside	1	267				
+//
+# sbl01305 Length: 379
+# sbl01305 Number of predicted TMRs: 0
+sbl01305	inside	1	379				
+//
+# sbl01306 Length: 368
+# sbl01306 Number of predicted TMRs: 0
+sbl01306	signal	1	18				
+sbl01306	outside	19	368				
+//
+# sbl01307 Length: 379
+# sbl01307 Number of predicted TMRs: 0
+sbl01307	inside	1	379				
+//
+# sbl01308 Length: 5399
+# sbl01308 Number of predicted TMRs: 2
+sbl01308	inside	1	3971				
+sbl01308	TMhelix	3972	3981				
+sbl01308	outside	3982	4729				
+sbl01308	TMhelix	4730	4739				
+sbl01308	inside	4740	5399				
+//
+# sbl01309 Length: 362
+# sbl01309 Number of predicted TMRs: 0
+sbl01309	signal	1	19				
+sbl01309	outside	20	362				
+//
+# sbl01310 Length: 379
+# sbl01310 Number of predicted TMRs: 0
+sbl01310	inside	1	379				
+//
+# sbl01311 Length: 3120
+# sbl01311 Number of predicted TMRs: 1
+sbl01311	inside	1	424				
+sbl01311	TMhelix	425	434				
+sbl01311	outside	435	3120				
+//
+# sbl01312 Length: 379
+# sbl01312 Number of predicted TMRs: 0
+sbl01312	inside	1	379				
+//
+# sbl01313 Length: 550
+# sbl01313 Number of predicted TMRs: 0
+sbl01313	outside	1	550				
+//
+# sbl01314 Length: 349
+# sbl01314 Number of predicted TMRs: 0
+sbl01314	inside	1	349				
+//
+# sbl01315 Length: 235
+# sbl01315 Number of predicted TMRs: 0
+sbl01315	signal	1	18				
+sbl01315	outside	19	235				
+//
+# sbl01316 Length: 373
+# sbl01316 Number of predicted TMRs: 0
+sbl01316	inside	1	373				
+//
+# sbl01317 Length: 759
+# sbl01317 Number of predicted TMRs: 0
+sbl01317	signal	1	29				
+sbl01317	outside	30	759				
+//
+# sbl01318 Length: 373
+# sbl01318 Number of predicted TMRs: 0
+sbl01318	inside	1	373				
+//
+# sbl01319 Length: 345
+# sbl01319 Number of predicted TMRs: 0
+sbl01319	outside	1	345				
+//
+# sbl01320 Length: 848
+# sbl01320 Number of predicted TMRs: 1
+sbl01320	inside	1	429				
+sbl01320	TMhelix	430	439				
+sbl01320	outside	440	848				
+//
+# sbl01321 Length: 421
+# sbl01321 Number of predicted TMRs: 0
+sbl01321	signal	1	26				
+sbl01321	outside	27	421				
+//
+# sbl01322 Length: 382
+# sbl01322 Number of predicted TMRs: 0
+sbl01322	inside	1	382				
+//
+# sbl01323 Length: 382
+# sbl01323 Number of predicted TMRs: 0
+sbl01323	inside	1	382				
+//
+# sbl01324 Length: 414
+# sbl01324 Number of predicted TMRs: 0
+sbl01324	signal	1	27				
+sbl01324	outside	28	414				
+//
+# sbl01325 Length: 769
+# sbl01325 Number of predicted TMRs: 1
+sbl01325	inside	1	18				
+sbl01325	TMhelix	19	37				
+sbl01325	outside	38	769				
+//
+# sbl01326 Length: 379
+# sbl01326 Number of predicted TMRs: 0
+sbl01326	inside	1	379				
+//
+# sbl01327 Length: 729
+# sbl01327 Number of predicted TMRs: 0
+sbl01327	inside	1	729				
+//
+# sbl01328 Length: 260
+# sbl01328 Number of predicted TMRs: 0
+sbl01328	signal	1	18				
+sbl01328	outside	19	260				
+//
+# sbl01329 Length: 382
+# sbl01329 Number of predicted TMRs: 0
+sbl01329	inside	1	382				
+//
+# sbl01330 Length: 1978
+# sbl01330 Number of predicted TMRs: 0
+sbl01330	inside	1	1978				
+//
+# sbl01331 Length: 4073
+# sbl01331 Number of predicted TMRs: 0
+sbl01331	outside	1	4073				
+//
+# sbl01332 Length: 259
+# sbl01332 Number of predicted TMRs: 0
+sbl01332	signal	1	18				
+sbl01332	outside	19	259				
+//
+# sbl01333 Length: 382
+# sbl01333 Number of predicted TMRs: 0
+sbl01333	inside	1	382				
+//
+# sbl01334 Length: 393
+# sbl01334 Number of predicted TMRs: 0
+sbl01334	inside	1	393				
+//
+# sbl01335 Length: 487
+# sbl01335 Number of predicted TMRs: 0
+sbl01335	inside	1	487				
+//
+# sbl01336 Length: 298
+# sbl01336 Number of predicted TMRs: 0
+sbl01336	signal	1	37				
+sbl01336	outside	38	298				
+//
+# sbl01337 Length: 342
+# sbl01337 Number of predicted TMRs: 0
+sbl01337	inside	1	342				
+//
+# sbl01338 Length: 321
+# sbl01338 Number of predicted TMRs: 0
+sbl01338	signal	1	27				
+sbl01338	outside	28	321				
+//
+# sbl01339 Length: 284
+# sbl01339 Number of predicted TMRs: 0
+sbl01339	signal	1	24				
+sbl01339	outside	25	284				
+//
+# sbl01340 Length: 608
+# sbl01340 Number of predicted TMRs: 0
+sbl01340	signal	1	24				
+sbl01340	outside	25	608				
+//
+# sbl01341 Length: 608
+# sbl01341 Number of predicted TMRs: 0
+sbl01341	signal	1	24				
+sbl01341	outside	25	608				
+//
+# sbl01342 Length: 382
+# sbl01342 Number of predicted TMRs: 0
+sbl01342	inside	1	382				
+//
+# sbl01343 Length: 608
+# sbl01343 Number of predicted TMRs: 0
+sbl01343	signal	1	24				
+sbl01343	outside	25	608				
+//
+# sbl01344 Length: 471
+# sbl01344 Number of predicted TMRs: 0
+sbl01344	signal	1	17				
+sbl01344	outside	18	471				
+//
+# sbl01345 Length: 248
+# sbl01345 Number of predicted TMRs: 0
+sbl01345	signal	1	15				
+sbl01345	outside	16	248				
+//
+# sbl01346 Length: 751
+# sbl01346 Number of predicted TMRs: 0
+sbl01346	signal	1	35				
+sbl01346	outside	36	751				
+//
+# sbl01347 Length: 351
+# sbl01347 Number of predicted TMRs: 0
+sbl01347	outside	1	351				
+//
+# sbl01348 Length: 378
+# sbl01348 Number of predicted TMRs: 0
+sbl01348	inside	1	378				
+//
+# sbl01349 Length: 383
+# sbl01349 Number of predicted TMRs: 0
+sbl01349	inside	1	383				
+//
+# sbl01350 Length: 373
+# sbl01350 Number of predicted TMRs: 0
+sbl01350	inside	1	373				
+//
+# sbl01351 Length: 762
+# sbl01351 Number of predicted TMRs: 1
+sbl01351	inside	1	16				
+sbl01351	TMhelix	17	37				
+sbl01351	outside	38	762				
+//
+# sbl01352 Length: 650
+# sbl01352 Number of predicted TMRs: 0
+sbl01352	outside	1	650				
+//
+# sbl01353 Length: 896
+# sbl01353 Number of predicted TMRs: 0
+sbl01353	signal	1	32				
+sbl01353	outside	33	896				
+//
+# sbl01354 Length: 415
+# sbl01354 Number of predicted TMRs: 0
+sbl01354	signal	1	35				
+sbl01354	outside	36	415				
+//
+# sbl01355 Length: 279
+# sbl01355 Number of predicted TMRs: 0
+sbl01355	outside	1	279				
+//
+# sbl01356 Length: 272
+# sbl01356 Number of predicted TMRs: 0
+sbl01356	signal	1	18				
+sbl01356	outside	19	272				
+//
+# sbl01357 Length: 440
+# sbl01357 Number of predicted TMRs: 0
+sbl01357	signal	1	20				
+sbl01357	outside	21	440				
+//
+# sbl01358 Length: 3626
+# sbl01358 Number of predicted TMRs: 0
+sbl01358	outside	1	3626				
+//
+# sbl01359 Length: 309
+# sbl01359 Number of predicted TMRs: 0
+sbl01359	outside	1	309				
+//
+# sbl01360 Length: 241
+# sbl01360 Number of predicted TMRs: 0
+sbl01360	signal	1	18				
+sbl01360	outside	19	241				
+//
+# sbl01361 Length: 242
+# sbl01361 Number of predicted TMRs: 0
+sbl01361	signal	1	10				
+sbl01361	outside	11	242				
+//
+# sbl01362 Length: 427
+# sbl01362 Number of predicted TMRs: 0
+sbl01362	signal	1	23				
+sbl01362	outside	24	427				
+//
+# sbl01363 Length: 489
+# sbl01363 Number of predicted TMRs: 0
+sbl01363	inside	1	489				
+//
+# sbl01364 Length: 359
+# sbl01364 Number of predicted TMRs: 0
+sbl01364	signal	1	17				
+sbl01364	outside	18	359				
+//
+# sbl01365 Length: 1010
+# sbl01365 Number of predicted TMRs: 1
+sbl01365	inside	1	72				
+sbl01365	TMhelix	73	89				
+sbl01365	outside	90	1010				
+//
+# sbl01366 Length: 286
+# sbl01366 Number of predicted TMRs: 0
+sbl01366	signal	1	16				
+sbl01366	outside	17	286				
+//
+# sbl01367 Length: 286
+# sbl01367 Number of predicted TMRs: 0
+sbl01367	signal	1	16				
+sbl01367	outside	17	286				
+//
+# sbl01368 Length: 321
+# sbl01368 Number of predicted TMRs: 0
+sbl01368	signal	1	27				
+sbl01368	outside	28	321				
+//
+# sbl01369 Length: 305
+# sbl01369 Number of predicted TMRs: 0
+sbl01369	inside	1	305				
+//
+# sbl01370 Length: 321
+# sbl01370 Number of predicted TMRs: 0
+sbl01370	signal	1	27				
+sbl01370	outside	28	321				
+//
+# sbl01371 Length: 321
+# sbl01371 Number of predicted TMRs: 0
+sbl01371	signal	1	27				
+sbl01371	outside	28	321				
+//
+# sbl01372 Length: 362
+# sbl01372 Number of predicted TMRs: 0
+sbl01372	signal	1	20				
+sbl01372	outside	21	362				
+//
+# sbl01373 Length: 291
+# sbl01373 Number of predicted TMRs: 0
+sbl01373	signal	1	20				
+sbl01373	outside	21	291				
+//
+# sbl01374 Length: 830
+# sbl01374 Number of predicted TMRs: 1
+sbl01374	inside	1	72				
+sbl01374	TMhelix	73	94				
+sbl01374	outside	95	830				
+//
+# sbl01375 Length: 680
+# sbl01375 Number of predicted TMRs: 0
+sbl01375	signal	1	24				
+sbl01375	outside	25	680				
+//
+# sbl01376 Length: 287
+# sbl01376 Number of predicted TMRs: 0
+sbl01376	inside	1	287				
+//
+# sbl01377 Length: 321
+# sbl01377 Number of predicted TMRs: 0
+sbl01377	signal	1	26				
+sbl01377	outside	27	321				
+//
+# sbl01378 Length: 321
+# sbl01378 Number of predicted TMRs: 0
+sbl01378	signal	1	26				
+sbl01378	outside	27	321				
+//
+# sbl01379 Length: 962
+# sbl01379 Number of predicted TMRs: 1
+sbl01379	inside	1	15				
+sbl01379	TMhelix	16	36				
+sbl01379	outside	37	962				
+//
+# sbl01380 Length: 800
+# sbl01380 Number of predicted TMRs: 1
+sbl01380	inside	1	64				
+sbl01380	TMhelix	65	77				
+sbl01380	outside	78	800				
+//
+# sbl01381 Length: 793
+# sbl01381 Number of predicted TMRs: 1
+sbl01381	inside	1	42				
+sbl01381	TMhelix	43	63				
+sbl01381	outside	64	793				
+//
+# sbl01382 Length: 740
+# sbl01382 Number of predicted TMRs: 1
+sbl01382	inside	1	19				
+sbl01382	TMhelix	20	36				
+sbl01382	outside	37	740				
+//
+# sbl01383 Length: 725
+# sbl01383 Number of predicted TMRs: 1
+sbl01383	inside	1	7				
+sbl01383	TMhelix	8	29				
+sbl01383	outside	30	725				
+//
+# sbl01384 Length: 714
+# sbl01384 Number of predicted TMRs: 1
+sbl01384	inside	1	8				
+sbl01384	TMhelix	9	29				
+sbl01384	outside	30	714				
+//
+# sbl01385 Length: 794
+# sbl01385 Number of predicted TMRs: 1
+sbl01385	inside	1	18				
+sbl01385	TMhelix	19	34				
+sbl01385	outside	35	794				
+//
+# sbl01386 Length: 739
+# sbl01386 Number of predicted TMRs: 1
+sbl01386	inside	1	20				
+sbl01386	TMhelix	21	43				
+sbl01386	outside	44	739				
+//
+# sbl01387 Length: 772
+# sbl01387 Number of predicted TMRs: 1
+sbl01387	inside	1	13				
+sbl01387	TMhelix	14	33				
+sbl01387	outside	34	772				
+//
+# sbl01388 Length: 283
+# sbl01388 Number of predicted TMRs: 0
+sbl01388	signal	1	12				
+sbl01388	outside	13	283				
+//
+# sbl01389 Length: 321
+# sbl01389 Number of predicted TMRs: 0
+sbl01389	signal	1	27				
+sbl01389	outside	28	321				
+//
+# sbl01390 Length: 780
+# sbl01390 Number of predicted TMRs: 1
+sbl01390	inside	1	47				
+sbl01390	TMhelix	48	61				
+sbl01390	outside	62	780				
+//
+# sbl01391 Length: 396
+# sbl01391 Number of predicted TMRs: 0
+sbl01391	inside	1	396				
+//
+# sbl01392 Length: 272
+# sbl01392 Number of predicted TMRs: 0
+sbl01392	signal	1	19				
+sbl01392	outside	20	272				
+//
+# sbl01393 Length: 401
+# sbl01393 Number of predicted TMRs: 0
+sbl01393	signal	1	20				
+sbl01393	outside	21	401				
+//
+# sbl01394 Length: 762
+# sbl01394 Number of predicted TMRs: 0
+sbl01394	signal	1	28				
+sbl01394	outside	29	762				
+//
+# sbl01395 Length: 630
+# sbl01395 Number of predicted TMRs: 0
+sbl01395	signal	1	10				
+sbl01395	outside	11	630				
+//
+# sbl01396 Length: 349
+# sbl01396 Number of predicted TMRs: 0
+sbl01396	inside	1	349				
+//
+# sbl01397 Length: 628
+# sbl01397 Number of predicted TMRs: 0
+sbl01397	inside	1	628				
+//
+# sbl01398 Length: 669
+# sbl01398 Number of predicted TMRs: 0
+sbl01398	outside	1	669				
+//
+# sbl01399 Length: 375
+# sbl01399 Number of predicted TMRs: 0
+sbl01399	signal	1	18				
+sbl01399	outside	19	375				
+//
+# sbl01400 Length: 445
+# sbl01400 Number of predicted TMRs: 0
+sbl01400	signal	1	29				
+sbl01400	outside	30	445				
+//
+# sbl01401 Length: 381
+# sbl01401 Number of predicted TMRs: 0
+sbl01401	inside	1	381				
+//
+# sbl01402 Length: 316
+# sbl01402 Number of predicted TMRs: 0
+sbl01402	signal	1	33				
+sbl01402	outside	34	316				
+//
+# sbl01403 Length: 781
+# sbl01403 Number of predicted TMRs: 1
+sbl01403	inside	1	43				
+sbl01403	TMhelix	44	64				
+sbl01403	outside	65	781				
+//
+# sbl01404 Length: 254
+# sbl01404 Number of predicted TMRs: 0
+sbl01404	signal	1	17				
+sbl01404	outside	18	254				
+//
+# sbl01405 Length: 274
+# sbl01405 Number of predicted TMRs: 0
+sbl01405	signal	1	20				
+sbl01405	outside	21	274				
+//
+# sbl01406 Length: 272
+# sbl01406 Number of predicted TMRs: 0
+sbl01406	signal	1	18				
+sbl01406	outside	19	272				
+//
+# sbl01407 Length: 683
+# sbl01407 Number of predicted TMRs: 1
+sbl01407	inside	1	43				
+sbl01407	TMhelix	44	64				
+sbl01407	outside	65	683				
+//
+# sbl01408 Length: 729
+# sbl01408 Number of predicted TMRs: 0
+sbl01408	inside	1	729				
+//
+# sbl01409 Length: 271
+# sbl01409 Number of predicted TMRs: 0
+sbl01409	signal	1	19				
+sbl01409	outside	20	271				
+//
+# sbl01410 Length: 447
+# sbl01410 Number of predicted TMRs: 0
+sbl01410	outside	1	447				
+//
+# sbl01411 Length: 314
+# sbl01411 Number of predicted TMRs: 0
+sbl01411	inside	1	314				
+//
+# sbl01412 Length: 449
+# sbl01412 Number of predicted TMRs: 0
+sbl01412	outside	1	449				
+//
+# sbl01413 Length: 417
+# sbl01413 Number of predicted TMRs: 0
+sbl01413	signal	1	23				
+sbl01413	outside	24	417				
+//
+# sbl01414 Length: 263
+# sbl01414 Number of predicted TMRs: 0
+sbl01414	signal	1	19				
+sbl01414	outside	20	263				
+//
+# sbl01415 Length: 372
+# sbl01415 Number of predicted TMRs: 0
+sbl01415	inside	1	372				
+//
+# sbl01416 Length: 323
+# sbl01416 Number of predicted TMRs: 0
+sbl01416	inside	1	323				
+//
+# sbl01417 Length: 770
+# sbl01417 Number of predicted TMRs: 0
+sbl01417	outside	1	770				
+//
+# sbl01418 Length: 393
+# sbl01418 Number of predicted TMRs: 0
+sbl01418	signal	1	18				
+sbl01418	outside	19	393				
+//
+# sbl01419 Length: 374
+# sbl01419 Number of predicted TMRs: 0
+sbl01419	signal	1	21				
+sbl01419	outside	22	374				
+//
+# sbl01420 Length: 387
+# sbl01420 Number of predicted TMRs: 0
+sbl01420	signal	1	25				
+sbl01420	outside	26	387				
+//
+# sbl01421 Length: 259
+# sbl01421 Number of predicted TMRs: 0
+sbl01421	signal	1	19				
+sbl01421	outside	20	259				
+//
+# sbl01422 Length: 340
+# sbl01422 Number of predicted TMRs: 0
+sbl01422	outside	1	340				
+//
+# sbl01423 Length: 247
+# sbl01423 Number of predicted TMRs: 0
+sbl01423	signal	1	18				
+sbl01423	outside	19	247				
+//
+# sbl01424 Length: 221
+# sbl01424 Number of predicted TMRs: 0
+sbl01424	signal	1	10				
+sbl01424	outside	11	221				
+//
+# sbl01425 Length: 254
+# sbl01425 Number of predicted TMRs: 0
+sbl01425	signal	1	18				
+sbl01425	outside	19	254				
+//
+# sbl01426 Length: 277
+# sbl01426 Number of predicted TMRs: 0
+sbl01426	signal	1	17				
+sbl01426	outside	18	277				
+//
+# sbl01427 Length: 251
+# sbl01427 Number of predicted TMRs: 0
+sbl01427	signal	1	18				
+sbl01427	outside	19	251				
+//
+# sbl01428 Length: 333
+# sbl01428 Number of predicted TMRs: 0
+sbl01428	outside	1	333				
+//
+# sbl01429 Length: 311
+# sbl01429 Number of predicted TMRs: 0
+sbl01429	signal	1	39				
+sbl01429	outside	40	311				
+//
+# sbl01430 Length: 316
+# sbl01430 Number of predicted TMRs: 0
+sbl01430	signal	1	33				
+sbl01430	outside	34	316				
+//
+# sbl01431 Length: 519
+# sbl01431 Number of predicted TMRs: 0
+sbl01431	signal	1	26				
+sbl01431	outside	27	519				
+//
+# sbl01432 Length: 3841
+# sbl01432 Number of predicted TMRs: 2
+sbl01432	outside	1	1517				
+sbl01432	TMhelix	1518	1538				
+sbl01432	inside	1539	1553				
+sbl01432	TMhelix	1554	1571				
+sbl01432	outside	1572	3841				
+//
+# sbl01433 Length: 311
+# sbl01433 Number of predicted TMRs: 0
+sbl01433	outside	1	311				
+//
+# sbl01434 Length: 386
+# sbl01434 Number of predicted TMRs: 0
+sbl01434	signal	1	22				
+sbl01434	outside	23	386				
+//
+# sbl01435 Length: 251
+# sbl01435 Number of predicted TMRs: 0
+sbl01435	signal	1	18				
+sbl01435	outside	19	251				
+//
+# sbl01436 Length: 775
+# sbl01436 Number of predicted TMRs: 0
+sbl01436	signal	1	27				
+sbl01436	outside	28	775				
+//
+# sbl01437 Length: 508
+# sbl01437 Number of predicted TMRs: 0
+sbl01437	outside	1	508				
+//
+# sbl01438 Length: 388
+# sbl01438 Number of predicted TMRs: 0
+sbl01438	outside	1	388				
+//
+# sbl01439 Length: 331
+# sbl01439 Number of predicted TMRs: 0
+sbl01439	inside	1	331				
+//
+# sbl01440 Length: 436
+# sbl01440 Number of predicted TMRs: 0
+sbl01440	signal	1	27				
+sbl01440	outside	28	436				
+//
+# sbl01441 Length: 293
+# sbl01441 Number of predicted TMRs: 0
+sbl01441	signal	1	27				
+sbl01441	outside	28	293				
+//
+# sbl01442 Length: 479
+# sbl01442 Number of predicted TMRs: 0
+sbl01442	outside	1	479				
+//
+# sbl01443 Length: 1004
+# sbl01443 Number of predicted TMRs: 0
+sbl01443	outside	1	1004				
+//
+# sbl01444 Length: 323
+# sbl01444 Number of predicted TMRs: 0
+sbl01444	signal	1	31				
+sbl01444	outside	32	323				
+//
+# sbl01445 Length: 335
+# sbl01445 Number of predicted TMRs: 0
+sbl01445	inside	1	335				
+//
+# sbl01446 Length: 645
+# sbl01446 Number of predicted TMRs: 1
+sbl01446	inside	1	410				
+sbl01446	TMhelix	411	420				
+sbl01446	outside	421	645				
+//
+# sbl01447 Length: 304
+# sbl01447 Number of predicted TMRs: 0
+sbl01447	outside	1	304				
+//
+# sbl01448 Length: 335
+# sbl01448 Number of predicted TMRs: 0
+sbl01448	inside	1	335				
+//
+# sbl01449 Length: 382
+# sbl01449 Number of predicted TMRs: 0
+sbl01449	signal	1	11				
+sbl01449	outside	12	382				
+//
+# sbl01450 Length: 658
+# sbl01450 Number of predicted TMRs: 0
+sbl01450	outside	1	658				
+//
+# sbl01451 Length: 281
+# sbl01451 Number of predicted TMRs: 0
+sbl01451	signal	1	16				
+sbl01451	outside	17	281				
+//
+# sbl01452 Length: 284
+# sbl01452 Number of predicted TMRs: 0
+sbl01452	signal	1	24				
+sbl01452	outside	25	284				
+//
+# sbl01453 Length: 281
+# sbl01453 Number of predicted TMRs: 0
+sbl01453	signal	1	16				
+sbl01453	outside	17	281				
+//
+# sbl01454 Length: 321
+# sbl01454 Number of predicted TMRs: 0
+sbl01454	signal	1	27				
+sbl01454	outside	28	321				
+//
+# sbl01455 Length: 510
+# sbl01455 Number of predicted TMRs: 0
+sbl01455	outside	1	510				
+//
+# sbl01456 Length: 305
+# sbl01456 Number of predicted TMRs: 0
+sbl01456	signal	1	30				
+sbl01456	outside	31	305				
+//
+# sbl01457 Length: 359
+# sbl01457 Number of predicted TMRs: 0
+sbl01457	signal	1	19				
+sbl01457	outside	20	359				
+//
+# sbl01458 Length: 343
+# sbl01458 Number of predicted TMRs: 0
+sbl01458	signal	1	22				
+sbl01458	outside	23	343				
+//
+# sbl01459 Length: 479
+# sbl01459 Number of predicted TMRs: 0
+sbl01459	outside	1	479				
+//
+# sbl01460 Length: 286
+# sbl01460 Number of predicted TMRs: 0
+sbl01460	signal	1	16				
+sbl01460	outside	17	286				
+//
+# sbl01461 Length: 484
+# sbl01461 Number of predicted TMRs: 3
+sbl01461	signal	1	31				
+sbl01461	outside	32	375				
+sbl01461	TMhelix	376	396				
+sbl01461	inside	397	410				
+sbl01461	TMhelix	411	432				
+sbl01461	outside	433	446				
+sbl01461	TMhelix	447	467				
+sbl01461	inside	468	484				
+//
+# sbl01462 Length: 327
+# sbl01462 Number of predicted TMRs: 0
+sbl01462	signal	1	12				
+sbl01462	outside	13	327				
+//
+# sbl01463 Length: 286
+# sbl01463 Number of predicted TMRs: 0
+sbl01463	signal	1	16				
+sbl01463	outside	17	286				
+//
+# sbl01464 Length: 349
+# sbl01464 Number of predicted TMRs: 0
+sbl01464	signal	1	16				
+sbl01464	outside	17	349				
+//
+# sbl01465 Length: 341
+# sbl01465 Number of predicted TMRs: 0
+sbl01465	signal	1	14				
+sbl01465	outside	15	341				
+//
+# sbl01466 Length: 323
+# sbl01466 Number of predicted TMRs: 0
+sbl01466	signal	1	16				
+sbl01466	outside	17	323				
+//
+# sbl01467 Length: 349
+# sbl01467 Number of predicted TMRs: 0
+sbl01467	signal	1	16				
+sbl01467	outside	17	349				
+//
+# sbl01468 Length: 286
+# sbl01468 Number of predicted TMRs: 0
+sbl01468	signal	1	16				
+sbl01468	outside	17	286				
+//
+# sbl01469 Length: 303
+# sbl01469 Number of predicted TMRs: 0
+sbl01469	outside	1	303				
+//
+# sbl01470 Length: 722
+# sbl01470 Number of predicted TMRs: 1
+sbl01470	inside	1	1				
+sbl01470	TMhelix	2	18				
+sbl01470	outside	19	722				
+//
+# sbl01471 Length: 680
+# sbl01471 Number of predicted TMRs: 1
+sbl01471	inside	1	14				
+sbl01471	TMhelix	15	30				
+sbl01471	outside	31	680				
+//
+# sbl01472 Length: 445
+# sbl01472 Number of predicted TMRs: 1
+sbl01472	inside	1	109				
+sbl01472	TMhelix	110	119				
+sbl01472	outside	120	445				
+//
+# sbl01473 Length: 910
+# sbl01473 Number of predicted TMRs: 1
+sbl01473	inside	1	23				
+sbl01473	TMhelix	24	44				
+sbl01473	outside	45	910				
+//
+# sbl01474 Length: 346
+# sbl01474 Number of predicted TMRs: 0
+sbl01474	signal	1	10				
+sbl01474	outside	11	346				
+//
+# sbl01475 Length: 351
+# sbl01475 Number of predicted TMRs: 0
+sbl01475	signal	1	14				
+sbl01475	outside	15	351				
+//
+# sbl01476 Length: 284
+# sbl01476 Number of predicted TMRs: 0
+sbl01476	signal	1	16				
+sbl01476	outside	17	284				
+//
+# sbl01477 Length: 893
+# sbl01477 Number of predicted TMRs: 1
+sbl01477	inside	1	24				
+sbl01477	TMhelix	25	45				
+sbl01477	outside	46	893				
+//
+# sbl01478 Length: 286
+# sbl01478 Number of predicted TMRs: 0
+sbl01478	signal	1	16				
+sbl01478	outside	17	286				
+//
+# sbl01479 Length: 286
+# sbl01479 Number of predicted TMRs: 0
+sbl01479	signal	1	16				
+sbl01479	outside	17	286				
+//
+# sbl01480 Length: 286
+# sbl01480 Number of predicted TMRs: 0
+sbl01480	signal	1	16				
+sbl01480	outside	17	286				
+//
+# sbl01481 Length: 284
+# sbl01481 Number of predicted TMRs: 0
+sbl01481	signal	1	16				
+sbl01481	outside	17	284				
+//
+# sbl01482 Length: 284
+# sbl01482 Number of predicted TMRs: 0
+sbl01482	signal	1	16				
+sbl01482	outside	17	284				
+//
+# sbl01483 Length: 934
+# sbl01483 Number of predicted TMRs: 1
+sbl01483	inside	1	29				
+sbl01483	TMhelix	30	50				
+sbl01483	outside	51	934				
+//
+# sbl01484 Length: 350
+# sbl01484 Number of predicted TMRs: 0
+sbl01484	signal	1	22				
+sbl01484	outside	23	350				
+//
+# sbl01485 Length: 581
+# sbl01485 Number of predicted TMRs: 0
+sbl01485	signal	1	15				
+sbl01485	outside	16	581				
+//
+# sbl01486 Length: 349
+# sbl01486 Number of predicted TMRs: 0
+sbl01486	signal	1	16				
+sbl01486	outside	17	349				
+//
+# sbl01487 Length: 286
+# sbl01487 Number of predicted TMRs: 0
+sbl01487	signal	1	16				
+sbl01487	outside	17	286				
+//
+# sbl01488 Length: 351
+# sbl01488 Number of predicted TMRs: 0
+sbl01488	signal	1	19				
+sbl01488	outside	20	351				
+//
+# sbl01489 Length: 349
+# sbl01489 Number of predicted TMRs: 0
+sbl01489	signal	1	16				
+sbl01489	outside	17	349				
+//
+# sbl01490 Length: 383
+# sbl01490 Number of predicted TMRs: 0
+sbl01490	inside	1	383				
+//
+# sbl01491 Length: 341
+# sbl01491 Number of predicted TMRs: 0
+sbl01491	inside	1	341				
+//
+# sbl01492 Length: 475
+# sbl01492 Number of predicted TMRs: 0
+sbl01492	inside	1	475				
+//
+# sbl01493 Length: 323
+# sbl01493 Number of predicted TMRs: 0
+sbl01493	inside	1	323				
+//
+# sbl01494 Length: 335
+# sbl01494 Number of predicted TMRs: 0
+sbl01494	inside	1	335				
+//
+# sbl01495 Length: 555
+# sbl01495 Number of predicted TMRs: 0
+sbl01495	signal	1	18				
+sbl01495	outside	19	555				
+//
+# sbl01496 Length: 387
+# sbl01496 Number of predicted TMRs: 0
+sbl01496	inside	1	387				
+//
+# sbl01497 Length: 725
+# sbl01497 Number of predicted TMRs: 0
+sbl01497	outside	1	725				
+//
+# sbl01498 Length: 442
+# sbl01498 Number of predicted TMRs: 0
+sbl01498	signal	1	19				
+sbl01498	outside	20	442				
+//
+# sbl01499 Length: 553
+# sbl01499 Number of predicted TMRs: 0
+sbl01499	inside	1	553				
+//
+# sbl01500 Length: 750
+# sbl01500 Number of predicted TMRs: 0
+sbl01500	outside	1	750				
+//
+# sbl01501 Length: 377
+# sbl01501 Number of predicted TMRs: 0
+sbl01501	inside	1	377				
+//
+# sbl01502 Length: 877
+# sbl01502 Number of predicted TMRs: 1
+sbl01502	inside	1	148				
+sbl01502	TMhelix	149	158				
+sbl01502	outside	159	877				
+//
+# sbl01503 Length: 354
+# sbl01503 Number of predicted TMRs: 0
+sbl01503	outside	1	354				
+//
+# sbl01504 Length: 504
+# sbl01504 Number of predicted TMRs: 0
+sbl01504	inside	1	504				
+//
+# sbl01505 Length: 609
+# sbl01505 Number of predicted TMRs: 0
+sbl01505	signal	1	16				
+sbl01505	outside	17	609				
+//
+# sbl01506 Length: 729
+# sbl01506 Number of predicted TMRs: 0
+sbl01506	outside	1	729				
+//
+# sbl01507 Length: 864
+# sbl01507 Number of predicted TMRs: 0
+sbl01507	inside	1	864				
+//
+# sbl01508 Length: 547
+# sbl01508 Number of predicted TMRs: 0
+sbl01508	outside	1	547				
+//
+# sbl01509 Length: 876
+# sbl01509 Number of predicted TMRs: 0
+sbl01509	inside	1	876				
+//
+# sbl01510 Length: 292
+# sbl01510 Number of predicted TMRs: 0
+sbl01510	outside	1	292				
+//
+# sbl01511 Length: 276
+# sbl01511 Number of predicted TMRs: 0
+sbl01511	signal	1	17				
+sbl01511	outside	18	276				
+//
+# sbl01512 Length: 374
+# sbl01512 Number of predicted TMRs: 0
+sbl01512	signal	1	19				
+sbl01512	outside	20	374				

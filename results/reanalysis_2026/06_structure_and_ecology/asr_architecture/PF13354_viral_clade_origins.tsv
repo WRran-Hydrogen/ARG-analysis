@@ -1,0 +1,3 @@
+clade_node	n_viral_tips	tip_states	stem_top_state	stem_P_SBL_only	stem_P_fused_tipstate	crown_top_state	crown_P_fused_tipstate
+2375	20	Other:1;Partial_ORF_missing:2;SBL_only:4;Surface_lysis_fusion:4;Virion_fusion:9	SBL_only	0.995	0.005	Surface_lysis_fusion	0.79
+2561	2	SBL_only:1;Surface_lysis_fusion:1	SBL_only	1	0	SBL_only	0
