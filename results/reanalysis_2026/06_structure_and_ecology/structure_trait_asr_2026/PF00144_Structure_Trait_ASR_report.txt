@@ -1,0 +1,161 @@
+PF00144 structure-linked traits on PF00144.primary.rooted.treefile
+Tips 1916 (viral 416, of which viral-evidence QC failures 29); maximal all-viral clades 182 (singletons 144)
+
+=== ASR of motif2_state ===
+         domain
+state     Bacterial Viral
+  missing        16    34
+  no_Tyr         12     5
+  Yx_nonN       802   159
+  YxN           670   218
+Model fit (AIC): ER 1010.0, SYM 956.6, ARD 962.4; best = SYM
+State changes over 200 maps (mean [95%]; within all-viral clades mean [95%], share):
+  YxN      -> Yx_nonN     43.7 [39-49];  viral   11.9 [9-16], share 0.272
+  Yx_nonN  -> YxN         43.5 [38-50];  viral   12.7 [7.975-16.025], share 0.291
+  YxN      -> no_Tyr       9.2 [8-11];  viral    2.1 [1-3], share 0.227
+  Yx_nonN  -> no_Tyr       3.9 [2-5];  viral    1.9 [1-3], share 0.490
+  no_Tyr   -> YxN          0.1 [0-1];  viral    0.0 [0-0], share 0.222
+  no_Tyr   -> Yx_nonN      0.1 [0-1];  viral    0.0 [0-0], share 0.071
+  all changes 100.5 [94.975-108]; within viral clades 28.6 [25-32.025]; viral share of changes 0.284, of counted tree length 0.213
+Viral tips against the stem of their maximal all-viral clade (bacterial-viral junction):
+         origin
+tip_state ambiguous changed_after_junction inherited Sum
+  no_Tyr          0                      5         0   5
+  Yx_nonN         5                     12       142 159
+  YxN             2                     19       197 218
+  Sum             7                     36       339 382
+All-viral clades with >= 5 tips:
+ clade_node n_viral_tips                    tip_states stem_top_state
+       3035           66              Yx_nonN:6;YxN:60            YxN
+       2087           37   missing:1;Yx_nonN:23;YxN:13        Yx_nonN
+       2331           18 missing:2;no_Tyr:2;Yx_nonN:14        Yx_nonN
+       2126           16    missing:3;Yx_nonN:12;YxN:1        Yx_nonN
+       3710           14               missing:5;YxN:9            YxN
+       2017           11     missing:1;Yx_nonN:3;YxN:7            YxN
+       2076            9                     Yx_nonN:9        Yx_nonN
+       3226            8                         YxN:8            YxN
+       3499            8               missing:1;YxN:7            YxN
+       1951            6                     Yx_nonN:6        Yx_nonN
+       3002            6               missing:2;YxN:4            YxN
+       3244            6                         YxN:6            YxN
+       1982            5                     Yx_nonN:5        Yx_nonN
+       3452            5                         YxN:5            YxN
+ stem_P_top crown_top_state crown_P_top
+      1.000             YxN       0.995
+      0.810         Yx_nonN       0.590
+      1.000         Yx_nonN       1.000
+      1.000         Yx_nonN       1.000
+      1.000             YxN       1.000
+      0.970             YxN       0.990
+      1.000         Yx_nonN       1.000
+      0.985             YxN       1.000
+      1.000             YxN       1.000
+      1.000         Yx_nonN       1.000
+      1.000             YxN       1.000
+      0.985             YxN       1.000
+      1.000         Yx_nonN       1.000
+      1.000             YxN       1.000
+Viral tips with a Foldseek class: tip state x origin x best6_class
+                                 best6 AmpC DAP Esterase_VIII R61
+tip_state origin                                                 
+no_Tyr    ambiguous                       0   0             0   0
+          changed_after_junction          0   0             1   2
+          inherited                       0   0             0   0
+Yx_nonN   ambiguous                       1   0             1   0
+          changed_after_junction          0   0             3   2
+          inherited                      19   0            68   9
+YxN       ambiguous                       0   0             1   0
+          changed_after_junction          2   0            10   0
+          inherited                      27   5            21  74
+
+=== ASR of motif3_state ===
+         domain
+state     Bacterial Viral
+  HxG          1009   156
+  KxG           109     7
+  missing        21    80
+  other         156   109
+  WxG           205    64
+Model fit (AIC): ER 1239.6, SYM 1188.3, ARD 1189.8; best = SYM
+State changes over 200 maps (mean [95%]; within all-viral clades mean [95%], share):
+  HxG      -> other       50.5 [45-56];  viral    8.7 [6-12], share 0.173
+  HxG      -> KxG         13.7 [12-15];  viral    2.0 [1-3], share 0.143
+  other    -> HxG          9.8 [6.975-15];  viral    5.3 [4-8], share 0.540
+  WxG      -> other        9.3 [9-11];  viral    4.2 [4-5], share 0.447
+  HxG      -> WxG          4.9 [3-6];  viral    1.2 [0-2], share 0.248
+  other    -> KxG          3.8 [3-6];  viral    1.1 [1-2], share 0.304
+  other    -> WxG          3.5 [2-6];  viral    3.0 [2-4], share 0.843
+  KxG      -> other        1.2 [1-2];  viral    0.0 [0-0], share 0.012
+  KxG      -> HxG          0.2 [0-1];  viral    0.1 [0-1], share 0.278
+  WxG      -> HxG          0.1 [0-1];  viral    0.0 [0-1], share 0.583
+  all changes 97.0 [91-104]; within viral clades 25.6 [22.975-31]; viral share of changes 0.264, of counted tree length 0.200
+Viral tips against the stem of their maximal all-viral clade (bacterial-viral junction):
+         origin
+tip_state ambiguous changed_after_junction inherited Sum
+    HxG           1                      7       148 156
+    KxG           0                      3         4   7
+    other         3                     15        91 109
+    WxG           0                     37        27  64
+    Sum           4                     62       270 336
+All-viral clades with >= 5 tips:
+ clade_node n_viral_tips                      tip_states stem_top_state
+       3035           66 HxG:44;missing:1;other:7;WxG:14            HxG
+       2087           37       missing:1;other:14;WxG:22          other
+       2331           18        missing:4;other:3;WxG:11            WxG
+       2126           16         HxG:9;missing:6;other:1            HxG
+       3710           14                HxG:1;missing:13            HxG
+       2017           11         HxG:4;missing:2;other:5          other
+       2076            9                         other:9          other
+       3226            8                       missing:8            HxG
+       3499            8                 HxG:3;missing:5            HxG
+       1951            6               missing:3;other:3          other
+       3002            6                 HxG:4;missing:2            HxG
+       3244            6   HxG:1;missing:3;other:1;WxG:1          other
+       1982            5         HxG:1;missing:1;other:3          other
+       3452            5                           HxG:5            HxG
+ stem_P_top crown_top_state crown_P_top
+      1.000             HxG       1.000
+      1.000           other       1.000
+      1.000             WxG       1.000
+      0.975             HxG       0.975
+      1.000             HxG       1.000
+      1.000           other       1.000
+      1.000           other       1.000
+      0.710             HxG       0.700
+      1.000             HxG       1.000
+      1.000           other       1.000
+      1.000             HxG       1.000
+      0.660           other       0.730
+      1.000           other       1.000
+      1.000             HxG       1.000
+Viral tips with a Foldseek class: tip state x origin x best6_class
+                                 best6 AmpC DAP Esterase_VIII R61
+tip_state origin                                                 
+HxG       ambiguous                       0   0             0   0
+          changed_after_junction          1   0             5   0
+          inherited                      20   5             7  54
+KxG       ambiguous                       0   0             0   0
+          changed_after_junction          0   0             1   1
+          inherited                       0   0             0   0
+other     ambiguous                       1   0             1   0
+          changed_after_junction          1   0             3   3
+          inherited                       8   0            49   6
+WxG       ambiguous                       0   0             0   0
+          changed_after_junction          0   0            14  11
+          inherited                       1   0            20   0
+
+=== Phylogenetic signal on the pruned primary tree (Fitch steps vs 9999 tip-label permutations) ===
+                                                  trait n_tips n_states
+           struct_best6_class (viral tips with a model)    250        4
+ Esterase_VIII vs other class (viral tips with a model)    250        2
+        motif2_state (same tips as the structure class)    246        3
+          localisation (viral tips, Unresolved dropped)    385        5
+                          motif2_state (all viral tips)    382        3
+ fitch_steps null_mean null_lo95 null_hi95 retention_index p_fewer_steps
+          38     112.7       104       121           0.746         1e-04
+          18      81.5        73        89           0.843         1e-04
+          29      81.3        73        89           0.740         1e-04
+          95     136.2       129       143           0.377         1e-04
+          39     126.1       116       135           0.772         1e-04
+
+Yx_nonN vs Esterase_VIII best class on 243 viral tips: odds ratio 7.76 (95% CI 4.24-14.56), Fisher p = 1.88e-13 (tips are not independent)

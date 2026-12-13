@@ -1,0 +1,36 @@
+tip	anchor_group	motif1_SxxK	motif2_triplet	motif3_triplet	motif2_state	motif3_state
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|A0A160VS87	Archaeal_Pab87_type_peptidase	SVTK	YSN	HSG	YxN	HxG
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|A2BLL8	Archaeal_Pab87_type_peptidase	SITK	YLN	HSG	YxN	HxG
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|Q9V2D6	Archaeal_Pab87_type_peptidase	SITK	YLN	HSG	YxN	HxG
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P00811	Class_C_lactamase_AmpC	SVSK	YAN	KTG	YxN	KxG
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P05364	Class_C_lactamase_AmpC	SISK	YAN	KTG	YxN	KxG
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P24735	Class_C_lactamase_AmpC	SVSK	YSN	KTG	YxN	KxG
+ANCHOR|PF00144|Class_C_lactamase_AmpC|Q48434	Class_C_lactamase_AmpC	SVSK	YAN	KTG	YxN	KxG
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P0AD70	DD_peptidase_LMM_PBP_R61_like	SLTK	YSN	KTG	YxN	KxG
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P15555	DD_peptidase_LMM_PBP_R61_like	SVTK	YSN	HTG	YxN	HxG
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P32959	DD_peptidase_LMM_PBP_R61_like	SLSK	YSN	HSG	YxN	HxG
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|Q0WHI2	DD_peptidase_LMM_PBP_R61_like	SITK	YSN	KTG	YxN	KxG
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|P94288	D_aminopeptidase_D_stereospecific_amidase	SVTK	YSN	HGG	YxN	HxG
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|Q9LCC8	D_aminopeptidase_D_stereospecific_amidase	SCTK	YSN	HLG	YxN	HxG
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|Q9ZBA9	D_aminopeptidase_D_stereospecific_amidase	SVSK	YCN	HGG	YxN	HxG
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|P83111	Eukaryotic_LACTB_lactamase_like	SISK	YST	HTG	Yx_nonN	HxG
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q09621	Eukaryotic_LACTB_lactamase_like	STTK	YHA	HPG	Yx_nonN	HxG
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q7KWX1	Eukaryotic_LACTB_lactamase_like	SLTK	YSN	KAG	YxN	KxG
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|AFU54388.1	Family_VIII_esterase_EstB_like	SMSK	YGH	WGG	Yx_nonN	WxG
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|K4DIE4	Family_VIII_esterase_EstB_like	SCSK	YHA	HDG	Yx_nonN	HxG
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|P71778	Family_VIII_esterase_EstB_like	SATK	YHA	HVG	Yx_nonN	HxG
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|Q1I192	Family_VIII_esterase_EstB_like	SVSK	YSL	WGG	Yx_nonN	WxG
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|Q9KX40	Family_VIII_esterase_EstB_like	SVTK	YSL	WGG	Yx_nonN	WxG
+ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|O50608	FmtA_like_teichoic_acid_esterase	SAQK	YND	LNG	Yx_nonN	other
+ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|Q7A3Q5	FmtA_like_teichoic_acid_esterase	SNTK	YSN	HSG	YxN	HxG
+ANCHOR|PF00144|Fungal_polyglycine_hydrolase|A0A0A7LRQ7	Fungal_polyglycine_hydrolase	SVSK	YSN	---	YxN	
+ANCHOR|PF00144|Fungal_polyglycine_hydrolase|C7YS44	Fungal_polyglycine_hydrolase	SVSK	YSN	---	YxN	
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|B6H6L7	Fungal_statin_esterase_acyltransferase	SATK	YGP	WGG	Yx_nonN	WxG
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|Q3S2U2	Fungal_statin_esterase_acyltransferase	SATK	YGA	---	Yx_nonN	
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|Q9Y7D1	Fungal_statin_esterase_acyltransferase	SATK	YGA	FGG	Yx_nonN	other
+ANCHOR|PF00144|Nylon_oligomer_hydrolase_NylB|A0A6L8PZN3	Nylon_oligomer_hydrolase_NylB	SLAK	YNN	VLG	YxN	other
+ANCHOR|PF00144|Nylon_oligomer_hydrolase_NylB|P07061	Nylon_oligomer_hydrolase_NylB	SVSK	YCS	VSG	Yx_nonN	other
+ANCHOR|PF00144|Phage_encoded_PF00144_contrast|A0A088FA76	Phage_encoded_PF00144_contrast	SATK	YTN	HAG	YxN	HxG
+ANCHOR|PF00144|Phage_encoded_PF00144_contrast|Q9B091	Phage_encoded_PF00144_contrast	SCSK	YSN	WVG	YxN	WxG
+ANCHOR|PF00144|Structure_backed_function_unassigned|B6VTD5	Structure_backed_function_unassigned	SAGK	YGG	ISS	Yx_nonN	other
+ANCHOR|PF00144|Structure_backed_function_unassigned|Q9HT32	Structure_backed_function_unassigned	SVVK	YST	AQG	Yx_nonN	other

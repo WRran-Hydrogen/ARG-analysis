@@ -1,0 +1,10 @@
+state	trait	AmpC	DAP	Esterase_VIII	R61
+NA	motif2_state	0	0	4	0
+YxN	motif2_state	29	5	32	74
+Yx_nonN	motif2_state	20	0	72	11
+no_Tyr	motif2_state	0	0	1	2
+HxG	motif3_state	21	5	12	54
+KxG	motif3_state	0	0	1	1
+NA	motif3_state	17	0	9	12
+WxG	motif3_state	1	0	34	11
+other	motif3_state	10	0	53	9
