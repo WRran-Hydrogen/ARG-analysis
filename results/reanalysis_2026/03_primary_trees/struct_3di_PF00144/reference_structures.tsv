@@ -1,0 +1,39 @@
+label	ref_class	file	chain	plddt_scale	slice
+REF|AmpC|1BLS	AmpC	data/structures/ref_pdbs/1bls_P99.pdb			hmm
+REF|AmpC|1KE4	AmpC	data/structures/ref_pdbs/esterase_refs/1KE4.pdb	A		hmm
+REF|R61|3PTE	R61	data/structures/ref_pdbs/esterase_refs/3PTE.pdb	A		hmm
+REF|DAP|1EI5	DAP	data/structures/ProteinStructure/1ei5_OCHROBACTRUM_PF00144.pdb	A		hmm
+REF|Esterase_VIII|1CI8	Esterase_VIII	data/structures/ref_pdbs/esterase_refs/1CI8.pdb	A		hmm
+REF|Esterase_VIII|4IVK	Esterase_VIII	data/structures/ref_pdbs/esterase_refs/4IVK.pdb	A		hmm
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P00811	AmpC	data/structures/anchor_af_models/AF-P00811-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P05364	AmpC	data/structures/anchor_af_models/AF-P05364-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Class_C_lactamase_AmpC|P24735	AmpC	data/structures/anchor_af_models/AF-P24735-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Class_C_lactamase_AmpC|Q48434	AmpC	data/structures/anchor_af_models/AF-Q48434-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P15555	R61	data/structures/anchor_af_models/AF-P15555-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P0AD70	R61	data/structures/anchor_af_models/AF-P0AD70-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|P32959	R61	data/structures/anchor_af_models/AF-P32959-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|DD_peptidase_LMM_PBP_R61_like|Q0WHI2	R61	data/structures/anchor_af_models/AF-Q0WHI2-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|Q9ZBA9	DAP	data/structures/anchor_af_models/AF-Q9ZBA9-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|Q9LCC8	DAP	data/structures/anchor_af_models/AF-Q9LCC8-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|D_aminopeptidase_D_stereospecific_amidase|P94288	DAP	data/structures/anchor_af_models/AF-P94288-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|Q9KX40	Esterase_VIII	data/structures/anchor_af_models/AF-Q9KX40-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|Q1I192	Esterase_VIII	data/structures/anchor_af_models/AF-Q1I192-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|K4DIE4	Esterase_VIII	data/structures/anchor_af_models/AF-K4DIE4-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Family_VIII_esterase_EstB_like|P71778	Esterase_VIII	data/structures/anchor_af_models/AF-P71778-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|O50608		data/structures/anchor_af_models/AF-O50608-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|FmtA_like_teichoic_acid_esterase|Q7A3Q5		data/structures/anchor_af_models/AF-Q7A3Q5-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|B6H6L7		data/structures/anchor_af_models/AF-B6H6L7-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|Q9Y7D1		data/structures/anchor_af_models/AF-Q9Y7D1-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Fungal_statin_esterase_acyltransferase|Q3S2U2		data/structures/anchor_af_models/AF-Q3S2U2-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Nylon_oligomer_hydrolase_NylB|P07061		data/structures/anchor_af_models/AF-P07061-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Nylon_oligomer_hydrolase_NylB|A0A6L8PZN3		data/structures/anchor_af_models/AF-A0A6L8PZN3-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|P83111		data/structures/anchor_af_models/AF-P83111-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q7KWX1		data/structures/anchor_af_models/AF-Q7KWX1-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Eukaryotic_LACTB_lactamase_like|Q09621		data/structures/anchor_af_models/AF-Q09621-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Fungal_polyglycine_hydrolase|C7YS44		data/structures/anchor_af_models/AF-C7YS44-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Fungal_polyglycine_hydrolase|A0A0A7LRQ7		data/structures/anchor_af_models/AF-A0A0A7LRQ7-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|Q9V2D6		data/structures/anchor_af_models/AF-Q9V2D6-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|A0A160VS87		data/structures/anchor_af_models/AF-A0A160VS87-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Archaeal_Pab87_type_peptidase|A2BLL8		data/structures/anchor_af_models/AF-A2BLL8-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Structure_backed_function_unassigned|B6VTD5		data/structures/anchor_af_models/AF-B6VTD5-F1-model_v6.pdb	A	100	hmm
+ANCHOR|PF00144|Structure_backed_function_unassigned|Q9HT32		data/structures/anchor_af_models/AF-Q9HT32-F1-model_v6.pdb	A	100	hmm

@@ -1,0 +1,6 @@
+trait	n_tips	n_states	aa	tdi	primary_pruned	v2_pruned	null_mean	null_tree	max_steps
+struct_best6_class	250	4	37	35	38	37	112.7	aa	141
+motif2_state	270	3	31	35	32	34	88.2	aa	114
+motif3_state	236	4	30	34	28	27	103.5	aa	126
+viral_phylum	242	3	31	35	29	28	64.9	aa	75
+localisation	272	5	70	70	71	70	95	aa	104

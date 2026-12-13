@@ -1,0 +1,13 @@
+tree_x	tree_y	normalised_RF	x_supported_splits	present_in_y	share_present_in_y	conflict_with_supported_y
+tdi	aa	0.631	64	53	0.828	5
+primary_pruned	aa	0.483	NA	NA	NA	NA
+v2_pruned	aa	0.476	68	63	0.926	1
+aa	tdi	0.631	86	64	0.744	7
+primary_pruned	tdi	0.679	NA	NA	NA	NA
+v2_pruned	tdi	0.694	68	47	0.691	10
+aa	primary_pruned	0.483	86	79	0.919	NA
+tdi	primary_pruned	0.679	64	50	0.781	NA
+v2_pruned	primary_pruned	0.295	68	66	0.971	NA
+aa	v2_pruned	0.476	86	78	0.907	1
+tdi	v2_pruned	0.694	64	49	0.766	5
+primary_pruned	v2_pruned	0.295	NA	NA	NA	NA
