@@ -2,12 +2,19 @@
 # ==============================================================================
 # Summarize the architecture-stratified HyPhy runs (scripts/local_analysis/18_run_architecture_hyphy_2026.sh).
 #
-#   Architecture_RELAX_Summary_2026.tsv       one row per set: K, LRT, p, BH q over primary + contrast sets, a flag
+#   Architecture_RELAX_Summary_2026.tsv       one row per set: K, LRT, p, BH q (q_BH: over the primary + contrast sets
+#                                             of the architecture family, the six tests of Fig. 3C; q_BH_all: over the
+#                                             primary + contrast sets of every test family), a flag
 #                                             for RELAX's flat-likelihood warning (unreliable_K), omega distributions
 #                                             of Test and Reference branches (alternative model), saturation flags
 #                                             (Architecture_Sets_Saturation_2026.tsv)
 #   Architecture_RELAX_Omega_Classes_2026.tsv one row per set x RELAX omega class (alternative model): share of sites,
 #                                             omega on Reference and Test branches (Test = Reference ^ K)
+#   Architecture_ContrastFEL_Pocket_2026.tsv  one row per set: do the sites whose dN is higher on the Test branches sit
+#                                             near the catalytic serine? Counts and a two-sided Fisher test of
+#                                             (< 10 A of the serine) x (shifted up at q < 0.2), and a two-sided
+#                                             Mann-Whitney test of the distances themselves. Sites without a reference
+#                                             distance and ser_codon_box_switch sites are left out
 #   Architecture_ContrastFEL_Sites_2026.tsv   one row per set x codon site: HMM column, motif role, omega of Test and
 #                                             Reference branches (beta / alpha), p and q of the Test-vs-Reference
 #                                             contrast, distance to the catalytic serine and RSA
@@ -16,8 +23,15 @@
 #                                             every sequence but coded by both TCN and AGY, so beta > 0 can arise
 #                                             without any amino-acid change (MG94 routes AGY <-> TCN via Thr / Cys)
 #
+# Task tables: every architecture_selection_tasks*.tsv of the set directory is read (the same glob as scripts 17 and
+# 18). The three tables of 16_build_architecture_selection_sets_2026.R hold one tier each, given by the file name
+# (primary / shallow / contrast), and belong to the test family "architecture". A table added later states the tier of
+# each of its sets in a `tier` column and its family in a `test_family` column (architecture_selection_tasks_pseudopbp.tsv:
+# family "nucleophile_loss"). A table with neither stops the run, so a new task file cannot drop out of the summary
+# unnoticed. Sets of another family do not enter q_BH, which stays the BH adjustment over the six architecture tests.
+#
 # Inputs : results/reanalysis_2026/05_selection_pressure/architecture_sets/<set_id>/{relax.json, contrast_fel.json,
-#          col_map.tsv, codon.fna, branch_labels.tsv}, architecture_selection_tasks{,_shallow,_contrast}.tsv, Architecture_Sets_Saturation_2026.tsv;
+#          col_map.tsv, codon.fna, branch_labels.tsv}, architecture_selection_tasks*.tsv, Architecture_Sets_Saturation_2026.tsv;
 #          results/reanalysis_2026/06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv
 # Run    : Rscript scripts/local_analysis/19_summarize_architecture_hyphy_2026.R
 # ==============================================================================
@@ -33,12 +47,24 @@ if (!dir.exists(file.path(root, "results"))) root <- normalizePath(getwd(), wins
 SETS <- file.path(root, "results/reanalysis_2026/05_selection_pressure/architecture_sets")
 BIO <- fread(file.path(root, "results/reanalysis_2026/06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv"))
 
-tier_files <- c(primary = "architecture_selection_tasks.tsv", shallow = "architecture_selection_tasks_shallow.tsv",
-                contrast = "architecture_selection_tasks_contrast.tsv")
-tasks <- rbindlist(lapply(names(tier_files), function(k) {
-  f <- file.path(SETS, tier_files[[k]])
-  if (file.exists(f)) fread(f)[, tier := k] else NULL
+TIERS <- c("primary", "shallow", "contrast")
+tier_by_file <- c("architecture_selection_tasks.tsv" = "primary", "architecture_selection_tasks_shallow.tsv" = "shallow",
+                  "architecture_selection_tasks_contrast.tsv" = "contrast")
+task_files <- list.files(SETS, pattern = "^architecture_selection_tasks.*\\.tsv$")
+# the three tables of script 16 first and in their old order, so the rows of the summary tables keep their order
+task_files <- c(intersect(names(tier_by_file), task_files), sort(setdiff(task_files, names(tier_by_file))))
+tasks <- rbindlist(lapply(task_files, function(f) {
+  x <- fread(file.path(SETS, f))
+  if (!"tier" %in% names(x)) {
+    if (!f %in% names(tier_by_file)) stop(f, ": no tier column, and no tier is defined for this file name")
+    x[, tier := tier_by_file[[f]]]
+  }
+  if (!"test_family" %in% names(x)) x[, test_family := "architecture"]
+  x[, task_file := f]
 }), fill = TRUE)
+if (!all(tasks$tier %in% TIERS)) stop("unknown tier: ", paste(setdiff(tasks$tier, TIERS), collapse = ", "))
+if (anyDuplicated(tasks$set_id)) stop("set listed in more than one task table: ",
+                                      paste(unique(tasks$set_id[duplicated(tasks$set_id)]), collapse = ", "))
 sat_file <- file.path(SETS, "Architecture_Sets_Saturation_2026.tsv")
 sat <- if (file.exists(sat_file)) fread(sat_file)[, .(set_id = dataset, median_dS, pos3_Iss, pos3_Iss_c_sym,
                                                       pos3_unsaturated_sym)] else NULL
@@ -124,7 +150,8 @@ for (i in seq_len(nrow(tasks))) {
       set_id = t$set_id, tier = t$tier, rate_class = seq_along(rr$omega), proportion = rr$prop,
       omega_reference = rr$omega, omega_test = rt$omega)
     relax_rows[[length(relax_rows) + 1]] <- data.table(
-      set_id = t$set_id, tier = t$tier, family = t$family, n_seqs = t$n_seqs, n_codons = t$n_codons,
+      set_id = t$set_id, tier = t$tier, test_family = t$test_family, family = t$family, n_seqs = t$n_seqs,
+      n_codons = t$n_codons,
       n_test_branches = t$n_test_branches, n_reference_branches = t$n_reference_branches,
       test_definition = t$test_definition,
       K = as.numeric(tr[["relaxation or intensification parameter"]]), LRT = as.numeric(tr$LRT),
@@ -162,13 +189,20 @@ for (i in seq_len(nrow(tasks))) {
 
 if (length(relax_rows)) {
   rel <- rbindlist(relax_rows)
-  rel[tier %in% c("primary", "contrast"), q_BH := p.adjust(p, "BH")]  # BH over the primary and contrast tests
+  # q_BH: BH over the primary and contrast tests of the architecture family (the six tests of Fig. 3C), unchanged by
+  # sets of other families. q_BH_all: BH over the primary and contrast tests of every family, i.e. the same six plus
+  # the tests added afterwards; this is the value to quote for a set outside the architecture family.
+  rel[tier %in% c("primary", "contrast") & test_family == "architecture", q_BH := p.adjust(p, "BH")]
+  rel[tier %in% c("primary", "contrast"), q_BH_all := p.adjust(p, "BH")]
   rel[, direction := fifelse(K > 1, "intensified", "relaxed")]
   if (!is.null(sat)) rel <- merge(rel, sat, by = "set_id", all.x = TRUE, sort = FALSE)
   num <- names(rel)[vapply(rel, is.double, TRUE)]
   rel[, (num) := lapply(.SD, signif, 4), .SDcols = num]
   fwrite(rel, file.path(SETS, "Architecture_RELAX_Summary_2026.tsv"), sep = "\t")
-  print(rel[, .(set_id, tier, K, p, q_BH, direction, unreliable_K, pos3_unsaturated_sym)])
+  print(rel[, .(set_id, tier, test_family, K, p, q_BH, q_BH_all, direction, omega_mg94_test, omega_mg94_reference,
+                unreliable_K, pos3_unsaturated_sym)])
+  not_fitted <- setdiff(tasks$set_id, rel$set_id)
+  if (length(not_fitted)) message("no relax.json yet for: ", paste(not_fitted, collapse = ", "))
   # RELAX alternative model: Test omega of each class = Reference omega ^ K, proportions shared by both branch sets
   cls <- rbindlist(class_rows)
   cls[, (c("proportion", "omega_reference", "omega_test")) := lapply(.SD, signif, 5),
@@ -183,6 +217,30 @@ if (length(site_rows)) {
   num <- names(st)[vapply(st, is.double, TRUE)]
   st[, (num) := lapply(.SD, signif, 4), .SDcols = num]
   fwrite(st, file.path(SETS, "Architecture_ContrastFEL_Sites_2026.tsv"), sep = "\t")
+  # Do the sites that gained dN on the Test branches sit at the catalytic pocket? One test per set, on the sites that
+  # have a reference distance and are not serine codon-box switches. POCKET_A is the radius used throughout the paper.
+  POCKET_A <- 10
+  pk <- rbindlist(lapply(split(st, by = "set_id", keep.by = TRUE), function(x) {
+    x <- x[!is.na(ref_dist_ser_A) & !(ser_codon_box_switch %in% TRUE)]
+    if (!nrow(x)) return(NULL)
+    x[, near := ref_dist_ser_A < POCKET_A]
+    x[, up := q < 0.2 & shift == "higher_in_test"]
+    tb <- table(factor(x$near, c(TRUE, FALSE)), factor(x$up, c(TRUE, FALSE)))
+    ft <- fisher.test(tb)
+    mw <- if (any(x$up) && any(!x$up))
+      suppressWarnings(wilcox.test(ref_dist_ser_A ~ up, data = x)$p.value) else NA_real_
+    data.table(set_id = x$set_id[1], tier = x$tier[1], family = x$family[1], radius_A = POCKET_A,
+               n_sites_with_distance = nrow(x), n_near = sum(x$near), n_up = sum(x$up),
+               n_near_up = tb[1, 1], n_far_up = tb[2, 1],
+               pct_near_up = 100 * tb[1, 1] / sum(tb[1, ]), pct_far_up = 100 * tb[2, 1] / sum(tb[2, ]),
+               fisher_OR = unname(ft$estimate), fisher_p = ft$p.value,
+               median_dist_up = median(x[up == TRUE]$ref_dist_ser_A),
+               median_dist_other = median(x[up == FALSE]$ref_dist_ser_A), mannwhitney_p = mw)
+  }))
+  num <- names(pk)[vapply(pk, is.double, TRUE)]
+  pk[, (num) := lapply(.SD, signif, 4), .SDcols = num]
+  fwrite(pk, file.path(SETS, "Architecture_ContrastFEL_Pocket_2026.tsv"), sep = "\t")
+  print(pk[, .(set_id, n_near_up, n_near, n_far_up, n_sites_with_distance, fisher_OR, fisher_p, mannwhitney_p)])
   print(st[, .(n_sites = .N, p05 = sum(p < 0.05, na.rm = TRUE), q20 = sum(q < 0.2, na.rm = TRUE),
                higher_in_test_p05 = sum(p < 0.05 & shift == "higher_in_test", na.rm = TRUE),
                motif_p05 = sum(p < 0.05 & in_catalytic_motif_core == TRUE, na.rm = TRUE)), by = set_id])

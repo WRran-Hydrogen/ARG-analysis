@@ -1,14 +1,22 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Supplementary figure - RELAX omega classes, sensitivity of K and agreement between methods (support for Fig. 3C, F)
+# Supplementary figure - RELAX omega classes, sensitivity of K and agreement between methods (support for Fig. 3C, D
+# and for the PF00905 pseudo-PBP selection tests of Section 4.10)
 #
-# Rows: the four comparisons of a viral architecture class with its bacterial relatives (Fig. 3C, F) and the two
-# comparisons within all-viral clades (fused class against SBL-only branches of the same clade: fusion gain alone).
+# Rows: the four comparisons of a viral architecture class with its bacterial relatives (Fig. 3C, D), the two
+# comparisons within all-viral clades (fused class against SBL-only branches of the same clade: fusion gain alone), and
+# the two PF00905 nucleophile-loss comparisons (scripts/local_analysis/52_build_pseudo_pbp_selection_sets_2026.R): the
+# all-viral clade that holds every nucleophile-lost tip against its nearest bacterial multidomain-PBP relatives (same
+# rule as the multidomain-PBP row), and the nucleophile-lost branches against the nearest viral multidomain-PBP
+# branches (viral reference only).
+#
+# q values: for the six architecture comparisons, BH over those six tests (q_BH, the values of Fig. 3C). The two
+# nucleophile-loss tests were defined after the six had been fitted; their q is BH over all eight tests (q_BH_all).
 #
 #   A  Omega classes of the RELAX alternative model: each class is an arrow from its Reference to its Test omega
 #      (Test = Reference ^ K, proportions shared; width = share of sites). Arrows away from omega = 1 are intensified,
 #      towards it relaxed. Because the classes are tied, the omega > 1 class moves with K by construction; with
-#      saturated dS its values are not evidence of positive selection. Faded: BH q >= 0.05 over the six tests.
+#      saturated dS its values are not evidence of positive selection. Faded: BH q >= 0.05.
 #   B  K of each comparison (circle, filled when BH q < 0.05) and of its shallow subset (diamond; clade with >= 4 Test
 #      and >= 4 Reference tips and the smallest median patristic distance; filled when it passes the Xia test, open when
 #      third positions are still saturated). "flat": RELAX warning that the likelihood surface is flat in K.
@@ -23,7 +31,8 @@
 #
 # Inputs : results/reanalysis_2026/05_selection_pressure/architecture_sets/{Architecture_RELAX_Summary_2026.tsv,
 #          Architecture_RELAX_Omega_Classes_2026.tsv, Architecture_ContrastFEL_Sites_2026.tsv}
-#          (scripts/local_analysis/19_summarize_architecture_hyphy_2026.R), architecture_selection_tasks_shallow.tsv
+#          (scripts/local_analysis/19_summarize_architecture_hyphy_2026.R), architecture_selection_tasks_shallow.tsv,
+#          architecture_selection_tasks_pseudopbp.tsv (its shallow-tier set)
 # Output : figures/supplementary_2026/FigS_RELAX_Omega_Classes_and_Sensitivity.{pdf,tiff}
 # Usage  : Rscript scripts/visualization/09_plot_figS_relax_omega_sensitivity_2026.R
 # ==============================================================================
@@ -73,22 +82,33 @@ omc <- read_tsv(file.path(ARCH, "Architecture_RELAX_Omega_Classes_2026.tsv"), sh
 cfel <- read_tsv(file.path(ARCH, "Architecture_ContrastFEL_Sites_2026.tsv"), show_col_types = FALSE)
 cfel <- cfel %>% filter(!coalesce(as.logical(ser_codon_box_switch), FALSE))  # serine codon-box artefacts (header)
 shal_tasks <- read_tsv(file.path(ARCH, "architecture_selection_tasks_shallow.tsv"), show_col_types = FALSE)
+pseudo_tasks_file <- file.path(ARCH, "architecture_selection_tasks_pseudopbp.tsv")
+if (file.exists(pseudo_tasks_file)) {
+  shal_tasks <- bind_rows(shal_tasks, read_tsv(pseudo_tasks_file, show_col_types = FALSE) %>%
+                            filter(tier == "shallow") %>% select(any_of(names(shal_tasks))))
+}
 
 SET_INFO <- tribble(
-  ~set_id,                     ~set_lab,                                                    ~state,          ~y,
-  "PF13354_Hydrolytic",        "Hydrolytic SBL (PF13354)\nhitchhiking",                     "Hydrolytic",    8,
-  "PF00905_CompletePBP",       "Complete PBP (PF00905)",                                    "Complete_PBP",  7,
-  "PF00144_VirionFusion_bact", "Virion fusion (PF00144)",                                   "Virion_fusion", 6,
-  "PF13354_Fused",             "Virion / envelope fusion (PF13354)\nref. mostly bacterial", "Virion_fusion", 5,
-  "PF00144_VirionFusion",      "Virion fusion (PF00144)\nvs viral SBL only",                "Virion_fusion", 2,
-  "PF13354_Fused_viral",       "Virion / envelope fusion (PF13354)\nvs viral SBL only",     "Virion_fusion", 1)
-HEADS <- tibble(y = c(9, 3), lab = c("vs bacterial relatives", "within viral clades"))
-ROW_LIM <- c(0.4, 10.1)
-GROUP_SEP <- 3.75
+  ~set_id,                         ~set_lab,                                                          ~state,          ~y,
+  "PF13354_Hydrolytic",            "Predicted \u03b2-lactamase (PF13354)\nhitchhiking",               "Hydrolytic",    12,
+  "PF00905_CompletePBP",           "Multidomain PBP (PF00905)",                                       "Complete_PBP",  11,
+  "PF00144_VirionFusion_bact",     "Tail-protein fusion (PF00144)",                                   "Virion_fusion", 10,
+  "PF13354_Fused",                 "Virion / envelope fusion (PF13354)\nref. mostly bacterial",       "Virion_fusion", 9,
+  "PF00144_VirionFusion",          "Tail-protein fusion (PF00144)\nvs viral single-domain SBL",       "Virion_fusion", 6,
+  "PF13354_Fused_viral",           "Tail-protein / SLH fusion (PF13354)\nvs viral single-domain SBL", "Virion_fusion", 5,
+  "PF00905_PseudoPBP",             "Pseudo-PBP clade (PF00905)\nvs bacterial multidomain PBP",        "SBL_only",      2,
+  "PF00905_PseudoPBP_vs_viralPBP", "Nucleophile-lost branches (PF00905)\nvs viral multidomain PBP",   "SBL_only",      1)
+HEADS <- tibble(y = c(13, 7, 3), lab = c("vs bacterial relatives", "within viral clades",
+                                         "PF00905 nucleophile loss (pseudo-PBP)"))
+ROW_LIM <- c(0.4, 14.1)
+GROUP_SEP <- c(7.75, 3.75)
 
+# q shown per row: BH over the six architecture tests (q_BH), or over all eight for the nucleophile-loss rows (header)
 dS <- relax %>% filter(tier %in% c("primary", "contrast")) %>% inner_join(SET_INFO, by = "set_id") %>%
-  mutate(sig = !is.na(q_BH) & q_BH < 0.05, saturated = !is.na(pos3_unsaturated_sym) & !pos3_unsaturated_sym,
+  mutate(q_show = ifelse(test_family == "architecture", q_BH, q_BH_all),
+         sig = !is.na(q_show) & q_show < 0.05, saturated = !is.na(pos3_unsaturated_sym) & !pos3_unsaturated_sym,
          flat = unreliable_K %in% TRUE)
+if (nrow(dS) < nrow(SET_INFO)) message("no RELAX result for: ", paste(setdiff(SET_INFO$set_id, dS$set_id), collapse = ", "))
 sat_note <- if (all(dS$saturated)) "; dS saturated in all sets" else ""
 
 y_scale <- function(labels) scale_y_continuous(breaks = SET_INFO$y, labels = if (labels) SET_INFO$set_lab else NULL,
@@ -158,7 +178,7 @@ pB <- ggplot(dS, aes(log2(K), y)) +
   geom_point(data = filter(shal, !is.na(K)), aes(x = log2(K), y = y - SUB_DY, colour = state,
                                                 fill = ifelse(unsat, state, "none")),
              shape = 23, size = 1.5, stroke = 0.5) +
-  geom_text(aes(x = limB * 1.08, label = paste0(sprintf("K = %.2f, %s", K, fmt_q(q_BH)), ifelse(flat, ", flat", ""))),
+  geom_text(aes(x = limB * 1.08, label = paste0(sprintf("K = %.2f, %s", K, fmt_q(q_show)), ifelse(flat, ", flat", ""))),
             hjust = 0, size = 1.75, colour = "grey15") +
   geom_text(data = shal, aes(x = limB * 1.08, y = y - SUB_DY, label = lab), hjust = 0, size = 1.45, colour = "grey45") +
   annotate("text", x = -limB * 0.97, y = ROW_LIM[2] - 0.05, label = "← relaxed", hjust = 0, vjust = 1, size = 1.8,
@@ -172,7 +192,9 @@ pB <- ggplot(dS, aes(log2(K), y)) +
                      expand = c(0, 0)) +
   coord_cartesian(xlim = c(-limB, limB), ylim = ROW_LIM, clip = "off") +
   labs(x = "RELAX selection-intensity parameter K", y = NULL, title = "Sensitivity of K",
-       subtitle = "circle: full set, filled when BH q < 0.05\ndiamond: shallow subset, filled when unsaturated (Xia test)") +
+       subtitle = paste0("circle: full set, filled when BH q < 0.05 (upper six rows: q over those six tests;\n",
+                         "nucleophile-loss rows: over all eight); diamond: shallow subset, filled when\n",
+                         "unsaturated (Xia test)")) +
   row_theme(FALSE, 82)
 
 # ---- C: domain-wide omega, single-omega MG94 fit -----------------------------------------------------------------
@@ -190,7 +212,8 @@ pC <- ggplot(dS, aes(y = y)) +
   scale_x_continuous(breaks = seq(0, xmC, 0.1), expand = c(0, 0)) +
   coord_cartesian(xlim = c(0, xmC), ylim = ROW_LIM, clip = "off") +
   labs(x = "Domain-wide ω (single-ω MG94 fit)", y = NULL, title = "Domain-wide ω per branch set",
-       subtitle = "arrow: Reference → Test branches; every ω < 1") +
+       subtitle = paste0("arrow: Reference → Test branches",
+                         if (all(c(dS$omega_mg94_reference, dS$omega_mg94_test) < 1, na.rm = TRUE)) "; every ω < 1" else "")) +
   row_theme(TRUE, 40)
 
 # ---- D: Contrast-FEL at two thresholds ----------------------------------------------------------------------------
@@ -233,7 +256,7 @@ pD <- ggplot(dD, aes(x, y)) +
 
 # ---- assemble ----------------------------------------------------------------------------------------------------
 save_fig <- function(fig, stem, h) {
-  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf)
+  ggsave(paste0(stem, ".pdf"), fig, width = 183, height = h, units = "mm", device = cairo_pdf, family = "Arial")
   ggsave(paste0(stem, ".tiff"), fig, width = 183, height = h, units = "mm", dpi = 300, compression = "lzw")
   cat("Written:", stem, "{.pdf,.tiff}\n")
 }
@@ -244,4 +267,4 @@ tag_margin <- function(p, l) p + labs(tag = l) + theme(plot.tag.location = "marg
 row <- function(a, b, w) wrap_elements(full = (a | b) + plot_layout(widths = w))
 figS <- wrap_plots(row(tag(pA, "A"), tag_margin(pB, "B"), c(1.3, 1)),
                    row(tag(pC, "C"), tag_margin(pD, "D"), c(1.3, 1)), ncol = 1)
-save_fig(figS, file.path(OUT, "FigS_RELAX_Omega_Classes_and_Sensitivity"), 165)
+save_fig(figS, file.path(OUT, "FigS_RELAX_Omega_Classes_and_Sensitivity"), 218)
