@@ -172,15 +172,41 @@ for g in GROUPS:
     L.append(f"   nr85 representatives: {int(d['is_nr85_rep'].sum())}")
     L.append("")
 
-L.append("Fisher tests, TP_only_noSxxK vs the two other groups pooled (all sequences with context):")
-a = v[v["has_context"]]
-for col in ["integrase_PF00589", "Lipocalin_4_PF13648"]:
+# The 352 TP_only_noSxxK sequences are 29 mmseqs85 representatives, so a per-sequence Fisher test
+# counts one lineage up to a hundred times over: its p value measures cluster size, not enrichment
+# across independent viruses. The representative level is therefore reported first, and it is the
+# one to quote. The per-sequence test is kept below it because it still describes how the genomes
+# of those particular lineages are organised, which is what Fig. 4B shows, but it is not evidence
+# that the neighbour is associated with the architecture.
+LEVELS = [("nr85 representatives", v["is_nr85_rep"]),
+          ("all sequences", pd.Series(True, index=v.index))]
+for level, sel in LEVELS:
+    a = v[sel & v["has_context"]]
     x = a["group"] == "TP_only_noSxxK"
-    t = [[int((x & a[col]).sum()), int((x & ~a[col]).sum())], [int((~x & a[col]).sum()), int((~x & ~a[col]).sum())]]
-    L.append(f"   {col}: {t}, OR = {fisher_exact(t)[0]:.2f}, p = {fisher_exact(t)[1]:.2g}")
-x = v["group"] == "TP_only_noSxxK"; hab = v["habitat"] == "Digestive"
-t = [[int((x & hab).sum()), int((x & ~hab).sum())], [int((~x & hab).sum()), int((~x & ~hab).sum())]]
-L.append(f"   Digestive habitat: {t}, OR = {fisher_exact(t)[0]:.2f}, p = {fisher_exact(t)[1]:.2g}")
+    L.append(f"Fisher tests, TP_only_noSxxK vs the two other groups pooled "
+             f"({level} with genomic context, n = {len(a)}, of which {int(x.sum())} TP_only_noSxxK):")
+    for col in ["integrase_PF00589", "Lipocalin_4_PF13648"]:
+        t = [[int((x & a[col]).sum()), int((x & ~a[col]).sum())],
+             [int((~x & a[col]).sum()), int((~x & ~a[col]).sum())]]
+        L.append(f"   {col}: {t}, OR = {fisher_exact(t)[0]:.2f}, p = {fisher_exact(t)[1]:.2g}")
+    # habitat needs no neighbourhood record, so it is tested on the whole level, not on `a`
+    b = v[sel]
+    y = b["group"] == "TP_only_noSxxK"; hab = b["habitat"] == "Digestive"
+    t = [[int((y & hab).sum()), int((y & ~hab).sum())], [int((~y & hab).sum()), int((~y & ~hab).sum())]]
+    L.append(f"   Digestive habitat ({level}, n = {len(b)}): {t}, "
+             f"OR = {fisher_exact(t)[0]:.2f}, p = {fisher_exact(t)[1]:.2g}")
+    L.append("")
+
+# How many distinct clusters carry the neighbour at all. A count that cluster size cannot inflate,
+# and the one to read beside the representative-level test when that test has too few points.
+L.append("Clusters (mmseqs85) carrying each neighbour within 5 ORFs, of the clusters with context:")
+# A cluster can hold sequences of more than one group, so these per-group counts must not be summed
+# to get a pooled denominator; the pooled row below is computed from distinct ids, not by addition.
+for g in GROUPS + ["pooled: the two groups other than TP_only_noSxxK"]:
+    d = v[v["has_context"] & (v["group"] != "TP_only_noSxxK" if g.startswith("pooled")
+                              else v["group"] == g)]
+    L.append(f"   {g}: {d['mmseqs85_cluster_id'].nunique()} clusters; " + "; ".join(
+        f"{c} in {d.loc[d[c], 'mmseqs85_cluster_id'].nunique()}" for c in NEIGHBOURS))
 L.append("")
 
 L.append("ASR tree tips (viral), motif residues at HMM cols 44-47 / 238-240 (tips without a row in the family codon "

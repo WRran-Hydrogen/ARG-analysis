@@ -30,10 +30,21 @@ Curated viral PF00905 sequences by group (Final_Viral_SBL_Catalog.tsv, focal_PF0
    with genomic context: 352; integrase_PF00589 within 5 ORFs 65; Lipocalin_4_PF13648 within 5 ORFs 105; SEDS_PF01098 within 5 ORFs 1
    nr85 representatives: 29
 
-Fisher tests, TP_only_noSxxK vs the two other groups pooled (all sequences with context):
+Fisher tests, TP_only_noSxxK vs the two other groups pooled (nr85 representatives with genomic context, n = 194, of which 29 TP_only_noSxxK):
+   integrase_PF00589: [[4, 25], [8, 157]], OR = 3.14, p = 0.085
+   Lipocalin_4_PF13648: [[4, 25], [0, 165]], OR = inf, p = 0.00042
+   Digestive habitat (nr85 representatives, n = 195): [[23, 6], [103, 63]], OR = 2.34, p = 0.092
+
+Fisher tests, TP_only_noSxxK vs the two other groups pooled (all sequences with genomic context, n = 1128, of which 352 TP_only_noSxxK):
    integrase_PF00589: [[65, 287], [15, 761]], OR = 11.49, p = 9.9e-22
    Lipocalin_4_PF13648: [[105, 247], [0, 776]], OR = inf, p = 3.5e-59
-   Digestive habitat: [[342, 10], [539, 238]], OR = 15.10, p = 7.7e-32
+   Digestive habitat (all sequences, n = 1129): [[342, 10], [539, 238]], OR = 15.10, p = 7.7e-32
+
+Clusters (mmseqs85) carrying each neighbour within 5 ORFs, of the clusters with context:
+   complete_PBP: 155 clusters; integrase_PF00589 in 7; Lipocalin_4_PF13648 in 0; SEDS_PF01098 in 1
+   TP_only_SxxK: 16 clusters; integrase_PF00589 in 3; Lipocalin_4_PF13648 in 0; SEDS_PF01098 in 0
+   TP_only_noSxxK: 31 clusters; integrase_PF00589 in 10; Lipocalin_4_PF13648 in 5; SEDS_PF01098 in 1
+   pooled: the two groups other than TP_only_noSxxK: 167 clusters; integrase_PF00589 in 10; Lipocalin_4_PF13648 in 0; SEDS_PF01098 in 1
 
 ASR tree tips (viral), motif residues at HMM cols 44-47 / 238-240 (tips without a row in the family codon alignment are counted apart: their residues are unknown, not deleted):
    complete_PBP (153 tips with a codon row, 0 without): motif1 [('STIK', 26), ('SSIK', 19), ('STYK', 14), ('STMK', 10), ('STFK', 10)]; motif3 [('KTG', 131), ('KSG', 22)]

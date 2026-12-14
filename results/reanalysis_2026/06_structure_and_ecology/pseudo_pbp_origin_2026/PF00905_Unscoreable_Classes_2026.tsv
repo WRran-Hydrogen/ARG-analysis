@@ -1,0 +1,4 @@
+truncation_class	n	clusters	nr85_reps	median_first_match_state	median_match_states	median_flank_occupancy	orf_span_matches_protein	orf_runs_past_protein	Cytoplasmic_globular	Lipoprotein	Signal_anchor	Unresolved
+N_terminal_trim	158	6	4	48.0	196.0	0.5	157	1	3	151	4	0
+internal_gap	24	3	1	3.0	271.0	0.75	24	0	0	23	0	1
+partial_ORF_contig_edge	14	11	9	64.5	214.0	0.125	0	14	13	0	1	0
