@@ -430,17 +430,27 @@ may not have held the gene. The clade-rule version of the same test is kept as a
 |---|---|---|---|---|---|---|---|
 | **giant virus vs phage, terminal branches** | **1.389** | 14.17 | **1.7e-4** | **3.3e-4** | **0.102** | 0.322 | 45 / 30 |
 | **giant virus vs bacterial, terminal branches** | **1.374** | 18.89 | **1.4e-5** | **1.4e-5** | **0.109** | 0.370 | 45 / 15 |
+| phage vs bacterial, terminal branches *(control)* | 0.874 | 0.85 | 0.356 | 0.356 | 0.333 | 0.396 | 30 / 15 |
 | giant virus vs phage, shallow set † | 1.000 | −0.07 | 1.000 | 1.000 | 0.312 | 0.158 | 13 / 14 |
 
 † flat likelihood, K not interpretable — 27 tips is too little data for this fit.
 
-The second row is the one that makes the first hard to explain away. Against the **bacterial**
+The second and third rows are what make the first hard to explain away. Against the **bacterial**
 domains of the same tree the answer is the same and slightly stronger: K = 1.374, p = 1.4e-5, with
-ω 0.109 against 0.370. All three pools here are terminal branches, so they are comparable to each
-other, and the giant-virus pool is the most constrained of the three by a factor of three. Whatever
-is holding these copies still is not a property of viruses in general — the phage copies are on the
-same tree and are three times less constrained — and not inherited slack from the bacterial source
-either.
+ω 0.109 against 0.370. The third row is the control that completes the triangle: **the phage copies
+are not distinguishable from the bacterial background at all** (K = 0.874, p = 0.36, ω 0.333 against
+0.396).
+
+All three pools are terminal branches of one tree, so the three tests are mutually comparable, and
+together they put the three cohorts in a definite order: ω ≈ 0.10 for giant virus, ≈ 0.33 for phage,
+≈ 0.40 for bacterial, with the giant-virus gap significant against both of the others and the
+phage–bacterial gap not significant at all. The giant-virus copies are the single outlier. Whatever
+holds them still is not a property of viruses in general — the phage copies sit on the same tree at
+the bacterial rate — and it is not inherited from the bacterial source, which is looser still.
+
+Put plainly: phage carry this domain at roughly the rate their bacterial donors do; giant viruses
+hold it about three times tighter. That difference is the answer to the question the section was
+built around.
 
 **K = 1.389: selection on the giant-virus copies is intensified, not relaxed, relative to the phage
 copies of the same domain class**, and their gene-wide ω is three times lower (0.102 against 0.322).

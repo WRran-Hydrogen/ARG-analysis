@@ -235,7 +235,7 @@ if (file.exists(REL)) {
                          breaks = c(0.05, 0.1, 0.2, 0.3, 0.5, 1),
                          expand = expansion(mult = 0.01)) +
       coord_cartesian(clip = "off") +
-      labs(title = "B  Selection on the giant-virus copies against the phage copies (RELAX)",
+      labs(title = "B  Selection on each cohort against the others on one tree (RELAX)",
            subtitle = paste("gene-wide \u03c9 of each branch pool, from the partitioned MG94 fit inside each RELAX run.",
                             "K > 1 means selection on the first-named pool is intensified relative to the second;",
                             "the branch set each row uses follows the contrast. Faded: a fit HyPhy flagged.",
