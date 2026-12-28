@@ -158,16 +158,25 @@ selection on the Test pool is relaxed relative to the Reference pool, K > 1 that
 the p value is the likelihood-ratio test of K = 1, and q is Benjamini–Hochberg across the carrier
 block.
 
+*A note on the q column.* The correction is taken over the fits that share a block and a contrast,
+so a q value moves when a further fit of the same contrast lands — always upward, because adding a
+test to a family can only raise the others' q. The shallow and sensitivity tiers are inside their
+families rather than outside them, which is the conservative choice: a robustness re-run of a
+question is arguably not a second question, and excluding such runs would lower every q here
+rather than raise it. The numbers in these tables are read from
+`Carrier_RELAX_Summary_2026.tsv`, which is regenerated from the fits by script 65 and is what to
+trust if a table here has drifted.
+
 | set | contrast | K | LRT | p | q | branches (Test / Ref) |
 |---|---|---|---|---|---|---|
-| PF13354 Predicted β-lactamase | integrated vs free | 0.782 | 3.07 | 0.080 | 0.107 | 11 / 6 |
-| PF13354 Predicted β-lactamase, shallow | integrated vs free | 0.915 | 0.29 | 0.590 | 0.590 | 10 / 4 |
+| PF13354 Predicted β-lactamase | integrated vs free | 0.782 | 3.07 | 0.080 | 0.133 | 11 / 6 |
+| PF13354 Predicted β-lactamase, shallow | integrated vs free | 0.915 | 0.29 | 0.590 | 0.737 | 10 / 4 |
 | PF13354 Predicted β-lactamase | integrated vs bacterial | 0.954 | 0.34 | 0.560 | 0.560 | 11 / 26 |
 | PF13354 Predicted β-lactamase, shallow | integrated vs bacterial | 0.955 | 0.36 | 0.548 | 0.560 | 10 / 21 |
 | PF13354 Predicted β-lactamase, shallow | free vs bacterial | 1.004 † | 0.00 | 0.956 | 0.956 | 4 / 21 |
-| PF00905 Multidomain PBP | integrated vs free | **1.306** | 12.61 | **3.8e-4** | **1.5e-3** | 10 / 39 |
+| PF00905 Multidomain PBP | integrated vs free | **1.306** | 12.61 | **3.8e-4** | **1.9e-3** | 10 / 39 |
 | PF00905 Multidomain PBP, shallow ‡ | integrated vs free | 1.000 † | −0.10 | 1.000 | 1.000 | 10 / 39 |
-| PF00144 Tail-protein fusion | integrated vs free | 0.856 | 3.20 | 0.074 | 0.107 | 5 / 31 |
+| PF00144 Tail-protein fusion | integrated vs free | 0.856 | 3.20 | 0.074 | 0.133 | 5 / 31 |
 
 † HyPhy reported its flat-likelihood warning for these fits, so the K is not interpretable; they are
 kept in the table only so the rows are not silently missing. In the flagged fits K sits at exactly 1
@@ -193,7 +202,7 @@ which is the useful negative control: the prophage-borne copies are under the sa
 selection as the bacterial domains they came from.
 
 *The multidomain PBP set has a real one, and it runs the other way from the obvious prediction.*
-K = 1.306, p = 3.8e-4, q = 1.5e-3: selection on the integrated branches is **intensified**, not
+K = 1.306, p = 3.8e-4, q = 1.9e-3: selection on the integrated branches is **intensified**, not
 relaxed, relative to the free-particle branches, and their gene-wide omega is half as large (0.085
 against 0.160). An endogenised multidomain PBP is therefore under *more* purifying constraint than
 one on a free particle, not less. That is the opposite of a decaying passenger gene, and it is
@@ -535,12 +544,23 @@ may not have held the gene. The clade-rule version of the same test is kept as a
 
 | contrast | K | LRT | p | q | ω Test | ω Reference | branches |
 |---|---|---|---|---|---|---|---|
-| **giant virus vs phage, terminal branches** | **1.389** | 14.17 | **1.7e-4** | **3.3e-4** | **0.102** | 0.322 | 45 / 30 |
+| **giant virus vs phage, terminal branches** | **1.389** | 14.17 | **1.7e-4** | **5.0e-4** | **0.102** | 0.322 | 45 / 30 |
 | **giant virus vs bacterial, terminal branches** | **1.374** | 18.89 | **1.4e-5** | **1.4e-5** | **0.109** | 0.370 | 45 / 15 |
 | phage vs bacterial, terminal branches *(control)* | 0.874 | 0.85 | 0.356 | 0.356 | 0.333 | 0.396 | 30 / 15 |
+| giant virus vs phage, clade rule *(sensitivity)* | 1.328 | 5.11 | 0.024 | 0.036 | 0.115 | 0.324 | 90 tips |
 | giant virus vs phage, shallow set † | 1.000 | −0.07 | 1.000 | 1.000 | 0.312 | 0.158 | 13 / 14 |
 
 † flat likelihood, K not interpretable — 27 tips is too little data for this fit.
+
+**The tagging rule is not what produces the result.** The clade-rule version of the set — the one
+that tags the 45 maximal all-giant-virus clades including their internal branches, 90 tips in all —
+was run as a declared sensitivity and agrees: K = 1.328 against 1.389, ω 0.115 against 0.102, the
+same direction, p = 0.024. It is the weaker test of the two, which is what the tagging argument
+predicts: assigning an internal branch to a carrier that may not have held the gene mixes
+phage-borne history into the giant-virus pool and dilutes the contrast. So the primary set is the
+tip-only one on the reasoning given above, and the clade-rule run is the check that the choice of
+rule is not doing the work. HyPhy restarted the fit three times on its own convergence check in
+that run, which is why it is reported as a sensitivity and not as a second independent result.
 
 The second and third rows are what make the first hard to explain away. Against the **bacterial**
 domains of the same tree the answer is the same and slightly stronger: K = 1.374, p = 1.4e-5, with
