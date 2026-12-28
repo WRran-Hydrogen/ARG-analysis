@@ -1,0 +1,5 @@
+unit	group	n	n_clusters	pct_SXXK	pct_motif2	pct_KTG	pct_all_three	pct_catalytic_competent	pct_nucleophile_lost	pct_single_domain	pct_any_fusion	pct_virion_fusion	n_export_called	pct_export_signal	pct_cleaved_sp	pct_cytoplasmic	top_fold	pct_top_fold	pct_lactamase_fold	n_verified_hydrolytic
+nr85_rep	NCLDV	88	88	92	50	0	0	48.9	8	97.7	2.3	0	88	25	4.5	75	Family_VIII_esterase_fold	52.3	12.5	0
+nr85_rep	phage/other	299	299	95.3	61.2	0.7	0.3	58.9	4.7	86.6	13	7.4	299	42.8	35.8	56.5	Family_VIII_esterase_fold	44.1	12.7	1
+all_sequences	NCLDV	202	94	89.6	39.6	0	0	37.1	10.4	97.5	2.5	0	199	21.1	5	78.9	Family_VIII_esterase_fold	60.4	12.9	0
+all_sequences	phage/other	1620	308	98.9	80.4	0.1	0.1	79.9	1.1	49.2	50.7	38.6	305	42	35.1	57.4	DD_peptidase_R61_fold	63.2	6	1

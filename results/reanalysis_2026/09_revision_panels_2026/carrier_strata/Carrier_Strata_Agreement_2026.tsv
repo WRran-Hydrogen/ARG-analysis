@@ -1,0 +1,10 @@
+channel	kind	n_integrated	n_free	integrated_value	free_value	effect	p_value
+own geNomad/CheckV provirus interval	binary	964	2032	124 (12.9%)	148 (7.3%)	OR = 1.88	1.6166444084010295e-06
+integrase/recombinase/lysogeny gene within 5 ORFs	binary	964	2032	691 (71.7%)	1016 (50.0%)	OR = 2.53	1.011490014449104e-29
+geNomad virus hallmark in region	binary	964	2032	720 (74.7%)	1066 (52.5%)	OR = 2.67	6.542897599431971e-32
+CheckV host gene on the contig	binary	964	2032	720 (74.7%)	1467 (72.2%)	OR = 1.14	0.15875724292377758
+CheckV High-quality or Complete	binary	964	2032	518 (53.7%)	557 (27.4%)	OR = 3.08	7.756010320277216e-44
+contig length (bp)	continuous	964	2032	median 60137	median 29421	ratio of medians 2.04	2.6545124761158945e-73
+ORFs on the contig	continuous	964	2032	median 101	median 35	ratio of medians 2.89	1.9755707453312773e-77
+CheckV viral genes on the contig	continuous	964	2032	median 21	median 3	ratio of medians 7.00	4.3609326426528926e-61
+distance to the viral-region boundary (bp)	continuous	964	2032	median 11312	median 5131	ratio of medians 2.20	1.6241670819496797e-17

@@ -1,0 +1,79 @@
+block	unit	class_display	channel	n	n_with	pct	pct_rest	OR	p_value	n_export_signal	n_no_export_signal	pct_context_given_export	pct_context_given_no_export	q_BH
+C1_context_separates_classes	nr85_rep	Predicted beta-lactamase	virion_structure	26	13.0	50.0	17.9	4.577	0.0002949949268449468					0.0017699695610696809
+C1_context_separates_classes	nr85_rep	Predicted beta-lactamase	lysis	26	5.0	19.2	11.6	1.809	0.2224569589576067					0.4004225261236921
+C1_context_separates_classes	nr85_rep	Predicted beta-lactamase	replication_recombination	26	8.0	30.8	14.9	2.546	0.046457141379176364					0.11946122068931064
+C1_context_separates_classes	nr85_rep	Tail-protein fusion	virion_structure	31	25.0	80.6	16.1	21.675	4.0240449037849176e-14					6.123144791736062e-13
+C1_context_separates_classes	nr85_rep	Tail-protein fusion	lysis	31	9.0	29.0	11.1	3.285	0.006945794858243474					0.025004861489676504
+C1_context_separates_classes	nr85_rep	Tail-protein fusion	replication_recombination	31	1.0	3.2	16.1	0.173	0.07023191414748323					0.15802180683183725
+C1_context_separates_classes	nr85_rep	SLH/lysin-domain fusion	virion_structure	7	3.0	42.9	19.0	3.205	0.13386573636606447					0.26773147273212894
+C1_context_separates_classes	nr85_rep	SLH/lysin-domain fusion	lysis	7	3.0	42.9	11.6	5.716	0.04017840481633694					0.11946122068931064
+C1_context_separates_classes	nr85_rep	SLH/lysin-domain fusion	replication_recombination	7	0.0	0.0	15.7	0.0	0.6030341579363908					0.7753296316325026
+C1_context_separates_classes	nr85_rep	Multidomain PBP	virion_structure	153	2.0	1.3	24.8	0.04	6.80349421304007e-14					6.123144791736062e-13
+C1_context_separates_classes	nr85_rep	Multidomain PBP	lysis	153	9.0	5.9	13.8	0.39	0.006604385952113602					0.025004861489676504
+C1_context_separates_classes	nr85_rep	Multidomain PBP	replication_recombination	153	27.0	17.6	14.8	1.23	0.44281625880645675					0.6642243882096851
+C1_context_separates_classes	nr85_rep	Single-domain SBL	virion_structure	410	77.0	18.8	20.0	0.925	0.7555954467662895					0.85669158030687
+C1_context_separates_classes	nr85_rep	Single-domain SBL	lysis	410	49.0	12.0	11.9	1.003	1.0					1.0
+C1_context_separates_classes	nr85_rep	Single-domain SBL	replication_recombination	410	60.0	14.6	17.0	0.836	0.4303897990829395					0.6642243882096851
+C1_context_separates_classes	nr85_rep	Other / sensor (supplement)	virion_structure	18	4.0	22.2	19.1	1.207	0.76150362693944					0.85669158030687
+C1_context_separates_classes	nr85_rep	Other / sensor (supplement)	lysis	18	2.0	11.1	12.0	0.92	1.0					1.0
+C1_context_separates_classes	nr85_rep	Other / sensor (supplement)	replication_recombination	18	4.0	22.2	15.3	1.58	0.5033734695928131					0.6969786502054336
+C1_context_separates_classes	all_localisation_cohort	Predicted beta-lactamase	virion_structure	153	31.0	20.3	11.6	1.934	0.004151496676349261					0.012454490029047782
+C1_context_separates_classes	all_localisation_cohort	Predicted beta-lactamase	lysis	153	8.0	5.2	12.4	0.391	0.00926095605015945					0.020837151112858762
+C1_context_separates_classes	all_localisation_cohort	Predicted beta-lactamase	replication_recombination	153	79.0	51.6	15.4	5.868	2.1939874269038736e-21					3.9491773684269724e-20
+C1_context_separates_classes	all_localisation_cohort	Tail-protein fusion	virion_structure	31	25.0	80.6	10.9	33.979	2.470607552747865e-18					2.2235467974730784e-17
+C1_context_separates_classes	all_localisation_cohort	Tail-protein fusion	lysis	31	9.0	29.0	11.0	3.307	0.005833821617070504					0.015001255586752724
+C1_context_separates_classes	all_localisation_cohort	Tail-protein fusion	replication_recombination	31	1.0	3.2	20.4	0.13	0.01202179626712439					0.02404359253424878
+C1_context_separates_classes	all_localisation_cohort	SLH/lysin-domain fusion	virion_structure	7	3.0	42.9	12.5	5.235	0.047812920167277					0.06620250484699892
+C1_context_separates_classes	all_localisation_cohort	SLH/lysin-domain fusion	lysis	7	3.0	42.9	11.3	5.895	0.03651554996410258					0.05827553730031879
+C1_context_separates_classes	all_localisation_cohort	SLH/lysin-domain fusion	replication_recombination	7	0.0	0.0	20.1	0.0	0.35630465113107646					0.4275655813572917
+C1_context_separates_classes	all_localisation_cohort	Multidomain PBP	virion_structure	153	2.0	1.3	14.4	0.079	1.6257584262503897e-07					7.315912918126754e-07
+C1_context_separates_classes	all_localisation_cohort	Multidomain PBP	lysis	153	9.0	5.9	12.3	0.447	0.020308152034139656					0.03655467366145138
+C1_context_separates_classes	all_localisation_cohort	Multidomain PBP	replication_recombination	153	27.0	17.6	20.3	0.841	0.5162929358392019					0.5808295528191021
+C1_context_separates_classes	all_localisation_cohort	Single-domain SBL	virion_structure	850	89.0	10.5	18.0	0.534	0.00047546071628493976					0.001711658578625783
+C1_context_separates_classes	all_localisation_cohort	Single-domain SBL	lysis	850	108.0	12.7	8.6	1.554	0.03885035820021253					0.05827553730031879
+C1_context_separates_classes	all_localisation_cohort	Single-domain SBL	replication_recombination	850	131.0	15.4	30.7	0.412	4.37459653800613e-09					2.6247579228036783e-08
+C1_context_separates_classes	all_localisation_cohort	Other / sensor (supplement)	virion_structure	18	4.0	22.2	12.6	1.989	0.27124840570723024					0.3487479501950103
+C1_context_separates_classes	all_localisation_cohort	Other / sensor (supplement)	lysis	18	2.0	11.1	11.5	0.964	1.0					1.0
+C1_context_separates_classes	all_localisation_cohort	Other / sensor (supplement)	replication_recombination	18	4.0	22.2	19.9	1.148	0.7687373560712455					0.8139572005460246
+C2_export_vs_context	nr85_rep	all_classes	virion_structure	645				0.285	1.443200088530819e-09	366.0	279.0	10.9	30.1	2.5977601593554742e-08
+C2_export_vs_context	nr85_rep	all_classes	lysis	645				0.469	0.002137093325542972	366.0	279.0	8.5	16.5	0.009616919964943373
+C2_export_vs_context	nr85_rep	all_classes	replication_recombination	645				1.505	0.07900723485444258	366.0	279.0	17.8	12.5	0.2844260454759933
+C2_export_vs_context	nr85_rep	Predicted beta-lactamase	virion_structure	26				inf	1.0	25.0	1.0	52.0	0.0	1.0
+C2_export_vs_context	nr85_rep	Predicted beta-lactamase	lysis	26				inf	1.0	25.0	1.0	20.0	0.0	1.0
+C2_export_vs_context	nr85_rep	Predicted beta-lactamase	replication_recombination	26				0.0	0.3076923076923077	25.0	1.0	28.0	100.0	0.4615384615384615
+C2_export_vs_context	nr85_rep	Tail-protein fusion	virion_structure	31				0.027	0.0017873610754589623	8.0	23.0	37.5	95.7	0.009616919964943373
+C2_export_vs_context	nr85_rep	Tail-protein fusion	lysis	31				0.762	1.0	8.0	23.0	25.0	30.4	1.0
+C2_export_vs_context	nr85_rep	Tail-protein fusion	replication_recombination	31				inf	0.2580645161290323	8.0	23.0	12.5	0.0	0.42228739002932564
+C2_export_vs_context	nr85_rep	Multidomain PBP	virion_structure	153				inf	1.0	142.0	11.0	1.4	0.0	1.0
+C2_export_vs_context	nr85_rep	Multidomain PBP	lysis	153				0.233	0.12825564708737305	142.0	11.0	4.9	18.2	0.3088235294117647
+C2_export_vs_context	nr85_rep	Multidomain PBP	replication_recombination	153				inf	0.21412364397992534	142.0	11.0	19.0	0.0	0.4023245366495214
+C2_export_vs_context	nr85_rep	Single-domain SBL	virion_structure	410				0.31	3.603191713963225e-05	176.0	234.0	9.7	25.6	0.0003242872542566903
+C2_export_vs_context	nr85_rep	Single-domain SBL	lysis	410				0.675	0.22351363147195635	176.0	234.0	9.7	13.7	0.4023245366495214
+C2_export_vs_context	nr85_rep	Single-domain SBL	replication_recombination	410				1.104	0.7782824692670607	176.0	234.0	15.3	14.1	1.0
+C2_export_vs_context	nr85_rep	Other / sensor (supplement)	virion_structure	18				inf	0.11928104575163401	11.0	7.0	36.4	0.0	0.3088235294117647
+C2_export_vs_context	nr85_rep	Other / sensor (supplement)	lysis	18				0.0	0.13725490196078433	11.0	7.0	0.0	28.6	0.3088235294117647
+C2_export_vs_context	nr85_rep	Other / sensor (supplement)	replication_recombination	18				2.25	1.0	11.0	7.0	27.3	14.3	1.0
+C2_export_vs_context	all_localisation_cohort	all_classes	virion_structure	1212				0.251	6.31314792646821e-15	819.0	393.0	7.3	23.9	1.1363666267642777e-13
+C2_export_vs_context	all_localisation_cohort	all_classes	lysis	1212				0.807	0.24984341470349677	819.0	393.0	10.7	13.0	0.3573200992555832
+C2_export_vs_context	all_localisation_cohort	all_classes	replication_recombination	1212				2.301	7.757361248765243e-07	819.0	393.0	23.8	12.0	4.654416749259146e-06
+C2_export_vs_context	all_localisation_cohort	Predicted beta-lactamase	virion_structure	153				inf	0.34853295307935406	147.0	6.0	21.1	0.0	0.44811379681631236
+C2_export_vs_context	all_localisation_cohort	Predicted beta-lactamase	lysis	153				inf	1.0	147.0	6.0	5.4	0.0	1.0
+C2_export_vs_context	all_localisation_cohort	Predicted beta-lactamase	replication_recombination	153				0.0	0.028711935414077114	147.0	6.0	49.7	100.0	0.08613580624223134
+C2_export_vs_context	all_localisation_cohort	Tail-protein fusion	virion_structure	31				0.027	0.0017873610754589623	8.0	23.0	37.5	95.7	0.008043124839565331
+C2_export_vs_context	all_localisation_cohort	Tail-protein fusion	lysis	31				0.762	1.0	8.0	23.0	25.0	30.4	1.0
+C2_export_vs_context	all_localisation_cohort	Tail-protein fusion	replication_recombination	31				inf	0.2580645161290323	8.0	23.0	12.5	0.0	0.3573200992555832
+C2_export_vs_context	all_localisation_cohort	Multidomain PBP	virion_structure	153				inf	1.0	142.0	11.0	1.4	0.0	1.0
+C2_export_vs_context	all_localisation_cohort	Multidomain PBP	lysis	153				0.233	0.12825564708737305	142.0	11.0	4.9	18.2	0.27450980392156865
+C2_export_vs_context	all_localisation_cohort	Multidomain PBP	replication_recombination	153				inf	0.21412364397992534	142.0	11.0	19.0	0.0	0.35038414469442325
+C2_export_vs_context	all_localisation_cohort	Single-domain SBL	virion_structure	850				0.152	1.3422911991585505e-14	507.0	343.0	3.7	20.4	1.2080620792426955e-13
+C2_export_vs_context	all_localisation_cohort	Single-domain SBL	lysis	850				1.347	0.17403025726762356	507.0	343.0	14.0	10.8	0.3132544630817224
+C2_export_vs_context	all_localisation_cohort	Single-domain SBL	replication_recombination	850				1.657	0.015263672874392823	507.0	343.0	17.9	11.7	0.054949222347814165
+C2_export_vs_context	all_localisation_cohort	Other / sensor (supplement)	virion_structure	18				inf	0.11928104575163401	11.0	7.0	36.4	0.0	0.27450980392156865
+C2_export_vs_context	all_localisation_cohort	Other / sensor (supplement)	lysis	18				0.0	0.13725490196078433	11.0	7.0	0.0	28.6	0.27450980392156865
+C2_export_vs_context	all_localisation_cohort	Other / sensor (supplement)	replication_recombination	18				2.25	1.0	11.0	7.0	27.3	14.3	1.0
+C3_export_vs_context_CMH	nr85_rep	stratified over 6 classes	virion_structure	645				0.349	3.584020243913152e-05	366.0	279.0	10.9	30.1	0.00010752060731739456
+C3_export_vs_context_CMH	nr85_rep	stratified over 6 classes	lysis	645				0.542	0.03053483585950314	366.0	279.0	8.5	16.5	0.045802253789254704
+C3_export_vs_context_CMH	nr85_rep	stratified over 6 classes	replication_recombination	645				1.289	0.39963629543907064	366.0	279.0	17.8	12.5	0.39963629543907064
+C3_export_vs_context_CMH	all_localisation_cohort	stratified over 6 classes	virion_structure	1212				0.208	2.072927787487735e-13	819.0	393.0	7.3	23.9	6.218783362463206e-13
+C3_export_vs_context_CMH	all_localisation_cohort	stratified over 6 classes	lysis	1212				1.091	0.7254640195806017	819.0	393.0	10.7	13.0	0.7254640195806017
+C3_export_vs_context_CMH	all_localisation_cohort	stratified over 6 classes	replication_recombination	1212				1.576	0.021736583669037836	819.0	393.0	23.8	12.0	0.03260487550355676

@@ -1,0 +1,86 @@
+Export signals of the viral SBL proteins
+localisation cohort: 1512 proteins; main-text rows here: 1217; nr85 representatives: 650
+
+A. Export signal by usage class (nr85 representatives; export = Lipoprotein, Secreted_SPI,
+   Signal_anchor or Membrane_TM; cleaved = Lipoprotein or Secreted_SPI)
+              class_display   n  n_Lipoprotein  n_Secreted_SPI  n_Signal_anchor  n_Membrane_TM  n_Cytoplasmic_globular  n_Unresolved  pct_export_signal  pct_cleaved_sp  OR_export_vs_rest  fisher_p_export_vs_rest  q_BH_export
+   Predicted beta-lactamase  26              5              15                5              0                       1             0               96.2            76.9             20.614             6.962882e-06 1.392576e-05
+        Tail-protein fusion  31              0               0                1              7                      23             0               25.8             0.0              0.252             6.036310e-04 9.054466e-04
+    SLH/lysin-domain fusion   7              0               3                0              1                       3             0               57.1            42.9              1.028             1.000000e+00 1.000000e+00
+            Multidomain PBP 153              2               8               85             47                       8             3               92.8             6.5             15.606             7.169449e-29 4.301670e-28
+          Single-domain SBL 413             33              91               42             11                     233             3               42.9            30.0              0.186             4.047442e-21 1.214233e-20
+Other / sensor (supplement)  20              1               7                2              1                       9             0               55.0            40.0              0.941             1.000000e+00 1.000000e+00
+
+B. The 655 mmseqs85 lineages of the main-text cohort
+   lineages with a nr85 representative row: 650
+   usage class:
+     Single-domain SBL                 417   63.7%   (1411 sequences)
+     Multidomain PBP                   154   23.5%   (752 sequences)
+     Tail-protein fusion                31    4.7%   (678 sequences)
+     Predicted beta-lactamase           26    4.0%   (153 sequences)
+     Other / sensor (supplement)        20    3.1%   (39 sequences)
+     SLH/lysin-domain fusion             7    1.1%   (175 sequences)
+   fold call (ESMFold + Foldseek, Section 4.8):
+     PBP_transpeptidase_fold           204   31.1%
+     Family_VIII_esterase_fold         180   27.5%
+     DD_peptidase_R61_fold             145   22.1%
+     Class_A_lactamase_fold             62    9.5%
+     Class_C_lactamase_fold             49    7.5%
+     Low_confidence_model                9    1.4%
+     D_aminopeptidase_fold               6    0.9%
+   class A or class C lactamase fold, by cluster call rule:
+     representative row (the rule to quote): 111 / 655 = 16.9%
+     any sequence in the cluster:            116 / 655 = 17.7%
+     majority of the cluster:                105 / 655
+     sequence level:                         369 / 3208 = 11.5%
+   direct resistance evidence:
+     No_support                        625   95.4%
+     Verified_hydrolytic                26    4.0%
+     CARD_hit_only                       3    0.5%
+     Plausible_unverified                1    0.2%
+
+C. Orthogonal check on the neighbour genes (annotations of other ORFs on the contig)
+C1, does context alone separate the classes (nr85 representatives):
+              class_display                   channel   n  n_with  pct  pct_rest     OR      p_value         q_BH
+   Predicted beta-lactamase          virion_structure  26    13.0 50.0      17.9  4.577 2.949949e-04 1.769970e-03
+   Predicted beta-lactamase                     lysis  26     5.0 19.2      11.6  1.809 2.224570e-01 4.004225e-01
+   Predicted beta-lactamase replication_recombination  26     8.0 30.8      14.9  2.546 4.645714e-02 1.194612e-01
+        Tail-protein fusion          virion_structure  31    25.0 80.6      16.1 21.675 4.024045e-14 6.123145e-13
+        Tail-protein fusion                     lysis  31     9.0 29.0      11.1  3.285 6.945795e-03 2.500486e-02
+        Tail-protein fusion replication_recombination  31     1.0  3.2      16.1  0.173 7.023191e-02 1.580218e-01
+    SLH/lysin-domain fusion          virion_structure   7     3.0 42.9      19.0  3.205 1.338657e-01 2.677315e-01
+    SLH/lysin-domain fusion                     lysis   7     3.0 42.9      11.6  5.716 4.017840e-02 1.194612e-01
+    SLH/lysin-domain fusion replication_recombination   7     0.0  0.0      15.7  0.000 6.030342e-01 7.753296e-01
+            Multidomain PBP          virion_structure 153     2.0  1.3      24.8  0.040 6.803494e-14 6.123145e-13
+            Multidomain PBP                     lysis 153     9.0  5.9      13.8  0.390 6.604386e-03 2.500486e-02
+            Multidomain PBP replication_recombination 153    27.0 17.6      14.8  1.230 4.428163e-01 6.642244e-01
+          Single-domain SBL          virion_structure 410    77.0 18.8      20.0  0.925 7.555954e-01 8.566916e-01
+          Single-domain SBL                     lysis 410    49.0 12.0      11.9  1.003 1.000000e+00 1.000000e+00
+          Single-domain SBL replication_recombination 410    60.0 14.6      17.0  0.836 4.303898e-01 6.642244e-01
+Other / sensor (supplement)          virion_structure  18     4.0 22.2      19.1  1.207 7.615036e-01 8.566916e-01
+Other / sensor (supplement)                     lysis  18     2.0 11.1      12.0  0.920 1.000000e+00 1.000000e+00
+Other / sensor (supplement) replication_recombination  18     4.0 22.2      15.3  1.580 5.033735e-01 6.969787e-01
+
+C2, does the export-signal call covary with context (export signal present vs absent):
+                   block               class_display                   channel   n  n_export_signal  n_no_export_signal  pct_context_given_export  pct_context_given_no_export    OR      p_value         q_BH
+    C2_export_vs_context                 all_classes          virion_structure 645            366.0               279.0                      10.9                         30.1 0.285 1.443200e-09 2.597760e-08
+    C2_export_vs_context                 all_classes                     lysis 645            366.0               279.0                       8.5                         16.5 0.469 2.137093e-03 9.616920e-03
+    C2_export_vs_context                 all_classes replication_recombination 645            366.0               279.0                      17.8                         12.5 1.505 7.900723e-02 2.844260e-01
+    C2_export_vs_context    Predicted beta-lactamase          virion_structure  26             25.0                 1.0                      52.0                          0.0   inf 1.000000e+00 1.000000e+00
+    C2_export_vs_context    Predicted beta-lactamase                     lysis  26             25.0                 1.0                      20.0                          0.0   inf 1.000000e+00 1.000000e+00
+    C2_export_vs_context    Predicted beta-lactamase replication_recombination  26             25.0                 1.0                      28.0                        100.0 0.000 3.076923e-01 4.615385e-01
+    C2_export_vs_context         Tail-protein fusion          virion_structure  31              8.0                23.0                      37.5                         95.7 0.027 1.787361e-03 9.616920e-03
+    C2_export_vs_context         Tail-protein fusion                     lysis  31              8.0                23.0                      25.0                         30.4 0.762 1.000000e+00 1.000000e+00
+    C2_export_vs_context         Tail-protein fusion replication_recombination  31              8.0                23.0                      12.5                          0.0   inf 2.580645e-01 4.222874e-01
+    C2_export_vs_context             Multidomain PBP          virion_structure 153            142.0                11.0                       1.4                          0.0   inf 1.000000e+00 1.000000e+00
+    C2_export_vs_context             Multidomain PBP                     lysis 153            142.0                11.0                       4.9                         18.2 0.233 1.282556e-01 3.088235e-01
+    C2_export_vs_context             Multidomain PBP replication_recombination 153            142.0                11.0                      19.0                          0.0   inf 2.141236e-01 4.023245e-01
+    C2_export_vs_context           Single-domain SBL          virion_structure 410            176.0               234.0                       9.7                         25.6 0.310 3.603192e-05 3.242873e-04
+    C2_export_vs_context           Single-domain SBL                     lysis 410            176.0               234.0                       9.7                         13.7 0.675 2.235136e-01 4.023245e-01
+    C2_export_vs_context           Single-domain SBL replication_recombination 410            176.0               234.0                      15.3                         14.1 1.104 7.782825e-01 1.000000e+00
+    C2_export_vs_context Other / sensor (supplement)          virion_structure  18             11.0                 7.0                      36.4                          0.0   inf 1.192810e-01 3.088235e-01
+    C2_export_vs_context Other / sensor (supplement)                     lysis  18             11.0                 7.0                       0.0                         28.6 0.000 1.372549e-01 3.088235e-01
+    C2_export_vs_context Other / sensor (supplement) replication_recombination  18             11.0                 7.0                      27.3                         14.3 2.250 1.000000e+00 1.000000e+00
+C3_export_vs_context_CMH   stratified over 6 classes          virion_structure 645            366.0               279.0                      10.9                         30.1 0.349 3.584020e-05 1.075206e-04
+C3_export_vs_context_CMH   stratified over 6 classes                     lysis 645            366.0               279.0                       8.5                         16.5 0.542 3.053484e-02 4.580225e-02
+C3_export_vs_context_CMH   stratified over 6 classes replication_recombination 645            366.0               279.0                      17.8                         12.5 1.289 3.996363e-01 3.996363e-01

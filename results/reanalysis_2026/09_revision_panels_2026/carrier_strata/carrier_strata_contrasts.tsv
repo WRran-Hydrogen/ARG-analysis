@@ -1,0 +1,19 @@
+set_id	run_id	test	reference	purpose
+PF13354_Hydrolytic_Carrier	IntVsFree	Integrated	Free	direct contrast: integrated vs free viral hydrolytic branches
+PF13354_Hydrolytic_Carrier	IntVsBact	Integrated	Bacterial	published test restricted to integrated lineages
+PF13354_Hydrolytic_Carrier	FreeVsBact	Free	Bacterial	published test restricted to free lineages
+PF00905_CompletePBP_Carrier	IntVsFree	Integrated	Free	direct contrast: integrated vs free viral Complete-PBP branches
+PF00905_CompletePBP_Carrier	IntVsBact	Integrated	Bacterial	published test restricted to integrated lineages
+PF00905_CompletePBP_Carrier	FreeVsBact	Free	Bacterial	published test restricted to free lineages
+PF00144_VirionFusion_Carrier	IntVsFree	Integrated	Free	direct contrast: integrated vs free virion-fusion branches
+PF00144_VirionFusion_Carrier	IntVsSBLonly	Integrated	SBLonly	published test restricted to integrated lineages
+PF00144_VirionFusion_Carrier	FreeVsSBLonly	Free	SBLonly	published test restricted to free lineages
+PF13354_Hydrolytic_Carrier_shallow	IntVsFree	Integrated	Free	direct contrast: integrated vs free viral hydrolytic branches (shallow tier)
+PF13354_Hydrolytic_Carrier_shallow	IntVsBact	Integrated	Bacterial	published test restricted to integrated lineages (shallow tier)
+PF13354_Hydrolytic_Carrier_shallow	FreeVsBact	Free	Bacterial	published test restricted to free lineages (shallow tier)
+PF00905_CompletePBP_Carrier_shallow	IntVsFree	Integrated	Free	direct contrast: integrated vs free viral Complete-PBP branches (shallow tier)
+PF00905_CompletePBP_Carrier_shallow	IntVsBact	Integrated	Bacterial	published test restricted to integrated lineages (shallow tier)
+PF00905_CompletePBP_Carrier_shallow	FreeVsBact	Free	Bacterial	published test restricted to free lineages (shallow tier)
+PF00144_VirionFusion_Carrier_shallow	IntVsFree	Integrated	Free	direct contrast: integrated vs free virion-fusion branches (shallow tier)
+PF00144_VirionFusion_Carrier_shallow	IntVsSBLonly	Integrated	SBLonly	published test restricted to integrated lineages (shallow tier)
+PF00144_VirionFusion_Carrier_shallow	FreeVsSBLonly	Free	SBLonly	published test restricted to free lineages (shallow tier)

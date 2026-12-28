@@ -1,0 +1,509 @@
+# Revision 2026: three supplementary analyses
+
+Three analyses added during the 2026 revision, each answering a question the reviewers or the
+authors raised about the main text. None of them changes an existing result file; everything new
+is written under `results/reanalysis_2026/09_revision_panels_2026/`.
+
+Scripts, in the order they run:
+
+| # | script | what it makes |
+|---|--------|---------------|
+| 58 | `local_analysis/58_build_viral_carrier_strata_2026.py` | integrated-vs-free label for every viral SBL locus and lineage |
+| 59 | `local_analysis/59_build_carrier_strata_selection_sets_2026.R` | the three published architecture sets, re-tagged by carrier |
+| 60 | `local_analysis/60_run_carrier_strata_hyphy_2026.sh` | RELAX and Contrast-FEL on those sets |
+| 61 | `local_analysis/61_export_signal_panel_2026.py` | export-signal numbers and the orthogonal context check |
+| 62 | `local_analysis/62_ncldv_pf00144_profile_2026.R` | the giant-virus PF00144 cohort and its contrast with phage |
+| 63 | `local_analysis/63_build_ncldv_selection_sets_2026.R` | the giant-virus selection sets |
+| 64 | `local_analysis/64_run_ncldv_hyphy_2026.sh` | RELAX and Contrast-FEL on those sets |
+| 65 | `local_analysis/65_summarize_carrier_strata_hyphy_2026.R` | one summary table for 60 and 64 |
+| 11 | `visualization/11_plot_figS_export_signal_2026.R` | `FigS_Export_Signal` |
+| 12 | `visualization/12_plot_figS_ncldv_pf00144_2026.R` | `FigS_NCLDV_PF00144` and `FigS_NCLDV_Selection` |
+| 13 | `visualization/13_plot_figS_carrier_strata_2026.R` | `FigS_Carrier_Strata` |
+
+---
+
+## 1. Prophage-borne against free-particle lineages
+
+### How the label is made
+
+IMG/VR v4.1 records a `Topology` for every UViG (`data/metadata/information.xlsx`, sheet
+`ALL_information`). `Provirus` means the UViG was called inside a host contig and trimmed to its
+boundary; `Linear`, `Direct terminal repeat` and `Inverted terminal repeat` mean the UViG is the
+whole contig. The `Coordinates` column is `whole` exactly when the topology is not `Provirus`, so
+the two fields carry one decision, not two. A `GVMAG` topology is a giant-virus MAG, which is
+neither a prophage nor a free phage particle; those loci are held out as their own stratum (below).
+
+At the level of loci, the 3,208 main-text viral SBL sequences are 1,965 free whole contigs (61.3%),
+964 integrated (30.0%), 203 giant virus (6.3%), 67 free terminal repeat (2.1%) and 9 unscored.
+
+**The label used for every test is a lineage label, not a locus label.** Each mmseqs85 cluster is
+called `Integrated_lineage` when at least 70% of its scored observations sit on a provirus contig,
+`Free_lineage` at 70% the other way, and `Mixed_lineage` in between. Over the 655 lineages of the
+main-text cohort that gives 420 free, 107 integrated, 40 mixed and 94 giant virus.
+
+### Why the lineage label and not the locus label
+
+Two things force it.
+
+*Clonality.* At the level of sequences the tail-protein fusion class is 290 free against 379
+integrated. At the level of nr85 representatives it is 56 free against 8 integrated. The
+prophage-borne tail fusions collapse into a few very large clusters, so any test run on sequences
+would be counting one lineage hundreds of times.
+
+*Temperate phages are assembled both ways.* 70 of the 646 scored clusters hold both integrated and
+free observations, and those 70 clusters hold 1,470 sequences, 46% of the cohort. That is what a
+temperate phage looks like in an assembly-derived catalogue: the same lineage is recovered as a
+prophage in one sample and as a free genome in another. Calling such a lineage by one observation
+would be arbitrary; the 70% consensus is what the `Mixed_lineage` class exists for.
+
+### The label does not rest on the topology field alone
+
+Four channels that never read `Topology`, integrated against free, at the level of loci
+(`Carrier_Strata_Agreement_2026.tsv`):
+
+| channel | integrated | free | effect | p |
+|---|---|---|---|---|
+| integrase, recombinase or lysogeny gene within 5 ORFs | 71.7% | 50.0% | OR = 2.53 | 1.0e-29 |
+| geNomad virus hallmark in the region | 74.7% | 52.5% | OR = 2.67 | 6.5e-32 |
+| CheckV High-quality or Complete | 53.7% | 27.4% | OR = 3.08 | — |
+| CheckV host gene on the contig | 74.7% | 72.5% | OR = 1.14 | — |
+| own geNomad / CheckV provirus call | 12.9% | 7.3% | OR = 1.88 | 1.6e-06 |
+
+The last row is uninformative by construction and is reported only so that it is not mistaken for a
+failure: IMG/VR has already trimmed each provirus to its boundary, so re-running a provirus caller
+on the trimmed UViG mostly finds nothing.
+
+### The confound to declare
+
+Integrated loci sit on systematically longer and better-assembled contigs: median contig length
+60,137 bp against 29,421, 101 ORFs against 35, 21 CheckV viral genes against 3, and 53.7% against
+27.4% CheckV High-quality or Complete. Any difference between the strata could therefore be a
+difference in assembly depth rather than in biology. This is panel F of `FigS_Carrier_Strata`.
+
+### Selection inside each stratum
+
+Each of the three published architecture sets was rebuilt with the same tips, the same alignment and
+the same topology, and re-tagged so that the viral branches of the published Test clade carry
+`{Integrated}`, `{Free}` or `{MixedCarrier}` according to the lineage label of every tip below them.
+The branch partitions reproduce the published ones exactly: PF13354_Hydrolytic 11 + 6 + 5 = 22 Test
+branches against 66 reference (published 22 / 66); PF00905_CompletePBP 10 + 39 + 44 = 93 against 55
+(published 93 / 55); PF00144_VirionFusion 5 + 31 + 2 = 38 against 90 (published 38 / 90).
+
+A shallow tier was built alongside each full set, pruned to the tips closest together on the tree so
+that the total tree length drops and third positions are further from saturation. It works for two
+of the three: `PF13354_Hydrolytic_Carrier_shallow` keeps 35 of 45 tips and
+`PF00905_CompletePBP_Carrier_shallow` 49 of 75. It does not work for the third.
+`PF00144_VirionFusion_Carrier_shallow` comes out at 63 of 65 tips, because that clade is already
+tight and holds only five Integrated branches in the first place, so pruning has nothing to remove
+without destroying the stratum it is meant to test. The set was built but excluded from the run
+queue; for the tail-fusion architecture the full set is the only set.
+
+**Gene-wide dN/dS of each branch pool.** RELAX fits a partitioned `MG94xREV with separate rates for
+branch sets` before its own models, so one run gives a jointly estimated omega for every pool on one
+topology. From the Integrated-vs-Free run of each set:
+
+| set | Integrated | Free | the rest of the tree | published pooled viral value |
+|---|---|---|---|---|
+| PF13354 Predicted β-lactamase | 0.133 (11 br.) | 0.085 (6 br.) | 0.132 | 0.133 |
+| PF13354 Predicted β-lactamase, shallow | 0.139 (10 br.) | 0.092 (4 br.) | 0.160 | — |
+| PF00905 Multidomain PBP | 0.085 (10 br.) | 0.160 (39 br.) | 0.288 | 0.147 |
+| PF00905 Multidomain PBP, shallow † | 0.100 (10 br.) | 0.021 (39 br.) | 0.034 | — |
+| PF00144 Tail-protein fusion | 0.021 (5 br.) | 0.112 (31 br.) | 0.143 | 0.112 |
+| PF00144 giant virus vs phage, terminal branches | 0.102 (45 NCLDV) | 0.322 (30 phage) | 0.423 | — |
+| PF00144 giant virus vs phage, shallow set † | 0.312 (NCLDV) | 0.158 (phage) | 0.224 | — |
+
+† These two fits are the ones HyPhy flagged (see the K table below); their omegas come from the same
+run and are reported for completeness, not as estimates to read.
+
+**The ω < 1 signal holds in both strata, in every set, by a wide margin.** It is not carried by the
+prophage-borne lineages alone. Nor does either stratum sit consistently above the other: the
+hydrolytic set has the free lineages under the stronger constraint, the PBP and tail-fusion sets
+have the integrated lineages under the stronger constraint. There is therefore no systematic
+carrier effect on gene-wide selection; the constraint is a property of what the protein does, not of
+how its carrier replicates.
+
+Two cautions on the magnitudes. The PF00144 integrated pool is only 5 branches, so its 0.021 is a
+point estimate with very little information behind it. And the sets have long total tree lengths
+(28.3, 41.1 and 52.3 substitutions per site), so third positions will be partly saturated; as
+everywhere else in this paper, directions are read and magnitudes are not.
+
+**Selection intensity: RELAX K.** K compares the two pools' rate distributions directly. K < 1 means
+selection on the Test pool is relaxed relative to the Reference pool, K > 1 that it is intensified;
+the p value is the likelihood-ratio test of K = 1, and q is Benjamini–Hochberg across the carrier
+block.
+
+| set | contrast | K | LRT | p | q | branches (Test / Ref) |
+|---|---|---|---|---|---|---|
+| PF13354 Predicted β-lactamase | integrated vs free | 0.782 | 3.07 | 0.080 | 0.107 | 11 / 6 |
+| PF13354 Predicted β-lactamase, shallow | integrated vs free | 0.915 | 0.29 | 0.590 | 0.590 | 10 / 4 |
+| PF13354 Predicted β-lactamase | integrated vs bacterial | 0.954 | 0.34 | 0.560 | 0.560 | 11 / 26 |
+| PF13354 Predicted β-lactamase, shallow | integrated vs bacterial | 0.955 | 0.36 | 0.548 | 0.560 | 10 / 21 |
+| PF13354 Predicted β-lactamase, shallow | free vs bacterial | 1.004 † | 0.00 | 0.956 | 0.956 | 4 / 21 |
+| PF00905 Multidomain PBP | integrated vs free | **1.306** | 12.61 | **3.8e-4** | **1.5e-3** | 10 / 39 |
+| PF00905 Multidomain PBP, shallow | integrated vs free | 1.000 † | −0.12 | 1.000 | 1.000 | 10 / 39 |
+| PF00144 Tail-protein fusion | integrated vs free | 0.856 | 3.20 | 0.074 | 0.107 | 5 / 31 |
+
+† HyPhy reported its flat-likelihood warning for these fits, so the K is not interpretable; they are
+kept in the table only so the rows are not silently missing. In the two flagged fits K sits at
+exactly 1 and the likelihood-ratio statistic is zero or slightly negative, which means the
+alternative model never improved on the null — a failed optimisation rather than a result.
+
+Read together with the omega table, this says three things.
+
+*The hydrolytic set has no stratum difference.* The full set gives K = 0.782, nominally relaxed on
+the integrated branches, but the test does not reach significance (p = 0.080) and the signal
+disappears once saturation is reduced: the shallow tier, on the same contrast, gives K = 0.915,
+p = 0.59. A difference that is not robust to pruning the deepest branches is not a difference we
+will claim. Integrated against bacterial gives the same answer in both tiers (K ≈ 0.95, p ≈ 0.55),
+which is the useful negative control: the prophage-borne copies are under the same intensity of
+selection as the bacterial domains they came from.
+
+*The multidomain PBP set has a real one, and it runs the other way from the obvious prediction.*
+K = 1.306, p = 3.8e-4, q = 1.5e-3: selection on the integrated branches is **intensified**, not
+relaxed, relative to the free-particle branches, and their gene-wide omega is half as large (0.085
+against 0.160). An endogenised multidomain PBP is therefore under *more* purifying constraint than
+one on a free particle, not less. That is the opposite of a decaying passenger gene, and it is
+consistent with the PF00905 result already in the paper, where the viral PBPs look like genes being
+used rather than genes being lost. The caveat to state with it is panel F: integrated loci sit on
+longer, better-assembled contigs, so part of this contrast could be a difference in assembly
+quality rather than in biology. The shallow tier of this set was meant to settle that, and it has
+not: the fit collapsed onto the null, K pinned at exactly 1 with a negative likelihood-ratio
+statistic and HyPhy's flat-likelihood warning. That is a numerical failure, not evidence against the
+full-set result, and it is being re-fitted from three optimiser starting points following the
+re-audit convention of Methods §4.6; model settings are untouched. Until that returns, the
+Contrast-FEL result below is the only check on this finding that does not depend on the same
+optimisation, and the claim should be carried at the strength of one test.
+
+*The tail-fusion set points the same way as the PBP set but does not reach significance.* K = 0.856,
+p = 0.074, with the integrated pool's omega at 0.021 against 0.112 for the free pool. The direction
+is "integrated more constrained", as in PF00905, but the integrated pool is only five branches, so
+neither the K nor the omega carries much information. No shallow tier exists for this set, for the
+reason given above.
+
+**Where the sites that change sit: Contrast-FEL.** The same two branch pools were handed to
+Contrast-FEL, which tests site by site whether dN differs between them, and every site was then
+placed by its distance to the catalytic serine in the set's own structure, exactly as in the
+published architecture analysis (< 10 Å = pocket, ≥ 10 Å = scaffold).
+
+For PF13354 the answer is a clean negative: of 249 scored sites, 27 of them within 10 Å of the
+serine, **not one site reaches q < 0.2 in either zone**. There is no site anywhere in the domain
+whose dN differs between prophage-borne and free-particle lineages. Taken with the K result above,
+the two strata of the hydrolytic set are not under measurably different selection at any scale we
+can resolve — not gene-wide, not at the active site, not on the scaffold.
+
+For PF00905 — the one set where RELAX did find a stratum difference — the answer is nearly as empty,
+and it is informative that it is. Of 243 scored sites, 26 of them within 10 Å of the serine, exactly
+**one** site reaches q < 0.2, and that site is 19.8 Å from the nucleophile, out on the scaffold. Not
+one pocket site differs between the strata (0 of 26 near against 1 of 217 far, Fisher p = 1). So
+whatever makes the endogenised PBP branches more constrained gene-wide, it is not a difference in
+how the catalytic pocket is maintained: both strata hold the active site equally still, and the
+intensification shows up as a diffuse property of the whole coding sequence rather than as a handful
+of sites one could point at. A reviewer asking whether prophage-borne copies are being repurposed at
+the active site gets a clear no.
+
+The tail-fusion set is the only one of the three with more than a token number of differing sites,
+and it places them the same way. Of 310 scored sites, 21 within 10 Å of the serine, **five** reach
+q < 0.2 — and all five are on the scaffold, none in the pocket. None survives q < 0.05. Their median
+distance from the nucleophile is 14.7 Å against 19.5 Å for the sites that do not differ, which leans
+toward the pocket without reaching significance (Mann–Whitney p = 0.115), so the most that can be
+said is that the differing sites are not uniformly scattered.
+
+| set | sites scored | pocket (< 10 Å) | q < 0.2, pocket | q < 0.2, scaffold | Fisher p |
+|---|---|---|---|---|---|
+| PF13354 Predicted β-lactamase | 249 | 27 | 0 | 0 | 1 |
+| PF00905 Multidomain PBP | 243 | 26 | 0 | 1 (19.8 Å) | 1 |
+| PF00144 Tail-protein fusion | 310 | 21 | 0 | 5 (median 14.7 Å) | 1 |
+
+**Across the three sets together: 74 pocket sites scored, and not one of them differs between the
+prophage-borne and the free-particle branches.** All six differing sites in the whole analysis sit
+on the scaffold. This is the cleanest statement the carrier analysis produces, and it is worth more
+than its three individual rows: whatever else separates the two strata, neither of them is
+remodelling the catalytic site relative to the other. The active site is held equally still on both
+kinds of carrier, which is what one would expect of a domain whose constraint comes from what it
+does rather than from how its host replicates — and it is the same conclusion the ω table reaches
+from the other direction.
+
+The one caution is power. Six significant sites out of 802 is a thin basis for a Fisher test, and
+with 74 pocket sites the analysis could not have detected a small pocket-specific effect even if one
+existed. The claim this supports is "no detectable pocket difference", not "no pocket difference".
+
+### The answer to the question that was asked
+
+The question was whether the ω < 1 of Fig. 3C holds inside both strata or is carried by the
+integrated lineages alone. It holds inside both, in all three architecture sets, and not marginally:
+the largest stratum-level ω anywhere in the table is 0.160, an order of magnitude below neutrality.
+Nothing in the published selection result depends on how the carrier replicates.
+
+The second question — whether the two strata differ from each other — has a more interesting answer
+than "no". They do not differ in the hydrolytic set, by any test we ran. They differ clearly in the
+multidomain PBP set, where the integrated branches are under *stronger* purifying selection than the
+free-particle branches (K = 1.306, q = 1.5e-3; ω 0.085 against 0.160), with the tail-fusion set
+leaning the same way without reaching significance. So wherever a carrier effect exists at all, it
+makes the endogenised copies *more* constrained, not less. That is the opposite of what a reviewer
+asking this question is usually testing for — the worry that the signal comes from prophage genes
+coasting under the host's selection — and it should be stated in those terms. The assembly confound
+of panel F is the honest limit on how hard that second claim can be pushed.
+
+Wherever that difference comes from, it is not the active site. Across all three sets, none of the
+74 scored pocket sites differs between the strata, and all six differing sites in the analysis lie
+on the scaffold. Neither kind of carrier is reshaping the catalytic machinery relative to the other.
+
+---
+
+## 2. Export signals, and whether the usage classes are circular
+
+### The numbers
+
+Over nr85 representatives, with the broad export definition (lipoprotein, secreted SPI, signal
+anchor or membrane TM) and the narrow one (a cleaved signal peptide):
+
+| usage class | n | any export signal | cleaved SP | BH q vs the pooled rest |
+|---|---|---|---|---|
+| Predicted β-lactamase | 26 | 96.2% | 76.9% | 1.4e-05 |
+| Tail-protein fusion | 31 | 25.8% | **0%** | 9.1e-04 |
+| SLH/lysin-domain fusion | 7 | 57.1% | 42.9% | n.s. |
+| Multidomain PBP | 153 | 92.8% | 6.5% | 4.3e-28 |
+| Single-domain SBL | 413 | 42.9% | 30.0% | 1.2e-20 |
+| Other / sensor | 20 | 55.0% | 40.0% | n.s. |
+
+The multidomain PBPs are the instructive row: almost all of them carry a signal, but hardly any of
+it is cleaved (85 signal anchors and 47 transmembrane helices against 10 cleaved peptides). That is
+the real topology of a penicillin-binding protein, and it is why the broad and the narrow definition
+have to be reported side by side rather than one of them alone.
+
+### The 655 lineages
+
+Usage class: single-domain SBL 417 (63.7%), multidomain PBP 154 (23.5%), tail-protein fusion 31
+(4.7%), predicted β-lactamase 26 (4.0%), other/sensor 20 (3.1%), SLH/lysin fusion 7 (1.1%).
+
+Fold call: PBP transpeptidase 204 (31.1%), family VIII esterase 180 (27.5%), DD-peptidase R61 145
+(22.1%), class A β-lactamase 62 (9.5%), class C β-lactamase 49 (7.5%), D-aminopeptidase 6, low
+confidence 9.
+
+Resistance evidence: 625 of 655 (95.4%) have no support of any kind.
+
+**On "17.7% take a β-lactamase fold".** Four rules give four numbers and they must not be mixed:
+111/655 = 16.9% by the cluster representative's own fold call (the rule to quote, because every
+other lineage-level statement in the paper is made on representatives); 116/655 = 17.7% if a cluster
+counts when *any* of its members takes the fold; 105/655 by a majority of members; 369/3,208 = 11.5%
+at the level of sequences.
+
+### The circularity check
+
+Both the usage class and the export call read the same protein sequence, so a correlation between
+them proves nothing on its own. The neighbouring ORFs are an independent channel: they are other
+genes, annotated by the regexes of `04_validate_architecture_classes_2026.py`.
+
+*The class-level check.* Tail-protein fusions sit next to virion-structure genes in 80.6% of cases
+against 16.1% for the pooled rest (OR 21.7, q = 6.1e-13); multidomain PBPs in 1.3% against 24.8%
+(OR 0.04, q = 6.1e-13); predicted β-lactamases in 50.0% against 17.9% (OR 4.58, q = 1.8e-3);
+single-domain SBLs in 18.8% against 20.0%, which is the background (p = 0.76).
+
+*The decisive check.* Inside the single-domain class the co-domain channel is silent — there is no
+fusion partner to read — so any remaining signal has to come from the two independent channels. Of
+the single-domain loci with an export signal, 9.7% have virion-structure neighbours; of those
+without, 25.6% do (OR 0.31, Fisher p = 3.6e-5). A Cochran–Mantel–Haenszel test stratified by usage
+class gives OR 0.349, p = 3.6e-5, with the lysis channel agreeing (OR 0.542, p = 0.031) and the
+replication/recombination channel flat, as it should be.
+
+The direction is the one the hypothesis predicts: a protein with an export signal is on its way out
+of the cell and is not a particle component, so it does not sit beside particle genes.
+
+**Conclusion.** The functional differentiation between the usage classes is supported by a channel
+that does not read the protein at all. It is not an artefact of a single annotation pass.
+
+---
+
+## 3. The PF00144 domains carried by giant viruses
+
+### The cohort
+
+202 of the 1,822 main-text PF00144 loci (11.1%) sit on Nucleocytoviricota contigs: 94 mmseqs85
+lineages, 199 UViGs, 88 nr85 representatives, all 202 passing the viral-evidence QC. 197 of the 202
+are Megaviricetes, 2 Pokkesviricetes, 3 unassigned. Across all SBL families the giant-virus cohort
+is 203 loci in 95 lineages — the one extra is a PF00905 locus.
+
+Habitat is overwhelmingly freshwater: 129 of 202 are lake metagenomes, 170 aquatic in total, 24
+terrestrial. IMG/VR assigns **no host prediction to any of the 202**, which is expected: its host
+calls are built for prokaryote-infecting viruses.
+
+### How they sit on the tree
+
+The 88 giant-virus tips of the PF00144 primary tree fall in **45 maximal all-NCLDV clades, 30 of
+them single tips**. They are not monophyletic.
+
+Two checks keep that from being an artefact.
+
+*Unresolved backbone.* Collapsing every branch with SH-aLRT < 80 or UFBoot < 95 — the support
+thresholds Section 4.1 uses — leaves 55 maximal clades, not fewer. The scatter is not an artefact of
+over-resolution.
+
+*Random scatter.* Shuffling the NCLDV labels among the 387 viral tips, 1,000 replicates, gives a
+null of 83 maximal clades (2.5–97.5 percentile 79–87). The observed 45 is far below it
+(p = 0.001). The giant-virus tips are therefore **clustered relative to chance while still falling
+in many separate lineages**: a modest number of acquisitions each followed by diversification, not
+one capture and not continual independent pickup.
+
+### Against the phage-carried PF00144 pool
+
+nr85 representatives, 88 against 299, two-sided Fisher, BH over nine tests:
+
+| criterion | giant virus | phage | OR | q |
+|---|---|---|---|---|
+| single SBL domain, no co-domain | 97.7% | 86.6% | 6.62 | 6.2e-03 |
+| fused to any co-domain | 2.3% | 13.0% | 0.155 | 6.2e-03 |
+| fused to a virion-structure domain | **0%** | 7.4% | 0 | — |
+| cleaved signal peptide | 4.5% | 35.8% | 0.086 | **3.8e-09** |
+| any export / membrane signal | 25.0% | 42.8% | 0.45 | 6.2e-03 |
+| cytoplasmic globular | 75.0% | 56.5% | — | — |
+| SXXK nucleophile motif | 92.0% | 95.3% | 0.57 | 0.36 (n.s.) |
+| second catalytic motif | 50.0% | 61.2% | 0.64 | 0.12 (n.s.) |
+| catalytically competent | 48.9% | 58.9% | — | 0.17 (n.s.) |
+| class A or C β-lactamase fold | 12.5% | 12.7% | — | n.s. |
+
+Fold calls over all 202 loci: family VIII esterase 122, DD-peptidase R61 41, class C β-lactamase 26,
+low-confidence model 13, **class A β-lactamase 0**. Mean pLDDT 85.4. Resistance evidence: 202 of 202
+have none.
+
+### Loss of the nucleophile, and fusion
+
+The task of ordering "nucleophile loss" against "fusion" inside this branch has no answer, because
+**fusion essentially does not happen here**: 2 of 88 representatives carry any co-domain and none
+carries a virion-structure one. Nucleophile loss does happen, at a rate indistinguishable from the
+phage pool (7 of 88 representatives, 8.0%, against 4.7%, n.s.), and it is **sporadic rather than
+clade-specific**: the 7 representatives sit in 5 separate maximal clades, and 6 of the 7 take the
+family VIII esterase fold.
+
+### Divergence from the bacterial domains
+
+Median patristic distance from a viral tip to the nearest bacterial tip of the same tree: 3.291 for
+giant virus, 2.622 for phage (Mann–Whitney p = 7.6e-07). The root-to-tip path is the control for
+rate and is indistinguishable (3.678 against 3.693, p = 0.82). The giant-virus copies are therefore
+genuinely further from any sampled bacterial relative, not simply faster-evolving. These trees carry
+no clock and the family root is unresolved (Section 4.2), so this is a statement about accumulated
+change, not a date.
+
+### What it means
+
+Nucleocytoviricota infect eukaryotes. Eukaryotes have no peptidoglycan. **The giant-virus copies
+therefore cannot be doing cell-wall chemistry** — which removes the single most important
+alternative explanation that applies on the phage side, where SBL domains are fused to tail proteins
+and to SLH and lysin domains that act on the bacterial envelope.
+
+With that excluded, every remaining line of evidence points the same way: the domain is carried as a
+**bare, cytoplasmic, catalytically intact, esterase-folded single domain**. It is not fused to
+anything, it is not exported, it keeps its nucleophile as often as the phage copies do, and its most
+common fold is a carboxylesterase rather than a transpeptidase. The strongest check is the subset
+that looks most like a real β-lactamase: the 11 representatives with a class C lactamase fold are
+all single-domain, all catalytically intact, 9 of 11 with no export signal and **0 of 11 with a
+cleaved signal peptide**. Even the most lactamase-like giant-virus copies are cytoplasmic, so none
+of them can be a periplasmic β-lactamase.
+
+The reading is that the same fold has been co-opted along two different routes. Phages use it as a
+**structural and envelope-acting part**: fused into the tail, exported, next to virion genes.
+Giant viruses use it as a **cytoplasmic metabolic enzyme** — the giant-virus equivalent of an
+auxiliary metabolic gene — carried alone and kept catalytic.
+
+This is one of the few places in the dataset where the direction of functional re-use can be
+discriminated rather than guessed, and it deserves a paragraph of its own.
+
+### The selection test of that claim
+
+*`FigS_NCLDV_Selection`, panel B. The cohort and criterion panels are on the first plate,
+`FigS_NCLDV_PF00144`. The two were split on a content seam — what the cohort is, against how it is
+evolving — once the combined plate reached 246 mm, which is at the top of the range this paper's
+supplementary figures already use. Nothing forces the split; it is one line in script 12 to undo.*
+
+Everything above is composition: who is fused to what, who carries a signal peptide, who keeps the
+nucleophile. It says the giant-virus copies *look* intact. Whether they are being *maintained*
+intact is a different question, and it is the one a reviewer will ask, because a gene can keep its
+motifs for a long time after selection has stopped watching them. RELAX answers it directly.
+
+The contrast is the giant-virus terminal branches against the phage terminal branches of the same
+single-domain PF00144 class, on one tree, with the bacterial domains left as a third pool. Only
+terminal branches are tagged. That matters: the giant-virus copies do not form a clade — they sit in
+45 separate maximal groups, 30 of them single tips — so there is no internal branch that can
+honestly be called giant-virus, and tagging one would assign ancestral branches to a carrier that
+may not have held the gene. The clade-rule version of the same test is kept as a sensitivity only.
+
+| contrast | K | LRT | p | q | ω Test | ω Reference | branches |
+|---|---|---|---|---|---|---|---|
+| **giant virus vs phage, terminal branches** | **1.389** | 14.17 | **1.7e-4** | **3.3e-4** | **0.102** | 0.322 | 45 / 30 |
+| giant virus vs phage, shallow set † | 1.000 | −0.07 | 1.000 | 1.000 | 0.312 | 0.158 | 13 / 14 |
+
+† flat likelihood, K not interpretable — 27 tips is too little data for this fit.
+
+**K = 1.389: selection on the giant-virus copies is intensified, not relaxed, relative to the phage
+copies of the same domain class**, and their gene-wide ω is three times lower (0.102 against 0.322).
+This is the strongest single statement in the section. The giant-virus PF00144 domains are not
+decaying passengers that happen to retain a serine; they are under measurably tighter purifying
+constraint than the phage copies, which are themselves under purifying selection. A gene being
+carried along would give K < 1 and an ω drifting up toward the phage value or past it. It gives the
+opposite, with a likelihood-ratio test that is not marginal.
+
+Read with the composition result, the two lines of evidence reinforce each other rather than repeat
+each other. Composition says the domain is carried bare, cytoplasmic and catalytically intact.
+Selection says that state is being actively held. Together they say the giant viruses are not
+merely *carrying* a β-lactamase-fold domain, they are *using* one — and since their hosts have no
+peptidoglycan, using it for something other than cell-wall chemistry.
+
+The ceiling on the claim is that the two pools are terminal branches of different length
+distributions on a deeply saturated tree (178 branches, 132.2 substitutions per site in total, which
+is the longest tree in any of these analyses), so the ω magnitudes are not quantitative. The
+direction and the LRT are what carry the argument. The site-level companion test, Contrast-FEL on
+the same two pools, is still running and will say whether the extra constraint sits in the pocket or
+across the whole domain.
+
+---
+
+## What the three say together
+
+Each analysis was commissioned to close a hole, and two of them closed it with a negative. Worth
+reading them as one argument before deciding what else to run.
+
+**The published selection result survives both audits.** ω < 1 holds inside the prophage-borne and
+the free-particle stratum of every architecture set, with the largest stratum-level ω anywhere at
+0.160. It is not an artefact of pooling two kinds of carrier. And the usage classes that the
+selection result is built on are not an annotation artefact either: the export-signal split between
+them reproduces under a genomic-context criterion that shares no input with the annotation pass. Two
+different ways of attacking the main-text claim both fail to dent it, which is the useful outcome
+even though neither produces a new finding.
+
+**Where a carrier effect does exist, it runs against intuition.** The one significant stratum
+difference, in the multidomain PBPs, has the *endogenised* branches under stronger purifying
+selection than the free-particle ones, not weaker — and Contrast-FEL says that difference is not
+located in the catalytic pocket. The same direction appears, without significance, in the
+tail-fusion set. So the reviewer's implicit worry, that prophage copies are coasting, is not what
+the data show; if anything they are held tighter.
+
+**The giant-virus result is the only one that adds something new rather than defending something
+old.** It is also the only place in the dataset where two independent kinds of evidence — what the
+protein is built like, and how selection is treating it — point at the same functional conclusion,
+and where the host's biology rules out the obvious alternative explanation. That makes it the
+natural centre of a new paragraph, and the thing most worth spending further analysis on.
+
+### What is still soft
+
+- The PF00905 carrier difference rests on one test. Integrated loci sit on longer, better-assembled
+  contigs (panel F), so assembly quality is not yet excluded; the shallow-tier re-fit is the check.
+- The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
+- Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
+  and that applies to the giant-virus ω of 0.102 as much as to the rest.
+- "Catalytically competent" is a motif call, not an activity measurement, in every section.
+
+### What would follow naturally
+
+Listed so the choice of what to run next is a choice, not a default. None of these is started.
+
+1. **Which substrates the giant-virus copies could plausibly act on.** The composition result says
+   carboxylesterase-like and cytoplasmic; the fold assignments (family VIII esterase 122, DD-peptidase
+   R61 41, class C 26) could be taken to pocket-geometry comparison against characterised esterases.
+   This is the analysis that would turn "not cell-wall chemistry" into a positive statement.
+2. **The host side.** If the giant-virus host genomes are reachable, whether the host already encodes
+   a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
+3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
+   transfers followed by divergence; dating them against the host phylogeny would separate the two.
+4. **Contrast-FEL on the giant-virus pools**, already queued, which says whether the extra constraint
+   is at the pocket or spread across the domain. Worth seeing before the others.
+5. **The PF00905 assembly confound**, if the shallow-tier re-fit does not settle it: a contig-length
+   matched resample would.

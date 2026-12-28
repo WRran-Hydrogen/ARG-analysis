@@ -1,0 +1,4 @@
+set_id	family	n_seqs	n_codons	n_NCLDV	n_phage	n_bacterial	n_br_NCLDV	n_br_Phage	n_br_Bacterial	n_br_untagged	tree_length	note	set_dir
+PF00144_NCLDV	PF00144	90	316	45	30	15	67	36	18	57	132.181	one tip per maximal all-NCLDV clade + 30 nearest phage single-domain + 15 nearest bacterial single-domain	results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets/PF00144_NCLDV
+PF00144_NCLDV_tiponly	PF00144	90	316	45	30	15	45	30	15	88	132.181	same alignment and topology as PF00144_NCLDV, but only terminal branches carry a pool tag	results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets/PF00144_NCLDV_tiponly
+PF00144_NCLDV_shallow	PF00144	27	318	8	11	8	13	14	11	14	35.516	shallow subset of PF00144_NCLDV: smallest-median-distance clade with >= 4 NCLDV and >= 4 phage tips (median 3.412)	results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets/PF00144_NCLDV_shallow

@@ -1,0 +1,55 @@
+Viral carrier strata, main-text cohort (n = 3208) and all curated loci (n = 4018)
+Integrated-lineage consensus threshold: 0.70
+
+Observation level (main text):
+  Free_whole_contig          1965   61.3%
+  Integrated                  964   30.0%
+  NCLDV                       203    6.3%
+  Free_terminal_repeat         67    2.1%
+  Unscored                      9    0.3%
+
+Lineage level, mmseqs85 clusters of the main-text cohort:
+  Free_lineage               420 clusters    1841 sequences
+  Integrated_lineage         107 clusters     758 sequences
+  Mixed_lineage               40 clusters     423 sequences
+  NCLDV (no prophage statement)     95 clusters     203 sequences
+  unscored (no IMG/VR record, MOSAiC)           9 sequences (0.28% of the main-text cohort)
+
+Orthogonal channels, Integrated against Free on the main-text cohort. None of these built the
+label. Our own geNomad / CheckV provirus interval is uninformative by construction: IMG/VR has
+already trimmed the provirus to its viral boundary, so a second provirus call on the trimmed
+UViG mostly fires where host flanks were left behind.
+                                          channel       kind  n_integrated  n_free integrated_value   free_value                effect      p_value
+             own geNomad/CheckV provirus interval     binary           964    2032      124 (12.9%)   148 (7.3%)             OR = 1.88 1.616644e-06
+integrase/recombinase/lysogeny gene within 5 ORFs     binary           964    2032      691 (71.7%) 1016 (50.0%)             OR = 2.53 1.011490e-29
+                 geNomad virus hallmark in region     binary           964    2032      720 (74.7%) 1066 (52.5%)             OR = 2.67 6.542898e-32
+                   CheckV host gene on the contig     binary           964    2032      720 (74.7%) 1467 (72.2%)             OR = 1.14 1.587572e-01
+                  CheckV High-quality or Complete     binary           964    2032      518 (53.7%)  557 (27.4%)             OR = 3.08 7.756010e-44
+                               contig length (bp) continuous           964    2032     median 60137 median 29421 ratio of medians 2.04 2.654512e-73
+                               ORFs on the contig continuous           964    2032       median 101    median 35 ratio of medians 2.89 1.975571e-77
+                 CheckV viral genes on the contig continuous           964    2032        median 21     median 3 ratio of medians 7.00 4.360933e-61
+       distance to the viral-region boundary (bp) continuous           964    2032     median 11312  median 5131 ratio of medians 2.20 1.624167e-17
+
+Carrier stratum by architecture class (main text, observation level):
+carrier_observation               Free_terminal_repeat  Free_whole_contig  Integrated  NCLDV  Unscored
+architecture_class                                                                                    
+Cell-surface binding                                 2                121          44      0         0
+Cell-wall synthesis (PBP)                           33                498         222      0         0
+Lysis / peptidoglycan hydrolysis                     0                 11           1      0         0
+Other fusion                                         1                 22           6      5         0
+SBL domain only                                     19                956         230    198         7
+Signalling / sensor                                  0                  1           2      0         2
+Verified hydrolytic SBL                              2                 76          75      0         0
+Virion structure                                    10                280         384      0         0
+
+Carrier stratum by architecture class (main text, lineage level):
+carrier_lineage                   Free_lineage  Integrated_lineage  Mixed_lineage  NCLDV  Unscored_lineage
+architecture_class                                                                                        
+Cell-surface binding                       167                   0              0      0                 0
+Cell-wall synthesis (PBP)                  513                 131            109      0                 0
+Lysis / peptidoglycan hydrolysis            11                   1              0      0                 0
+Other fusion                                23                   6              0      5                 0
+SBL domain only                            832                 161            212    198                 7
+Signalling / sensor                          1                   2              0      0                 2
+Verified hydrolytic SBL                     23                  29            101      0                 0
+Virion structure                           246                 428              0      0                 0

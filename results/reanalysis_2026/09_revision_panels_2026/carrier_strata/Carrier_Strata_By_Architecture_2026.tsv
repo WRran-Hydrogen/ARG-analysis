@@ -1,0 +1,9 @@
+architecture_class	Free_terminal_repeat	Free_whole_contig	Integrated	NCLDV_seq	Unscored	Free_lineage	Integrated_lineage	Mixed_lineage	NCLDV_lineage	Unscored_lineage
+Cell-surface binding	2	121	44	0	0	167	0	0	0	0
+Cell-wall synthesis (PBP)	33	498	222	0	0	513	131	109	0	0
+Lysis / peptidoglycan hydrolysis	0	11	1	0	0	11	1	0	0	0
+Other fusion	1	22	6	5	0	23	6	0	5	0
+SBL domain only	19	956	230	198	7	832	161	212	198	7
+Signalling / sensor	0	1	2	0	2	1	2	0	0	2
+Verified hydrolytic SBL	2	76	75	0	0	23	29	101	0	0
+Virion structure	10	280	384	0	0	246	428	0	0	0

@@ -1,0 +1,157 @@
+PF00144 domains carried by giant viruses (Nucleocytoviricota)
+
+1. The cohort
+   NCLDV PF00144 loci (main text): 202 of 1822 PF00144 (11.1%); all curated viral SBL: 203 of 3208 (6.3%)
+   mmseqs85 lineages: 95 of 655 (14.5%) of the main-text cohort
+   UViGs: 199; nr85 representatives: 88; viral-evidence QC pass: 202
+
+   architecture class:
+   architecture_class     N
+               <char> <int>
+1:    SBL domain only   197
+2:       Other fusion     5
+
+   habitat (IMG/VR ecosystem, first two levels):
+                         hab     N
+                      <char> <int>
+1:     Environmental;Aquatic   170
+2: Environmental;Terrestrial    24
+3:     Engineered;Wastewater     4
+4:    Host-associated;Plants     3
+5:     Engineered;Bioreactor     1
+
+   host prediction: IMG/VR gives none for any of these UViGs
+   loci with a non-empty host string: 0 of 202
+
+2. Placement on the PF00144 primary tree
+   tips of the tree: 88 viral NCLDV, 299 viral phage/other, 1500 bacterial
+   maximal all-NCLDV clades: 45 (30 of them single tips) -- a lower bound on the number of
+   separate NCLDV lineages, and so on the number of independent acquisitions
+   the NCLDV tips are monophyletic: NO
+      node n_tips support_SHaLRT_UFBoot n_sister_tips sister_bacterial
+    <char>  <int>                <char>         <int>            <int>
+ 1:  n2337     12             21.5/59.0             1                0
+ 2:  n2076      9           100.0/100.0             4                2
+ 3:  n1952      5             96.8/99.0             1                0
+ 4:  n2024      4             63.4/55.0             6                0
+ 5:  n3453      4             70.9/71.0             1                0
+ 6:  n3717      4             93.7/74.0             3                0
+ 7:  n2134      3           100.0/100.0             2                0
+ 8:  n2139      3            99.1/100.0             1                0
+ 9:  n2022      2             89.0/77.0             1                0
+10:  n2056      2             93.8/92.0             1                0
+11:  n2335      2             32.9/57.0             3                0
+12:  n3114      2           100.0/100.0             3                2
+13:  n3119      2              7.3/30.0             4                2
+14:  n3505      2            99.9/100.0             1                0
+15:  n3568      2           100.0/100.0             1                1
+    sister_phage n_reps
+           <int>  <int>
+ 1:            1     12
+ 2:            2      9
+ 3:            1      5
+ 4:            1      4
+ 5:            1      4
+ 6:            1      4
+ 7:            1      3
+ 8:            1      3
+ 9:            1      2
+10:            1      2
+11:            2      2
+12:            1      2
+13:            1      2
+14:            0      2
+15:            0      2
+   (30 further clades are single tips)
+
+   How much of that scatter is real, and not an unresolved backbone:
+                                                               statistic
+                                                                  <char>
+1:                                    maximal all-NCLDV clades, ASR tree
+2:                                          single-tip clades among them
+3: maximal all-NCLDV clades after collapsing SH-aLRT < 80 or UFBoot < 95
+4:           permutation median (NCLDV labels shuffled among viral tips)
+5:                                       permutation 2.5-97.5 percentile
+6:                            one-sided permutation p (observed <= null)
+      value
+     <char>
+1:       45
+2:       30
+3:       55
+4:       83
+5:    79-87
+6: 0.000999
+   Shuffling the NCLDV labels among the viral tips gives MORE maximal clades than are observed,
+   so the NCLDV tips are clustered relative to chance while still falling in many separate
+   lineages. Collapsing every branch the primary tree does not support leaves the count above.
+
+3. The criteria, NCLDV against the phage-derived PF00144 pool
+            unit       group     n n_clusters pct_SXXK pct_motif2 pct_KTG
+          <char>      <char> <int>      <int>    <num>      <num>   <num>
+1:      nr85_rep       NCLDV    88         88     92.0       50.0     0.0
+2:      nr85_rep phage/other   299        299     95.3       61.2     0.7
+3: all_sequences       NCLDV   202         94     89.6       39.6     0.0
+4: all_sequences phage/other  1620        308     98.9       80.4     0.1
+   pct_all_three pct_catalytic_competent pct_nucleophile_lost pct_single_domain
+           <num>                   <num>                <num>             <num>
+1:           0.0                    48.9                  8.0              97.7
+2:           0.3                    58.9                  4.7              86.6
+3:           0.0                    37.1                 10.4              97.5
+4:           0.1                    79.9                  1.1              49.2
+   pct_any_fusion pct_virion_fusion n_export_called pct_export_signal
+            <num>             <num>           <int>             <num>
+1:            2.3               0.0              88              25.0
+2:           13.0               7.4             299              42.8
+3:            2.5               0.0             199              21.1
+4:           50.7              38.6             305              42.0
+   pct_cleaved_sp pct_cytoplasmic                  top_fold pct_top_fold
+            <num>           <num>                    <char>        <num>
+1:            4.5            75.0 Family_VIII_esterase_fold         52.3
+2:           35.8            56.5 Family_VIII_esterase_fold         44.1
+3:            5.0            78.9 Family_VIII_esterase_fold         60.4
+4:           35.1            57.4     DD_peptidase_R61_fold         63.2
+   pct_lactamase_fold n_verified_hydrolytic
+                <num>                 <int>
+1:               12.5                     0
+2:               12.7                     1
+3:               12.9                     0
+4:                6.0                     1
+
+   Fisher tests on nr85 representatives:
+       criterion  ncldv   phage n_ncldv N_ncldv n_phage N_phage pct_ncldv
+          <char> <char>  <char>   <int>   <int>   <int>   <int>     <num>
+1:        motif1  81/88 285/299      81      88     285     299      92.0
+2:        motif2  44/88 183/299      44      88     183     299      50.0
+3:        motif3   0/88   2/299       0      88       2     299       0.0
+4:      cat_comp  43/88 176/299      43      88     176     299      48.9
+5: single_domain  86/88 259/299      86      88     259     299      97.7
+6:    any_fusion   2/88  39/299       2      88      39     299       2.3
+7: export_signal  22/88 128/299      22      88     128     299      25.0
+8:    cleaved_sp   4/88 107/299       4      88     107     299       4.5
+9:     lact_fold  11/88  38/299      11      88      38     299      12.5
+   pct_phage    OR OR_lo   OR_hi      p_value         q_BH
+       <num> <num> <num>   <num>        <num>        <num>
+1:      95.3 0.569 0.207  1.7251 2.817709e-01 3.622769e-01
+2:      61.2 0.635 0.382  1.0533 6.556093e-02 1.180097e-01
+3:       0.7 0.000 0.000 18.1437 1.000000e+00 1.000000e+00
+4:      58.9 0.669 0.403  1.1079 1.118032e-01 1.677048e-01
+5:      86.6 6.621 1.656 57.6362 1.609010e-03 6.151023e-03
+6:      13.0 0.155 0.018  0.6227 2.567337e-03 6.151023e-03
+7:      42.8 0.446 0.248  0.7780 2.733788e-03 6.151023e-03
+8:      35.8 0.086 0.022  0.2377 4.236973e-10 3.813276e-09
+9:      12.7 0.981 0.431  2.0756 1.000000e+00 1.000000e+00
+
+4. Divergence from the nearest bacterial tip (patristic, PF00144 ASR tree)
+         group     n median_dist_nearest_bacterial         IQR
+        <char> <int>                         <num>      <char>
+1:       NCLDV    88                         3.291 2.412-3.887
+2: phage/other   299                         2.622 1.793-3.307
+   median_root_to_tip
+                <num>
+1:              3.678
+2:              3.693
+   Mann-Whitney, distance to the nearest bacterial tip: p = 7.55e-07
+   Mann-Whitney, root-to-tip length:                    p = 0.819
+
+   A longer distance to the nearest bacterial relative means more change since the two lineages
+   parted. It is not a date: these trees have no clock and the family root is unresolved (Section 4.2).

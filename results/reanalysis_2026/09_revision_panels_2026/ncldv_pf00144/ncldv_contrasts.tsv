@@ -1,0 +1,10 @@
+set_id	run_id	test	reference	purpose
+PF00144_NCLDV	NCLDVvsPhage	NCLDV	Phage	giant-virus copies against phage copies of the same single-domain class
+PF00144_NCLDV	NCLDVvsBact	NCLDV	Bacterial	giant-virus copies against their bacterial single-domain background
+PF00144_NCLDV	PhageVsBact	Phage	Bacterial	phage copies against the same bacterial background (the comparison for the row above)
+PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV	Phage	giant-virus copies against phage copies of the same single-domain class
+PF00144_NCLDV_shallow	NCLDVvsBact	NCLDV	Bacterial	giant-virus copies against their bacterial single-domain background
+PF00144_NCLDV_shallow	PhageVsBact	Phage	Bacterial	phage copies against the same bacterial background (the comparison for the row above)
+PF00144_NCLDV_tiponly	NCLDVvsPhage	NCLDV	Phage	giant-virus copies against phage copies of the same single-domain class
+PF00144_NCLDV_tiponly	NCLDVvsBact	NCLDV	Bacterial	giant-virus copies against their bacterial single-domain background
+PF00144_NCLDV_tiponly	PhageVsBact	Phage	Bacterial	phage copies against the same bacterial background (the comparison for the row above)
