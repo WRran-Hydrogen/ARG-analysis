@@ -1,2 +1,4 @@
 set_id	run_id	analysis	test	reference	started	seconds	status
 PF00144_NCLDV_tiponly	NCLDVvsPhage	relax	NCLDV	Phage	2026-12-27T19:10:31+00:00	14153	ok
+PF00144_NCLDV_tiponly	NCLDVvsBact	relax	NCLDV	Bacterial	2026-12-27T22:32:15+00:00	19128	ok
+PF00144_NCLDV_tiponly	NCLDVvsPhage	cfel	NCLDV	Phage	2026-12-27T23:06:24+00:00	17149	ok

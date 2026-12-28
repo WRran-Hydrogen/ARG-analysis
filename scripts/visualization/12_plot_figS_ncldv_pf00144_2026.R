@@ -247,6 +247,42 @@ if (file.exists(REL)) {
   }
 }
 
+# ---- C (second plate)  where the sites that differ sit -------------------------------------------
+# The site-level companion to the RELAX panel: Contrast-FEL on the same two branch pools, every site
+# placed by its distance to the catalytic serine. Drawn only once script 64's Contrast-FEL has run.
+PK <- file.path(BASE, "results/reanalysis_2026/09_revision_panels_2026/Carrier_ContrastFEL_Pocket_2026.tsv")
+pF <- NULL
+if (exists("SET_E") && file.exists(PK)) {
+  pfd <- read_tsv(PK, show_col_types = FALSE) %>%
+    filter(set_id %in% names(SET_E), run_id %in% names(RUN_E))
+  if (nrow(pfd)) {
+    pfd <- pfd %>% mutate(row = paste0(RUN_E[run_id], "   \u00b7   ", SET_E[set_id]))
+    pfL <- pfd %>%
+      select(row, `< 10 Å of the serine` = pct_near_up, `≥ 10 Å` = pct_far_up) %>%
+      pivot_longer(-row, names_to = "zone", values_to = "pct")
+    pfT <- pfd %>% transmute(row, lab = sprintf("%d of %d near vs %d of %d far, OR %.2f, p = %.2f",
+                                                n_up_near, n_near, n_up_far, n_far, fisher_or, fisher_p))
+    fx <- max(2, ceiling(max(pfL$pct, na.rm = TRUE) * 1.25))
+    pF <- ggplot(pfL, aes(pct, row, fill = zone)) +
+      geom_col(position = position_dodge(width = 0.66), width = 0.58) +
+      geom_text(data = pfT, aes(x = fx * 1.08, y = row, label = lab), inherit.aes = FALSE,
+                hjust = 0, size = 1.85, colour = "grey25") +
+      scale_fill_manual(values = c("< 10 Å of the serine" = "#B2182B", "≥ 10 Å" = "#BBBBBB"),
+                        name = NULL) +
+      scale_x_continuous(limits = c(0, fx * 3.3), breaks = seq(0, fx, length.out = 3),
+                         expand = expansion(mult = c(0, 0)),
+                         labels = function(x) ifelse(x > fx, "", sprintf("%.1f%%", x))) +
+      coord_cartesian(clip = "off") +
+      labs(title = "C  Where the sites that differ between the two cohorts sit",
+           subtitle = paste("share of scored sites whose dN differs at q < 0.2, split by distance from the catalytic",
+                            "serine. The two zones differ at the same rate, so the extra constraint on the",
+                            "giant-virus copies is spread across the domain, not concentrated at the active site.",
+                            sep = "\n"),
+           x = "sites that differ", y = NULL) +
+      base_theme + theme(panel.grid.major.y = element_blank(), legend.position = "bottom")
+  }
+}
+
 # ---- output ---------------------------------------------------------------------------------------
 # Two figures, not one. With the selection panel added, a single plate ran to 246 mm, at the top of
 # what this paper's supplementary figures use (the tallest already in it is 254 mm), and the content
@@ -264,8 +300,14 @@ save2(fig1, "FigS_NCLDV_PF00144", 162)
 
 if (!is.null(pE)) {
   eh <- 0.42 + 0.14 * nlevels(ptE$row)
-  fig2 <- pD / pE + plot_layout(heights = c(0.95, eh))
-  save2(fig2, "FigS_NCLDV_Selection", round(52 + 48 * eh))
+  if (!is.null(pF)) {
+    fh <- 0.46 + 0.15 * length(unique(pfd$row))
+    fig2 <- pD / pE / pF + plot_layout(heights = c(0.95, eh, fh))
+    save2(fig2, "FigS_NCLDV_Selection", round(46 + 48 * (eh + fh)))
+  } else {
+    fig2 <- pD / pE + plot_layout(heights = c(0.95, eh))
+    save2(fig2, "FigS_NCLDV_Selection", round(52 + 48 * eh))
+  }
 } else {
   save2(pD, "FigS_NCLDV_Selection", 62)
   cat("note: no RELAX output yet, so the second plate holds the divergence panel only\n")

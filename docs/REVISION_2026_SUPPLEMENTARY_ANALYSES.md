@@ -429,9 +429,18 @@ may not have held the gene. The clade-rule version of the same test is kept as a
 | contrast | K | LRT | p | q | ω Test | ω Reference | branches |
 |---|---|---|---|---|---|---|---|
 | **giant virus vs phage, terminal branches** | **1.389** | 14.17 | **1.7e-4** | **3.3e-4** | **0.102** | 0.322 | 45 / 30 |
+| **giant virus vs bacterial, terminal branches** | **1.374** | 18.89 | **1.4e-5** | **1.4e-5** | **0.109** | 0.370 | 45 / 15 |
 | giant virus vs phage, shallow set † | 1.000 | −0.07 | 1.000 | 1.000 | 0.312 | 0.158 | 13 / 14 |
 
 † flat likelihood, K not interpretable — 27 tips is too little data for this fit.
+
+The second row is the one that makes the first hard to explain away. Against the **bacterial**
+domains of the same tree the answer is the same and slightly stronger: K = 1.374, p = 1.4e-5, with
+ω 0.109 against 0.370. All three pools here are terminal branches, so they are comparable to each
+other, and the giant-virus pool is the most constrained of the three by a factor of three. Whatever
+is holding these copies still is not a property of viruses in general — the phage copies are on the
+same tree and are three times less constrained — and not inherited slack from the bacterial source
+either.
 
 **K = 1.389: selection on the giant-virus copies is intensified, not relaxed, relative to the phage
 copies of the same domain class**, and their gene-wide ω is three times lower (0.102 against 0.322).
@@ -450,9 +459,21 @@ peptidoglycan, using it for something other than cell-wall chemistry.
 The ceiling on the claim is that the two pools are terminal branches of different length
 distributions on a deeply saturated tree (178 branches, 132.2 substitutions per site in total, which
 is the longest tree in any of these analyses), so the ω magnitudes are not quantitative. The
-direction and the LRT are what carry the argument. The site-level companion test, Contrast-FEL on
-the same two pools, is still running and will say whether the extra constraint sits in the pocket or
-across the whole domain.
+direction and the LRT are what carry the argument.
+
+**Where that extra constraint sits: Contrast-FEL on the same two pools.** Of 307 scored sites, 21 of
+them within 10 Å of the serine, twelve reach q < 0.2 — one in the pocket and eleven on the scaffold.
+As a rate that is 4.8% of pocket sites against 3.9% of scaffold sites, which is no difference at all
+(Fisher OR 1.25, p = 0.58). At the stricter threshold three sites survive, all on the scaffold. The
+differing sites sit a median 18.2 Å from the nucleophile against 19.5 Å for the rest, Mann–Whitney
+p = 0.66 — no spatial signal in either direction.
+
+So the two cohorts do differ site by site, unlike the carrier strata where nothing differed at all,
+and that is what one should expect of copies doing different jobs in different cells. But the
+difference is spread evenly across the whole domain rather than concentrated at the catalytic site.
+The reading is "the same enzyme in a different context", not "the same scaffold with a repurposed
+active site" — which is what the composition result already pointed to, now with the site-level test
+agreeing rather than merely failing to disagree.
 
 ---
 
@@ -503,7 +524,8 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
 3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **Contrast-FEL on the giant-virus pools**, already queued, which says whether the extra constraint
-   is at the pocket or spread across the domain. Worth seeing before the others.
-5. **The PF00905 assembly confound**, if the shallow-tier re-fit does not settle it: a contig-length
+4. **The PF00905 assembly confound**, if the shallow-tier re-fit does not settle it: a contig-length
    matched resample would.
+
+The Contrast-FEL companion to the giant-virus RELAX was on this list and has since run; its answer
+is in Section 3. It did not change the conclusion, it sharpened it.
