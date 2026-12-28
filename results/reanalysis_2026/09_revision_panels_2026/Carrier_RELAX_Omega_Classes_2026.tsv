@@ -38,3 +38,9 @@ PF00144_NCLDV_tiponly	NCLDVvsBact	NCLDV	Bacterial	3	0.18281	3.6446	5.9117
 PF00144_NCLDV_tiponly	PhageVsBact	Phage	Bacterial	1	0.40724	0.0098025	0.017552
 PF00144_NCLDV_tiponly	PhageVsBact	Phage	Bacterial	2	0.36732	0.21342	0.25925
 PF00144_NCLDV_tiponly	PhageVsBact	Phage	Bacterial	3	0.22544	3.2729	2.8189
+PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	Integrated	Free	1	0.74189	0.00067139	2.3116e-05
+PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	Integrated	Free	2	0.094367	0.30587	0.17714
+PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	Integrated	Free	3	0.16374	4.267	8.3304
+PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	Integrated	Free	1	0.57362	0.0023032	5.5159e-05
+PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	Integrated	Free	2	0.28178	0.11969	0.032475
+PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	Integrated	Free	3	0.1446	4.3494	10.733

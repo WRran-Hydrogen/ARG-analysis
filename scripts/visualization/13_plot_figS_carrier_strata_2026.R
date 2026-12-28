@@ -194,9 +194,17 @@ if (!is.null(rel) && any(rel$block == "carrier_strata" & rel$run_id == "IntVsFre
 
 # ---- D  RELAX K ----------------------------------------------------------------------------------
 pD <- NULL
-if (!is.null(rel) && any(rel$block == "carrier_strata")) {
-  kd <- rel %>% filter(block == "carrier_strata") %>%
-    mutate(base = sub("_shallow$", "", set_id), tier = ifelse(grepl("_shallow$", set_id), " (shallow)", ""),
+K_BLOCKS <- c("carrier_strata", "carrier_saturation")
+# the tier suffixes of a set id, in the order they should stack in the panel
+TIER_SUF <- c("", "shallow", "sat_broad", "sat_tight")
+TIER_LAB <- c("", " (shallow)", " (saturation, broad)", " (saturation, tight)")
+if (!is.null(rel) && any(rel$block %in% K_BLOCKS)) {
+  kd <- rel %>% filter(block %in% K_BLOCKS) %>%
+    mutate(suffix = ifelse(grepl("_(shallow|sat_tight|sat_broad)$", set_id),
+                           sub("^.*_(shallow|sat_tight|sat_broad)$", "\\1", set_id), ""),
+           base = sub("_(shallow|sat_tight|sat_broad)$", "", set_id),
+           tier = TIER_LAB[match(suffix, TIER_SUF)],
+           tier_rank = match(suffix, TIER_SUF) - 1L,
            row = paste0(SET_SHORT[base], tier, "   \u00b7   ", RUN_LAB[run_id]),
            # each p formatted on its own, or format.pval gives every row the digits the smallest needs
            lab = sprintf("K = %.3f, p = %s", K,
@@ -205,7 +213,7 @@ if (!is.null(rel) && any(rel$block == "carrier_strata")) {
                                   formatC(z, format = "f", digits = 3), character(1))),
            ok = !is.na(p) & p < 0.05) %>%
     filter(!is.na(SET_SHORT[base])) %>%
-    mutate(key = 100 * match(base, names(SET_SHORT)) + 10 * (tier != "") + match(run_id, names(RUN_LAB)))
+    mutate(key = 100 * match(base, names(SET_SHORT)) + 10 * tier_rank + match(run_id, names(RUN_LAB)))
   row_order <- kd %>% arrange(desc(key)) %>% pull(row) %>% unique()   # bottom of the panel first
   kd$row <- factor(kd$row, levels = row_order)   # both layers on the same levels, or they shift apart
   pubk <- if (!is.null(pub)) kd %>% filter(tier == "") %>% select(row, base) %>%
@@ -229,7 +237,9 @@ if (!is.null(rel) && any(rel$block == "carrier_strata")) {
     scale_y_discrete(limits = row_order) +
     coord_cartesian(clip = "off") +
     labs(title = "D  Selection intensity inside each stratum (RELAX K)",
-         subtitle = "K < 1 relaxed, K > 1 intensified, both relative to the run's own reference pool.\nOpen red diamond: the published pooled K of the same architecture set. Log axis.",
+         subtitle = paste0("K < 1 relaxed, K > 1 intensified, both relative to the run's own reference pool.\n",
+                           "Open red diamond: the published pooled K of the same architecture set. Log axis.\n",
+                           "Saturation tiers prune the viral contrast and keep the outgroup; the shallow tiers do the reverse."),
          x = "K  (log scale)", y = NULL) +
     base_theme + theme(panel.grid.major.y = element_blank(), legend.position = "bottom",
                        plot.margin = margin(2, 4, 2, 2)) +

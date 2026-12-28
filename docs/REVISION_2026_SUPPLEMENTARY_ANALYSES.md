@@ -106,6 +106,12 @@ The three sets come out very differently, and only one of the shallow tiers is w
 | PF00905 | 28 bact / 9 int / 29 free / 9 mixed | **2** / 9 / 29 / 9 | **nothing viral at all**; 26 of 28 outgroup tips |
 | PF00144 | 1 bact / 4 int / 18 free / 42 SBL-only | 0 / 4 / 18 / 41 | 2 of 65 tips — nothing |
 
+The PF00905 row is why a second rule was needed. Two replacement tiers were built for that set with
+the pruning inverted — outgroup kept whole, viral tips cut — and they do control saturation; they
+are reported with the PF00905 result below. The rule in `59_build_carrier_strata_selection_sets_2026.R`
+is left as published, and the new tiers are separate sets written by script 67, so nothing above is
+overwritten.
+
 Only the PF13354 tier is informative. The PF00905 tier has **identical viral content to its full
 set** — the same 9 integrated, 29 free and 9 mixed branches — and differs only in having its
 bacterial outgroup cut from 28 tips to 2. That is not a shallower version of the contrast; it is the
@@ -176,6 +182,8 @@ trust if a table here has drifted.
 | PF13354 Predicted β-lactamase, shallow | free vs bacterial | 1.004 † | 0.00 | 0.956 | 0.956 | 4 / 21 |
 | PF00905 Multidomain PBP | integrated vs free | **1.306** | 12.61 | **3.8e-4** | **1.9e-3** | 10 / 39 |
 | PF00905 Multidomain PBP, shallow ‡ | integrated vs free | 1.000 † | −0.10 | 1.000 | 1.000 | 10 / 39 |
+| PF00905 Multidomain PBP, broad saturation tier § | integrated vs free | **1.614** | 18.38 | **1.8e-5** | **3.6e-5** | 7 / 12 |
+| PF00905 Multidomain PBP, tight saturation tier § | integrated vs free | **1.461** | 7.54 | **6.0e-3** | **6.0e-3** | 5 / 5 |
 | PF00144 Tail-protein fusion | integrated vs free | 0.856 | 3.20 | 0.074 | 0.133 | 5 / 31 |
 
 † HyPhy reported its flat-likelihood warning for these fits, so the K is not interpretable; they are
@@ -190,6 +198,13 @@ the run on its own convergence check. This tier carries the same viral branches 
 differs only in having the bacterial outgroup cut from 28 tips to 2, which leaves the partitioned
 fit without an anchoring branch class; the collapse is a property of that pruning and says nothing
 about the full-set result. See the discussion under the PF00905 result.
+
+§ The two tiers that replace it, built the other way round: full bacterial outgroup kept, viral tips
+pruned to the least divergent subclade holding both strata, at two thresholds. Both fit cleanly, and
+both give a K above the full set's. They are nested subsets of the same alignment, so they are a
+sensitivity check on the full-set K and not an independent test of it. Their q values form their own
+Benjamini–Hochberg family, which is why adding them did not move any q above. See "Saturation,
+tested on tiers built the other way round".
 
 Read together with the omega table, this says three things.
 
@@ -209,7 +224,11 @@ one on a free particle, not less. That is the opposite of a decaying passenger g
 consistent with the PF00905 result already in the paper, where the viral PBPs look like genes being
 used rather than genes being lost. The caveat to state with it is panel F: integrated loci sit on
 longer, better-assembled contigs, so part of this contrast could be a difference in assembly
-quality rather than in biology.
+quality rather than in biology. Both of the checks that caveat invites have now been run and both
+leave the result standing: the pools do not differ in assembly quality and adjusting for contig
+length moves the contrast by 0.005 of a standard error, and two saturation tiers that prune the
+viral contrast rather than the outgroup give K = 1.614 and K = 1.461, both above the full set's
+1.306 and both significant.
 
 **The shallow tier of this set cannot check it, and the reason is a property of that tier rather
 than of the result.** Its fit collapses onto the null: K pinned at exactly 1.000000 with a
@@ -231,10 +250,37 @@ full-set result in either direction**, and no better starting point would have r
 
 It also means the shallow tier was never the clonality check. Clonality is already handled by
 construction: one nr85 representative per cluster, verified above, with no cluster contributing two
-branches to any pool. What remains unchecked for this set is **saturation**, the thing the shallow
-tier was built to probe, and that gap is narrower than it first appears — the PF13354 tier, which
-is a genuine saturation control, shows the K moving toward 1 as divergence drops, so saturation is
-a live concern in general, just untested here.
+branches to any pool.
+
+**Saturation, tested on tiers built the other way round.** The gap the degenerate tier left was
+filled by building two new tiers that prune the *contrast* instead of the anchor: all 28 bacterial
+tips kept, and the viral tips cut to the least divergent subclade that still holds both strata.
+Two thresholds were used so the answer does not rest on one arbitrary cut.
+
+| tier | tips (viral + bact) | tagged branches (int / free / mixed) | viral median distance | vs full set | K | LRT | p | q |
+|---|---|---|---|---|---|---|---|---|
+| full set | 75 (47 + 28) | 10 / 39 / 44 | 2.019 | — | **1.306** | 12.61 | 3.8e-4 | 1.9e-3 |
+| broad tier (≥ 6 int, ≥ 10 free) | 52 (24 + 28) | 7 / 12 / 28 | 1.743 | −13.7% | **1.614** | 18.38 | 1.8e-5 | 3.6e-5 |
+| tight tier (≥ 4 of each) | 37 (9 + 28) | 5 / 5 / 7 | 1.278 | −36.7% | **1.461** | 7.54 | 6.0e-3 | 6.0e-3 |
+
+Both tiers fit without degenerating — neither is flagged on the boundary, both keep the three ω
+classes distinct in both pools, and the Minimal-model identity ω_test = ω_reference^K reproduces
+every fitted class to three digits. The tight tier hit one negative LRT at the null-model stage and
+HyPhy refit it from a new starting point, which is its documented behaviour and the reason the
+reported K is 1.461 rather than the 1.90 of the first alternative-model fit; the refit converged
+cleanly and the degenerate shallow tier's six consecutive refits are not what happened here. The
+broad tier logged no convergence warning at all.
+
+**The direction is what matters, and it goes the wrong way for the artefact.** If saturation were
+manufacturing the full-set K, cutting divergence should walk K toward 1. It does the opposite: both
+tiers land *above* 1.306 and both stay significant, the tighter of the two on five branches a side.
+Three qualifications. These are nested subsets of the same alignment, so they are a sensitivity
+check and not a replication. The tight tier's K is poorly determined on 5 + 5 branches, so its
+value should be read as "still above 1", not as a point estimate. And the tiers are not monotone in
+divergence (1.614 at −13.7%, 1.461 at −36.7%), which is itself a reminder that the magnitudes here
+are not interpretable — only the sign is. What the tiers establish is the negative: **reducing
+saturation does not remove the PF00905 carrier difference**, which is the claim the full-set result
+needed and did not have.
 
 **The assembly confound, tested directly.** Panel F shows that across all viral SBL loci the
 integrated ones sit on longer, better-assembled contigs. That is a real difference and a real
@@ -353,12 +399,21 @@ Nothing in the published selection result depends on how the carrier replicates.
 The second question — whether the two strata differ from each other — has a more interesting answer
 than "no". They do not differ in the hydrolytic set, by any test we ran. They differ clearly in the
 multidomain PBP set, where the integrated branches are under *stronger* purifying selection than the
-free-particle branches (K = 1.306, q = 1.5e-3; ω 0.085 against 0.160), with the tail-fusion set
+free-particle branches (K = 1.306, q = 1.9e-3; ω 0.085 against 0.160), with the tail-fusion set
 leaning the same way without reaching significance. So wherever a carrier effect exists at all, it
 makes the endogenised copies *more* constrained, not less. That is the opposite of what a reviewer
 asking this question is usually testing for — the worry that the signal comes from prophage genes
-coasting under the host's selection — and it should be stated in those terms. The assembly confound
-of panel F is the honest limit on how hard that second claim can be pushed.
+coasting under the host's selection — and it should be stated in those terms.
+
+That second claim has since been pushed against the three things that could have manufactured it,
+and it survived all three. Clonality is removed by construction and was verified tip by tip.
+Assembly quality, the confound panel F declares, does not differ between the pools and moves the
+contrast by 0.005 of a standard error when adjusted for. Saturation, tested on two tiers that prune
+the viral contrast rather than the outgroup, gives K = 1.614 and K = 1.461 — both above the full
+set's 1.306, so cutting divergence strengthens the signal instead of dissolving it. What remains is
+not a confound but a sample size: ten integrated branches, one test, in a direction the prophage
+literature does not predict. That is the honest limit on how hard the claim can be pushed, and it
+is narrower than the panel-F caveat on its own suggested.
 
 Wherever that difference comes from, it is not the active site. Across all three sets, none of the
 74 scored pocket sites differs between the strata, and all six differing sites in the analysis lie
@@ -658,7 +713,11 @@ difference, in the multidomain PBPs, has the *endogenised* branches under strong
 selection than the free-particle ones, not weaker — and Contrast-FEL says that difference is not
 located in the catalytic pocket. The same direction appears, without significance, in the
 tail-fusion set. So the reviewer's implicit worry, that prophage copies are coasting, is not what
-the data show; if anything they are held tighter.
+the data show; if anything they are held tighter. This is also the claim that has been attacked
+hardest from our own side, and the attacks have moved it from soft to merely small: clonality is
+removed by construction, assembly quality does not differ between the pools, and two saturation
+tiers that prune the contrast instead of the outgroup both push K further above 1 rather than back
+toward it.
 
 **The giant-virus result is the only one that adds something new rather than defending something
 old.** It is also the only place in the dataset where two independent kinds of evidence — what the
@@ -669,14 +728,15 @@ natural centre of a new paragraph, and the thing most worth spending further ana
 ### What is still soft
 
 - **The PF00905 carrier difference is still the softest claim here, but less soft than it looked.**
-  It rests on one test, and its direction is opposite to Bobay, Touchon and Rocha (2014 PNAS). Two
+  It rests on one test, and its direction is opposite to Bobay, Touchon and Rocha (2014 PNAS). Three
   things that were on this list have come off it after being checked rather than assumed. Clonality:
   every pool holds one branch per nr85 cluster by construction, verified tip by tip. Assembly: the
   pools do not differ in contig length, ORF count or CheckV quality, and adjusting for contig length
   moves the pool contrast by 0.005 of a standard error, even though contig length does predict
-  branch length in this set. What stays untested is saturation, because this set's shallow tier is
-  degenerate — same viral branches, outgroup cut from 28 tips to 2 — rather than because the result
-  failed a check.
+  branch length in this set. Saturation: two tiers that prune the viral contrast instead of the
+  outgroup both fit cleanly and both give a K *above* the full set's, so cutting divergence does not
+  walk the signal toward 1. What is left is the thing none of those checks can fix — it is one test,
+  on 10 integrated branches against 39 free ones, in a direction the literature does not predict.
 - The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
@@ -694,17 +754,19 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
 3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **A saturation check for PF00905 that is not degenerate.** This is the one gap left on that
-   result. The existing shallow tier prunes the outgroup instead of the contrast, so it cannot
-   serve. A tier built the other way — keeping the full bacterial outgroup and pruning the viral
-   tips to the least divergent subclade that still holds both strata — would be a real test, and
-   would need the set-building rule in script 59 changed rather than any new data.
+4. **An independent PF00905 carrier contrast.** Saturation and assembly have both been answered
+   where they could be, and the remaining softness is not a confound but a sample: one test on 10
+   integrated branches. What would settle it is a second, non-nested set — the same contrast built
+   from loci held out of the published set, or from a newer IMG/VR release — rather than another
+   re-cut of the alignment already in hand.
 
-Three items have left this list, each after being checked rather than reasoned about. The
+Four items have left this list, each after being checked rather than reasoned about. The
 Contrast-FEL companion to the giant-virus RELAX has run; its answer is in Section 3, and it
 sharpened the conclusion rather than changing it. A cluster-aware resample for PF00905 was
 **withdrawn as unnecessary**: every pool already holds one branch per nr85 cluster, so it would
 return the set unchanged. A contig-length-matched resample was **superseded by a direct test**
 (script 66), which is strictly better: matching discards data to create balance that turns out to
 exist already, whereas the regression uses every branch and reports how far the estimate actually
-moves.
+moves. And the non-degenerate saturation check **has been run** (scripts 67 and 68): both tiers fit,
+both put K above the full set's, and the item above has been rewritten into what is actually left,
+which is a second sample rather than a second cut of this one.
