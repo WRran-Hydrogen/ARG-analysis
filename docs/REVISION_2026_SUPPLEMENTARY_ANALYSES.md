@@ -263,8 +263,11 @@ Two thresholds were used so the answer does not rest on one arbitrary cut.
 | broad tier (≥ 6 int, ≥ 10 free) | 52 (24 + 28) | 7 / 12 / 28 | 1.743 | −13.7% | **1.614** | 18.38 | 1.8e-5 | 3.6e-5 |
 | tight tier (≥ 4 of each) | 37 (9 + 28) | 5 / 5 / 7 | 1.278 | −36.7% | **1.461** | 7.54 | 6.0e-3 | 6.0e-3 |
 
-Both tiers fit without degenerating — neither is flagged on the boundary, both keep the three ω
-classes distinct in both pools, and the Minimal-model identity ω_test = ω_reference^K reproduces
+Both tiers fit without degenerating, and the reason is the thing the old tier threw away. RELAX
+pools every branch outside Test and Reference into a third, anchoring class; in the tight tier that
+class still holds 62 of the 72 branches (51 bacterial, 7 mixed-carrier, 4 spanning both), against
+the two tips the shallow tier left it. Neither tier is flagged on the boundary, both keep the three
+ω classes distinct in both pools, and the Minimal-model identity ω_test = ω_reference^K reproduces
 every fitted class to three digits. The tight tier hit one negative LRT at the null-model stage and
 HyPhy refit it from a new starting point, which is its documented behaviour and the reason the
 reported K is 1.461 rather than the 1.90 of the first alternative-model fit; the refit converged
