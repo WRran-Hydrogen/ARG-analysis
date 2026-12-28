@@ -140,13 +140,19 @@ block.
 | PF13354 Predicted β-lactamase, shallow | integrated vs bacterial | 0.955 | 0.36 | 0.548 | 0.560 | 10 / 21 |
 | PF13354 Predicted β-lactamase, shallow | free vs bacterial | 1.004 † | 0.00 | 0.956 | 0.956 | 4 / 21 |
 | PF00905 Multidomain PBP | integrated vs free | **1.306** | 12.61 | **3.8e-4** | **1.5e-3** | 10 / 39 |
-| PF00905 Multidomain PBP, shallow | integrated vs free | 1.000 † | −0.12 | 1.000 | 1.000 | 10 / 39 |
+| PF00905 Multidomain PBP, shallow ‡ | integrated vs free | 1.000 † | −0.10 | 1.000 | 1.000 | 10 / 39 |
 | PF00144 Tail-protein fusion | integrated vs free | 0.856 | 3.20 | 0.074 | 0.107 | 5 / 31 |
 
 † HyPhy reported its flat-likelihood warning for these fits, so the K is not interpretable; they are
-kept in the table only so the rows are not silently missing. In the two flagged fits K sits at
-exactly 1 and the likelihood-ratio statistic is zero or slightly negative, which means the
-alternative model never improved on the null — a failed optimisation rather than a result.
+kept in the table only so the rows are not silently missing. In the flagged fits K sits at exactly 1
+and the likelihood-ratio statistic is zero or slightly negative, which means the alternative model
+never improved on the null — a failed optimisation rather than a result.
+
+‡ Re-fitted from three optimiser starting points per the re-audit convention of Methods §4.6, with
+model settings unchanged. The re-fit reproduces the single-start outcome exactly (K = 1.000000 in
+both; LRT −0.103 against −0.125), and HyPhy restarted the alternative/null pair six times inside
+the run on its own convergence check. The failure is therefore a property of the data on this tier,
+not of the starting point: see the discussion under the PF00905 result.
 
 Read together with the omega table, this says three things.
 
@@ -166,13 +172,32 @@ one on a free particle, not less. That is the opposite of a decaying passenger g
 consistent with the PF00905 result already in the paper, where the viral PBPs look like genes being
 used rather than genes being lost. The caveat to state with it is panel F: integrated loci sit on
 longer, better-assembled contigs, so part of this contrast could be a difference in assembly
-quality rather than in biology. The shallow tier of this set was meant to settle that, and it has
-not: the fit collapsed onto the null, K pinned at exactly 1 with a negative likelihood-ratio
-statistic and HyPhy's flat-likelihood warning. That is a numerical failure, not evidence against the
-full-set result, and it is being re-fitted from three optimiser starting points following the
-re-audit convention of Methods §4.6; model settings are untouched. Until that returns, the
-Contrast-FEL result below is the only check on this finding that does not depend on the same
-optimisation, and the claim should be carried at the strength of one test.
+quality rather than in biology.
+
+**The shallow tier of this set was meant to settle that, and it cannot.** The fit collapses onto the
+null: K pinned at exactly 1.000000 with a *negative* likelihood-ratio statistic and HyPhy's
+flat-likelihood warning. Following the re-audit convention of Methods §4.6 it was re-fitted from
+three optimiser starting points, model settings untouched. The re-fit returns the same thing —
+K = 1.000000, LRT = −0.103 against −0.125 for the single-start run, p = 1 in both — and HyPhy's own
+log shows it detecting the convergence problem and restarting the alternative/null pair six times
+within the run. The two pools end with *identical* inferred rate-class distributions, and one class
+sits at ω ≈ 500 on 2.8% of sites, which is a boundary artefact rather than a rate.
+
+So this is not an optimiser accident that a better starting point would fix. With 49 tips split 10
+integrated against 39 free, the de-replicated tier has no power to separate the pools, and the
+honest statement is that **the clonality confound on the PF00905 stratum result is untested, not
+cleared**. The full-set K = 1.306 stands as reported, but it rests on one test whose branch pools
+contain redundant close relatives, and the de-replication check that would have addressed that
+cannot be run on this set.
+
+This is the softest claim in the three analyses and should be written as such. Two things compound
+it. Panel F shows the integrated loci sitting on longer, better-assembled contigs, so assembly
+quality is a live alternative explanation. And the direction runs opposite to Bobay, Touchon and
+Rocha (2014 PNAS), who found prophage genes under *higher* dN/dS — a reviewer who knows that paper
+will come straight here. The Contrast-FEL result below is the only check on the finding that does
+not depend on the same optimisation, and it is a near-empty negative, so it constrains the
+interpretation without corroborating the K. A contig-length-matched resample is the analysis that
+would actually settle it.
 
 *The tail-fusion set points the same way as the PBP set but does not reach significance.* K = 0.856,
 p = 0.074, with the integrated pool's omega at 0.021 against 0.112 for the free pool. The direction
@@ -546,8 +571,11 @@ natural centre of a new paragraph, and the thing most worth spending further ana
 
 ### What is still soft
 
-- The PF00905 carrier difference rests on one test. Integrated loci sit on longer, better-assembled
-  contigs (panel F), so assembly quality is not yet excluded; the shallow-tier re-fit is the check.
+- **The PF00905 carrier difference is the softest claim here.** It rests on one test; integrated
+  loci sit on longer, better-assembled contigs (panel F), so assembly quality is not excluded; the
+  shallow-tier check that would have addressed clonality *cannot be run* — the de-replicated tier
+  has no power and the fit collapses onto the null from any starting point. And the direction is
+  opposite to Bobay, Touchon and Rocha (2014 PNAS). Write it with all four of those attached.
 - The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
@@ -565,8 +593,14 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
 3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **The PF00905 assembly confound**, if the shallow-tier re-fit does not settle it: a contig-length
-   matched resample would.
+4. **The PF00905 confound, now the most load-bearing of these.** The shallow-tier re-fit has run and
+   does not settle it — it cannot, for lack of power. Two analyses could: a contig-length-matched
+   resample of the two pools, which addresses the assembly confound directly; or a cluster-aware
+   resample that draws one branch per nr85 cluster, which addresses clonality where the shallow tier
+   failed. Either is a contained piece of work on sets that already exist. Of everything on this
+   list, this is the one that defends a claim already written rather than adding a new one.
 
 The Contrast-FEL companion to the giant-virus RELAX was on this list and has since run; its answer
-is in Section 3. It did not change the conclusion, it sharpened it.
+is in Section 3. It did not change the conclusion, it sharpened it. The PF00905 shallow-tier re-fit
+has also run; its answer is that the question stays open, which is why item 4 above is now phrased
+as two concrete alternatives rather than a wait.

@@ -6,3 +6,4 @@ PF13354_Hydrolytic_Carrier	IntVsFree	cfel	Integrated	Free	2026-12-27T20:02:50+00
 PF00905_CompletePBP_Carrier	IntVsFree	cfel	Integrated	Free	2026-12-27T20:45:23+00:00	6382	ok
 PF00144_VirionFusion_Carrier	IntVsFree	cfel	Integrated	Free	2026-12-27T22:09:14+00:00	8950	ok
 PF13354_Hydrolytic_Carrier_shallow	IntVsFree	cfel	Integrated	Free	2026-12-28T07:08:41+00:00	1938	ok
+PF00905_CompletePBP_Carrier_shallow	IntVsFree	relax	Integrated	Free	2026-12-28T03:52:57+00:00	21153	ok

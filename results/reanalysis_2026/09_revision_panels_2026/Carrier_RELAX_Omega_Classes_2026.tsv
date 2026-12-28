@@ -20,6 +20,9 @@ PF13354_Hydrolytic_Carrier_shallow	IntVsBact	Integrated	Bacterial	3	0.042355	4.0
 PF13354_Hydrolytic_Carrier_shallow	FreeVsBact	Free	Bacterial	1	0.36346	0	0
 PF13354_Hydrolytic_Carrier_shallow	FreeVsBact	Free	Bacterial	2	0.5849	0.069713	0.068939
 PF13354_Hydrolytic_Carrier_shallow	FreeVsBact	Free	Bacterial	3	0.051643	2.9039	2.9169
+PF00905_CompletePBP_Carrier_shallow	IntVsFree	Integrated	Free	1	0.64283	0.00020006	0.00020006
+PF00905_CompletePBP_Carrier_shallow	IntVsFree	Integrated	Free	2	0.32964	0.0082673	0.0082673
+PF00905_CompletePBP_Carrier_shallow	IntVsFree	Integrated	Free	3	0.02753	494.26	494.26
 PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV	Phage	1	0.35121	0.00039396	0.00039396
 PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV	Phage	2	0.53283	0.01239	0.01239
 PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV	Phage	3	0.11595	1	1
