@@ -1,0 +1,4 @@
+set_id	display	n	coef_unadjusted	se_unadjusted	p_unadjusted	coef_adjusted	se_adjusted	p_adjusted	coef_log10_contig	p_log10_contig	pct_change_in_estimate	change_in_standard_errors
+PF00905_CompletePBP_Carrier	Multidomain PBP	38	0.085804	0.0785707	0.282061	0.0854349	0.0743228	0.25814	-0.145573	0.02832	-0.430147	-0.00469747
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	17	0.00204929	0.165935	0.990309	0.0488335	0.172205	0.780885	-0.219971	0.3303	2282.95	0.281943
+PF00144_VirionFusion_Carrier	Tail-protein fusion	22	1.87759	0.329003	1.38532e-05	1.86926	0.348651	3.56951e-05	0.0448382	0.925222	-0.443702	-0.0253216

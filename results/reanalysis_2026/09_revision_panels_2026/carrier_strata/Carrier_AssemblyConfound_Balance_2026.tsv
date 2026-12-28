@@ -1,0 +1,13 @@
+set_id	display	metric	test	n_integrated	n_free	median_integrated	median_free	statistic	p
+PF00905_CompletePBP_Carrier	Multidomain PBP	contig length (bp)	Mann-Whitney	9	29	92831	56212		0.890762
+PF00905_CompletePBP_Carrier	Multidomain PBP	ORFs on contig	Mann-Whitney	9	29	102	71		0.972608
+PF00905_CompletePBP_Carrier	Multidomain PBP	CheckV viral genes	Mann-Whitney	9	29	5	2		0.0741103
+PF00905_CompletePBP_Carrier	Multidomain PBP	CheckV High/Complete share	Fisher exact	9	29	0.111111	0.241379	0.392857	0.650317
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	contig length (bp)	Mann-Whitney	11	6	37623	20129.5		0.404331
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	ORFs on contig	Mann-Whitney	11	6	45	21		0.33939
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	CheckV viral genes	Mann-Whitney	11	6	17	2		0.267454
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	CheckV High/Complete share	Fisher exact	11	6	0.363636	0.5	0.571429	0.643665
+PF00144_VirionFusion_Carrier	Tail-protein fusion	contig length (bp)	Mann-Whitney	4	18	78557	62645		0.0806562
+PF00144_VirionFusion_Carrier	Tail-protein fusion	ORFs on contig	Mann-Whitney	4	18	132	106		0.0967359
+PF00144_VirionFusion_Carrier	Tail-protein fusion	CheckV viral genes	Mann-Whitney	4	18	58	86		0.831331
+PF00144_VirionFusion_Carrier	Tail-protein fusion	CheckV High/Complete share	Fisher exact	4	18	1	0.888889	inf	1

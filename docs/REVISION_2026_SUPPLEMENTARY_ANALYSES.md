@@ -16,6 +16,7 @@ Scripts, in the order they run:
 | 63 | `local_analysis/63_build_ncldv_selection_sets_2026.R` | the giant-virus selection sets |
 | 64 | `local_analysis/64_run_ncldv_hyphy_2026.sh` | RELAX and Contrast-FEL on those sets |
 | 65 | `local_analysis/65_summarize_carrier_strata_hyphy_2026.R` | one summary table for 60 and 64 |
+| 66 | `local_analysis/66_test_assembly_confound_carrier_2026.py` | whether assembly quality explains the carrier-stratum results |
 | 11 | `visualization/11_plot_figS_export_signal_2026.R` | `FigS_Export_Signal` |
 | 12 | `visualization/12_plot_figS_ncldv_pf00144_2026.R` | `FigS_NCLDV_PF00144` and `FigS_NCLDV_Selection` |
 | 13 | `visualization/13_plot_figS_carrier_strata_2026.R` | `FigS_Carrier_Strata` |
@@ -226,15 +227,54 @@ tier was built to probe, and that gap is narrower than it first appears — the 
 is a genuine saturation control, shows the K moving toward 1 as divergence drops, so saturation is
 a live concern in general, just untested here.
 
-This is still the softest claim in the three analyses and should be written as such, but for two
-reasons rather than four. Panel F shows the integrated loci sitting on longer, better-assembled
-contigs, so **assembly quality is a live alternative explanation**, and it is the one that a
-reviewer can act on. And the direction runs opposite to Bobay, Touchon and Rocha (2014 PNAS), who
-found prophage genes under *higher* dN/dS — a reviewer who knows that paper will come straight
-here. The Contrast-FEL result below is the only check that does not depend on the same
-optimisation, and it is a near-empty negative, so it constrains the interpretation without
-corroborating the K. A contig-length-matched resample is the analysis that would actually settle
-the remaining confound.
+**The assembly confound, tested directly.** Panel F shows that across all viral SBL loci the
+integrated ones sit on longer, better-assembled contigs. That is a real difference and a real
+candidate explanation, because a poorly assembled contig can carry frameshifts and wrong gene
+boundaries that read as nonsynonymous substitutions, inflating dN and so ω. If the free pool were
+the worse-assembled one, its higher ω would follow from assembly rather than from biology.
+
+To create a spurious result a confound has to do two things: act on the outcome, and differ between
+the groups. Script 66 tests those separately, on the branch pools that carry the test rather than on
+all loci.
+
+*It does not differ between the pools.* On the 9 integrated and 29 free tips of this set, contig
+length is 92.8 kb against 56.2 kb at the median with Mann–Whitney p = 0.89, ORF count 102 against 71
+with p = 0.97, and CheckV High/Complete 1 of 9 (11%) against 7 of 29 (24%) with Fisher p = 0.65.
+Panel F's difference does not transfer to these 38 nr85 representatives. On the one metric with a
+nominal gap — CheckV quality — the **free** pool is the better-assembled one, which is the wrong
+direction to explain a higher free ω.
+
+*It does act on the outcome, so the test is not vacuous.* Within this set, contig length predicts a
+tip's terminal branch length under the same MG94 fit RELAX used: Spearman ρ = −0.422, p = 0.003,
+with the same sign inside each pool separately (−0.58 integrated, −0.34 free). Sequences on shorter
+contigs do carry longer terminal branches, exactly as the assembly-error mechanism predicts. The
+other two sets show no such relationship (PF13354 ρ = −0.18, p = 0.43; PF00144 ρ = +0.03, p = 0.80),
+so this is the one set where the mechanism is demonstrably live — which is also the set whose result
+needs defending.
+
+*And adjusting for it does not move the estimate.* Regressing terminal branch length on pool
+membership gives an integrated-versus-free coefficient of +0.0858 (p = 0.28); adding log₁₀ contig
+length as a covariate gives +0.0854 (p = 0.26). The estimate shifts by **0.005 of its own standard
+error**. Contig length is a strong predictor in that model (p = 0.028) and still leaves the pool
+contrast exactly where it was. A confounder that acts on the outcome but leaves the comparison
+unmoved is not confounding this comparison. The pools' terminal branch lengths do not differ to
+begin with (0.435 against 0.469, Mann–Whitney p = 0.45).
+
+Three limits on that, stated rather than buried. Terminal branch length is a proxy for the
+mechanism, not ω itself — RELAX reports ω per branch set, so a per-branch ω cannot be recovered
+from its output, and the proxy is chosen because assembly error adds substitutions and so lengthens
+branches. The pools contain internal branches with no contig of their own, so the mechanism and
+adjustment tests cover terminal branches only (9 of the 10 integrated branches, 29 of the 39 free).
+And with 9 integrated tips the balance tests have little power, so "no significant difference" is
+not "no difference" — the adjustment result, which does not depend on the balance tests passing, is
+the one carrying the argument.
+
+So of the reasons to hold this claim loosely, the assembly confound is answered and what remains is
+narrower: it is a single test, and its direction runs opposite to Bobay, Touchon and Rocha (2014
+PNAS), who found prophage genes under *higher* dN/dS — a reviewer who knows that paper will come
+straight here, and should be met with the test above rather than with a hedge. The Contrast-FEL
+result below is the only check that does not depend on the same optimisation, and it is a
+near-empty negative, so it constrains the interpretation without corroborating the K.
 
 *The tail-fusion set points the same way as the PBP set but does not reach significance.* K = 0.856,
 p = 0.074, with the integrated pool's omega at 0.021 against 0.112 for the free pool. The direction
@@ -608,12 +648,15 @@ natural centre of a new paragraph, and the thing most worth spending further ana
 
 ### What is still soft
 
-- **The PF00905 carrier difference is the softest claim here.** It rests on one test; integrated
-  loci sit on longer, better-assembled contigs (panel F), so assembly quality is not excluded; and
-  the direction is opposite to Bobay, Touchon and Rocha (2014 PNAS). Clonality is *not* on this
-  list: every pool holds one branch per nr85 cluster by construction, verified. Saturation is
-  untested for this set, because its shallow tier is degenerate — same viral branches, outgroup cut
-  from 28 tips to 2 — rather than because the result failed a check.
+- **The PF00905 carrier difference is still the softest claim here, but less soft than it looked.**
+  It rests on one test, and its direction is opposite to Bobay, Touchon and Rocha (2014 PNAS). Two
+  things that were on this list have come off it after being checked rather than assumed. Clonality:
+  every pool holds one branch per nr85 cluster by construction, verified tip by tip. Assembly: the
+  pools do not differ in contig length, ORF count or CheckV quality, and adjusting for contig length
+  moves the pool contrast by 0.005 of a standard error, even though contig length does predict
+  branch length in this set. What stays untested is saturation, because this set's shallow tier is
+  degenerate — same viral branches, outgroup cut from 28 tips to 2 — rather than because the result
+  failed a check.
 - The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
@@ -631,14 +674,17 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
 3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **The PF00905 assembly confound, now the most load-bearing of these.** Integrated loci sit on
-   longer, better-assembled contigs, and that is the one alternative explanation of K = 1.306 still
-   standing. A contig-length-matched resample of the two pools would address it directly, on sets
-   that already exist. Of everything on this list, this is the one that defends a claim already
-   written rather than adding a new one.
+4. **A saturation check for PF00905 that is not degenerate.** This is the one gap left on that
+   result. The existing shallow tier prunes the outgroup instead of the contrast, so it cannot
+   serve. A tier built the other way — keeping the full bacterial outgroup and pruning the viral
+   tips to the least divergent subclade that still holds both strata — would be a real test, and
+   would need the set-building rule in script 59 changed rather than any new data.
 
-Two items have left this list. The Contrast-FEL companion to the giant-virus RELAX has run; its
-answer is in Section 3, and it sharpened the conclusion rather than changing it. A cluster-aware
-resample for PF00905 was listed here and has been **withdrawn as unnecessary**: checking the sets
-rather than assuming showed every pool already holds one branch per nr85 cluster, so such a
-resample would return the set unchanged.
+Three items have left this list, each after being checked rather than reasoned about. The
+Contrast-FEL companion to the giant-virus RELAX has run; its answer is in Section 3, and it
+sharpened the conclusion rather than changing it. A cluster-aware resample for PF00905 was
+**withdrawn as unnecessary**: every pool already holds one branch per nr85 cluster, so it would
+return the set unchanged. A contig-length-matched resample was **superseded by a direct test**
+(script 66), which is strictly better: matching discards data to create balance that turns out to
+exist already, whereas the regression uses every branch and reports how far the estimate actually
+moves.

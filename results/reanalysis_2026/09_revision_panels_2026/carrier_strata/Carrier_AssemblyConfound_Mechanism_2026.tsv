@@ -1,0 +1,12 @@
+set_id	display	pool	n	spearman_rho	p
+PF00905_CompletePBP_Carrier	Multidomain PBP	all viral tips	47	-0.422294	0.00310824
+PF00905_CompletePBP_Carrier	Multidomain PBP	Integrated	9	-0.583333	0.0991858
+PF00905_CompletePBP_Carrier	Multidomain PBP	Free	29	-0.340887	0.0703546
+PF00905_CompletePBP_Carrier	Multidomain PBP	MixedCarrier	9	-0.233333	0.545699
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	all viral tips	21	-0.181228	0.431762
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	Integrated	11	0.145455	0.669579
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	Free	6	-0.657143	0.156175
+PF13354_Hydrolytic_Carrier	Predicted beta-lactamase	MixedCarrier	4	0	1
+PF00144_VirionFusion_Carrier	Tail-protein fusion	all viral tips	64	0.0325549	0.798434
+PF00144_VirionFusion_Carrier	Tail-protein fusion	Integrated	4	0.4	0.6
+PF00144_VirionFusion_Carrier	Tail-protein fusion	Free	18	0.0175439	0.944915
