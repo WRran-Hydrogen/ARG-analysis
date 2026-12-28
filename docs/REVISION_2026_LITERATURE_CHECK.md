@@ -25,14 +25,21 @@ chemistry — a zinc centre against a serine nucleophile — that share a name a
   superfamily with both beta-lactamase and ribonuclease activity is linked with translation in giant
   viruses" (*abstract*). A Tupanvirus deep-ocean gene whose product has an MBL fold with RNase and
   promiscuous β-lactamase activity, inhibited by sulbactam. MBL fold, not ours.
-- A β-lactamase gene reported in 21 NCLDV genomes, and dihydrofolate reductase or β-lactamase genes
-  in eight permafrost NCLDV genomes (*secondary*, via Yi et al. 2024's background). Family not
-  resolved by this check; worth pinning down before writing, because if any of those are serine-fold
-  they are the nearest prior art we have.
+- A β-lactamase gene reported in 21 NCLDV genomes (*secondary*, via Yi et al. 2024's background).
+  **Resolved on a second pass: these 21 are the same work.** They are the phylogenetic cluster of
+  the Tupanvirus MBL-fold gene, not an independent finding, and one of those clusters sits close to
+  two genes of *Acanthamoeba castellanii*, the amoebal host — which the authors read as transfer
+  between giant virus and host. Metallo fold throughout. Not prior art for us.
+- Dihydrofolate reductase or β-lactamase genes in eight permafrost NCLDV genomes (*secondary*, via
+  Yi et al. 2024, which cites a separate study this check could not identify). An annotation-level
+  observation with no family assignment and no fold evidence — exactly the category Barth's critique
+  is about. It cannot be ruled out as serine-fold, but nothing supports it either, and it is not a
+  characterised finding to be scooped by.
 
 **No search in this check returned a report of a serine β-lactamase, penicillin-binding protein or
 DD-transpeptidase homologue in Nucleocytoviricota.** A targeted search for exactly that came back
-empty. Our 94 PF00144 giant-virus lineages appear to be unreported.
+empty, and the two reports that looked as though they might be exceptions both resolve to the
+metallo fold or to a bare annotation. Our 94 PF00144 giant-virus lineages appear to be unreported.
 
 This is the sentence the giant-virus section should open with, because a reader who knows the
 Tupanvirus work will otherwise assume we are repeating it.
@@ -160,6 +167,7 @@ first" anywhere on the strength of this document.** "We are not aware of" is the
 - [Vasquez et al. 2026, Nat Microbiol — Genomic catalogue of giant viruses](https://www.nature.com/articles/s41564-026-02435-y) ([PMC copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13524828/))
 - [Enault et al. 2017, ISME J — Phages rarely encode antibiotic resistance genes](https://academic.oup.com/ismej/article/11/1/237/7537929)
 - [Bobay, Touchon and Rocha 2014, PNAS — Pervasive domestication of defective prophages](https://www.pnas.org/doi/pdf/10.1073/pnas.1405336111)
+- [Past and present giant virus diversity through permafrost metagenomics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9546926/)
 - [Roseophage vB_DshP-R7L, BMC Genomics 2025 — AMG dN/dS below 1](https://link.springer.com/article/10.1186/s12864-025-11463-7)
 - [Alpha and Omega classification of the β-lactamase/transpeptidase-like superfamily](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12073871/)
 - [V- and VL-scores, Nat Commun 2026](https://www.nature.com/articles/s41467-026-72028-0)
