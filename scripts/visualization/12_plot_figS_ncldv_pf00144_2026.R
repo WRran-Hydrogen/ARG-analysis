@@ -256,27 +256,36 @@ if (exists("SET_E") && file.exists(PK)) {
   pfd <- read_tsv(PK, show_col_types = FALSE) %>%
     filter(set_id %in% names(SET_E), run_id %in% names(RUN_E))
   if (nrow(pfd)) {
-    pfd <- pfd %>% mutate(row = paste0(RUN_E[run_id], "   \u00b7   ", SET_E[set_id]))
+    pfd <- pfd %>%
+      mutate(row = paste0(RUN_E[run_id], "   \u00b7   ", SET_E[set_id]),
+             key = 10 * match(set_id, names(SET_E)) + match(run_id, names(RUN_E)))
+    ford <- pfd %>% arrange(desc(key)) %>% pull(row) %>% unique()
+    pfd$row <- factor(pfd$row, levels = ford)
     pfL <- pfd %>%
       select(row, `< 10 Å of the serine` = pct_near_up, `≥ 10 Å` = pct_far_up) %>%
       pivot_longer(-row, names_to = "zone", values_to = "pct")
-    pfT <- pfd %>% transmute(row, lab = sprintf("%d of %d near vs %d of %d far, OR %.2f, p = %.2f",
-                                                n_up_near, n_near, n_up_far, n_far, fisher_or, fisher_p))
+    pfT <- pfd %>% transmute(row, lab = sprintf("%d of %d in pocket vs %d of %d on scaffold   \u00b7   OR %.2f, p = %.2f   \u00b7   median %s",
+                                                n_up_near, n_near, n_up_far, n_far, fisher_or, fisher_p,
+                                                ifelse(is.na(median_dist_up), "\u2014",
+                                                       sprintf("%.1f vs %.1f \u00c5, MW p = %.3f",
+                                                               median_dist_up, median_dist_rest, mw_p))))
     fx <- max(2, ceiling(max(pfL$pct, na.rm = TRUE) * 1.25))
     pF <- ggplot(pfL, aes(pct, row, fill = zone)) +
       geom_col(position = position_dodge(width = 0.66), width = 0.58) +
-      geom_text(data = pfT, aes(x = fx * 1.08, y = row, label = lab), inherit.aes = FALSE,
+      geom_text(data = pfT, aes(x = fx * 1.10, y = row, label = lab), inherit.aes = FALSE,
                 hjust = 0, size = 1.85, colour = "grey25") +
       scale_fill_manual(values = c("< 10 Å of the serine" = "#B2182B", "≥ 10 Å" = "#BBBBBB"),
                         name = NULL) +
-      scale_x_continuous(limits = c(0, fx * 3.3), breaks = seq(0, fx, length.out = 3),
+      scale_y_discrete(limits = ford) +
+      scale_x_continuous(limits = c(0, fx * 4.6), breaks = seq(0, fx, length.out = 3),
                          expand = expansion(mult = c(0, 0)),
                          labels = function(x) ifelse(x > fx, "", sprintf("%.1f%%", x))) +
       coord_cartesian(clip = "off") +
-      labs(title = "C  Where the sites that differ between the two cohorts sit",
-           subtitle = paste("share of scored sites whose dN differs at q < 0.2, split by distance from the catalytic",
-                            "serine. The two zones differ at the same rate, so the extra constraint on the",
-                            "giant-virus copies is spread across the domain, not concentrated at the active site.",
+      labs(title = "C  Where the sites that differ between each pair of cohorts sit",
+           subtitle = paste("share of scored sites whose dN differs at q < 0.2, split by distance from the catalytic serine.",
+                            "Each run scores 307 sites, 21 of them in the pocket. Against the bacterial domains not one",
+                            "differing site falls in the pocket, and the differing sites sit further out than the rest:",
+                            "where the giant-virus copies have diverged, they have diverged away from the active site.",
                             sep = "\n"),
            x = "sites that differ", y = NULL) +
       base_theme + theme(panel.grid.major.y = element_blank(), legend.position = "bottom")

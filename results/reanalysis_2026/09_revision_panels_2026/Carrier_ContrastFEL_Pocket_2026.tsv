@@ -2,4 +2,7 @@ set_id	run_id	n_sites_scored	n_up	n_up_near	n_up_far	n_near	n_far	pct_near_up	pc
 PF00144_VirionFusion_Carrier	IntVsFree	310	5	0	5	21	289	0	1.73	0	1	0	0	0	0	1	14.66	19.45	0.115
 PF00905_CompletePBP_Carrier	IntVsFree	243	1	0	1	26	217	0	0.461	0	1	1	0	1	0	1	19.77	18.61	
 PF13354_Hydrolytic_Carrier	IntVsFree	249	0	0	0	27	222	0	0	0	1	0	0	0	0	1		17.68	
+PF13354_Hydrolytic_Carrier_shallow	IntVsFree	249	0	0	0	27	222	0	0	0	1	0	0	0	0	1		17.68	
+PF00144_NCLDV_tiponly	NCLDVvsBact	307	8	0	8	21	286	0	2.8	0	1	1	0	1	0	1	22.2	19.19	0.0367
 PF00144_NCLDV_tiponly	NCLDVvsPhage	307	12	1	11	21	286	4.76	3.85	1.25	0.58	3	0	3	0	1	18.16	19.45	0.66
+PF00144_NCLDV_tiponly	PhageVsBact	307	5	1	4	21	286	4.76	1.4	3.5	0.3	2	1	1	13.9	0.132	21.82	19.33	0.401

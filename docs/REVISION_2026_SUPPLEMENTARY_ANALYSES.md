@@ -191,6 +191,11 @@ whose dN differs between prophage-borne and free-particle lineages. Taken with t
 the two strata of the hydrolytic set are not under measurably different selection at any scale we
 can resolve — not gene-wide, not at the active site, not on the scaffold.
 
+The shallow-tier version of that run, which drops the clonal depth that the sequence-level labels
+inflate, scores the same 249 sites and also returns **zero** differing sites. The negative is
+therefore not an artefact of mixing redundant close relatives into both pools: it holds on the
+de-replicated tier as well.
+
 For PF00905 — the one set where RELAX did find a stratum difference — the answer is nearly as empty,
 and it is informative that it is. Of 243 scored sites, 26 of them within 10 Å of the serine, exactly
 **one** site reaches q < 0.2, and that site is 19.8 Å from the nucleophile, out on the scaffold. Not
@@ -471,19 +476,45 @@ distributions on a deeply saturated tree (178 branches, 132.2 substitutions per 
 is the longest tree in any of these analyses), so the ω magnitudes are not quantitative. The
 direction and the LRT are what carry the argument.
 
-**Where that extra constraint sits: Contrast-FEL on the same two pools.** Of 307 scored sites, 21 of
-them within 10 Å of the serine, twelve reach q < 0.2 — one in the pocket and eleven on the scaffold.
-As a rate that is 4.8% of pocket sites against 3.9% of scaffold sites, which is no difference at all
-(Fisher OR 1.25, p = 0.58). At the stricter threshold three sites survive, all on the scaffold. The
-differing sites sit a median 18.2 Å from the nucleophile against 19.5 Å for the rest, Mann–Whitney
-p = 0.66 — no spatial signal in either direction.
+**Where those differences sit: Contrast-FEL on all three pairs.** The same three terminal-branch
+contrasts, now site by site. Each run scores 307 sites, 21 of them within 10 Å of the catalytic
+serine.
+
+| contrast | sites differing at q < 0.2 | in pocket | on scaffold | Fisher OR | p | median distance, differing vs rest | MW p |
+|---|---|---|---|---|---|---|---|
+| giant virus vs phage | 12 | 1 of 21 | 11 of 286 | 1.25 | 0.58 | 18.2 Å vs 19.4 Å | 0.66 |
+| giant virus vs bacterial | 8 | **0 of 21** | 8 of 286 | 0 | 1 | **22.2 Å vs 19.2 Å** | **0.037** |
+| phage vs bacterial *(control)* | 5 | 1 of 21 | 4 of 286 | 3.5 | 0.30 | 21.8 Å vs 19.3 Å | 0.40 |
+
+Two things to read off it.
+
+*The number of differing sites tracks the RELAX result.* Twelve sites separate giant virus from
+phage, eight separate giant virus from bacterial, five separate phage from bacterial. The
+phage–bacterial pair is the least differentiated at the site level just as it was indistinguishable
+gene-wide, which is the internal consistency one wants from two tests of different kinds on the same
+partition.
+
+*The catalytic pocket is the part that does not differ.* Against the bacterial domains, **none** of
+the eight differing sites falls within 10 Å of the serine, and the differing sites sit a median
+22.2 Å out against 19.2 Å for the rest — significantly further (Mann–Whitney p = 0.037). Where the
+giant-virus copies have diverged from their bacterial relatives, they have diverged *away from* the
+active site. The giant-virus and phage copies differ from each other more evenly, with one pocket
+site among twelve, which is the same rate as the scaffold (4.8% against 3.9%) and no spatial trend
+(p = 0.66).
+
+Honesty about that p = 0.037: it is one Mann–Whitney among the three in the table, and across the
+three it would not survive a Benjamini–Hochberg correction (adjusted p ≈ 0.11). We do not lean on it
+alone. It matters because it points the same way as evidence collected independently — the retained
+catalytic serine, the retained SxxK/SDN/KTG motifs, the bare cytoplasmic architecture — and because
+the direction is the informative one. A domain being repurposed as a non-catalytic scaffold would
+show the opposite: divergence concentrated at the pocket, where the constraint had been lifted.
 
 So the two cohorts do differ site by site, unlike the carrier strata where nothing differed at all,
 and that is what one should expect of copies doing different jobs in different cells. But the
-difference is spread evenly across the whole domain rather than concentrated at the catalytic site.
-The reading is "the same enzyme in a different context", not "the same scaffold with a repurposed
-active site" — which is what the composition result already pointed to, now with the site-level test
-agreeing rather than merely failing to disagree.
+differences avoid the catalytic site rather than centring on it. The reading is "the same enzyme in
+a different context", not "the same scaffold with a repurposed active site" — which is what the
+composition result already pointed to, now with the site-level test agreeing rather than merely
+failing to disagree.
 
 ---
 
