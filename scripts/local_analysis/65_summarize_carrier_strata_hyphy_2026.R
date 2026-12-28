@@ -25,7 +25,7 @@
 #                                        Fisher on (< 10 A of the serine) x (dN shifted up at q < 0.2), the
 #                                        same at q < 0.05, and Mann-Whitney on the distances.
 #
-# Inputs : results/reanalysis_2026/09_revision_panels_2026/{carrier_strata,ncldv_pf00144}/
+# Inputs : results/reanalysis_2026/09_revision_panels_2026/{carrier_strata,ncldv_pf00144,carrier_saturation}/
 #            carrier_strata_sets.tsv | ncldv_selection_sets.tsv, *_contrasts.tsv,
 #            sets/<set_id>/{relax_<run>.json, contrast_fel_<run>.json, col_map.tsv}
 #          results/reanalysis_2026/06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv
@@ -47,7 +47,11 @@ jobs <- rbindlist(list(
   if (file.exists(file.path(REV, "ncldv_pf00144/ncldv_contrasts.tsv")))
     merge(fread(file.path(REV, "ncldv_pf00144/ncldv_contrasts.tsv")),
           fread(file.path(REV, "ncldv_pf00144/ncldv_selection_sets.tsv"))[, .(set_id, family, n_seqs, n_codons, set_dir)],
-          by = "set_id", sort = FALSE, allow.cartesian = TRUE)[, block := "ncldv"]), fill = TRUE)
+          by = "set_id", sort = FALSE, allow.cartesian = TRUE)[, block := "ncldv"],
+  if (file.exists(file.path(REV, "carrier_saturation/saturation_contrasts.tsv")))
+    merge(fread(file.path(REV, "carrier_saturation/saturation_contrasts.tsv")),
+          fread(file.path(REV, "carrier_saturation/Saturation_Sets_2026.tsv"))[, .(set_id, family, n_seqs, n_codons, set_dir)],
+          by = "set_id", sort = FALSE)[, block := "carrier_saturation"]), fill = TRUE)
 
 read_json_safe <- function(f) if (file.exists(f) && file.size(f) > 0) tryCatch(fromJSON(f, simplifyVector = FALSE), error = function(e) NULL) else NULL
 rate_dist <- function(rd) {
@@ -106,7 +110,8 @@ for (i in seq_len(nrow(jobs))) {
 if (length(relax_rows)) {
   rel <- rbindlist(relax_rows, fill = TRUE)
   # BH within each question: the Integrated-vs-Free runs are one family of tests, each stratum-against-its-own
-  # -reference run another, and the NCLDV runs a third.
+  # -reference run another, and the NCLDV runs a third. Grouping by block as well as run_id is what keeps the
+  # saturation tiers from changing the q values already reported for the carrier and NCLDV blocks.
   rel[, q_BH := p.adjust(p, "BH"), by = .(block, run_id)]
   rel[, direction := fifelse(K > 1, "intensified", "relaxed")]
   num <- names(rel)[vapply(rel, is.double, TRUE)]

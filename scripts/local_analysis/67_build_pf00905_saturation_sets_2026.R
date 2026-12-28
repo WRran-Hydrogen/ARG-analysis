@@ -151,6 +151,12 @@ for (tier in TIERS) {
   d <- file.path(OUT, tier$id)
   dir.create(d, recursive = TRUE, showWarnings = FALSE)
 
+  # A set that is already on disk is left alone, so that re-running this script
+  # to refresh the manifests can never truncate an alignment or a tree a HyPhy
+  # job still has open. SAT_REBUILD=1 forces the files to be written again.
+  built <- all(file.exists(file.path(d, c("codon.fna", "tree.nwk", "branch_labels.tsv"))))
+  rebuild <- !built || nzchar(Sys.getenv("SAT_REBUILD"))
+
   # every branch tag recomputed on the pruned topology, never inherited
   lab <- tag_pruned_branches(pt, pool)
 
@@ -163,12 +169,12 @@ for (tier in TIERS) {
   inn <- Ntip(ht) + seq_len(Nnode(ht))
   ht$node.label <- ifelse(inn == Ntip(ht) + 1, ht$node.label,
                           paste0(ht$node.label, tag[as.character(inn)]))
-  writeLines(write.tree(ht), file.path(d, "tree.nwk"))
+  if (rebuild) writeLines(write.tree(ht), file.path(d, "tree.nwk"))
 
   # alignment, same columns, only the kept rows
   sub <- codon[rownames(codon) %in% pt$tip.label, , drop = FALSE]
   sub <- sub[match(pt$tip.label, rownames(sub)), , drop = FALSE]
-  write.dna(sub, file.path(d, "codon.fna"), format = "fasta", nbcol = -1, colsep = "")
+  if (rebuild) write.dna(sub, file.path(d, "codon.fna"), format = "fasta", nbcol = -1, colsep = "")
 
   # the records that travel with a set; branch_labels is rebuilt from the new
   # tags rather than filtered from the source, whose internal rows are stale
@@ -178,13 +184,18 @@ for (tier in TIERS) {
                              paste0("N", child - Ntip(pt)))]
   lab[, child_name := ifelse(is_tip, src_names[hyphy_name], hyphy_name)]
   setcolorder(lab, c("edge", "child", "child_name", "is_tip", "group", "hyphy_name"))
-  fwrite(lab, file.path(d, "branch_labels.tsv"), sep = "\t")
-  fwrite(idmap[hyphy_id %in% pt$tip.label], file.path(d, "id_map.tsv"), sep = "\t")
-  file.copy(file.path(SRC, "col_map.tsv"), file.path(d, "col_map.tsv"), overwrite = TRUE)
+  if (rebuild) {
+    fwrite(lab, file.path(d, "branch_labels.tsv"), sep = "\t")
+    fwrite(idmap[hyphy_id %in% pt$tip.label], file.path(d, "id_map.tsv"), sep = "\t")
+    file.copy(file.path(SRC, "col_map.tsv"), file.path(d, "col_map.tsv"), overwrite = TRUE)
+  }
 
   med <- attr(viral_keep, "median_distance")
   row <- data.table(
-    set_id = tier$id, rule = tier$note,
+    set_id = tier$id, family = "PF00905", rule = tier$note,
+    # the five fields script 65 joins on, named exactly as the other two blocks name them
+    n_seqs = Ntip(pt), n_codons = ncol(codon) %/% 3L,
+    set_dir = sub(paste0(root, "/"), "", d, fixed = TRUE),
     tips = Ntip(pt), viral_tips = length(viral_keep), bacterial_tips = length(bact_all),
     integrated = sum(pl == "Integrated"), free = sum(pl == "Free"),
     mixed = sum(pl == "MixedCarrier"),
@@ -203,4 +214,11 @@ if (length(summary_rows)) {
   p <- file.path(PANELS, "carrier_saturation", "Saturation_Sets_2026.tsv")
   fwrite(st, p, sep = "\t")
   cat(sprintf("\nwritten: %s\n", sub(paste0(root, "/"), "", p, fixed = TRUE)))
+
+  # the contrast manifest script 65 reads, in the shape the other two blocks use
+  ct <- st[, .(set_id, run_id = "IntVsFree", test = "Integrated", reference = "Free",
+               purpose = paste0("saturation tier, ", rule))]
+  pc <- file.path(PANELS, "carrier_saturation", "saturation_contrasts.tsv")
+  fwrite(ct, pc, sep = "\t")
+  cat(sprintf("written: %s\n", sub(paste0(root, "/"), "", pc, fixed = TRUE)))
 }

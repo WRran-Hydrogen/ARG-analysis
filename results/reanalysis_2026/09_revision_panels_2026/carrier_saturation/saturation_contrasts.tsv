@@ -1,0 +1,3 @@
+set_id	run_id	test	reference	purpose
+PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	Integrated	Free	saturation tier, least divergent viral clade with >= 4 of each stratum; full bacterial outgroup kept
+PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	Integrated	Free	saturation tier, least divergent viral clade with >= 6 integrated and >= 10 free; full bacterial outgroup kept
