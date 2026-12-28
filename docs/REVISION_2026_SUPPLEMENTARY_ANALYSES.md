@@ -89,14 +89,39 @@ The branch partitions reproduce the published ones exactly: PF13354_Hydrolytic 1
 branches against 66 reference (published 22 / 66); PF00905_CompletePBP 10 + 39 + 44 = 93 against 55
 (published 93 / 55); PF00144_VirionFusion 5 + 31 + 2 = 38 against 90 (published 38 / 90).
 
-A shallow tier was built alongside each full set, pruned to the tips closest together on the tree so
-that the total tree length drops and third positions are further from saturation. It works for two
-of the three: `PF13354_Hydrolytic_Carrier_shallow` keeps 35 of 45 tips and
-`PF00905_CompletePBP_Carrier_shallow` 49 of 75. It does not work for the third.
-`PF00144_VirionFusion_Carrier_shallow` comes out at 63 of 65 tips, because that clade is already
-tight and holds only five Integrated branches in the first place, so pruning has nothing to remove
-without destroying the stratum it is meant to test. The set was built but excluded from the run
-queue; for the tail-fusion architecture the full set is the only set.
+**What the shallow tier controls for, and what it does not.** A shallow tier was built alongside
+each full set by taking the least divergent subclade that still holds both strata — the clade with
+the smallest median pairwise distance containing at least four, three or two branches of each. The
+total tree length drops and third positions sit further from saturation. It is a **saturation**
+control. It is not a de-replication control, and it should not be read as one: every set here was
+built from nr85 representatives to begin with, so there is nothing clonal left to remove (see the
+next paragraph).
+
+The three sets come out very differently, and only one of the shallow tiers is worth the name.
+
+| set | full | shallow | what the pruning actually removed |
+|---|---|---|---|
+| PF13354 | 24 bact / 11 int / 6 free / 4 mixed | 19 / 10 / 4 / 2 | a genuine, even pruning — a real saturation control |
+| PF00905 | 28 bact / 9 int / 29 free / 9 mixed | **2** / 9 / 29 / 9 | **nothing viral at all**; 26 of 28 outgroup tips |
+| PF00144 | 1 bact / 4 int / 18 free / 42 SBL-only | 0 / 4 / 18 / 41 | 2 of 65 tips — nothing |
+
+Only the PF13354 tier is informative. The PF00905 tier has **identical viral content to its full
+set** — the same 9 integrated, 29 free and 9 mixed branches — and differs only in having its
+bacterial outgroup cut from 28 tips to 2. That is not a shallower version of the contrast; it is the
+same contrast on a tree with its anchor removed, which is why its fit collapses (below). The
+PF00144 tier comes out at 63 of 65 tips, because that clade is already tight and holds only five
+Integrated branches in the first place, so pruning has nothing to remove without destroying the
+stratum it is meant to test. The set was built but excluded from the run queue; for the tail-fusion
+architecture the full set is the only set.
+
+**Clonal redundancy is removed by construction, not by the shallow tier.** Every tree here is built
+from one nr85 representative per mmseqs85 cluster. That was checked rather than assumed: joining
+every tip of all six carrier sets back to its cluster id, **no cluster contributes more than one
+tip to any pool of any set** (PF00144 64 viral tips / 64 clusters, PF00905 47 / 47, PF13354 21 / 21,
+and the same in each shallow tier). So the sequence-level clonality that motivated the lineage-level
+label in the first place — 70 clusters holding both carrier states across 1,470 sequences — affects
+how a *cluster* was labelled, and cannot inflate a branch pool with near-identical relatives. A
+resample drawing one branch per cluster would return the set unchanged.
 
 **Gene-wide dN/dS of each branch pool.** RELAX fits a partitioned `MG94xREV with separate rates for
 branch sets` before its own models, so one run gives a jointly estimated omega for every pool on one
@@ -151,8 +176,10 @@ never improved on the null — a failed optimisation rather than a result.
 ‡ Re-fitted from three optimiser starting points per the re-audit convention of Methods §4.6, with
 model settings unchanged. The re-fit reproduces the single-start outcome exactly (K = 1.000000 in
 both; LRT −0.103 against −0.125), and HyPhy restarted the alternative/null pair six times inside
-the run on its own convergence check. The failure is therefore a property of the data on this tier,
-not of the starting point: see the discussion under the PF00905 result.
+the run on its own convergence check. This tier carries the same viral branches as its full set and
+differs only in having the bacterial outgroup cut from 28 tips to 2, which leaves the partitioned
+fit without an anchoring branch class; the collapse is a property of that pruning and says nothing
+about the full-set result. See the discussion under the PF00905 result.
 
 Read together with the omega table, this says three things.
 
@@ -174,30 +201,40 @@ used rather than genes being lost. The caveat to state with it is panel F: integ
 longer, better-assembled contigs, so part of this contrast could be a difference in assembly
 quality rather than in biology.
 
-**The shallow tier of this set was meant to settle that, and it cannot.** The fit collapses onto the
-null: K pinned at exactly 1.000000 with a *negative* likelihood-ratio statistic and HyPhy's
-flat-likelihood warning. Following the re-audit convention of Methods §4.6 it was re-fitted from
-three optimiser starting points, model settings untouched. The re-fit returns the same thing —
-K = 1.000000, LRT = −0.103 against −0.125 for the single-start run, p = 1 in both — and HyPhy's own
-log shows it detecting the convergence problem and restarting the alternative/null pair six times
-within the run. The two pools end with *identical* inferred rate-class distributions, and one class
-sits at ω ≈ 500 on 2.8% of sites, which is a boundary artefact rather than a rate.
+**The shallow tier of this set cannot check it, and the reason is a property of that tier rather
+than of the result.** Its fit collapses onto the null: K pinned at exactly 1.000000 with a
+*negative* likelihood-ratio statistic and HyPhy's flat-likelihood warning. Following the re-audit
+convention of Methods §4.6 it was re-fitted from three optimiser starting points, model settings
+untouched. The re-fit returns the same thing — K = 1.000000, LRT = −0.103 against −0.125 for the
+single-start run, p = 1 in both — and HyPhy's own log shows it detecting the convergence problem
+and restarting the alternative/null pair six times within the run. The two pools end with
+*identical* inferred rate-class distributions, and one class sits at ω ≈ 500 on 2.8% of sites,
+which is a boundary artefact rather than a rate.
 
-So this is not an optimiser accident that a better starting point would fix. With 49 tips split 10
-integrated against 39 free, the de-replicated tier has no power to separate the pools, and the
-honest statement is that **the clonality confound on the PF00905 stratum result is untested, not
-cleared**. The full-set K = 1.306 stands as reported, but it rests on one test whose branch pools
-contain redundant close relatives, and the de-replication check that would have addressed that
-cannot be run on this set.
+That failure is explained by the composition table above. The PF00905 shallow tier holds the same
+9 integrated, 29 free and 9 mixed viral branches as the full set and differs only in having its
+bacterial outgroup cut from 28 tips to 2. RELAX fits the branches outside the two tagged pools as a
+third, anchoring class; with that class reduced to two tips the partitioned fit has nothing to pin
+the overall rate against, and it degenerates. Nothing about the integrated-versus-free contrast was
+made harder — it is numerically the same contrast — so **the collapse is uninformative about the
+full-set result in either direction**, and no better starting point would have rescued it.
 
-This is the softest claim in the three analyses and should be written as such. Two things compound
-it. Panel F shows the integrated loci sitting on longer, better-assembled contigs, so assembly
-quality is a live alternative explanation. And the direction runs opposite to Bobay, Touchon and
-Rocha (2014 PNAS), who found prophage genes under *higher* dN/dS — a reviewer who knows that paper
-will come straight here. The Contrast-FEL result below is the only check on the finding that does
-not depend on the same optimisation, and it is a near-empty negative, so it constrains the
-interpretation without corroborating the K. A contig-length-matched resample is the analysis that
-would actually settle it.
+It also means the shallow tier was never the clonality check. Clonality is already handled by
+construction: one nr85 representative per cluster, verified above, with no cluster contributing two
+branches to any pool. What remains unchecked for this set is **saturation**, the thing the shallow
+tier was built to probe, and that gap is narrower than it first appears — the PF13354 tier, which
+is a genuine saturation control, shows the K moving toward 1 as divergence drops, so saturation is
+a live concern in general, just untested here.
+
+This is still the softest claim in the three analyses and should be written as such, but for two
+reasons rather than four. Panel F shows the integrated loci sitting on longer, better-assembled
+contigs, so **assembly quality is a live alternative explanation**, and it is the one that a
+reviewer can act on. And the direction runs opposite to Bobay, Touchon and Rocha (2014 PNAS), who
+found prophage genes under *higher* dN/dS — a reviewer who knows that paper will come straight
+here. The Contrast-FEL result below is the only check that does not depend on the same
+optimisation, and it is a near-empty negative, so it constrains the interpretation without
+corroborating the K. A contig-length-matched resample is the analysis that would actually settle
+the remaining confound.
 
 *The tail-fusion set points the same way as the PBP set but does not reach significance.* K = 0.856,
 p = 0.074, with the integrated pool's omega at 0.021 against 0.112 for the free pool. The direction
@@ -216,10 +253,10 @@ whose dN differs between prophage-borne and free-particle lineages. Taken with t
 the two strata of the hydrolytic set are not under measurably different selection at any scale we
 can resolve — not gene-wide, not at the active site, not on the scaffold.
 
-The shallow-tier version of that run, which drops the clonal depth that the sequence-level labels
-inflate, scores the same 249 sites and also returns **zero** differing sites. The negative is
-therefore not an artefact of mixing redundant close relatives into both pools: it holds on the
-de-replicated tier as well.
+The shallow-tier version of that run — a genuine saturation control for this set, pruning 24 to 19
+bacterial, 11 to 10 integrated and 6 to 4 free branches — scores the same 249 sites and also
+returns **zero** differing sites. The negative therefore holds on the less saturated tree as well,
+which is the one place in these analyses where the shallow tier does what it was built to do.
 
 For PF00905 — the one set where RELAX did find a stratum difference — the answer is nearly as empty,
 and it is informative that it is. Of 243 scored sites, 26 of them within 10 Å of the serine, exactly
@@ -572,10 +609,11 @@ natural centre of a new paragraph, and the thing most worth spending further ana
 ### What is still soft
 
 - **The PF00905 carrier difference is the softest claim here.** It rests on one test; integrated
-  loci sit on longer, better-assembled contigs (panel F), so assembly quality is not excluded; the
-  shallow-tier check that would have addressed clonality *cannot be run* — the de-replicated tier
-  has no power and the fit collapses onto the null from any starting point. And the direction is
-  opposite to Bobay, Touchon and Rocha (2014 PNAS). Write it with all four of those attached.
+  loci sit on longer, better-assembled contigs (panel F), so assembly quality is not excluded; and
+  the direction is opposite to Bobay, Touchon and Rocha (2014 PNAS). Clonality is *not* on this
+  list: every pool holds one branch per nr85 cluster by construction, verified. Saturation is
+  untested for this set, because its shallow tier is degenerate — same viral branches, outgroup cut
+  from 28 tips to 2 — rather than because the result failed a check.
 - The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
@@ -593,14 +631,14 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
 3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **The PF00905 confound, now the most load-bearing of these.** The shallow-tier re-fit has run and
-   does not settle it — it cannot, for lack of power. Two analyses could: a contig-length-matched
-   resample of the two pools, which addresses the assembly confound directly; or a cluster-aware
-   resample that draws one branch per nr85 cluster, which addresses clonality where the shallow tier
-   failed. Either is a contained piece of work on sets that already exist. Of everything on this
-   list, this is the one that defends a claim already written rather than adding a new one.
+4. **The PF00905 assembly confound, now the most load-bearing of these.** Integrated loci sit on
+   longer, better-assembled contigs, and that is the one alternative explanation of K = 1.306 still
+   standing. A contig-length-matched resample of the two pools would address it directly, on sets
+   that already exist. Of everything on this list, this is the one that defends a claim already
+   written rather than adding a new one.
 
-The Contrast-FEL companion to the giant-virus RELAX was on this list and has since run; its answer
-is in Section 3. It did not change the conclusion, it sharpened it. The PF00905 shallow-tier re-fit
-has also run; its answer is that the question stays open, which is why item 4 above is now phrased
-as two concrete alternatives rather than a wait.
+Two items have left this list. The Contrast-FEL companion to the giant-virus RELAX has run; its
+answer is in Section 3, and it sharpened the conclusion rather than changing it. A cluster-aware
+resample for PF00905 was listed here and has been **withdrawn as unnecessary**: checking the sets
+rather than assuming showed every pool already holds one branch per nr85 cluster, so such a
+resample would return the set unchanged.
