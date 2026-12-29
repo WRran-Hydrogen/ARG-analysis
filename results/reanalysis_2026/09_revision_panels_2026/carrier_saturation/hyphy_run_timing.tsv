@@ -1,3 +1,5 @@
 set_id	run_id	analysis	test	reference	started	seconds	status
 PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	relax	Integrated	Free	2026-12-28T10:02:25+00:00	17700	ok
 PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	relax	Integrated	Free	2026-12-28T10:02:25+00:00	19024	ok
+PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	contrast-fel	Integrated	Free	2026-12-28T14:57:25+00:00	4002	ok
+PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	contrast-fel	Integrated	Free	2026-12-28T15:19:29+00:00	3303	ok

@@ -250,10 +250,14 @@ if (!is.null(rel) && any(rel$block %in% K_BLOCKS)) {
 pE <- NULL
 if (!is.null(pk) && nrow(pk)) {
   pe <- pk %>%
-    mutate(base = sub("_shallow$", "", set_id), tier = ifelse(grepl("_shallow$", set_id), " (shallow)", "")) %>%
+    mutate(suffix = ifelse(grepl("_(shallow|sat_tight|sat_broad)$", set_id),
+                           sub("^.*_(shallow|sat_tight|sat_broad)$", "\\1", set_id), ""),
+           base = sub("_(shallow|sat_tight|sat_broad)$", "", set_id),
+           tier = TIER_LAB[match(suffix, TIER_SUF)],
+           tier_rank = match(suffix, TIER_SUF) - 1L) %>%
     filter(base %in% names(SET_SHORT)) %>%
     mutate(row = paste0(SET_SHORT[base], tier, "   \u00b7   ", RUN_LAB[run_id]),
-           key = 100 * match(base, names(SET_SHORT)) + 10 * (tier != "") + match(run_id, names(RUN_LAB)))
+           key = 100 * match(base, names(SET_SHORT)) + 10 * tier_rank + match(run_id, names(RUN_LAB)))
 }
 if (exists("pe") && is.data.frame(pe) && nrow(pe)) {
   peL <- pe %>% select(row, `< 10 Å of the serine` = pct_near_up, `≥ 10 Å` = pct_far_up) %>%

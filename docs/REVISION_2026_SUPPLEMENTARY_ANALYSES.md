@@ -377,11 +377,26 @@ said is that the differing sites are not uniformly scattered.
 |---|---|---|---|---|---|
 | PF13354 Predicted β-lactamase | 249 | 27 | 0 | 0 | 1 |
 | PF00905 Multidomain PBP | 243 | 26 | 0 | 1 (19.8 Å) | 1 |
+| PF00905, broad saturation tier § | 243 | 26 | 0 | 4 (median 12.8 Å) | 1 |
+| PF00905, tight saturation tier § | 243 | 26 | 0 | 0 | 1 |
 | PF00144 Tail-protein fusion | 310 | 21 | 0 | 5 (median 14.7 Å) | 1 |
 
+The two saturation tiers were put through the same test, and they return the same answer: **no
+pocket site differs in either**, on the same 243 scored sites and the same 26 pocket sites. The
+broad tier finds four differing scaffold sites where the full set found one, which is the direction
+a less saturated alignment should go — fewer superimposed substitutions means more sites where a
+real difference is still visible — and the tight tier, down to five branches a side, finds none at
+all, which is what that little data buys. One number in the broad tier leans the other way and is
+worth stating: its four differing sites sit a median 12.8 Å from the nucleophile against 18.8 Å for
+the rest, nominally closer (Mann–Whitney p = 0.044, uncorrected, on four sites). None of the four is
+inside the pocket, and this is one test among the many in this table, so it is a thing to note
+rather than a finding. The tiers' rows are nested subsets of the PF00905 set, so they are not added
+to the pocket-site total below.
+
 **Across the three sets together: 74 pocket sites scored, and not one of them differs between the
-prophage-borne and the free-particle branches.** All six differing sites in the whole analysis sit
-on the scaffold. This is the cleanest statement the carrier analysis produces, and it is worth more
+prophage-borne and the free-particle branches.** All six differing sites in the three full sets sit
+on the scaffold, as do all four the broad saturation tier adds. This is the cleanest statement the
+carrier analysis produces, and it is worth more
 than its three individual rows: whatever else separates the two strata, neither of them is
 remodelling the catalytic site relative to the other. The active site is held equally still on both
 kinds of carrier, which is what one would expect of a domain whose constraint comes from what it
@@ -419,8 +434,10 @@ literature does not predict. That is the honest limit on how hard the claim can 
 is narrower than the panel-F caveat on its own suggested.
 
 Wherever that difference comes from, it is not the active site. Across all three sets, none of the
-74 scored pocket sites differs between the strata, and all six differing sites in the analysis lie
-on the scaffold. Neither kind of carrier is reshaping the catalytic machinery relative to the other.
+74 scored pocket sites differs between the strata, and all six differing sites lie on the scaffold.
+Both saturation tiers repeat that negative on the set where it matters most: zero pocket sites in
+each, on the same 26 the full PF00905 set scores. Neither kind of carrier is reshaping the catalytic
+machinery relative to the other.
 
 ---
 
@@ -665,6 +682,7 @@ serine.
 | giant virus vs phage | 12 | 1 of 21 | 11 of 286 | 1.25 | 0.58 | 18.2 Å vs 19.4 Å | 0.66 |
 | giant virus vs bacterial | 8 | **0 of 21** | 8 of 286 | 0 | 1 | **22.2 Å vs 19.2 Å** | **0.037** |
 | phage vs bacterial *(control)* | 5 | 1 of 21 | 4 of 286 | 3.5 | 0.30 | 21.8 Å vs 19.3 Å | 0.40 |
+| giant virus vs phage, clade rule *(sensitivity)* | 12 | 2 of 21 | 10 of 286 | 2.89 | 0.19 | 20.1 Å vs 19.3 Å | 0.92 |
 
 Two things to read off it.
 
@@ -681,6 +699,18 @@ giant-virus copies have diverged from their bacterial relatives, they have diver
 active site. The giant-virus and phage copies differ from each other more evenly, with one pocket
 site among twelve, which is the same rate as the scaffold (4.8% against 3.9%) and no spatial trend
 (p = 0.66).
+
+The clade-rule sensitivity run is the least clean row in the table and should be read as it stands.
+It finds the same twelve differing sites' worth of signal but places two of them in the pocket
+rather than one, which is 9.5% of pocket sites against 3.5% of scaffold sites — an odds ratio of
+2.89 that does not come near significance (p = 0.19) on a 2-versus-10 split, and that sits beside a
+median-distance test showing no trend whatever (p = 0.92). So the sensitivity run does not reproduce
+the pocket-avoidance as tidily as the primary one, and the honest summary is that the giant
+virus-versus-phage comparison is uninformative about the pocket under either tagging rule — one or
+two sites out of twenty-one is not a measurement. The claim that rests on pocket avoidance is the
+giant virus-versus-*bacterial* row, where the count is zero of twenty-one and the distance test
+points the same way. That row was initially run under the tip-only rule only; the clade-rule
+counterpart is running now and will be added here, pass or fail, when it lands.
 
 Honesty about that p = 0.037: it is one Mann–Whitney among the three in the table, and across the
 three it would not survive a Benjamini–Hochberg correction (adjusted p ≈ 0.11). We do not lean on it
@@ -741,6 +771,10 @@ natural centre of a new paragraph, and the thing most worth spending further ana
   walk the signal toward 1. What is left is the thing none of those checks can fix — it is one test,
   on 10 integrated branches against 39 free ones, in a direction the literature does not predict.
 - The PF00144 integrated stratum is five branches. Its ω of 0.021 should not be quoted as a number.
+- **The giant virus-versus-phage comparison says nothing usable about the catalytic pocket.** The
+  primary run puts one differing site of twenty-one there, the clade-rule sensitivity run puts two,
+  and neither is significant. Pocket avoidance is a claim about the giant virus-versus-*bacterial*
+  contrast only, and should be written that way wherever it appears in the main text.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
 - "Catalytically competent" is a motif call, not an activity measurement, in every section.

@@ -1,4 +1,578 @@
 family	hmm_col	block	set_id	run_id	hyphy_site	alpha	beta_test	beta_reference	p	q	omega_test	omega_reference	shift	motif_role	in_catalytic_motif_core	ref_dist_ser_A	ref_rsa	site_class
+PF00905	1	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	1	0.67462	4.8202e-06	1.3541e-07	1	1	7.1451e-06	2.0072e-07	higher_in_test	Background	FALSE	16.882	0	3_Background_Core
+PF00905	2	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	2	0.89608	4.9821e-06	0.11053	0.18632	0.53474	5.5598e-06	0.12335	lower_in_test	Background	FALSE	15.721	0.027293	3_Background_Core
+PF00905	3	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	3	0.88503	0.041898	0.31578	0.42314	0.79374	0.04734	0.35681	lower_in_test	Background	FALSE	16.065	0	3_Background_Core
+PF00905	4	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	4	0.56024	1e-05	0.11535	0.09162	0.42411	1.785e-05	0.2059	lower_in_test	Background	FALSE	17.26	0.013251	3_Background_Core
+PF00905	5	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	5	0.52341	7.1306	0.29536	0.055837	0.31422	13.623	0.56429	higher_in_test	Background	FALSE	18.774	0	3_Background_Core
+PF00905	6	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	6	0.85285	0.00018639	0.34214	0.052439	0.32021	0.00021855	0.40117	lower_in_test	Background	FALSE	19.523	0.020821	3_Background_Core
+PF00905	7	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	7	13.034	0.0001991	0.026972	0.35501	0.73301	1.5275e-05	0.0020693	lower_in_test	Background	FALSE	22.076	0.021616	3_Background_Core
+PF00905	8	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	8	5.3127	2.2437e-05	3.7633e-07	1	1	4.2233e-06	7.0835e-08	higher_in_test	Background	FALSE	20.616	0	3_Background_Core
+PF00905	9	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	9	0.90095	0.14923	0.55587	0.15298	0.49892	0.16563	0.61699	lower_in_test	Background	FALSE	24.004	0.38824	3_Background_Core
+PF00905	10	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	10	0.90196	1.0582e-05	1.0963e-05	1	1	1.1732e-05	1.2154e-05	lower_in_test	Background	FALSE	24.835	0.10996	3_Background_Core
+PF00905	11	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	11	0.92981	1.0011e-05	0.16427	0.054891	0.31507	1.0767e-05	0.17668	lower_in_test	Background	FALSE	22.132	0.010302	3_Background_Core
+PF00905	12	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	12	0.87781	0.18841	0.14684	0.79396	1	0.21464	0.16728	higher_in_test	Background	FALSE	24.022	0.058268	3_Background_Core
+PF00905	13	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	13	0.63409	4.3056e-05	0.083339	0.16845	0.51985	6.7901e-05	0.13143	lower_in_test	Background	FALSE	22.39	0.0061301	3_Background_Core
+PF00905	14	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	14	1.1908	0.09832	0.081841	1	1	0.08257	0.068731	higher_in_test	Background	FALSE	23.898	0.0060081	3_Background_Core
+PF00905	15	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	15	0.73626	6.3901e-06	0.039295	0.33848	0.71428	8.6792e-06	0.053371	lower_in_test	Background	FALSE	22.747	0	3_Background_Core
+PF00905	16	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	16	0.75677	0.04015	0.093532	0.59936	0.99432	0.053054	0.12359	lower_in_test	Background	FALSE	20.812	0.043606	3_Background_Core
+PF00905	17	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	17	0.44429	1.1302e-07	0.13163	0.10542	0.43847	2.5439e-07	0.29626	lower_in_test	Background	FALSE	20.936	0.034314	2_High_Diversification_Sites
+PF00905	18	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	18	0.59229	3.9333e-05	0.039489	0.3343	0.7107	6.641e-05	0.066672	lower_in_test	Background	FALSE	19.808	0.043547	3_Background_Core
+PF00905	19	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	19	0.70446	1.7621e-05	3.8889e-07	1	1	2.5013e-05	5.5203e-07	higher_in_test	Background	FALSE	21.412	0.034762	2_High_Diversification_Sites
+PF00905	20	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	20	1.8073	8.3243e-07	4.6672e-07	1	1	4.6059e-07	2.5824e-07	higher_in_test	Background	FALSE	23.751	0.45242	3_Background_Core
+PF00905	21	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	21	1.7356	0.66568	0.36558	0.4475	0.82329	0.38354	0.21063	higher_in_test	Background	FALSE	26.068	0.0636	2_High_Diversification_Sites
+PF00905	22	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	22	1.3532	0.20653	3.6467e-09	0.020635	0.21935	0.15262	2.6949e-09	higher_in_test	Background	FALSE	29.777	0.020127	3_Background_Core
+PF00905	23	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	23	1.0679	0.043119	0.097978	0.73646	1	0.040377	0.091746	lower_in_test	Background	FALSE	32.54	0.19162	3_Background_Core
+PF00905	24	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	24	1.9196	0.38573	0.30111	0.83962	1	0.20094	0.15686	higher_in_test	Background	FALSE	32.988	0.060252	3_Background_Core
+PF00905	25	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	25	0.91132	0.11952	1.0892	0.04922	0.31391	0.13115	1.1952	lower_in_test	Background	FALSE	36.613	0.39073	3_Background_Core
+PF00905	26	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	26	1262.5	14.536	0.76788	0.37527	0.73768	0.011514	0.00060824	higher_in_test	Background	FALSE	37.703	0.46012	2_High_Diversification_Sites
+PF00905	27	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	27	1.1069	0.45703	1.1995	0.24766	0.60751	0.41287	1.0836	lower_in_test	Background	FALSE	35.809	0.63672	3_Background_Core
+PF00905	28	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	28	1.3497	0.052187	0.21403	0.60976	0.99433	0.038667	0.15858	lower_in_test	Background	FALSE	34.972	0.55889	2_High_Diversification_Sites
+PF00905	29	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	29	0.70796	0.010352	3.0629	0.0944	0.42333	0.014622	4.3263	lower_in_test	Background	FALSE	31.801	0.42002	2_High_Diversification_Sites
+PF00905	30	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	30	76.217	0.0010274	0.40609	0.018462	0.22078	1.3479e-05	0.0053281	lower_in_test	Background	FALSE	26.466	0.45834	2_High_Diversification_Sites
+PF00905	31	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	31	3.098	0.8225	0.66003	0.77702	1	0.26549	0.21305	higher_in_test	Background	FALSE	27.035	0.4515	2_High_Diversification_Sites
+PF00905	32	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	32	1.6146	0.076875	0.22962	0.24891	0.60539	0.047613	0.14222	lower_in_test	Background	FALSE	23.786	0.3456	2_High_Diversification_Sites
+PF00905	33	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	33	1.1887	7.489e-06	2.6308e-10	1	1	6.3003e-06	2.2132e-10	higher_in_test	Background	FALSE	21.893	0.029169	3_Background_Core
+PF00905	34	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	34	1.5384	4.0104e-07	1.1102e-06	1	1	2.6069e-07	7.2166e-07	lower_in_test	Background	FALSE	18.093	0.079691	3_Background_Core
+PF00905	35	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	35	0.94677	3.2492e-08	0.27761	0.018121	0.22612	3.4319e-08	0.29322	lower_in_test	Background	FALSE	17.55	0.029473	3_Background_Core
+PF00905	36	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	36	1.0754	0.12709	0.10489	0.88334	1	0.11817	0.097535	higher_in_test	Background	FALSE	19.287	0.036666	3_Background_Core
+PF00905	37	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	37	0.93511	0.046458	1.105e-07	0.19112	0.54308	0.049682	1.1817e-07	higher_in_test	Background	FALSE	20.425	0.14198	2_High_Diversification_Sites
+PF00905	38	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	38	0.97241	0.32275	0.90505	0.23781	0.60398	0.33191	0.93073	lower_in_test	Background	FALSE	17.584	0.076918	3_Background_Core
+PF00905	39	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	39	10000	2.1555e-07	0.12766	0.10502	0.44325	2.1555e-11	1.2766e-05	lower_in_test	Background	FALSE	15.328	0.38308	2_High_Diversification_Sites
+PF00905	40	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	40	1.0497	5.3297e-06	0.097106	0.10236	0.43845	5.0773e-06	0.092506	lower_in_test	Background	FALSE	12.192	0.10102	3_Background_Core
+PF00905	41	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	41	0.77516	5.1225e-06	5.2784e-07	1	1	6.6083e-06	6.8095e-07	higher_in_test	Background	FALSE	9.1996	0.19011	3_Background_Core
+PF00905	42	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	42	0.78408	5.3795e-06	2.0412e-06	1	1	6.8609e-06	2.6032e-06	higher_in_test	Background	FALSE	6.3035	0.021929	3_Background_Core
+PF00905	43	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	43	0.61431	8.1521e-06	4.8318e-07	1	1	1.327e-05	7.8655e-07	higher_in_test	Background	FALSE	3.7718	0	3_Background_Core
+PF00905	44	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	44	1.0937	3.4807e-05	0.23416	0.023975	0.22936	3.1824e-05	0.2141	lower_in_test	Motif1_SXXK	TRUE	0	0.05618	1_Catalytic_Motif_Core
+PF00905	45	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	45	0.61077	0.24029	0.17803	0.74598	1	0.39341	0.29148	higher_in_test	Motif1_SXXK	TRUE	3.8135	0.018723	1_Catalytic_Motif_Core
+PF00905	46	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	46	0.91133	0.068996	0.041316	0.72705	1	0.07571	0.045337	higher_in_test	Motif1_SXXK	TRUE	5.399	0	1_Catalytic_Motif_Core
+PF00905	47	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	47	7.367	2.5663e-06	9.6568e-06	1	1	3.4834e-07	1.3108e-06	lower_in_test	Motif1_SXXK	TRUE	5.5504	0.1204	1_Catalytic_Motif_Core
+PF00905	48	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	48	0.56192	1.8536e-07	6.8031e-07	1	1	3.2988e-07	1.2107e-06	lower_in_test	Background	FALSE	7.9607	0.027762	3_Background_Core
+PF00905	49	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	49	2.3031	0.072712	0.029377	0.58534	0.9767	0.031572	0.012756	higher_in_test	Background	FALSE	9.9648	0.0047833	3_Background_Core
+PF00905	50	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	50	0.67728	0.087284	0.16467	0.61302	0.99399	0.12888	0.24314	lower_in_test	Background	FALSE	10.083	0	3_Background_Core
+PF00905	51	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	51	0.84411	0.074745	1.2279e-06	0.14895	0.49706	0.088549	1.4546e-06	higher_in_test	Background	FALSE	11.5	0.12016	3_Background_Core
+PF00905	52	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	52	0.79187	0.22923	0.11983	0.47114	0.84511	0.28947	0.15132	higher_in_test	Background	FALSE	13.787	0	3_Background_Core
+PF00905	53	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	53	0.65191	0.12461	0.034948	0.29961	0.67708	0.19114	0.053608	higher_in_test	Background	FALSE	15.103	0	3_Background_Core
+PF00905	54	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	54	0.71154	2.4189e-05	7.9147e-06	1	1	3.3995e-05	1.1123e-05	higher_in_test	Background	FALSE	15.678	0	3_Background_Core
+PF00905	55	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	55	3.1487	2.3912e-06	0.17477	0.071554	0.36028	7.5944e-07	0.055506	lower_in_test	Background	FALSE	17.516	0.2907	3_Background_Core
+PF00905	56	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	56	1.5358	1.124e-07	0.21685	0.013065	0.20832	7.3185e-08	0.1412	lower_in_test	Background	FALSE	19.169	0.20056	3_Background_Core
+PF00905	57	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	57	0.39823	0.16521	0.15118	1	1	0.41486	0.37964	higher_in_test	Background	FALSE	20.129	0.22806	3_Background_Core
+PF00905	58	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	58	125.42	1.335e-07	1.6618e-07	1	1	1.0644e-09	1.325e-09	lower_in_test	Background	FALSE	21.942	0.75111	3_Background_Core
+PF00905	59	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	59	0.89054	1.0904	0.12912	1	1	1.2244	0.14499	higher_in_test	Background	FALSE	20.357	0.24326	2_High_Diversification_Sites
+PF00905	60	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	60	66.584	9.0838e-07	0.2819	0.053164	0.31788	1.3643e-08	0.0042338	lower_in_test	Background	FALSE	18.086	0.44387	3_Background_Core
+PF00905	61	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	61	0.84466	0.20626	0.78538	0.18185	0.53806	0.2442	0.92982	lower_in_test	Background	FALSE	19.316	0.093598	3_Background_Core
+PF00905	62	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	62	0.50316	7.2585e-06	0.29896	0.0093478	0.17885	1.4426e-05	0.59417	lower_in_test	Background	FALSE	21.71	0.54392	3_Background_Core
+PF00905	63	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	63	1.6053	0.030114	0.25205	0.11675	0.4409	0.018759	0.15701	lower_in_test	Background	FALSE	23.338	0.62122	3_Background_Core
+PF00905	64	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	64	1.2388	0.24968	0.19937	0.7712	1	0.20155	0.16094	higher_in_test	Background	FALSE	22.088	0.32635	3_Background_Core
+PF00905	65	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	65	0.7593	0.15196	0.60798	0.15953	0.50314	0.20013	0.80071	lower_in_test	Background	FALSE	19.177	0.26308	2_High_Diversification_Sites
+PF00905	66	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	66	3.1244	0.11979	0.24248	1	1	0.038339	0.077611	lower_in_test	Background	FALSE	21.871	0.80649	3_Background_Core
+PF00905	67	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	67	0.79211	0.10472	0.53484	0.19436	0.54689	0.1322	0.67521	lower_in_test	Background	FALSE	22.659	0.62776	3_Background_Core
+PF00905	68	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	68	1.4904	5.8085e-05	0.030601	0.33204	0.71651	3.8971e-05	0.020532	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	69	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	69	0.63684	0.3411	1.7241	0.12617	0.45264	0.5356	2.7072	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	70	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	70	0.64027	0.32921	0.40447	0.77809	1	0.51417	0.63171	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	71	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	71	10000	0.21613	0.31654	0.65833	1	2.1613e-05	3.1654e-05	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	72	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	72	0.82104	0.8921	0.71923	0.82601	1	1.0865	0.876	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	73	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	73	4600.3	0.1817	0.26813	0.68999	1	3.9498e-05	5.8286e-05	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	74	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	74	0.9592	2.6108e-07	0.53878	0.0021879	0.089704	2.7219e-07	0.56169	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	75	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	75	0.95589	4.3959e-05	0.0091175	1	1	4.5987e-05	0.0095382	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	76	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	76	0.57256	306.1	0.33629	0.22721	0.58747	534.62	0.58734	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	77	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	77	18.427	0.00010786	0.67651	0.013666	0.20643	5.8532e-06	0.036712	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	78	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	78	10000	2.0203e-06	12.007	0.0074773	0.17883	2.0203e-10	0.0012007	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	79	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	79	1.4939	0.18444	1.4752	0.047267	0.31548	0.12346	0.98749	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	80	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	80	1.1726	0.44703	1.1087	0.46627	0.84696	0.38124	0.94552	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	81	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	81	0.78028	0.18804	1.8299	0.0092443	0.18951	0.24098	2.3452	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	82	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	82	1.4041	0.33596	0.67594	0.38651	0.75462	0.23927	0.48141	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	83	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	83	0.92687	1.047	0.31551	0.14361	0.49068	1.1296	0.3404	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	84	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	84	1.2203	0.14603	1.2085	0.015155	0.20712	0.11967	0.99035	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	85	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	85	1.2443	0.57734	1.9297	0.69445	1	0.464	1.5509	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	86	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	86	0.86544	10000	0.61419	0.072971	0.36108	11555	0.70968	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	87	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	87	0.37565	10.568	34.656	0.0016042	0.076733	28.133	92.255	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	88	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	88	0.48391	0.00022405	0.16929	1	1	0.000463	0.34984	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	89	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	89	1.3338	0.43285	0.10964	0.45987	0.84065	0.32453	0.082203	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	90	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	90	1.3114	0.0014433	4.3532	0.023186	0.22946	0.0011006	3.3194	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	91	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	91	1.1819	0.42602	0.32176	0.88488	1	0.36046	0.27224	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	92	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	92	0.61155	1.6629	3.1939	0.76996	1	2.7191	5.2227	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	93	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	93	0.97254	7.1254e-06	0.32918	0.01868	0.2062	7.3266e-06	0.33847	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	94	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	94	0.77927	5.79e-08	0.17788	0.041055	0.3273	7.43e-08	0.22826	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	95	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	95	0.99587	0.24948	0.13305	0.5177	0.92285	0.25052	0.1336	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	96	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	96	1.02	0.069716	0.27384	0.15222	0.50216	0.068349	0.26847	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	97	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	97	0.50231	0.21886	0.67698	0.20722	0.57184	0.43572	1.3477	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	98	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	98	0.56622	0.00024714	0.090167	0.15713	0.50106	0.00043647	0.15924	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	99	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	99	0.81539	0.26017	0.086827	0.24984	0.60255	0.31908	0.10649	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	100	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	100	0.75672	0.13036	0.3414	0.2592	0.61481	0.17226	0.45116	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	101	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	101	2.9849	0.31091	0.1545	0.56533	0.96006	0.10416	0.05176	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	102	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	102	0.91463	2.3802e-06	0.18947	0.043148	0.32588	2.6024e-06	0.20716	lower_in_test	Motif2_SDN_YAN_SXN	TRUE			1_Catalytic_Motif_Core
+PF00905	103	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	103	0.69656	0.10272	0.23585	0.41476	0.78314	0.14747	0.33859	lower_in_test	Motif2_SDN_YAN_SXN	TRUE			1_Catalytic_Motif_Core
+PF00905	104	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	104	1.1199	1.1152e-05	4.5981e-08	1	1	9.9573e-06	4.1057e-08	higher_in_test	Motif2_SDN_YAN_SXN	TRUE	8.3977	0.50719	1_Catalytic_Motif_Core
+PF00905	105	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	105	1.0099	0.036535	0.063061	0.74377	1	0.036178	0.062445	lower_in_test	Background	FALSE	11.973	0.60879	3_Background_Core
+PF00905	106	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	106	0.98176	0.00034183	0.36234	0.029876	0.26795	0.00034818	0.36907	lower_in_test	Background	FALSE	11.941	0.25611	3_Background_Core
+PF00905	107	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	107	0.60123	1.1964e-05	1.9088e-05	1	1	1.9899e-05	3.1748e-05	lower_in_test	Background	FALSE	9.6936	0.17775	3_Background_Core
+PF00905	108	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	108	14.452	0.061363	0.051963	1	1	0.004246	0.0035956	higher_in_test	Background	FALSE	12.079	0.16789	3_Background_Core
+PF00905	109	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	109	4.8816	0.051613	0.23716	0.11866	0.44228	0.010573	0.048583	lower_in_test	Background	FALSE	14.805	0.16823	3_Background_Core
+PF00905	110	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	110	0.81593	0.073267	0.13825	0.60645	0.99458	0.089796	0.16943	lower_in_test	Background	FALSE	13.878	0	3_Background_Core
+PF00905	111	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	111	0.71646	0.052428	0.22606	0.23697	0.60725	0.073176	0.31552	lower_in_test	Background	FALSE	14.137	0.0096095	3_Background_Core
+PF00905	112	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	112	1.0388	2.9746	0.21375	0.078124	0.38003	2.8635	0.20576	higher_in_test	Background	FALSE	17.136	0.50698	3_Background_Core
+PF00905	113	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	113	0.72629	0.27914	0.28574	1	1	0.38434	0.39343	lower_in_test	Background	FALSE	18.917	0.23237	3_Background_Core
+PF00905	114	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	114	0.65108	0.49641	0.070894	0.054131	0.31705	0.76244	0.10889	higher_in_test	Background	FALSE	18.544	0.069143	3_Background_Core
+PF00905	115	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	115	0.8497	0.20721	0.22977	0.91437	1	0.24387	0.27041	lower_in_test	Background	FALSE	19.464	0.24385	2_High_Diversification_Sites
+PF00905	116	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	116	0.58536	0.16689	0.1508	0.93395	1	0.28511	0.25762	higher_in_test	Background	FALSE	18.375	0.2121	2_High_Diversification_Sites
+PF00905	117	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	117	8.5022	0.20787	0.39409	0.40576	0.78156	0.024449	0.046351	lower_in_test	Background	FALSE	20.826	0.61681	3_Background_Core
+PF00905	118	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	118	0.5161	0.19901	0.9506	0.12006	0.44174	0.3856	1.8419	lower_in_test	Background	FALSE	19.772	0.24147	2_High_Diversification_Sites
+PF00905	119	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	119	0.54081	0.18434	0.043405	0.27206	0.62968	0.34086	0.080259	higher_in_test	Background	FALSE	16.154	0.016949	3_Background_Core
+PF00905	120	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	120	0.7629	0.51956	0.14471	0.26057	0.61297	0.68103	0.18969	higher_in_test	Background	FALSE	17.334	0.27637	3_Background_Core
+PF00905	121	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	121	7756.6	0.28064	0.14462	0.52193	0.91898	3.6181e-05	1.8645e-05	higher_in_test	Background	FALSE	19.515	0.18905	3_Background_Core
+PF00905	122	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	122	1.5665	1.0734e-06	0.20655	0.031475	0.26569	6.8524e-07	0.13185	lower_in_test	Background	FALSE	16.896	0.020888	2_High_Diversification_Sites
+PF00905	123	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	123	1.0808	0.070363	0.12971	0.71259	1	0.065102	0.12002	lower_in_test	Background	FALSE	14.88	0.012016	3_Background_Core
+PF00905	124	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	124	1.5885	0.51002	0.29269	0.52467	0.91817	0.32108	0.18426	higher_in_test	Background	FALSE	18.324	0.15682	2_High_Diversification_Sites
+PF00905	125	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	125	10000	0.08242	0.70644	0.061938	0.3354	8.242e-06	7.0644e-05	lower_in_test	Background	FALSE	18.807	0.11917	2_High_Diversification_Sites
+PF00905	126	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	126	1.1962	1.2906e-06	1.3333e-07	1	1	1.079e-06	1.1146e-07	higher_in_test	Background	FALSE	16.273	0.010064	3_Background_Core
+PF00905	127	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	127	10000	0.38524	0.41919	0.90609	1	3.8524e-05	4.1919e-05	lower_in_test	Background	FALSE	18.13	0.29088	3_Background_Core
+PF00905	128	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	128	0.36138	0.00010858	0.032738	0.36509	0.74314	0.00030047	0.090593	lower_in_test	Background	FALSE	15.792	0.0089288	3_Background_Core
+PF00905	129	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	129	0.82294	0.38743	0.11363	0.26104	0.60908	0.47079	0.13808	higher_in_test	Background	FALSE	18.078	0.2514	3_Background_Core
+PF00905	130	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	130	0.96191	0.16267	0.55524	0.11517	0.45278	0.16911	0.57723	lower_in_test	Background	FALSE	20.573	0.28456	3_Background_Core
+PF00905	131	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	131	0.50521	2.2405	5.88e-07	0.20809	0.56879	4.4347	1.1639e-06	higher_in_test	Background	FALSE	20.781	0.135	2_High_Diversification_Sites
+PF00905	132	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	132	0.86897	1.471e-05	5.2314	0.21196	0.56326	1.6928e-05	6.0202	lower_in_test	Background	FALSE	20.998	0.018688	3_Background_Core
+PF00905	133	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	133	19.474	0.34742	27.029	0.54977	0.94481	0.01784	1.3879	lower_in_test	Background	FALSE	24.248	0.22201	3_Background_Core
+PF00905	134	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	134	5931.1	0.45396	0.68085	0.88732	1	7.654e-05	0.00011479	lower_in_test	Background	FALSE	24.668	0.035715	3_Background_Core
+PF00905	135	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	135	0.48024	0.060283	0.0010471	0.74065	1	0.12553	0.0021803	higher_in_test	Background	FALSE	27.447	0	3_Background_Core
+PF00905	136	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	136	0.78208	0.11966	0.34267	0.36893	0.73022	0.153	0.43815	lower_in_test	Background	FALSE	27.032	0	3_Background_Core
+PF00905	137	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	137	1.4788	0.076833	0.5108	0.24551	0.61271	0.051956	0.34541	lower_in_test	Background	FALSE	28.355	0.31812	3_Background_Core
+PF00905	138	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	138	4.2028	0.3257	0.7871	1	1	0.077496	0.18728	lower_in_test	Background	FALSE	26.522	0.61105	3_Background_Core
+PF00905	139	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	139	0.86704	0.62774	4.6128	0.2102	0.5638	0.72401	5.3202	lower_in_test	Background	FALSE	23.1	0.12022	3_Background_Core
+PF00905	140	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	140	77.489	6.5124e-06	14.567	2.8735e-05	0.0082468	8.4043e-08	0.18799	lower_in_test	Background	FALSE	20.502	0.33234	2_High_Diversification_Sites
+PF00905	141	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	141	0.60002	1.4282	0.10927	0.067993	0.34846	2.3802	0.1821	higher_in_test	Background	FALSE	19.768	0.27731	2_High_Diversification_Sites
+PF00905	142	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	142	10000	0.088656	0.64407	0.1633	0.50942	8.8656e-06	6.4407e-05	lower_in_test	Background	FALSE	16.659	0.10586	2_High_Diversification_Sites
+PF00905	145	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	143	10000	0.89454	0.278	0.40829	0.7812	8.9454e-05	2.78e-05	higher_in_test	Background	FALSE	19.104	0.38771	2_High_Diversification_Sites
+PF00905	146	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	144	57.396	1.6301e-05	0.46571	0.21872	0.57065	2.84e-07	0.008114	lower_in_test	Background	FALSE	21.452	0.76909	3_Background_Core
+PF00905	147	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	145	10000	0.21561	0.24338	0.93172	1	2.1561e-05	2.4338e-05	lower_in_test	Background	FALSE	20.87	0.31105	2_High_Diversification_Sites
+PF00905	148	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	146	1.4634	0.40909	0.14858	0.36802	0.73349	0.27955	0.10153	higher_in_test	Background	FALSE	18.922	0.59288	3_Background_Core
+PF00905	149	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	147	10000	2.0896e-06	0.20488	0.30065	0.67412	2.0896e-10	2.0488e-05	lower_in_test	Background	FALSE	16.704	0.52053	2_High_Diversification_Sites
+PF00905	150	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	148	0.56982	0.091614	0.91247	0.018543	0.21287	0.16078	1.6013	lower_in_test	Background	FALSE	15.402	0.12633	3_Background_Core
+PF00905	151	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	149	10000	5.9604e-09	0.42774	0.046546	0.31806	5.9604e-13	4.2774e-05	lower_in_test	Background	FALSE	14.865	0.049041	2_High_Diversification_Sites
+PF00905	152	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	150	0.46487	8.2093e-05	4.1662e-05	1	1	0.00017659	8.962e-05	higher_in_test	Background	FALSE	13.787	0.22362	2_High_Diversification_Sites
+PF00905	153	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	151	11.701	1.554	8.8461e-07	1	1	0.13281	7.5602e-08	higher_in_test	Background	FALSE	10.906	0.28247	3_Background_Core
+PF00905	154	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	152	0.40934	0.030537	3.597e-06	1	1	0.074602	8.7873e-06	higher_in_test	Background	FALSE	10.318	0	3_Background_Core
+PF00905	155	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	153	10000	0.098442	9.529e-06	1	1	9.8442e-06	9.529e-10	higher_in_test	Background	FALSE	9.2276	0	3_Background_Core
+PF00905	156	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	154	1.4197	0.24807	0.17739	1	1	0.17473	0.12495	higher_in_test	Background	FALSE	5.8226	0.15039	3_Background_Core
+PF00905	157	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	155	0.55638	1.7927e-05	0.065483	0.36553	0.73878	3.2221e-05	0.11769	lower_in_test	Background	FALSE	5.4851	0	3_Background_Core
+PF00905	158	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	156	0.78401	1.4314e-05	0.16946	0.17941	0.53637	1.8257e-05	0.21615	lower_in_test	Background	FALSE	8.572	0.024415	3_Background_Core
+PF00905	159	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	157	0.44149	3.3683	0.053191	0.0010123	0.058104	7.6294	0.12048	higher_in_test	Background	FALSE	12.162	0.32479	3_Background_Core
+PF00905	160	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	158	1.1706	0.33214	0.033002	0.17293	0.52799	0.28374	0.028193	higher_in_test	Background	FALSE	11.854	0.01226	3_Background_Core
+PF00905	161	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	159	10000	1.8458e-06	8.1164e-06	1	1	1.8458e-10	8.1164e-10	lower_in_test	Background	FALSE	12.56	0.14378	2_High_Diversification_Sites
+PF00905	162	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	160	0.80758	0.41376	9.095e-05	0.012555	0.21195	0.51234	0.00011262	higher_in_test	Background	FALSE	12.299	0	3_Background_Core
+PF00905	163	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	161	58.659	0.00029735	0.16249	0.04641	0.32487	5.0692e-06	0.00277	lower_in_test	Background	FALSE	14.487	0	3_Background_Core
+PF00905	164	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	162	1.1333	6.2976e-08	0.036311	0.33255	0.71226	5.5567e-08	0.03204	lower_in_test	Background	FALSE	13.721	0.014483	3_Background_Core
+PF00905	165	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	163	1.4343	0.31276	0.089329	0.28896	0.65819	0.21806	0.062282	higher_in_test	Background	FALSE	16.302	0.0070211	3_Background_Core
+PF00905	166	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	164	0.99446	8.3093e-07	0.028045	0.35167	0.73137	8.3556e-07	0.028202	lower_in_test	Background	FALSE	14.859	0	3_Background_Core
+PF00905	167	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	165	10000	2.1317e-07	5.3376e-06	1	1	2.1317e-11	5.3376e-10	lower_in_test	Background	FALSE	11.602	0	3_Background_Core
+PF00905	168	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	166	0.86913	2.699e-06	6.16e-08	1	1	3.1055e-06	7.0876e-08	higher_in_test	Background	FALSE	14.209	0.041379	3_Background_Core
+PF00905	169	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	167	0.58328	0.30545	0.23021	0.76149	1	0.52367	0.39468	higher_in_test	Background	FALSE	16.513	0.019956	2_High_Diversification_Sites
+PF00905	170	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	168	0.40534	0.09	0.14351	0.68556	1	0.22204	0.35406	lower_in_test	Background	FALSE	14.062	0	3_Background_Core
+PF00905	171	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	169	1.715	4.944e-07	5.2298e-07	1	1	2.8828e-07	3.0495e-07	lower_in_test	Background	FALSE	12.969	0	3_Background_Core
+PF00905	172	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	170	1.0159	0.23389	0.2938	1	1	0.23023	0.2892	lower_in_test	Background	FALSE	16.689	0.021063	3_Background_Core
+PF00905	173	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	171	0.55466	9.2076e-07	0.17131	0.049145	0.32056	1.66e-06	0.30886	lower_in_test	Background	FALSE	17.471	0	3_Background_Core
+PF00905	174	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	172	1.2949	0.37013	0.14167	0.247	0.61111	0.28584	0.10941	higher_in_test	Background	FALSE	15.207	0	3_Background_Core
+PF00905	175	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	173	0.29638	1.1894e-05	0.60649	0.004154	0.14902	4.0131e-05	2.0463	lower_in_test	Background	FALSE	16.966	0.050891	3_Background_Core
+PF00905	176	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	174	1.6663	0.060117	0.08986	0.7413	1	0.036078	0.053927	lower_in_test	Background	FALSE	20.272	0.20151	3_Background_Core
+PF00905	177	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	175	1.1422	0.37281	0.13709	0.31953	0.70542	0.3264	0.12003	higher_in_test	Background	FALSE	21.287	0.34452	3_Background_Core
+PF00905	178	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	176	0.70043	2.0219e-05	1.6661e-06	1	1	2.8866e-05	2.3786e-06	higher_in_test	Background	FALSE	19.975	0	3_Background_Core
+PF00905	179	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	177	0.99763	0.30267	0.3918	0.75444	1	0.30339	0.39274	lower_in_test	Background	FALSE	21.803	0.10411	2_High_Diversification_Sites
+PF00905	180	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	178	1.2086	7.2635e-07	0.036168	0.32589	0.71396	6.0098e-07	0.029925	lower_in_test	Background	FALSE	20.198	0.010782	3_Background_Core
+PF00905	181	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	179	1.2085	0.057801	0.23196	0.2098	0.56803	0.047828	0.19194	lower_in_test	Background	FALSE	21.79	0.012016	2_High_Diversification_Sites
+PF00905	182	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	180	0.83008	0.067898	0.41001	0.059414	0.32792	0.081797	0.49394	lower_in_test	Background	FALSE	22.396	0.02044	3_Background_Core
+PF00905	183	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	181	0.62279	0.052526	0.10948	0.56383	0.96321	0.084339	0.17578	lower_in_test	Background	FALSE	21.198	0.036263	3_Background_Core
+PF00905	184	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	182	0.75763	0.099275	0.29007	0.2008	0.55951	0.13103	0.38286	lower_in_test	Background	FALSE	24.651	0.10581	3_Background_Core
+PF00905	185	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	183	0.70406	1.508e-05	0.071889	0.14886	0.50263	2.1419e-05	0.10211	lower_in_test	Background	FALSE	26.41	0.024209	3_Background_Core
+PF00905	186	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	184	0.82646	0.09096	0.1056	0.89736	1	0.11006	0.12778	lower_in_test	Background	FALSE	30.082	0.058648	3_Background_Core
+PF00905	187	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	185	0.91682	0.31732	0.78811	0.34971	0.73259	0.34611	0.85961	lower_in_test	Background	FALSE	31.394	0.034563	3_Background_Core
+PF00905	188	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	186	8859.3	0.049623	0.53498	0.014125	0.20269	5.6012e-06	6.0386e-05	lower_in_test	Background	FALSE	34.949	0.018723	3_Background_Core
+PF00905	189	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	187	0.98582	0.061087	0.077768	1	1	0.061966	0.078887	lower_in_test	Background	FALSE	37.724	0.02452	3_Background_Core
+PF00905	190	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	188	10000	0.0722	0.4621	0.08035	0.38434	7.22e-06	4.621e-05	lower_in_test	Background	FALSE	41.184	0.20494	2_High_Diversification_Sites
+PF00905	191	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	189	1.4784	0.35838	0.25681	0.68052	1	0.24242	0.17371	higher_in_test	Background	FALSE	44.36	0.072171	3_Background_Core
+PF00905	192	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	190	2.4395	0.11128	0.41362	0.18243	0.53426	0.045615	0.16955	lower_in_test	Background	FALSE	38.726	0.022037	2_High_Diversification_Sites
+PF00905	193	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	191	2.2978	0.40732	0.35913	1	1	0.17726	0.15629	higher_in_test	Background	FALSE	35.966	0.22939	2_High_Diversification_Sites
+PF00905	194	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	192	10000	0.33017	0.22063	0.60421	0.9966	3.3017e-05	2.2063e-05	higher_in_test	Background	FALSE	32.405	0.1106	2_High_Diversification_Sites
+PF00905	195	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	193	0.72797	0.22848	0.39835	0.4692	0.84691	0.31385	0.54721	lower_in_test	Background	FALSE	31.173	0.48638	2_High_Diversification_Sites
+PF00905	196	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	194	8.7731	0.1027	0.43518	0.18627	0.53999	0.011706	0.049604	lower_in_test	Background	FALSE	27.632	0.44412	2_High_Diversification_Sites
+PF00905	197	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	195	8071.8	0.281	11.884	0.043203	0.31793	3.4813e-05	0.0014722	lower_in_test	Background	FALSE	27.091	0.025245	2_High_Diversification_Sites
+PF00905	198	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	196	0.83268	0.84746	0.38134	0.54906	0.94929	1.0177	0.45797	higher_in_test	Background	FALSE	25.652	0.26259	2_High_Diversification_Sites
+PF00905	199	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	197	0.85043	0.58749	0.54671	0.94358	1	0.69081	0.64286	higher_in_test	Background	FALSE	24.146	0.1565	2_High_Diversification_Sites
+PF00905	200	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	198	1.2212	0.26604	0.39064	0.61377	0.98962	0.21786	0.3199	lower_in_test	Background	FALSE	23.205	0	3_Background_Core
+PF00905	201	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	199	2.2221	0.26901	0.039162	0.09718	0.42909	0.12106	0.017624	higher_in_test	Background	FALSE	22.424	0.23391	3_Background_Core
+PF00905	202	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	200	0.57683	0.17572	0.134	0.78648	1	0.30464	0.23231	higher_in_test	Background	FALSE	19.332	0	3_Background_Core
+PF00905	203	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	201	10000	0.33127	0.083008	0.1162	0.44467	3.3127e-05	8.3008e-06	higher_in_test	Background	FALSE	19.127	0	2_High_Diversification_Sites
+PF00905	204	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	202	1.3972	0.32197	0.33476	0.96714	1	0.23044	0.23959	lower_in_test	Background	FALSE	21.883	0.33108	3_Background_Core
+PF00905	205	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	203	23.856	13.025	0.72481	0.15533	0.50091	0.54596	0.030382	higher_in_test	Background	FALSE	22.449	0.49431	3_Background_Core
+PF00905	206	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	204	2.4532	0.15246	0.17794	0.88827	1	0.062145	0.072532	lower_in_test	Background	FALSE	22.307	0.28826	3_Background_Core
+PF00905	207	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	205	0.69852	0.1732	0.16562	0.96783	1	0.24796	0.2371	higher_in_test	Background	FALSE	18.913	0.018723	3_Background_Core
+PF00905	208	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	206	0.90398	0.25924	0.25919	1	1	0.28678	0.28672	higher_in_test	Background	FALSE	16.892	0	3_Background_Core
+PF00905	209	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	207	1.666	0.48885	0.1501	0.11597	0.44978	0.29342	0.090092	higher_in_test	Background	FALSE	19.162	0.17744	2_High_Diversification_Sites
+PF00905	210	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	208	1.1316	0.11481	1.7412	0.0047992	0.13774	0.10146	1.5388	lower_in_test	Background	FALSE	18.025	0.32524	2_High_Diversification_Sites
+PF00905	211	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	209	5.4221	0.14689	0.025947	0.098904	0.43008	0.02709	0.0047854	higher_in_test	Background	FALSE	14.373	0.013251	3_Background_Core
+PF00905	212	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	210	0.88822	0.30771	0.27276	0.89152	1	0.34643	0.30709	higher_in_test	Background	FALSE	14.818	0.039912	2_High_Diversification_Sites
+PF00905	213	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	211	1.0904	0.051754	0.13508	0.36584	0.73424	0.047466	0.12389	lower_in_test	Background	FALSE	17.019	0.47232	3_Background_Core
+PF00905	214	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	212	10000	4.33e-07	6.4579e-08	1	1	4.33e-11	6.4579e-12	higher_in_test	Background	FALSE	14.486	0.42782	3_Background_Core
+PF00905	215	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	213	19.011	0.15194	0.01914	0.24471	0.61607	0.0079923	0.0010067	higher_in_test	Background	FALSE	12.561	0.027663	3_Background_Core
+PF00905	216	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	214	1.3441	0.15154	0.14737	0.96808	1	0.11274	0.10964	higher_in_test	Background	FALSE	15.791	0.13348	3_Background_Core
+PF00905	217	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	215	0.67834	0.18721	0.2616	0.71842	1	0.27599	0.38564	lower_in_test	Background	FALSE	15.856	0.46059	2_High_Diversification_Sites
+PF00905	218	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	216	0.58447	0.16634	0.09109	0.57824	0.9762	0.2846	0.15585	higher_in_test	Background	FALSE	12.442	0.39921	3_Background_Core
+PF00905	219	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	217	0.78066	0.25518	0.32998	0.81761	1	0.32687	0.4227	lower_in_test	Background	FALSE	14.958	0.57859	3_Background_Core
+PF00905	220	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	218	0.72295	0.57253	0.18006	0.3013	0.67033	0.79194	0.24907	higher_in_test	Background	FALSE	18.164	0.45052	2_High_Diversification_Sites
+PF00905	221	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	219	0.82884	0.58831	0.10737	0.092763	0.42259	0.70981	0.12954	higher_in_test	Background	FALSE	17.986	0.50044	2_High_Diversification_Sites
+PF00905	222	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	220	0.85039	0.11757	0.16122	0.79394	1	0.13826	0.18959	lower_in_test	Background	FALSE	18.899	0.79373	3_Background_Core
+PF00905	223	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	221	0.53767	0.072674	0.03598	0.65874	1	0.13517	0.066919	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	224	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	222	0.62253	0.0080015	0.21253	0.089195	0.41965	0.012853	0.34139	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	225	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	223	0.91721	0.31797	0.20803	0.65712	1	0.34667	0.2268	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	226	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	224	9.9374	0.61293	0.36521	0.53079	0.92325	0.061679	0.036751	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	227	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	225	1.0285	28.922	0.51718	0.1227	0.44576	28.121	0.50285	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	228	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	226	0.62362	0.34869	1.1195	0.10543	0.43227	0.55914	1.7952	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	229	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	227	1.3049	0.091764	2.4726	0.11428	0.45553	0.070324	1.8949	lower_in_test	Background	FALSE	19.961	0.45131	2_High_Diversification_Sites
+PF00905	230	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	228	1.2831	0.18756	17.769	0.016096	0.20998	0.14617	13.848	lower_in_test	Background	FALSE	22.223	0.056985	3_Background_Core
+PF00905	231	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	229	0.844	0.18862	0.65215	0.17737	0.53584	0.22348	0.77269	lower_in_test	Background	FALSE	25.776	0.6276	3_Background_Core
+PF00905	232	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	230	0.79607	3.768e-08	0.92651	0.00020943	0.030053	4.7333e-08	1.1639	lower_in_test	Background	FALSE	26.864	0.83491	3_Background_Core
+PF00905	233	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	231	755	0.00070551	0.33516	0.0042192	0.13455	9.3445e-07	0.00044392	lower_in_test	Background	FALSE	23.861	0.27213	3_Background_Core
+PF00905	234	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	232	10000	0.28236	0.5816	0.40206	0.77968	2.8236e-05	5.816e-05	lower_in_test	Background	FALSE	20.781	0.4061	2_High_Diversification_Sites
+PF00905	235	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	233	1.2258	0.17057	0.97952	0.038549	0.3161	0.13915	0.7991	lower_in_test	Background	FALSE	17.504	0.089848	3_Background_Core
+PF00905	236	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	234	0.6974	4.9748e-06	0.045729	0.32831	0.71383	7.1333e-06	0.065571	lower_in_test	Background	FALSE	14.496	0	3_Background_Core
+PF00905	237	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	235	0.50605	0.060974	7.4504e-07	0.2126	0.55979	0.12049	1.4723e-06	higher_in_test	Background	FALSE	11.285	0.090225	3_Background_Core
+PF00905	238	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	236	8.0486	7.5882e-07	1.7694e-06	1	1	9.4279e-08	2.1984e-07	lower_in_test	Motif3_KTG	TRUE	7.5604	0.15979	1_Catalytic_Motif_Core
+PF00905	239	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	237	1195.1	2.1273e-07	6.7534e-09	1	1	1.78e-10	5.6509e-12	higher_in_test	Motif3_KTG	TRUE	6.6198	0.48412	1_Catalytic_Motif_Core
+PF00905	240	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	238	0.74967	1.4641e-05	6.8195e-07	1	1	1.9531e-05	9.0967e-07	higher_in_test	Motif3_KTG	TRUE	4.8125	0.19369	1_Catalytic_Motif_Core
+PF00905	241	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	239	0.57052	1.2443e-06	2.5401e-12	1	1	2.181e-06	4.4523e-12	higher_in_test	Background	FALSE	5.5879	0.26065	3_Background_Core
+PF00905	242	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	240	0.89269	3.5994e-06	3.5756e-06	1	1	4.0321e-06	4.0054e-06	higher_in_test	Background	FALSE	5.8856	0	3_Background_Core
+PF00905	243	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	241	0.87951	0.063937	0.026303	0.58424	0.98056	0.072696	0.029907	higher_in_test	Background	FALSE	9.2286	0.28828	2_High_Diversification_Sites
+PF00905	244	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	242	0.95637	0.27559	0.38632	0.65562	1	0.28816	0.40394	lower_in_test	Background	FALSE	12.207	0.14654	3_Background_Core
+PF00905	245	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	243	1.3752	0.16639	0.78429	0.13586	0.47551	0.121	0.57031	lower_in_test	Background	FALSE	15.165	0.39253	2_High_Diversification_Sites
+PF00905	246	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	244	7.2161	1.1862e-05	0.13831	0.043784	0.31415	1.6439e-06	0.019167	lower_in_test	Background	FALSE	18.685	0.17078	2_High_Diversification_Sites
+PF00905	247	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	245	0.42664	3.9212e-06	5.2611e-06	1	1	9.1909e-06	1.2331e-05	lower_in_test	Background	FALSE	20.667	0.75757	2_High_Diversification_Sites
+PF00905	258	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	246	1.6906	4.0744e-05	0.4113	0.36188	0.74186	2.4101e-05	0.2433	lower_in_test	Background	FALSE	9.6787	0.085821	3_Background_Core
+PF00905	259	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	247	0.51232	0.29321	0.249	0.88559	1	0.57232	0.48602	higher_in_test	Background	FALSE	8.7158	0.14592	3_Background_Core
+PF00905	260	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	248	5.9678	0.12662	4.2333e-06	0.066793	0.35499	0.021217	7.0935e-07	higher_in_test	Background	FALSE	7.3558	0.057058	3_Background_Core
+PF00905	261	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	249	1.7665	0.032452	0.0036096	0.72128	1	0.018371	0.0020434	higher_in_test	Background	FALSE	8.4034	0.03639	3_Background_Core
+PF00905	262	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	250	0.91912	0.12171	0.10268	0.90254	1	0.13242	0.11172	higher_in_test	Background	FALSE	9.7152	0.012443	3_Background_Core
+PF00905	263	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	251	0.47771	2.6307e-08	1.2205e-05	1	1	5.5069e-08	2.5548e-05	lower_in_test	Background	FALSE	12.785	0.014042	3_Background_Core
+PF00905	264	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	252	6.2735	0.24975	0.33249	0.8424	1	0.03981	0.053	lower_in_test	Background	FALSE	15.522	0	3_Background_Core
+PF00905	265	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	253	0.66464	1.3245e-08	0.22086	0.03138	0.27291	1.9928e-08	0.33229	lower_in_test	Background	FALSE	19.022	0	3_Background_Core
+PF00905	266	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	254	0.74	7.2762e-06	0.00018896	1	1	9.8327e-06	0.00025536	lower_in_test	Background	FALSE	21.379	0.12912	3_Background_Core
+PF00905	267	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	255	10000	7.5765e-07	7.7344e-08	1	1	7.5765e-11	7.7344e-12	higher_in_test	Background	FALSE	18.758	0	3_Background_Core
+PF00905	268	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	256	20.071	0.00015233	0.55119	0.0089046	0.19659	7.5895e-06	0.027463	lower_in_test	Background	FALSE	21.518	0.45152	3_Background_Core
+PF00905	269	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	257	0.79603	0.10759	1.4776	0.043076	0.33413	0.13516	1.8562	lower_in_test	Background	FALSE	22.443	0.43912	3_Background_Core
+PF00905	270	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	258	0.79296	0.59609	0.10258	0.25835	0.61788	0.75172	0.12936	higher_in_test	Background	FALSE	20.403	0.01519	3_Background_Core
+PF00905	271	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	259	0.65632	0.0010525	0.85464	0.0050095	0.1307	0.0016037	1.3022	lower_in_test	Background	FALSE	22.106	0.083274	2_High_Diversification_Sites
+PF00905	272	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	260	6104.5	0.091065	0.064712	1	1	1.4918e-05	1.0601e-05	higher_in_test	Background	FALSE	19.67	0.0050318	3_Background_Core
+PF00905	273	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	261	1.1213	0.16071	0.34737	0.68744	1	0.14333	0.3098	lower_in_test	Background	FALSE	16.218	0.0061301	3_Background_Core
+PF00905	274	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	262	0.79108	0.74991	0.32946	0.52019	0.92157	0.94797	0.41647	higher_in_test	Background	FALSE	14.839	0	3_Background_Core
+PF00905	275	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	263	10000	0.45328	0.16591	0.43267	0.80114	4.5328e-05	1.6591e-05	higher_in_test	Background	FALSE	12.077	0.0045917	2_High_Diversification_Sites
+PF00905	276	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	264	0.98536	7.7928e-10	3.6547e-06	1	1	7.9087e-10	3.709e-06	lower_in_test	Background	FALSE	12.072	0.013881	3_Background_Core
+PF00905	277	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	265	0.64109	24.432	0.10626	0.00061947	0.044447	38.11	0.16575	higher_in_test	Background	FALSE	11.184	0.063086	3_Background_Core
+PF00905	278	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	266	1.1918	10.415	0.16137	0.13007	0.46086	8.7389	0.1354	higher_in_test	Background	FALSE	12.866	0	3_Background_Core
+PF00905	279	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	267	10000	3.0658	1.8945e-06	0.010868	0.19495	0.00030658	1.8945e-10	higher_in_test	Background	FALSE	13.479	0.20339	3_Background_Core
+PF00905	280	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	268	1.876	0.10092	0.00084602	0.84173	1	0.053794	0.00045097	higher_in_test	Background	FALSE	15.336	0.19063	3_Background_Core
+PF00905	281	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	269	1.0453	0.1258	0.47759	1	1	0.12036	0.45692	lower_in_test	Background	FALSE	17.036	0.040432	3_Background_Core
+PF00905	282	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	270	3.6572	0.17967	0.052735	1	1	0.049127	0.014419	higher_in_test	Background	FALSE	19.793	0.48308	2_High_Diversification_Sites
+PF00905	283	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	271	0.56814	0.13541	1.157	1	1	0.23834	2.0365	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	284	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	272	350.58	1.5949	0.026068	0.14177	0.49022	0.0045492	7.4357e-05	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	285	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	273	1.8736	7.8475	1.4298e-06	0.066812	0.34864	4.1884	7.6314e-07	higher_in_test	Background	FALSE	19.165	0.51896	3_Background_Core
+PF00905	286	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	274	0.34226	18.847	0.31754	0.00051679	0.04944	55.067	0.92776	higher_in_test	Background	FALSE	16.233	0.20668	3_Background_Core
+PF00905	287	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	275	0.80544	1461.3	8.0084e-06	0.10968	0.44333	1814.3	9.9429e-06	higher_in_test	Background	FALSE	16.519	0.31496	3_Background_Core
+PF00905	288	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	276	0.72288	2.752	0.7626	0.4092	0.77775	3.8069	1.0549	higher_in_test	Background	FALSE	14.875	0.46229	3_Background_Core
+PF00905	289	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	277	2.369	0.0035195	0.00088084	1	1	0.0014857	0.00037182	higher_in_test	Background	FALSE	18.173	0.59335	2_High_Diversification_Sites
+PF00905	290	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	278	0.81599	65.35	3.0813e-08	0.026718	0.24736	80.087	3.7762e-08	higher_in_test	Background	FALSE	18.256	0.12589	3_Background_Core
+PF00905	291	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	279	0.85721	4.9622e-06	8.5657e-06	1	1	5.7888e-06	9.9925e-06	lower_in_test	Background	FALSE	15.266	0.066089	3_Background_Core
+PF00905	292	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	280	0.65047	88.66	5.0143e-06	0.050341	0.31408	136.3	7.7086e-06	higher_in_test	Background	FALSE	17.035	0.05675	3_Background_Core
+PF00905	293	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	281	2.1362	0.10886	0.56805	0.27846	0.63933	0.050961	0.26592	lower_in_test	Background	FALSE	20.269	0.34514	3_Background_Core
+PF00905	294	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	282	33.708	9.3207e-06	1.6527e-06	1	1	2.7651e-07	4.9031e-08	higher_in_test	Background	FALSE	19.254	0.019652	3_Background_Core
+PF00905	295	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	283	4.8158	0.81784	4.2272e-06	0.022578	0.23143	0.16982	8.7779e-07	higher_in_test	Background	FALSE	17.312	0.018723	3_Background_Core
+PF00905	296	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	284	10000	1.6938e-06	7.454e-07	1	1	1.6938e-10	7.454e-11	higher_in_test	Background	FALSE	19.88	0.088108	2_High_Diversification_Sites
+PF00905	297	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	285	10000	1.7481e-06	0.078938	0.43203	0.80515	1.7481e-10	7.8938e-06	lower_in_test	Background	FALSE	23.082	0.18817	3_Background_Core
+PF00905	298	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	286	4.3287	0.033507	1.6075	1	1	0.0077406	0.37136	lower_in_test	Background	FALSE	22.042	0.0061301	3_Background_Core
+PF00905	299	carrier_saturation	PF00905_CompletePBP_Carrier_sat_broad	IntVsFree	287	1.0137e-05	5.9281	1.0667e-05	1	1	584800	1.0523	higher_in_test	Background	FALSE	21.124	0	3_Background_Core
+PF00905	1	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	1	1.3088	0.23849	0.1529	1	1	0.18222	0.11682	higher_in_test	Background	FALSE	16.882	0	3_Background_Core
+PF00905	2	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	2	0.55765	0.15321	0.15365	1	1	0.27475	0.27553	lower_in_test	Background	FALSE	15.721	0.027293	3_Background_Core
+PF00905	3	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	3	0.3719	4.4214e-06	0.50387	0.13003	0.63254	1.1889e-05	1.3549	lower_in_test	Background	FALSE	16.065	0	3_Background_Core
+PF00905	4	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	4	0.85346	2.592e-08	0.29031	0.10314	0.60413	3.037e-08	0.34015	lower_in_test	Background	FALSE	17.26	0.013251	3_Background_Core
+PF00905	5	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	5	0.16398	11.028	0.28722	0.016456	0.59036	67.255	1.7515	higher_in_test	Background	FALSE	18.774	0	3_Background_Core
+PF00905	6	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	6	14.881	0.14421	0.080172	1	1	0.0096907	0.0053874	higher_in_test	Background	FALSE	19.523	0.020821	3_Background_Core
+PF00905	7	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	7	10.351	0.0011283	0.0011177	1	1	0.00010901	0.00010798	higher_in_test	Background	FALSE	22.076	0.021616	3_Background_Core
+PF00905	8	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	8	185.98	8.3927e-06	2.5297e-06	1	1	4.5127e-08	1.3602e-08	higher_in_test	Background	FALSE	20.616	0	3_Background_Core
+PF00905	9	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	9	8.0542	3.8992e-05	0.31369	0.14867	0.63682	4.8412e-06	0.038948	lower_in_test	Background	FALSE	24.004	0.38824	3_Background_Core
+PF00905	10	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	10	1.2842	4.0891e-05	7.6111e-05	0.70358	1	3.1843e-05	5.9269e-05	lower_in_test	Background	FALSE	24.835	0.10996	3_Background_Core
+PF00905	11	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	11	104.54	0.10842	0.29748	0.30029	0.78347	0.0010371	0.0028456	lower_in_test	Background	FALSE	22.132	0.010302	3_Background_Core
+PF00905	12	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	12	0.32338	1.6609e-07	0.37442	0.059958	0.52145	5.136e-07	1.1578	lower_in_test	Background	FALSE	24.022	0.058268	3_Background_Core
+PF00905	13	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	13	10000	2.0027e-06	0.17253	0.24875	0.79324	2.0027e-10	1.7253e-05	lower_in_test	Background	FALSE	22.39	0.0061301	3_Background_Core
+PF00905	14	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	14	0.77584	1.5648e-05	2.9432e-06	1	1	2.0169e-05	3.7936e-06	higher_in_test	Background	FALSE	23.898	0.0060081	3_Background_Core
+PF00905	15	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	15	0.25402	4.2856e-06	0.15469	0.25974	0.76852	1.6871e-05	0.60896	lower_in_test	Background	FALSE	22.747	0	3_Background_Core
+PF00905	16	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	16	2.83	0.00010964	0.14192	0.25528	0.76319	3.8744e-05	0.05015	lower_in_test	Background	FALSE	20.812	0.043606	3_Background_Core
+PF00905	17	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	17	0.26686	1.8237e-06	0.14381	0.28894	0.80511	6.8339e-06	0.53888	lower_in_test	Background	FALSE	20.936	0.034314	2_High_Diversification_Sites
+PF00905	18	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	18	0.5332	1.8031e-06	5.7454e-08	1	1	3.3816e-06	1.0775e-07	higher_in_test	Background	FALSE	19.808	0.043547	3_Background_Core
+PF00905	19	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	19	0.39463	9.6648e-06	3.7475e-06	1	1	2.4491e-05	9.4962e-06	higher_in_test	Background	FALSE	21.412	0.034762	2_High_Diversification_Sites
+PF00905	20	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	20	0.96589	0.00012339	1.8498e-06	1	1	0.00012775	1.9151e-06	higher_in_test	Background	FALSE	23.751	0.45242	3_Background_Core
+PF00905	21	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	21	2.0624	0.5463	0.063775	1	1	0.26488	0.030922	higher_in_test	Background	FALSE	26.068	0.0636	2_High_Diversification_Sites
+PF00905	22	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	22	0.45622	3.0914e-06	3.0567e-06	1	1	6.7761e-06	6.7002e-06	higher_in_test	Background	FALSE	29.777	0.020127	3_Background_Core
+PF00905	23	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	23	0.38919	0.028294	0.011729	1	1	0.072698	0.030136	higher_in_test	Background	FALSE	32.54	0.19162	3_Background_Core
+PF00905	24	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	24	1.3008	9.7365e-06	5.0713e-06	1	1	7.485e-06	3.8986e-06	higher_in_test	Background	FALSE	32.988	0.060252	3_Background_Core
+PF00905	25	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	25	2.5442	0.27632	0.71435	0.65277	1	0.10861	0.28077	lower_in_test	Background	FALSE	36.613	0.39073	3_Background_Core
+PF00905	26	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	26	1.4708	18.067	4.3402	1	1	12.284	2.9509	higher_in_test	Background	FALSE	37.703	0.46012	2_High_Diversification_Sites
+PF00905	27	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	27	10000	0.40472	0.2625	0.70553	1	4.0472e-05	2.625e-05	higher_in_test	Background	FALSE	35.809	0.63672	3_Background_Core
+PF00905	28	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	28	0.60112	0.00016231	0.20088	0.51691	1	0.00027001	0.33418	lower_in_test	Background	FALSE	34.972	0.55889	2_High_Diversification_Sites
+PF00905	29	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	29	28.645	0.00035043	1.8436	0.086551	0.57768	1.2233e-05	0.064358	lower_in_test	Background	FALSE	31.801	0.42002	2_High_Diversification_Sites
+PF00905	30	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	30	1.1629	0.00013684	8.6853e-05	1	1	0.00011767	7.4687e-05	higher_in_test	Background	FALSE	26.466	0.45834	2_High_Diversification_Sites
+PF00905	31	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	31	1.2768	0.26815	0.2178	0.94202	1	0.21001	0.17058	higher_in_test	Background	FALSE	27.035	0.4515	2_High_Diversification_Sites
+PF00905	32	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	32	1.9878	0.0019709	0.30318	0.25037	0.78964	0.0009915	0.15252	lower_in_test	Background	FALSE	23.786	0.3456	2_High_Diversification_Sites
+PF00905	33	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	33	0.37915	0.00050785	0.0001345	1	1	0.0013394	0.00035474	higher_in_test	Background	FALSE	21.893	0.029169	3_Background_Core
+PF00905	34	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	34	0.5592	0.035767	0.13279	1	1	0.063961	0.23746	lower_in_test	Background	FALSE	18.093	0.079691	3_Background_Core
+PF00905	35	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	35	11.169	6.5393e-05	0.43634	0.082154	0.62048	5.855e-06	0.039068	lower_in_test	Background	FALSE	17.55	0.029473	3_Background_Core
+PF00905	36	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	36	1.1179	0.17061	0.26335	0.73441	1	0.15261	0.23557	lower_in_test	Background	FALSE	19.287	0.036666	3_Background_Core
+PF00905	37	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	37	0.33257	0.16133	0.00011063	0.22477	0.77721	0.48512	0.00033265	higher_in_test	Background	FALSE	20.425	0.14198	2_High_Diversification_Sites
+PF00905	38	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	38	0.52501	0.00014372	0.63208	0.083069	0.6113	0.00027375	1.204	lower_in_test	Background	FALSE	17.584	0.076918	3_Background_Core
+PF00905	39	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	39	15.648	0.00085633	0.78971	0.038203	0.45685	5.4725e-05	0.050468	lower_in_test	Background	FALSE	15.328	0.38308	2_High_Diversification_Sites
+PF00905	40	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	40	0.25473	0.0028012	0.0068362	1	1	0.010997	0.026837	lower_in_test	Background	FALSE	12.192	0.10102	3_Background_Core
+PF00905	41	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	41	0.34487	0.0022931	0.0013697	1	1	0.006649	0.0039715	higher_in_test	Background	FALSE	9.1996	0.19011	3_Background_Core
+PF00905	42	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	42	149.8	0.00094269	0.0013633	1	1	6.2929e-06	9.1006e-06	lower_in_test	Background	FALSE	6.3035	0.021929	3_Background_Core
+PF00905	43	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	43	0.36346	3.3068e-05	2.6297e-05	1	1	9.0982e-05	7.2353e-05	higher_in_test	Background	FALSE	3.7718	0	3_Background_Core
+PF00905	44	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	44	4.2845	1.9033e-05	0.35857	0.11157	0.60417	4.4424e-06	0.08369	lower_in_test	Motif1_SXXK	TRUE	0	0.05618	1_Catalytic_Motif_Core
+PF00905	45	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	45	1.074	0.00011757	0.71771	0.29946	0.7885	0.00010947	0.66829	lower_in_test	Motif1_SXXK	TRUE	3.8135	0.018723	1_Catalytic_Motif_Core
+PF00905	46	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	46	0.58021	8.2015e-06	2.6577e-06	1	1	1.4135e-05	4.5805e-06	higher_in_test	Motif1_SXXK	TRUE	5.399	0	1_Catalytic_Motif_Core
+PF00905	47	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	47	1.395	6.2978e-07	1.5265e-07	1	1	4.5145e-07	1.0943e-07	higher_in_test	Motif1_SXXK	TRUE	5.5504	0.1204	1_Catalytic_Motif_Core
+PF00905	48	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	48	0.19366	2.002e-08	3.7898e-06	1	1	1.0337e-07	1.9569e-05	lower_in_test	Background	FALSE	7.9607	0.027762	3_Background_Core
+PF00905	49	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	49	5031.7	7.5461e-05	0.031799	0.79084	1	1.4997e-08	6.3198e-06	lower_in_test	Background	FALSE	9.9648	0.0047833	3_Background_Core
+PF00905	50	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	50	0.32563	6.3987e-06	1.3494e-06	1	1	1.965e-05	4.1441e-06	higher_in_test	Background	FALSE	10.083	0	3_Background_Core
+PF00905	51	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	51	0.53297	0.19437	3.0829e-05	0.19299	0.72878	0.36469	5.7843e-05	higher_in_test	Background	FALSE	11.5	0.12016	3_Background_Core
+PF00905	52	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	52	892.85	0.66791	0.00022597	0.017889	0.51342	0.00074806	2.5309e-07	higher_in_test	Background	FALSE	13.787	0	3_Background_Core
+PF00905	53	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	53	0.42555	0.32626	1.9528e-06	0.088372	0.57643	0.76669	4.5888e-06	higher_in_test	Background	FALSE	15.103	0	3_Background_Core
+PF00905	54	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	54	0.9942	9.1486e-06	1.122e-05	1	1	9.202e-06	1.1286e-05	lower_in_test	Background	FALSE	15.678	0	3_Background_Core
+PF00905	55	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	55	0.66496	3.0215e-05	0.11804	0.27302	0.76822	4.544e-05	0.17752	lower_in_test	Background	FALSE	17.516	0.2907	3_Background_Core
+PF00905	56	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	56	351.94	1.7834e-05	1.8332e-05	1	1	5.0674e-08	5.2088e-08	lower_in_test	Background	FALSE	19.169	0.20056	3_Background_Core
+PF00905	57	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	57	0.34582	0.26996	0.4025	0.77119	1	0.78062	1.1639	lower_in_test	Background	FALSE	20.129	0.22806	3_Background_Core
+PF00905	58	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	58	5.3065	2.0621e-08	7.0463e-06	1	1	3.8859e-09	1.3279e-06	lower_in_test	Background	FALSE	21.942	0.75111	3_Background_Core
+PF00905	59	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	59	0.72453	0.39347	0.45299	1	1	0.54306	0.62521	lower_in_test	Background	FALSE	20.357	0.24326	2_High_Diversification_Sites
+PF00905	60	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	60	27.873	0.0050761	0.71872	0.018992	0.49551	0.00018211	0.025785	lower_in_test	Background	FALSE	18.086	0.44387	3_Background_Core
+PF00905	61	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	61	24.96	0.060862	0.85565	1	1	0.0024384	0.034281	lower_in_test	Background	FALSE	19.316	0.093598	3_Background_Core
+PF00905	62	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	62	0.16038	7.7012e-06	0.17265	0.21755	0.78046	4.8019e-05	1.0765	lower_in_test	Background	FALSE	21.71	0.54392	3_Background_Core
+PF00905	63	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	63	0.78237	8.0058e-07	0.51753	0.03975	0.43878	1.0233e-06	0.66149	lower_in_test	Background	FALSE	23.338	0.62122	3_Background_Core
+PF00905	64	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	64	2.6403	0.24407	0.088067	0.51007	1	0.092438	0.033355	higher_in_test	Background	FALSE	22.088	0.32635	3_Background_Core
+PF00905	65	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	65	7286.1	0.5137	0.83305	0.71928	1	7.0504e-05	0.00011433	lower_in_test	Background	FALSE	19.177	0.26308	2_High_Diversification_Sites
+PF00905	66	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	66	33.777	0.26108	0.55853	0.68836	1	0.0077295	0.016536	lower_in_test	Background	FALSE	21.871	0.80649	3_Background_Core
+PF00905	67	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	67	0.44393	1.1459e-07	10000	0.00051513	0.14784	2.5812e-07	22526	lower_in_test	Background	FALSE	22.659	0.62776	3_Background_Core
+PF00905	68	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	68	30.217	0.00016511	0.0011183	1	1	5.464e-06	3.7008e-05	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	69	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	69	0.2102	12.993	1.0057	0.39835	0.92949	61.813	4.7846	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	70	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	70	0.29371	0.63324	0.054043	0.11151	0.61547	2.156	0.184	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	71	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	71	0.91388	0.14698	0.39812	0.42585	0.94744	0.16083	0.43564	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	72	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	72	4.7603e-06	0.84792	1.2822e-07	0.041758	0.44388	178120	0.026934	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	73	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	73	10000	1.3635e-07	0.36414	0.10019	0.6118	1.3635e-11	3.6414e-05	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	74	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	74	0.54732	4.3386e-06	0.64031	0.03488	0.45502	7.9269e-06	1.1699	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	75	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	75	12.732	0.0010192	0.0028972	1	1	8.0051e-05	0.00022755	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	76	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	76	0.16765	4.2004	0.24602	0.014337	0.5878	25.054	1.4675	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	77	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	77	1.0481	1.8587e-05	0.5465	0.061569	0.51971	1.7735e-05	0.52143	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	78	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	78	10000	3.7287e-06	18.686	0.025968	0.41404	3.7287e-10	0.0018686	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	79	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	79	2055.3	1.0474e-06	0.8974	0.024177	0.43367	5.0962e-10	0.00043662	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	80	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	80	10000	1.4704	0.74347	0.60736	1	0.00014704	7.4347e-05	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	81	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	81	0.28664	0.4115	0.84556	0.48073	1	1.4356	2.95	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	82	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	82	1475.6	0.34341	0.34034	1	1	0.00023273	0.00023065	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	83	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	83	2625.9	9.674	0.44053	0.12105	0.63167	0.003684	0.00016776	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	84	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	84	10000	0.18824	1.81	0.050992	0.45734	1.8824e-05	0.000181	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	85	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	85	2.1031	23.154	0.38355	0.25364	0.77441	11.01	0.18237	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	86	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	86	10000	64.748	0.79979	1	1	0.0064748	7.9979e-05	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	87	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	87	7472.4	0.043741	0.20257	1	1	5.8537e-06	2.7109e-05	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	88	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	88	10000	0.27255	0.0081775	1	1	2.7255e-05	8.1775e-07	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	89	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	89	2751.8	0.022218	0.099874	1	1	8.0739e-06	3.6294e-05	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	90	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	90	0.67419	9.7183	6.3341e-06	0.59087	1	14.415	9.3951e-06	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	91	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	91	0.20419	7.2966e-07	0.80349	0.1094	0.61566	3.5735e-06	3.9351	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	92	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	92	0.44611	29.758	0.91974	0.43902	0.96183	66.706	2.0617	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	93	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	93	2.1246	0.12324	0.39054	0.62025	1	0.058005	0.18382	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	94	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	94	3.7635	0.002196	0.14999	0.25216	0.78664	0.0005835	0.039853	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	95	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	95	3.7319	0.6553	0.10679	0.1863	0.72256	0.17559	0.028614	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	96	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	96	0.52812	0.12275	0.18178	1	1	0.23243	0.3442	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	97	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	97	0.19848	0.15563	0.87922	0.13933	0.63471	0.7841	4.4297	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	98	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	98	5.7793	5.6767e-05	0.16554	0.24832	0.80076	9.8225e-06	0.028644	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	99	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	99	0.64236	0.8184	4.4377e-06	0.019029	0.4201	1.2741	6.9084e-06	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	100	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	100	0.29934	7.5049e-05	0.4663	0.027194	0.39023	0.00025071	1.5577	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	101	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	101	8.2332	0.2779	0.25555	0.94078	1	0.033753	0.031039	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	102	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	102	0.90966	0.0033818	0.0052464	1	1	0.0037177	0.0057674	lower_in_test	Motif2_SDN_YAN_SXN	TRUE			1_Catalytic_Motif_Core
+PF00905	103	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	103	32.124	0.38931	0.25354	1	1	0.012119	0.0078926	higher_in_test	Motif2_SDN_YAN_SXN	TRUE			1_Catalytic_Motif_Core
+PF00905	104	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	104	58.719	6.0358e-07	4.3324e-06	1	1	1.0279e-08	7.3782e-08	lower_in_test	Motif2_SDN_YAN_SXN	TRUE	8.3977	0.50719	1_Catalytic_Motif_Core
+PF00905	105	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	105	1.0548	9.9705e-05	6.8444e-05	1	1	9.4522e-05	6.4886e-05	higher_in_test	Background	FALSE	11.973	0.60879	3_Background_Core
+PF00905	106	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	106	3.0968	0.12207	0.11713	0.98994	1	0.039417	0.037822	higher_in_test	Background	FALSE	11.941	0.25611	3_Background_Core
+PF00905	107	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	107	3.4547	3.2487e-06	2.4475e-05	1	1	9.4037e-07	7.0846e-06	lower_in_test	Background	FALSE	9.6936	0.17775	3_Background_Core
+PF00905	108	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	108	1.8502	0.13351	0.13992	1	1	0.07216	0.075623	lower_in_test	Background	FALSE	12.079	0.16789	3_Background_Core
+PF00905	109	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	109	1.2641	0.11296	0.21509	0.64478	1	0.089355	0.17015	lower_in_test	Background	FALSE	14.805	0.16823	3_Background_Core
+PF00905	110	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	110	0.99481	8.6498e-07	0.41981	0.086263	0.58946	8.6949e-07	0.422	lower_in_test	Background	FALSE	13.878	0	3_Background_Core
+PF00905	111	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	111	0.71397	0.19283	0.65511	0.34998	0.8659	0.27008	0.91756	lower_in_test	Background	FALSE	14.137	0.0096095	3_Background_Core
+PF00905	112	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	112	3.1935	28.084	0.36507	0.044687	0.44224	8.7942	0.11432	higher_in_test	Background	FALSE	17.136	0.50698	3_Background_Core
+PF00905	113	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	113	0.19056	1.0661	0.72242	0.65745	1	5.5949	3.7911	higher_in_test	Background	FALSE	18.917	0.23237	3_Background_Core
+PF00905	114	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	114	0.4054	1.0606	0.39766	0.42044	0.9427	2.6162	0.98091	higher_in_test	Background	FALSE	18.544	0.069143	3_Background_Core
+PF00905	115	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	115	0.47499	8.068e-05	0.32147	0.1069	0.6136	0.00016986	0.67679	lower_in_test	Background	FALSE	19.464	0.24385	2_High_Diversification_Sites
+PF00905	116	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	116	0.34655	0.73683	0.15376	0.30684	0.79336	2.1262	0.44369	higher_in_test	Background	FALSE	18.375	0.2121	2_High_Diversification_Sites
+PF00905	117	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	117	10000	0.215	0.19187	0.91984	1	2.15e-05	1.9187e-05	higher_in_test	Background	FALSE	20.826	0.61681	3_Background_Core
+PF00905	118	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	118	0.26621	0.20596	0.52612	0.5121	1	0.77366	1.9763	lower_in_test	Background	FALSE	19.772	0.24147	2_High_Diversification_Sites
+PF00905	119	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	119	1.8618	0.45933	0.35803	1	1	0.24671	0.1923	higher_in_test	Background	FALSE	16.154	0.016949	3_Background_Core
+PF00905	120	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	120	10000	0.77326	0.43203	0.58376	1	7.7326e-05	4.3203e-05	higher_in_test	Background	FALSE	17.334	0.27637	3_Background_Core
+PF00905	121	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	121	9533.8	0.31533	0.00010889	0.44167	0.9603	3.3075e-05	1.1422e-08	higher_in_test	Background	FALSE	19.515	0.18905	3_Background_Core
+PF00905	122	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	122	0.50644	5.0703e-05	1.2753e-05	1	1	0.00010012	2.5182e-05	higher_in_test	Background	FALSE	16.896	0.020888	2_High_Diversification_Sites
+PF00905	123	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	123	1.5897	0.00011912	3.6852e-06	1	1	7.4931e-05	2.3182e-06	higher_in_test	Background	FALSE	14.88	0.012016	3_Background_Core
+PF00905	124	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	124	0.76734	0.33382	0.9268	0.4637	0.99315	0.43503	1.2078	lower_in_test	Background	FALSE	18.324	0.15682	2_High_Diversification_Sites
+PF00905	125	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	125	4.1076	0.43021	0.29442	0.78722	1	0.10473	0.071676	higher_in_test	Background	FALSE	18.807	0.11917	2_High_Diversification_Sites
+PF00905	126	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	126	0.34453	2.4277e-05	9.6546e-07	1	1	7.0464e-05	2.8023e-06	higher_in_test	Background	FALSE	16.273	0.010064	3_Background_Core
+PF00905	127	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	127	10000	0.44344	0.074603	0.16423	0.6831	4.4344e-05	7.4603e-06	higher_in_test	Background	FALSE	18.13	0.29088	3_Background_Core
+PF00905	128	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	128	0.12421	4.1959e-06	0.11504	0.27298	0.7757	3.3781e-05	0.92617	lower_in_test	Background	FALSE	15.792	0.0089288	3_Background_Core
+PF00905	129	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	129	0.32729	0.3125	0.00010711	0.29579	0.79337	0.95481	0.00032727	higher_in_test	Background	FALSE	18.078	0.2514	3_Background_Core
+PF00905	130	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	130	0.55928	5.5671e-06	0.2766	0.2454	0.80032	9.954e-06	0.49456	lower_in_test	Background	FALSE	20.573	0.28456	3_Background_Core
+PF00905	131	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	131	10000	0.32694	2.375e-05	1	1	3.2694e-05	2.375e-09	higher_in_test	Background	FALSE	20.781	0.135	2_High_Diversification_Sites
+PF00905	132	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	132	0.33897	0.14	3.4561	1	1	0.41303	10.196	lower_in_test	Background	FALSE	20.998	0.018688	3_Background_Core
+PF00905	133	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	133	5113.3	3.0793	3.8824e-05	1	1	0.00060221	7.5928e-09	higher_in_test	Background	FALSE	24.248	0.22201	3_Background_Core
+PF00905	134	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	134	45.486	0.59116	0.28302	1	1	0.012996	0.0062222	higher_in_test	Background	FALSE	24.668	0.035715	3_Background_Core
+PF00905	135	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	135	9603.4	0.27776	6.1906e-05	1	1	2.8923e-05	6.4463e-09	higher_in_test	Background	FALSE	27.447	0	3_Background_Core
+PF00905	136	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	136	0.42504	3.4241e-07	0.64894	0.0454	0.42032	8.0558e-07	1.5268	lower_in_test	Background	FALSE	27.032	0	3_Background_Core
+PF00905	137	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	137	0.7234	0.0018598	0.51614	0.12883	0.63749	0.0025709	0.71349	lower_in_test	Background	FALSE	28.355	0.31812	3_Background_Core
+PF00905	138	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	138	6264.7	0.29307	0.94318	0.33471	0.83531	4.6781e-05	0.00015055	lower_in_test	Background	FALSE	26.522	0.61105	3_Background_Core
+PF00905	139	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	139	0.47182	0.34593	0.392	0.90703	1	0.73319	0.83083	lower_in_test	Background	FALSE	23.1	0.12022	3_Background_Core
+PF00905	140	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	140	524.79	0.0001087	0.36804	0.14381	0.63497	2.0713e-07	0.0007013	lower_in_test	Background	FALSE	20.502	0.33234	2_High_Diversification_Sites
+PF00905	141	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	141	1.2182	2.1414	0.0006813	0.024511	0.41381	1.7578	0.00055925	higher_in_test	Background	FALSE	19.768	0.27731	2_High_Diversification_Sites
+PF00905	142	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	142	4.0148	0.14899	0.13141	1	1	0.03711	0.032732	higher_in_test	Background	FALSE	16.659	0.10586	2_High_Diversification_Sites
+PF00905	145	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	143	4.0593	0.71637	0.36742	1	1	0.17648	0.090514	higher_in_test	Background	FALSE	19.104	0.38771	2_High_Diversification_Sites
+PF00905	146	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	144	1.6697	3.9464e-06	31.823	1	1	2.3635e-06	19.059	lower_in_test	Background	FALSE	21.452	0.76909	3_Background_Core
+PF00905	147	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	145	0.50925	0.36529	0.75437	1	1	0.7173	1.4813	lower_in_test	Background	FALSE	20.87	0.31105	2_High_Diversification_Sites
+PF00905	148	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	146	0.9352	0.31213	0.12154	0.68351	1	0.33376	0.12996	higher_in_test	Background	FALSE	18.922	0.59288	3_Background_Core
+PF00905	149	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	147	12.042	0.099974	1.3275e-05	0.69971	1	0.0083019	1.1024e-06	higher_in_test	Background	FALSE	16.704	0.52053	2_High_Diversification_Sites
+PF00905	150	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	148	2.0186	0.18551	0.70211	0.35223	0.86401	0.091901	0.34782	lower_in_test	Background	FALSE	15.402	0.12633	3_Background_Core
+PF00905	151	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	149	28.322	1.5664e-05	6.7081e-05	1	1	5.5306e-07	2.3685e-06	lower_in_test	Background	FALSE	14.865	0.049041	2_High_Diversification_Sites
+PF00905	152	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	150	0.51767	1.3142e-05	8.6548e-05	1	1	2.5387e-05	0.00016719	lower_in_test	Background	FALSE	13.787	0.22362	2_High_Diversification_Sites
+PF00905	153	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	151	0.30942	0.12605	0.38171	1	1	0.40736	1.2336	lower_in_test	Background	FALSE	10.906	0.28247	3_Background_Core
+PF00905	154	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	152	0.22936	2.326	13.122	0.65305	1	10.141	57.211	lower_in_test	Background	FALSE	10.318	0	3_Background_Core
+PF00905	155	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	153	3.3985	1.2407	0.15321	1	1	0.36508	0.045081	higher_in_test	Background	FALSE	9.2276	0	3_Background_Core
+PF00905	156	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	154	0.085144	17.82	0.99183	1	1	209.3	11.649	higher_in_test	Background	FALSE	5.8226	0.15039	3_Background_Core
+PF00905	157	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	155	0.29075	0.2278	0.019316	1	1	0.7835	0.066433	higher_in_test	Background	FALSE	5.4851	0	3_Background_Core
+PF00905	158	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	156	5.1967	1.123e-05	0.21724	0.23177	0.78256	2.1609e-06	0.041803	lower_in_test	Background	FALSE	8.572	0.024415	3_Background_Core
+PF00905	159	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	157	0.59723	2.8559e-06	0.35878	0.083329	0.59789	4.7819e-06	0.60074	lower_in_test	Background	FALSE	12.162	0.32479	3_Background_Core
+PF00905	160	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	158	0.40991	7.1594e-07	0.32356	0.13779	0.63781	1.7466e-06	0.78934	lower_in_test	Background	FALSE	11.854	0.01226	3_Background_Core
+PF00905	161	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	159	183.9	0.0028343	0.030853	1	1	1.5412e-05	0.00016777	lower_in_test	Background	FALSE	12.56	0.14378	2_High_Diversification_Sites
+PF00905	162	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	160	10.648	0.00077563	0.20232	0.47303	1	7.284e-05	0.019	lower_in_test	Background	FALSE	12.299	0	3_Background_Core
+PF00905	163	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	161	1.2339	7.0495e-08	3.55e-07	1	1	5.7132e-08	2.8771e-07	lower_in_test	Background	FALSE	14.487	0	3_Background_Core
+PF00905	164	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	162	2.5132	0.0085265	0.012821	1	1	0.0033926	0.0051013	lower_in_test	Background	FALSE	13.721	0.014483	3_Background_Core
+PF00905	165	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	163	12.835	0.51861	0.40079	0.83956	1	0.040407	0.031227	higher_in_test	Background	FALSE	16.302	0.0070211	3_Background_Core
+PF00905	166	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	164	0.47105	0.0013862	0.00084643	1	1	0.0029429	0.0017969	higher_in_test	Background	FALSE	14.859	0	3_Background_Core
+PF00905	167	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	165	3510.2	6.0926e-06	1.3782e-05	1	1	1.7357e-09	3.9263e-09	lower_in_test	Background	FALSE	11.602	0	3_Background_Core
+PF00905	168	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	166	0.73372	1.9233e-05	1.9319e-06	1	1	2.6213e-05	2.633e-06	higher_in_test	Background	FALSE	14.209	0.041379	3_Background_Core
+PF00905	169	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	167	0.30939	0.53398	0.65933	0.89845	1	1.7259	2.131	lower_in_test	Background	FALSE	16.513	0.019956	2_High_Diversification_Sites
+PF00905	170	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	168	0.15042	0.002482	0.0016441	1	1	0.016501	0.01093	higher_in_test	Background	FALSE	14.062	0	3_Background_Core
+PF00905	171	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	169	0.69702	2.0773e-07	1.02e-05	1	1	2.9803e-07	1.4634e-05	lower_in_test	Background	FALSE	12.969	0	3_Background_Core
+PF00905	172	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	170	1.0601	0.23202	7.8528e-07	0.17552	0.69965	0.21886	7.4073e-07	higher_in_test	Background	FALSE	16.689	0.021063	3_Background_Core
+PF00905	173	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	171	0.28167	3.6051e-07	0.14054	0.27048	0.77627	1.2799e-06	0.49897	lower_in_test	Background	FALSE	17.471	0	3_Background_Core
+PF00905	174	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	172	0.6961	0.76463	0.00020398	0.11576	0.61525	1.0985	0.00029303	higher_in_test	Background	FALSE	15.207	0	3_Background_Core
+PF00905	175	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	173	0.068255	0.083077	0.34071	0.23697	0.79082	1.2172	4.9917	lower_in_test	Background	FALSE	16.966	0.050891	3_Background_Core
+PF00905	176	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	174	0.69673	1.1375e-05	0.22943	0.14181	0.63595	1.6326e-05	0.3293	lower_in_test	Background	FALSE	20.272	0.20151	3_Background_Core
+PF00905	177	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	175	0.79995	0.44668	0.24357	0.63844	1	0.55839	0.30448	higher_in_test	Background	FALSE	21.287	0.34452	3_Background_Core
+PF00905	178	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	176	0.90654	0.0012535	0.00085978	1	1	0.0013827	0.00094842	higher_in_test	Background	FALSE	19.975	0	3_Background_Core
+PF00905	179	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	177	3073.4	0.29341	0.2673	0.95947	1	9.5466e-05	8.6974e-05	higher_in_test	Background	FALSE	21.803	0.10411	2_High_Diversification_Sites
+PF00905	180	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	178	0.83399	4.4882e-05	0.14882	0.25244	0.77902	5.3816e-05	0.17845	lower_in_test	Background	FALSE	20.198	0.010782	3_Background_Core
+PF00905	181	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	179	53.955	7.3977e-06	0.28746	0.10175	0.60841	1.3711e-07	0.0053278	lower_in_test	Background	FALSE	21.79	0.012016	2_High_Diversification_Sites
+PF00905	182	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	180	0.32359	0.29585	1.2109	0.22291	0.7898	0.91427	3.7421	lower_in_test	Background	FALSE	22.396	0.02044	3_Background_Core
+PF00905	183	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	181	0.57438	8.2507e-05	0.1303	0.26287	0.76983	0.00014364	0.22685	lower_in_test	Background	FALSE	21.198	0.036263	3_Background_Core
+PF00905	184	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	182	3.6352	0.13058	0.35585	1	1	0.035921	0.09789	lower_in_test	Background	FALSE	24.651	0.10581	3_Background_Core
+PF00905	185	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	183	589.88	0.00069222	0.25559	0.089118	0.56837	1.1735e-06	0.00043329	lower_in_test	Background	FALSE	26.41	0.024209	3_Background_Core
+PF00905	186	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	184	0.78881	0.0024992	0.16306	0.40597	0.9321	0.0031683	0.20671	lower_in_test	Background	FALSE	30.082	0.058648	3_Background_Core
+PF00905	187	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	185	0.33548	0.18049	0.89476	0.26798	0.77687	0.53799	2.6671	lower_in_test	Background	FALSE	31.394	0.034563	3_Background_Core
+PF00905	188	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	186	10000	0.11801	1.767e-06	0.20679	0.76088	1.1801e-05	1.767e-10	higher_in_test	Background	FALSE	34.949	0.018723	3_Background_Core
+PF00905	189	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	187	0.5436	0.006627	0.011335	1	1	0.012191	0.020852	lower_in_test	Background	FALSE	37.724	0.02452	3_Background_Core
+PF00905	190	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	188	10000	4.2994e-07	0.3653	0.16872	0.69173	4.2994e-11	3.653e-05	lower_in_test	Background	FALSE	41.184	0.20494	2_High_Diversification_Sites
+PF00905	191	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	189	0.67113	1.0579	0.23136	0.29032	0.80118	1.5763	0.34473	higher_in_test	Background	FALSE	44.36	0.072171	3_Background_Core
+PF00905	192	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	190	4.1878	0.17218	2.0832e-06	0.24373	0.80402	0.041115	4.9744e-07	higher_in_test	Background	FALSE	38.726	0.022037	2_High_Diversification_Sites
+PF00905	193	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	191	1113.9	0.6437	2.0484e-05	0.02166	0.41442	0.00057786	1.8389e-08	higher_in_test	Background	FALSE	35.966	0.22939	2_High_Diversification_Sites
+PF00905	194	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	192	0.57029	0.48157	0.13502	0.1302	0.6228	0.84444	0.23676	higher_in_test	Background	FALSE	32.405	0.1106	2_High_Diversification_Sites
+PF00905	195	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	193	0.53108	0.25353	5.5429e-06	0.06753	0.53837	0.47738	1.0437e-05	higher_in_test	Background	FALSE	31.173	0.48638	2_High_Diversification_Sites
+PF00905	196	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	194	4.6802	0.34264	0.44985	0.8737	1	0.07321	0.096117	lower_in_test	Background	FALSE	27.632	0.44412	2_High_Diversification_Sites
+PF00905	197	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	195	3296.2	0.4434	9.2258	0.17216	0.6959	0.00013452	0.0027989	lower_in_test	Background	FALSE	27.091	0.025245	2_High_Diversification_Sites
+PF00905	198	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	196	0.52079	0.86545	1.1323	1	1	1.6618	2.1742	lower_in_test	Background	FALSE	25.652	0.26259	2_High_Diversification_Sites
+PF00905	199	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	197	0.59074	0.65788	0.13638	1	1	1.1137	0.23086	higher_in_test	Background	FALSE	24.146	0.1565	2_High_Diversification_Sites
+PF00905	200	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	198	0.34295	0.51202	4.6651e-05	0.035129	0.43835	1.493	0.00013603	higher_in_test	Background	FALSE	23.205	0	3_Background_Core
+PF00905	201	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	199	2.2646	0.65614	1.7222e-05	0.012683	0.60669	0.28973	7.6046e-06	higher_in_test	Background	FALSE	22.424	0.23391	3_Background_Core
+PF00905	202	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	200	0.27444	0.4808	0.20277	0.37961	0.9004	1.7519	0.73885	higher_in_test	Background	FALSE	19.332	0	3_Background_Core
+PF00905	203	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	201	0.84421	0.93377	2.2374e-06	0.0059979	0.8607	1.1061	2.6503e-06	higher_in_test	Background	FALSE	19.127	0	2_High_Diversification_Sites
+PF00905	204	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	202	10000	0.34158	0.34272	1	1	3.4158e-05	3.4272e-05	lower_in_test	Background	FALSE	21.883	0.33108	3_Background_Core
+PF00905	205	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	203	0.73134	8.8921	0.8321	0.17927	0.70478	12.159	1.1378	higher_in_test	Background	FALSE	22.449	0.49431	3_Background_Core
+PF00905	206	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	204	3.0695	0.17124	4.1548e-06	0.2255	0.77047	0.055787	1.3536e-06	higher_in_test	Background	FALSE	22.307	0.28826	3_Background_Core
+PF00905	207	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	205	0.88287	0.17986	0.17995	1	1	0.20373	0.20382	lower_in_test	Background	FALSE	18.913	0.018723	3_Background_Core
+PF00905	208	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	206	0.48917	0.74779	8.2211e-05	0.02719	0.41071	1.5287	0.00016806	higher_in_test	Background	FALSE	16.892	0	3_Background_Core
+PF00905	209	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	207	76.88	0.33885	0.00027439	0.07474	0.57974	0.0044075	3.5691e-06	higher_in_test	Background	FALSE	19.162	0.17744	2_High_Diversification_Sites
+PF00905	210	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	208	0.363	0.30814	0.84046	0.36558	0.88169	0.84887	2.3153	lower_in_test	Background	FALSE	18.025	0.32524	2_High_Diversification_Sites
+PF00905	211	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	209	69.75	0.23463	0.00010109	0.066349	0.54406	0.0033638	1.4494e-06	higher_in_test	Background	FALSE	14.373	0.013251	3_Background_Core
+PF00905	212	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	210	0.56131	0.26126	0.14779	0.74113	1	0.46544	0.2633	higher_in_test	Background	FALSE	14.818	0.039912	2_High_Diversification_Sites
+PF00905	213	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	211	1.0258	4.5972e-05	2.5767e-05	1	1	4.4815e-05	2.5119e-05	higher_in_test	Background	FALSE	17.019	0.47232	3_Background_Core
+PF00905	214	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	212	248.05	0.11336	0.056524	1	1	0.00045698	0.00022787	higher_in_test	Background	FALSE	14.486	0.42782	3_Background_Core
+PF00905	215	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	213	76.652	0.17441	4.553e-06	0.20882	0.75861	0.0022753	5.9399e-08	higher_in_test	Background	FALSE	12.561	0.027663	3_Background_Core
+PF00905	216	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	214	85.618	0.12609	0.0040391	0.22449	0.78572	0.0014727	4.7176e-05	higher_in_test	Background	FALSE	15.791	0.13348	3_Background_Core
+PF00905	217	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	215	0.42327	0.36552	8.719	0.14985	0.63247	0.86357	20.599	lower_in_test	Background	FALSE	15.856	0.46059	2_High_Diversification_Sites
+PF00905	218	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	216	0.27949	0.4312	0.44852	0.97282	1	1.5428	1.6048	lower_in_test	Background	FALSE	12.442	0.39921	3_Background_Core
+PF00905	219	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	217	0.26315	0.18296	0.80325	0.41992	0.94895	0.69527	3.0525	lower_in_test	Background	FALSE	14.958	0.57859	3_Background_Core
+PF00905	220	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	218	2.0499	0.60171	3.7445	0.32901	0.8283	0.29354	1.8267	lower_in_test	Background	FALSE	18.164	0.45052	2_High_Diversification_Sites
+PF00905	221	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	219	0.34644	0.76103	0.04169	0.14656	0.63731	2.1967	0.12034	higher_in_test	Background	FALSE	17.986	0.50044	2_High_Diversification_Sites
+PF00905	222	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	220	19.933	0.31158	0.71053	0.45157	0.97445	0.015631	0.035646	lower_in_test	Background	FALSE	18.899	0.79373	3_Background_Core
+PF00905	223	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	221	10000	0.46617	0.17346	0.53021	1	4.6617e-05	1.7346e-05	higher_in_test	Background	FALSE			3_Background_Core
+PF00905	224	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	222	18.76	0.00043346	1.547	0.0089479	0.64201	2.3106e-05	0.082464	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	225	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	223	4.5431	1.1913e-05	0.16157	0.62944	1	2.6221e-06	0.035563	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	226	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	224	11.95	1.7227	1.8021	0.94835	1	0.14416	0.15081	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	227	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	225	1.1784	0.75638	2.6383	0.43748	0.96582	0.6419	2.2389	lower_in_test	Background	FALSE			3_Background_Core
+PF00905	228	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	226	0.46205	0.35296	1.2522	0.36809	0.88034	0.7639	2.7102	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	229	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	227	2.8465	0.30353	627.24	0.29503	0.79881	0.10663	220.35	lower_in_test	Background	FALSE	19.961	0.45131	2_High_Diversification_Sites
+PF00905	230	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	228	0.83282	0.26798	5119.3	0.009333	0.53572	0.32178	6146.9	lower_in_test	Background	FALSE	22.223	0.056985	3_Background_Core
+PF00905	231	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	229	0.49146	0.2823	0.80096	0.41333	0.94148	0.5744	1.6298	lower_in_test	Background	FALSE	25.776	0.6276	3_Background_Core
+PF00905	232	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	230	0.28847	0.00017008	0.41813	0.043511	0.44599	0.00058958	1.4495	lower_in_test	Background	FALSE	26.864	0.83491	3_Background_Core
+PF00905	233	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	231	0.87224	4.079e-07	0.54409	0.038689	0.44416	4.6765e-07	0.62379	lower_in_test	Background	FALSE	23.861	0.27213	3_Background_Core
+PF00905	234	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	232	10000	0.38908	94.078	0.033132	0.4528	3.8908e-05	0.0094078	lower_in_test	Background	FALSE	20.781	0.4061	2_High_Diversification_Sites
+PF00905	235	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	233	2.2213	0.20812	8.9988	0.017191	0.54819	0.093693	4.0511	lower_in_test	Background	FALSE	17.504	0.089848	3_Background_Core
+PF00905	236	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	234	0.6007	0.050978	0.088049	0.56919	1	0.084863	0.14658	lower_in_test	Background	FALSE	14.496	0	3_Background_Core
+PF00905	237	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	235	0.5052	0.0017511	0.18505	1	1	0.0034662	0.3663	lower_in_test	Background	FALSE	11.285	0.090225	3_Background_Core
+PF00905	238	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	236	0.45343	3.4086e-08	7.4821e-07	1	1	7.5174e-08	1.6501e-06	lower_in_test	Motif3_KTG	TRUE	7.5604	0.15979	1_Catalytic_Motif_Core
+PF00905	239	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	237	3.5508	1.0061e-06	1.0235e-06	1	1	2.8335e-07	2.8825e-07	lower_in_test	Motif3_KTG	TRUE	6.6198	0.48412	1_Catalytic_Motif_Core
+PF00905	240	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	238	169.74	2.3214e-06	7.8859e-07	1	1	1.3676e-08	4.6459e-09	higher_in_test	Motif3_KTG	TRUE	4.8125	0.19369	1_Catalytic_Motif_Core
+PF00905	241	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	239	0.32792	6.2177e-06	4.3159e-05	1	1	1.8961e-05	0.00013162	lower_in_test	Background	FALSE	5.5879	0.26065	3_Background_Core
+PF00905	242	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	240	2472.8	0.00018575	0.00013025	1	1	7.5115e-08	5.2672e-08	higher_in_test	Background	FALSE	5.8856	0	3_Background_Core
+PF00905	243	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	241	0.29162	0.23423	0.1582	0.77713	1	0.8032	0.54249	higher_in_test	Background	FALSE	9.2286	0.28828	2_High_Diversification_Sites
+PF00905	244	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	242	30.807	0.59422	0.45094	1	1	0.019288	0.014638	higher_in_test	Background	FALSE	12.207	0.14654	3_Background_Core
+PF00905	245	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	243	1.3617	0.13829	0.8897	0.12455	0.62715	0.10155	0.65336	lower_in_test	Background	FALSE	15.165	0.39253	2_High_Diversification_Sites
+PF00905	246	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	244	0.88892	4.9818e-06	2.8657e-08	1	1	5.6044e-06	3.2238e-08	higher_in_test	Background	FALSE	18.685	0.17078	2_High_Diversification_Sites
+PF00905	247	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	245	8.0102	9.3054e-07	0.27528	1	1	1.1617e-07	0.034366	lower_in_test	Background	FALSE	20.667	0.75757	2_High_Diversification_Sites
+PF00905	258	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	246	0.27479	1.2147e-05	1.4098e-07	1	1	4.4203e-05	5.1303e-07	higher_in_test	Background	FALSE	9.6787	0.085821	3_Background_Core
+PF00905	259	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	247	0.22951	2.3134	1.0661	0.62764	1	10.08	4.6452	higher_in_test	Background	FALSE	8.7158	0.14592	3_Background_Core
+PF00905	260	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	248	2.453e-05	0.37962	2.5663e-05	0.18766	0.7181	15475	1.0461	higher_in_test	Background	FALSE	7.3558	0.057058	3_Background_Core
+PF00905	261	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	249	0.50518	0.00042868	0.02819	1	1	0.00084857	0.055802	lower_in_test	Background	FALSE	8.4034	0.03639	3_Background_Core
+PF00905	262	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	250	0.43127	7.4835	3.0428	0.47513	1	17.352	7.0555	higher_in_test	Background	FALSE	9.7152	0.012443	3_Background_Core
+PF00905	263	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	251	0.18523	2.6472e-06	3.2215e-06	1	1	1.4291e-05	1.7391e-05	lower_in_test	Background	FALSE	12.785	0.014042	3_Background_Core
+PF00905	264	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	252	2.2806	0.42801	0.0029303	0.19743	0.73587	0.18767	0.0012849	higher_in_test	Background	FALSE	15.522	0	3_Background_Core
+PF00905	265	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	253	0.27119	1.9277e-06	0.40445	0.12148	0.62259	7.1081e-06	1.4914	lower_in_test	Background	FALSE	19.022	0	3_Background_Core
+PF00905	266	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	254	0.60718	0.0016183	0.022037	1	1	0.0026652	0.036295	lower_in_test	Background	FALSE	21.379	0.12912	3_Background_Core
+PF00905	267	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	255	9545.9	8.873e-06	0.24177	0.40578	0.93917	9.2951e-10	2.5327e-05	lower_in_test	Background	FALSE	18.758	0	3_Background_Core
+PF00905	268	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	256	1365.5	0.00012374	2.3253	0.019621	0.40222	9.0615e-08	0.0017028	lower_in_test	Background	FALSE	21.518	0.45152	3_Background_Core
+PF00905	269	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	257	1.9308	0.21667	1.0277	0.29749	0.79055	0.11222	0.53229	lower_in_test	Background	FALSE	22.443	0.43912	3_Background_Core
+PF00905	270	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	258	0.69477	0.28016	0.41587	0.83437	1	0.40325	0.59857	lower_in_test	Background	FALSE	20.403	0.01519	3_Background_Core
+PF00905	271	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	259	0.74571	3.9403e-07	1.4938	0.019001	0.45443	5.284e-07	2.0032	lower_in_test	Background	FALSE	22.106	0.083274	2_High_Diversification_Sites
+PF00905	272	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	260	298.41	0.31723	1.1082	0.25499	0.77035	0.0010631	0.0037138	lower_in_test	Background	FALSE	19.67	0.0050318	3_Background_Core
+PF00905	273	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	261	0.75005	1.4166	3.6463	1	1	1.8887	4.8613	lower_in_test	Background	FALSE	16.218	0.0061301	3_Background_Core
+PF00905	274	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	262	83.326	1.2944	0.00084313	0.098523	0.6147	0.015534	1.0118e-05	higher_in_test	Background	FALSE	14.839	0	3_Background_Core
+PF00905	275	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	263	3.7773	3.3383	2.4654e-05	0.083918	0.58742	0.88378	6.5267e-06	higher_in_test	Background	FALSE	12.077	0.0045917	2_High_Diversification_Sites
+PF00905	276	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	264	0.49478	5.9196e-07	2.6389e-06	1	1	1.1964e-06	5.3335e-06	lower_in_test	Background	FALSE	12.072	0.013881	3_Background_Core
+PF00905	277	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	265	0.21147	6.827	0.0082739	0.0085033	0.81348	32.284	0.039126	higher_in_test	Background	FALSE	11.184	0.063086	3_Background_Core
+PF00905	278	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	266	1529	40.847	1.7061e-06	0.044888	0.42942	0.026715	1.1159e-09	higher_in_test	Background	FALSE	12.866	0	3_Background_Core
+PF00905	279	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	267	94.106	3.0609	0.00057947	0.38005	0.89406	0.032526	6.1577e-06	higher_in_test	Background	FALSE	13.479	0.20339	3_Background_Core
+PF00905	280	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	268	1.5608	4.2931e-06	0.34702	0.32003	0.82008	2.7506e-06	0.22234	lower_in_test	Background	FALSE	15.336	0.19063	3_Background_Core
+PF00905	281	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	269	1.2005	0.12468	30.98	1	1	0.10386	25.807	lower_in_test	Background	FALSE	17.036	0.040432	3_Background_Core
+PF00905	282	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	270	10000	0.71349	5.8996e-08	1	1	7.1349e-05	5.8996e-12	higher_in_test	Background	FALSE	19.793	0.48308	2_High_Diversification_Sites
+PF00905	283	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	271	50.819	0.00097294	0.1205	1	1	1.9145e-05	0.0023712	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	284	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	272	2529.4	2.7058	0.55303	0.94749	1	0.0010698	0.00021864	higher_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00905	285	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	273	0.44512	8.2027	3.3761	0.93567	1	18.428	7.5847	higher_in_test	Background	FALSE	19.165	0.51896	3_Background_Core
+PF00905	286	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	274	0.094174	1.7013e-05	73.413	0.29239	0.7992	0.00018066	779.54	lower_in_test	Background	FALSE	16.233	0.20668	3_Background_Core
+PF00905	287	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	275	27.638	0.57825	1.877e-06	0.35647	0.867	0.020922	6.7912e-08	higher_in_test	Background	FALSE	16.519	0.31496	3_Background_Core
+PF00905	288	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	276	10000	3129.4	1.0789	0.73408	1	0.31294	0.00010789	higher_in_test	Background	FALSE	14.875	0.46229	3_Background_Core
+PF00905	289	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	277	0.70389	0.23788	0.065112	0.82964	1	0.33796	0.092502	higher_in_test	Background	FALSE	18.173	0.59335	2_High_Diversification_Sites
+PF00905	290	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	278	1.2647	0.034276	5.374	0.32335	0.82126	0.027102	4.2492	lower_in_test	Background	FALSE	18.256	0.12589	3_Background_Core
+PF00905	291	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	279	1906.6	0.0012657	0.0054836	1	1	6.6384e-07	2.8762e-06	lower_in_test	Background	FALSE	15.266	0.066089	3_Background_Core
+PF00905	292	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	280	0.35823	2.1091	0.13625	0.76879	1	5.8877	0.38036	higher_in_test	Background	FALSE	17.035	0.05675	3_Background_Core
+PF00905	293	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	281	0.86541	0.52873	0.6676	0.89899	1	0.61096	0.77142	lower_in_test	Background	FALSE	20.269	0.34514	3_Background_Core
+PF00905	294	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	282	3.3264	2.324e-06	0.00013916	1	1	6.9866e-07	4.1834e-05	lower_in_test	Background	FALSE	19.254	0.019652	3_Background_Core
+PF00905	295	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	283	1.7906	1.0507	3.8351e-08	0.13745	0.6467	0.58682	2.1418e-08	higher_in_test	Background	FALSE	17.312	0.018723	3_Background_Core
+PF00905	296	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	284	811.88	0.00841	0.009582	1	1	1.0359e-05	1.1802e-05	lower_in_test	Background	FALSE	19.88	0.088108	2_High_Diversification_Sites
+PF00905	297	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	285	10000	1.5496e-05	2.4484e-07	1	1	1.5496e-09	2.4484e-11	higher_in_test	Background	FALSE	23.082	0.18817	3_Background_Core
+PF00905	298	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	286	1.5205	0.037111	0.21902	1	1	0.024407	0.14404	lower_in_test	Background	FALSE	22.042	0.0061301	3_Background_Core
+PF00905	299	carrier_saturation	PF00905_CompletePBP_Carrier_sat_tight	IntVsFree	287	44.406	14.639	6.7545e-05	1	1	0.32966	1.5211e-06	higher_in_test	Background	FALSE	21.124	0	3_Background_Core
 PF00144	1	carrier_strata	PF00144_VirionFusion_Carrier	IntVsFree	1	1.7513	2.4125e-05	0.05613	0.078051	0.22635	1.3776e-05	0.032051	lower_in_test	Background	FALSE	23.989	0	4_Low_Occupancy
 PF00144	2	carrier_strata	PF00144_VirionFusion_Carrier	IntVsFree	2	0.79801	3.4794e-07	0.0131	0.26051	0.50983	4.3601e-07	0.016416	lower_in_test	Background	FALSE	25.857	0.27043	3_Background_Core
 PF00144	3	carrier_strata	PF00144_VirionFusion_Carrier	IntVsFree	3	0.63091	4.5317e-07	0.18585	0.0045919	0.063688	7.1827e-07	0.29457	lower_in_test	Background	FALSE	27.266	0.59673	3_Background_Core
@@ -1113,6 +1687,322 @@ PF13354	252	carrier_strata	PF13354_Hydrolytic_Carrier_shallow	IntVsFree	251	0.32
 PF13354	253	carrier_strata	PF13354_Hydrolytic_Carrier_shallow	IntVsFree	252	1.8532	0.22782	0.00062663	0.84246	1	0.12293	0.00033814	higher_in_test	Background	FALSE	23.7	0.14427	3_Background_Core
 PF13354	254	carrier_strata	PF13354_Hydrolytic_Carrier_shallow	IntVsFree	253	0.47682	0.25697	0.0072741	0.28382	1	0.53893	0.015255	higher_in_test	Background	FALSE	27.069	0.5394	3_Background_Core
 PF13354	255	carrier_strata	PF13354_Hydrolytic_Carrier_shallow	IntVsFree	254	1.7654	0.31247	0.0448	0.57703	1	0.177	0.025377	higher_in_test	Background	FALSE			3_Background_Core
+PF00144	2	ncldv	PF00144_NCLDV	NCLDVvsPhage	1	101.28	0.030528	0.15783	0.19529	0.27427	0.00030143	0.0015584	lower_in_test	Background	FALSE	25.857	0.27043	3_Background_Core
+PF00144	3	ncldv	PF00144_NCLDV	NCLDVvsPhage	2	10000	0.048269	0.57721	0.11696	0.18479	4.8269e-06	5.7721e-05	lower_in_test	Background	FALSE	27.266	0.59673	3_Background_Core
+PF00144	4	ncldv	PF00144_NCLDV	NCLDVvsPhage	3	0.27179	10.672	1.046	0.0027996	0.019659	39.267	3.8484	higher_in_test	Background	FALSE	23.82	0.15267	2_High_Diversification_Sites
+PF00144	5	ncldv	PF00144_NCLDV	NCLDVvsPhage	4	1.149	0.18004	0.38318	0.30079	0.38954	0.1567	0.33349	lower_in_test	Background	FALSE	21.7	0	3_Background_Core
+PF00144	6	ncldv	PF00144_NCLDV	NCLDVvsPhage	5	0.85657	0.13386	0.43977	0.11062	0.18018	0.15627	0.5134	lower_in_test	Background	FALSE	24.693	0.34076	3_Background_Core
+PF00144	7	ncldv	PF00144_NCLDV	NCLDVvsPhage	6	1.3615	0.12405	0.62917	0.018007	0.053681	0.091114	0.46211	lower_in_test	Background	FALSE	25.343	0.46405	3_Background_Core
+PF00144	8	ncldv	PF00144_NCLDV	NCLDVvsPhage	7	0.59277	2.8166	3.481	0.1641	0.24346	4.7516	5.8725	lower_in_test	Background	FALSE	21.646	0.10214	2_High_Diversification_Sites
+PF00144	9	ncldv	PF00144_NCLDV	NCLDVvsPhage	8	1.6321	0.091684	0.45483	0.004958	0.026555	0.056176	0.27868	lower_in_test	Background	FALSE	21.324	0.057578	3_Background_Core
+PF00144	10	ncldv	PF00144_NCLDV	NCLDVvsPhage	9	1.3656	0.20708	0.32831	0.5703	0.66255	0.15165	0.24042	lower_in_test	Background	FALSE	24.551	0.57035	3_Background_Core
+PF00144	11	ncldv	PF00144_NCLDV	NCLDVvsPhage	10	0.50136	0.044835	0.88671	0.00029044	0.0048305	0.089427	1.7686	lower_in_test	Background	FALSE	23.789	0.59449	3_Background_Core
+PF00144	12	ncldv	PF00144_NCLDV	NCLDVvsPhage	11	0.64772	0.09331	0.55678	0.017876	0.053798	0.14406	0.8596	lower_in_test	Background	FALSE	20.344	0.30001	2_High_Diversification_Sites
+PF00144	13	ncldv	PF00144_NCLDV	NCLDVvsPhage	12	1.4743	0.074901	0.58256	0.014807	0.047744	0.050804	0.39514	lower_in_test	Background	FALSE	21.647	0.56203	2_High_Diversification_Sites
+PF00144	14	ncldv	PF00144_NCLDV	NCLDVvsPhage	13	56.569	0.089282	0.66273	0.00014576	0.00329	0.0015783	0.011715	lower_in_test	Background	FALSE	19.194	0.061578	3_Background_Core
+PF00144	15	ncldv	PF00144_NCLDV	NCLDVvsPhage	14	0.60732	0.069815	0.1364	0.16473	0.24324	0.11496	0.22459	lower_in_test	Background	FALSE	20.609	0.19907	3_Background_Core
+PF00144	16	ncldv	PF00144_NCLDV	NCLDVvsPhage	15	0.80204	2.8776e-08	0.14779	4.3703e-07	6.905e-05	3.5879e-08	0.18426	lower_in_test	Background	FALSE	19.244	0	3_Background_Core
+PF00144	17	ncldv	PF00144_NCLDV	NCLDVvsPhage	16	0.69034	0.11842	0.35411	0.042847	0.089078	0.17154	0.51295	lower_in_test	Background	FALSE	17.534	0	3_Background_Core
+PF00144	18	ncldv	PF00144_NCLDV	NCLDVvsPhage	17	11.241	0.11983	0.29874	0.064235	0.12011	0.01066	0.026577	lower_in_test	Background	FALSE	17.466	0	3_Background_Core
+PF00144	19	ncldv	PF00144_NCLDV	NCLDVvsPhage	18	0.83021	0.09099	0.2873	0.013066	0.044395	0.1096	0.34605	lower_in_test	Background	FALSE	17.883	0	3_Background_Core
+PF00144	20	ncldv	PF00144_NCLDV	NCLDVvsPhage	19	0.87186	0.16276	0.32726	0.11366	0.1814	0.18668	0.37536	lower_in_test	Background	FALSE	18.629	0	3_Background_Core
+PF00144	21	ncldv	PF00144_NCLDV	NCLDVvsPhage	20	0.78149	0.074163	0.13162	0.29797	0.38748	0.0949	0.16843	lower_in_test	Background	FALSE	20.277	0.0069404	3_Background_Core
+PF00144	22	ncldv	PF00144_NCLDV	NCLDVvsPhage	21	0.56317	0.18934	0.29158	0.35607	0.44125	0.3362	0.51775	lower_in_test	Background	FALSE	21.433	0.01226	3_Background_Core
+PF00144	23	ncldv	PF00144_NCLDV	NCLDVvsPhage	22	0.93094	0.11702	0.39632	0.018613	0.05446	0.12571	0.42572	lower_in_test	Background	FALSE	24.903	0.048438	3_Background_Core
+PF00144	24	ncldv	PF00144_NCLDV	NCLDVvsPhage	23	1.0026	0.091386	0.32246	0.010914	0.040103	0.091147	0.32161	lower_in_test	Background	FALSE	27.801	0.56163	3_Background_Core
+PF00144	25	ncldv	PF00144_NCLDV	NCLDVvsPhage	24	0.91949	0.16543	0.177	0.8759	0.93825	0.17992	0.1925	lower_in_test	Background	FALSE	25.881	0.4659	3_Background_Core
+PF00144	26	ncldv	PF00144_NCLDV	NCLDVvsPhage	25	7786.1	0.17016	0.2884	0.24591	0.32927	2.1855e-05	3.704e-05	lower_in_test	Background	FALSE	25.281	0.40433	3_Background_Core
+PF00144	27	ncldv	PF00144_NCLDV	NCLDVvsPhage	26	0.8171	0.13604	0.35181	0.039752	0.084877	0.16649	0.43056	lower_in_test	Background	FALSE	22.545	0.24122	3_Background_Core
+PF00144	28	ncldv	PF00144_NCLDV	NCLDVvsPhage	27	0.50371	0.23595	0.24785	0.90844	0.96331	0.46842	0.49205	lower_in_test	Background	FALSE	23.707	0.095514	3_Background_Core
+PF00144	29	ncldv	PF00144_NCLDV	NCLDVvsPhage	28	0.70993	0.12729	0.43563	0.0042675	0.024973	0.1793	0.61363	lower_in_test	Background	FALSE	22.256	0.28682	3_Background_Core
+PF00144	30	ncldv	PF00144_NCLDV	NCLDVvsPhage	29	0.64607	0.15749	0.52308	0.0096648	0.037245	0.24377	0.80963	lower_in_test	Background	FALSE	22.538	0.14027	3_Background_Core
+PF00144	31	ncldv	PF00144_NCLDV	NCLDVvsPhage	30	3.3289	0.21677	0.53909	0.11356	0.18217	0.065118	0.16194	lower_in_test	Background	FALSE	21.976	0.36963	3_Background_Core
+PF00144	32	ncldv	PF00144_NCLDV	NCLDVvsPhage	31	0.79934	0.213	0.28234	0.48796	0.57535	0.26647	0.35322	lower_in_test	Background	FALSE	22.579	0.17611	3_Background_Core
+PF00144	33	ncldv	PF00144_NCLDV	NCLDVvsPhage	32	2.2718	0.12736	0.32333	0.050444	0.098397	0.056059	0.14232	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00144	34	ncldv	PF00144_NCLDV	NCLDVvsPhage	33	0.46848	0.016935	0.049496	0.21712	0.29702	0.036148	0.10565	lower_in_test	Background	FALSE	23.271	0.2912	3_Background_Core
+PF00144	35	ncldv	PF00144_NCLDV	NCLDVvsPhage	34	1.072	0.16463	0.71959	0.0082399	0.034718	0.15357	0.67124	lower_in_test	Background	FALSE	22.665	0.35325	2_High_Diversification_Sites
+PF00144	36	ncldv	PF00144_NCLDV	NCLDVvsPhage	35	0.66086	1.3903	0.10226	0.42039	0.50319	2.1038	0.15474	higher_in_test	Background	FALSE	20.246	0.06553	3_Background_Core
+PF00144	37	ncldv	PF00144_NCLDV	NCLDVvsPhage	36	3.005	0.075939	0.11742	0.39349	0.47824	0.025271	0.039074	lower_in_test	Background	FALSE	22.462	0.094377	3_Background_Core
+PF00144	38	ncldv	PF00144_NCLDV	NCLDVvsPhage	37	0.79123	0.16112	0.28723	0.2219	0.30225	0.20363	0.36302	lower_in_test	Background	FALSE	24.79	0.45284	2_High_Diversification_Sites
+PF00144	39	ncldv	PF00144_NCLDV	NCLDVvsPhage	38	10000	0.15527	0.42141	0.029543	0.070193	1.5527e-05	4.2141e-05	lower_in_test	Background	FALSE	27.148	0.82962	3_Background_Core
+PF00144	40	ncldv	PF00144_NCLDV	NCLDVvsPhage	39	0.78473	0.13703	0.4683	0.021099	0.056027	0.17462	0.59677	lower_in_test	Background	FALSE	27.614	0.42824	2_High_Diversification_Sites
+PF00144	41	ncldv	PF00144_NCLDV	NCLDVvsPhage	40	0.7651	0.20426	0.58681	0.038981	0.083797	0.26697	0.76698	lower_in_test	Background	FALSE	27.83	0.59454	2_High_Diversification_Sites
+PF00144	42	ncldv	PF00144_NCLDV	NCLDVvsPhage	41	0.63253	0.16333	0.34213	0.17835	0.25735	0.25821	0.54089	lower_in_test	Background	FALSE	25.548	0.34051	2_High_Diversification_Sites
+PF00144	43	ncldv	PF00144_NCLDV	NCLDVvsPhage	42	1.1529	0.079359	0.27599	0.0012762	0.013442	0.068833	0.23938	lower_in_test	Background	FALSE	24.646	0.49628	3_Background_Core
+PF00144	44	ncldv	PF00144_NCLDV	NCLDVvsPhage	43	0.84848	0.091541	0.29258	0.012491	0.044853	0.10789	0.34484	lower_in_test	Background	FALSE	21.55	0.062361	3_Background_Core
+PF00144	45	ncldv	PF00144_NCLDV	NCLDVvsPhage	44	0.74819	0.11822	0.38927	0.0021806	0.018134	0.15801	0.52028	lower_in_test	Background	FALSE	22.308	0.29557	3_Background_Core
+PF00144	46	ncldv	PF00144_NCLDV	NCLDVvsPhage	45	0.63559	0.16802	0.37934	0.060198	0.11529	0.26435	0.59683	lower_in_test	Background	FALSE	20.92	0.319	3_Background_Core
+PF00144	47	ncldv	PF00144_NCLDV	NCLDVvsPhage	46	1.1161	0.05048	0.16704	0.0053133	0.026651	0.045227	0.14966	lower_in_test	Background	FALSE	20.518	0.17742	3_Background_Core
+PF00144	48	ncldv	PF00144_NCLDV	NCLDVvsPhage	47	1.1249	0.071427	0.33976	3.5703e-05	0.0018803	0.063493	0.30203	lower_in_test	Background	FALSE	18.555	0.038168	2_High_Diversification_Sites
+PF00144	49	ncldv	PF00144_NCLDV	NCLDVvsPhage	48	0.90496	0.12196	0.1462	0.72126	0.80822	0.13476	0.16156	lower_in_test	Background	FALSE	15.448	0	3_Background_Core
+PF00144	50	ncldv	PF00144_NCLDV	NCLDVvsPhage	49	2.9679	0.074024	0.13194	0.32426	0.41485	0.024942	0.044456	lower_in_test	Background	FALSE	12.357	0.0050318	3_Background_Core
+PF00144	51	ncldv	PF00144_NCLDV	NCLDVvsPhage	50	0.84117	0.071193	0.29025	0.00088755	0.011219	0.084635	0.34505	lower_in_test	Background	FALSE	9.2906	0.01022	3_Background_Core
+PF00144	52	ncldv	PF00144_NCLDV	NCLDVvsPhage	51	0.93232	0.10109	0.27615	0.0087002	0.035247	0.10843	0.2962	lower_in_test	Background	FALSE	6.2226	0	2_High_Diversification_Sites
+PF00144	53	ncldv	PF00144_NCLDV	NCLDVvsPhage	52	0.66482	0.048679	0.12142	0.036374	0.080379	0.073221	0.18263	lower_in_test	Background	FALSE	3.8199	0	3_Background_Core
+PF00144	54	ncldv	PF00144_NCLDV	NCLDVvsPhage	53	17.622	0.041774	7.3231e-07	0.025297	0.06149	0.0023705	4.1557e-08	higher_in_test	Motif1_SXXK	TRUE	0	0.10369	1_Catalytic_Motif_Core
+PF00144	55	ncldv	PF00144_NCLDV	NCLDVvsPhage	54	0.51462	0.13105	0.28783	0.044736	0.091795	0.25465	0.5593	lower_in_test	Motif1_SXXK	TRUE	3.8379	0.0061301	1_Catalytic_Motif_Core
+PF00144	56	ncldv	PF00144_NCLDV	NCLDVvsPhage	55	0.71085	0.06576	0.12561	0.15926	0.23851	0.092509	0.17671	lower_in_test	Motif1_SXXK	TRUE	4.7888	0	1_Catalytic_Motif_Core
+PF00144	57	ncldv	PF00144_NCLDV	NCLDVvsPhage	56	0.88055	0.0046871	7.0733e-11	0.39223	0.47855	0.0053229	8.0328e-11	higher_in_test	Motif1_SXXK	TRUE	5.534	0	1_Catalytic_Motif_Core
+PF00144	58	ncldv	PF00144_NCLDV	NCLDVvsPhage	57	0.62359	0.094922	0.18569	0.11009	0.18026	0.15222	0.29777	lower_in_test	Background	FALSE	7.9597	0	3_Background_Core
+PF00144	59	ncldv	PF00144_NCLDV	NCLDVvsPhage	58	1.4063	0.063671	0.071799	0.82487	0.90822	0.045275	0.051054	lower_in_test	Background	FALSE	9.7828	0.010064	3_Background_Core
+PF00144	60	ncldv	PF00144_NCLDV	NCLDVvsPhage	59	0.5789	0.10306	0.14961	0.33496	0.4217	0.17803	0.25844	lower_in_test	Background	FALSE	10.046	0.012459	3_Background_Core
+PF00144	61	ncldv	PF00144_NCLDV	NCLDVvsPhage	60	0.75593	0.080601	0.16864	0.067597	0.12347	0.10662	0.22309	lower_in_test	Background	FALSE	11.457	0	3_Background_Core
+PF00144	62	ncldv	PF00144_NCLDV	NCLDVvsPhage	61	1.0579	0.15671	0.30191	0.12788	0.20105	0.14814	0.28539	lower_in_test	Background	FALSE	13.763	0	3_Background_Core
+PF00144	63	ncldv	PF00144_NCLDV	NCLDVvsPhage	62	0.78068	0.078889	0.19487	0.045842	0.092859	0.10105	0.24962	lower_in_test	Background	FALSE	14.886	0.059404	2_High_Diversification_Sites
+PF00144	64	ncldv	PF00144_NCLDV	NCLDVvsPhage	63	0.93632	0.06614	0.22026	0.0051864	0.026867	0.070639	0.23524	lower_in_test	Background	FALSE	15.672	0.010515	3_Background_Core
+PF00144	65	ncldv	PF00144_NCLDV	NCLDVvsPhage	64	1.2713	0.08713	0.081052	0.87926	0.93867	0.068538	0.063757	higher_in_test	Background	FALSE	17.449	0	3_Background_Core
+PF00144	66	ncldv	PF00144_NCLDV	NCLDVvsPhage	65	0.8277	0.10047	0.19416	0.11231	0.18107	0.12138	0.23458	lower_in_test	Background	FALSE	19.497	0.0055516	3_Background_Core
+PF00144	67	ncldv	PF00144_NCLDV	NCLDVvsPhage	66	1.0134	0.050116	0.090888	0.30634	0.39512	0.049453	0.089687	lower_in_test	Background	FALSE	20.514	0.028084	3_Background_Core
+PF00144	68	ncldv	PF00144_NCLDV	NCLDVvsPhage	67	0.87193	0.11251	0.2694	0.02952	0.07067	0.12904	0.30897	lower_in_test	Background	FALSE	21.767	0.17561	3_Background_Core
+PF00144	69	ncldv	PF00144_NCLDV	NCLDVvsPhage	68	0.5028	0.077188	0.10274	0.51595	0.60385	0.15352	0.20433	lower_in_test	Background	FALSE	23.608	0.32921	3_Background_Core
+PF00144	70	ncldv	PF00144_NCLDV	NCLDVvsPhage	69	0.89224	0.088709	0.22614	0.019019	0.055138	0.099423	0.25345	lower_in_test	Background	FALSE	25.338	0.43131	3_Background_Core
+PF00144	71	ncldv	PF00144_NCLDV	NCLDVvsPhage	70	0.8245	0.076599	0.1744	0.034257	0.078444	0.092904	0.21152	lower_in_test	Background	FALSE	26.45	0.59413	3_Background_Core
+PF00144	72	ncldv	PF00144_NCLDV	NCLDVvsPhage	71	0.73656	0.15186	0.49154	0.0019465	0.017086	0.20618	0.66735	lower_in_test	Background	FALSE	24.907	0.17671	3_Background_Core
+PF00144	73	ncldv	PF00144_NCLDV	NCLDVvsPhage	72	0.77596	0.066843	0.20412	0.014191	0.046229	0.086142	0.26306	lower_in_test	Background	FALSE	23.189	0.022447	3_Background_Core
+PF00144	74	ncldv	PF00144_NCLDV	NCLDVvsPhage	73	0.72611	0.11405	0.38099	0.006263	0.028683	0.15707	0.52469	lower_in_test	Background	FALSE	23.54	0.29384	3_Background_Core
+PF00144	75	ncldv	PF00144_NCLDV	NCLDVvsPhage	74	1.5499	0.090511	0.099096	0.83881	0.91087	0.058399	0.063938	lower_in_test	Background	FALSE	21.326	0.14726	3_Background_Core
+PF00144	76	ncldv	PF00144_NCLDV	NCLDVvsPhage	75	1.4682	0.059054	0.18877	0.0035064	0.022613	0.040221	0.12857	lower_in_test	Background	FALSE	24.447	0.63812	3_Background_Core
+PF00144	77	ncldv	PF00144_NCLDV	NCLDVvsPhage	76	2.5658	0.11262	0.11838	0.9461	0.9867	0.043894	0.046137	lower_in_test	Background	FALSE	24.916	0.17563	3_Background_Core
+PF00144	78	ncldv	PF00144_NCLDV	NCLDVvsPhage	77	0.59752	0.12672	0.26283	0.047226	0.094452	0.21208	0.43988	lower_in_test	Background	FALSE	25.152	0.37763	3_Background_Core
+PF00144	79	ncldv	PF00144_NCLDV	NCLDVvsPhage	78	0.62091	0.078982	0.089613	0.84059	0.90658	0.1272	0.14433	lower_in_test	Background	FALSE	22.65	0	3_Background_Core
+PF00144	80	ncldv	PF00144_NCLDV	NCLDVvsPhage	79	0.77429	0.16824	0.71331	0.0013986	0.013811	0.21729	0.92124	lower_in_test	Background	FALSE	25.732	0.21665	2_High_Diversification_Sites
+PF00144	81	ncldv	PF00144_NCLDV	NCLDVvsPhage	80	2.2305	0.087826	0.18821	0.16307	0.24307	0.039374	0.084377	lower_in_test	Background	FALSE	26.58	0.55984	3_Background_Core
+PF00144	82	ncldv	PF00144_NCLDV	NCLDVvsPhage	81	1.5373	0.090207	0.22195	0.032364	0.074649	0.058679	0.14437	lower_in_test	Background	FALSE	24.126	0.10295	3_Background_Core
+PF00144	83	ncldv	PF00144_NCLDV	NCLDVvsPhage	82	1.7578	0.094223	0.26771	0.0085389	0.035043	0.053602	0.15229	lower_in_test	Background	FALSE	24.373	0.07227	3_Background_Core
+PF00144	84	ncldv	PF00144_NCLDV	NCLDVvsPhage	83	0.73351	0.057972	0.11425	0.19247	0.27274	0.079034	0.15576	lower_in_test	Background	FALSE	27.954	0.49689	3_Background_Core
+PF00144	85	ncldv	PF00144_NCLDV	NCLDVvsPhage	84	0.46968	0.42742	0.44578	1	1	0.91002	0.94911	lower_in_test	Background	FALSE	27.989	0.43902	3_Background_Core
+PF00144	86	ncldv	PF00144_NCLDV	NCLDVvsPhage	85	12.861	0.11299	0.47315	0.020333	0.05686	0.0087854	0.036788	lower_in_test	Background	FALSE	26.093	0.0053306	3_Background_Core
+PF00144	87	ncldv	PF00144_NCLDV	NCLDVvsPhage	86	1.3069	0.35986	0.53951	0.3581	0.44203	0.27534	0.41281	lower_in_test	Background	FALSE	29.491	0.64067	2_High_Diversification_Sites
+PF00144	88	ncldv	PF00144_NCLDV	NCLDVvsPhage	87	0.7347	0.1998	0.67296	0.024427	0.059836	0.27195	0.91597	lower_in_test	Background	FALSE	28.689	0.12773	3_Background_Core
+PF00144	89	ncldv	PF00144_NCLDV	NCLDVvsPhage	88	1.7377	0.26001	0.42388	0.1962	0.27433	0.14963	0.24393	lower_in_test	Background	FALSE	30.265	0.76523	3_Background_Core
+PF00144	90	ncldv	PF00144_NCLDV	NCLDVvsPhage	89	0.845	1.9152	0.24668	0.0013731	0.013997	2.2665	0.29193	higher_in_test	Background	FALSE	27.169	0.19336	3_Background_Core
+PF00144	91	ncldv	PF00144_NCLDV	NCLDVvsPhage	90	0.5892	0.083187	0.34579	0.0087813	0.035125	0.14119	0.58688	lower_in_test	Background	FALSE	25.428	0.0037595	3_Background_Core
+PF00144	92	ncldv	PF00144_NCLDV	NCLDVvsPhage	91	0.9232	0.15587	0.44982	0.0076205	0.033445	0.16884	0.48725	lower_in_test	Background	FALSE	28.016	0.54973	2_High_Diversification_Sites
+PF00144	93	ncldv	PF00144_NCLDV	NCLDVvsPhage	92	0.82268	0.14202	0.47581	0.0061266	0.028896	0.17263	0.57837	lower_in_test	Background	FALSE	26.824	0.51929	3_Background_Core
+PF00144	94	ncldv	PF00144_NCLDV	NCLDVvsPhage	93	0.87608	0.053151	0.20112	0.0022657	0.017462	0.060669	0.22957	lower_in_test	Background	FALSE	23.082	0.017008	3_Background_Core
+PF00144	95	ncldv	PF00144_NCLDV	NCLDVvsPhage	94	0.98018	0.034247	0.024686	0.67751	0.76736	0.03494	0.025185	higher_in_test	Background	FALSE	22.071	0.269	3_Background_Core
+PF00144	96	ncldv	PF00144_NCLDV	NCLDVvsPhage	95	0.84597	0.047388	0.15515	0.014075	0.047316	0.056016	0.18339	lower_in_test	Background	FALSE	19.339	0	3_Background_Core
+PF00144	97	ncldv	PF00144_NCLDV	NCLDVvsPhage	96	1.5899	0.11765	0.21554	0.11518	0.18289	0.074002	0.13557	lower_in_test	Background	FALSE	18.425	0.084113	3_Background_Core
+PF00144	98	ncldv	PF00144_NCLDV	NCLDVvsPhage	97	10000	0.058829	0.18589	0.0025556	0.01878	5.8829e-06	1.8589e-05	lower_in_test	Background	FALSE	17.999	0	3_Background_Core
+PF00144	99	ncldv	PF00144_NCLDV	NCLDVvsPhage	98	1.553	0.047558	0.065903	0.51317	0.60283	0.030623	0.042435	lower_in_test	Background	FALSE	15.47	0	3_Background_Core
+PF00144	100	ncldv	PF00144_NCLDV	NCLDVvsPhage	99	0.63389	0.038707	0.077971	0.16837	0.24632	0.061062	0.123	lower_in_test	Background	FALSE	13.443	0.017667	3_Background_Core
+PF00144	101	ncldv	PF00144_NCLDV	NCLDVvsPhage	100	1.2467	0.070692	0.33739	3.5452e-05	0.0022406	0.056703	0.27063	lower_in_test	Background	FALSE	13.667	0	3_Background_Core
+PF00144	102	ncldv	PF00144_NCLDV	NCLDVvsPhage	101	10000	0.016095	1.0152e-06	0.070201	0.12463	1.6095e-06	1.0152e-10	higher_in_test	Background	FALSE	13.75	0.017849	3_Background_Core
+PF00144	103	ncldv	PF00144_NCLDV	NCLDVvsPhage	102	1.7758	0.075368	0.057626	0.71016	0.79861	0.042443	0.032452	higher_in_test	Background	FALSE	17.554	0	2_High_Diversification_Sites
+PF00144	104	ncldv	PF00144_NCLDV	NCLDVvsPhage	103	3532.8	0.097746	0.21853	0.043116	0.089051	2.7668e-05	6.1856e-05	lower_in_test	Background	FALSE	18.937	0.043812	3_Background_Core
+PF00144	105	ncldv	PF00144_NCLDV	NCLDVvsPhage	104	100.42	0.0086688	1.4011e-06	1	1	8.6323e-05	1.3952e-08	higher_in_test	Background	FALSE	20.41	0	3_Background_Core
+PF00144	106	ncldv	PF00144_NCLDV	NCLDVvsPhage	105	0.8524	0.067976	0.21375	0.02079	0.055674	0.079747	0.25077	lower_in_test	Background	FALSE	18.369	0.083058	3_Background_Core
+PF00144	107	ncldv	PF00144_NCLDV	NCLDVvsPhage	106	1.2092	0.13108	0.16806	0.58542	0.6727	0.1084	0.13898	lower_in_test	Background	FALSE	16.435	0.022898	3_Background_Core
+PF00144	108	ncldv	PF00144_NCLDV	NCLDVvsPhage	107	0.96972	0.081034	0.15869	0.20086	0.27961	0.083565	0.16364	lower_in_test	Background	FALSE	14.962	0.25823	3_Background_Core
+PF00144	109	ncldv	PF00144_NCLDV	NCLDVvsPhage	108	2.8204	0.14067	0.53852	0.00020851	0.0036605	0.049877	0.19094	lower_in_test	Background	FALSE	11.709	0.34019	3_Background_Core
+PF00144	110	ncldv	PF00144_NCLDV	NCLDVvsPhage	109	0.95011	0.20582	1.0212	0.0027489	0.019742	0.21662	1.0749	lower_in_test	Background	FALSE	11.826	0.43458	2_High_Diversification_Sites
+PF00144	111	ncldv	PF00144_NCLDV	NCLDVvsPhage	110	0.51559	0.20235	0.73783	0.01848	0.054577	0.39245	1.431	lower_in_test	Background	FALSE	14.196	0.18456	3_Background_Core
+PF00144	112	ncldv	PF00144_NCLDV	NCLDVvsPhage	111	1.6032	0.26562	0.29823	0.84487	0.9081	0.16568	0.18602	lower_in_test	Background	FALSE	17.234	0.25652	3_Background_Core
+PF00144	113	ncldv	PF00144_NCLDV	NCLDVvsPhage	112	1.1063	0.19065	0.96098	0.0075868	0.033767	0.17233	0.86863	lower_in_test	Background	FALSE	18.137	0.8031	3_Background_Core
+PF00144	114	ncldv	PF00144_NCLDV	NCLDVvsPhage	113	1.7298	0.33355	0.30076	0.84011	0.90916	0.19283	0.17387	higher_in_test	Background	FALSE	21.362	0.57719	2_High_Diversification_Sites
+PF00144	115	ncldv	PF00144_NCLDV	NCLDVvsPhage	114	1.0001	0.28903	0.6833	0.012912	0.044349	0.28901	0.68325	lower_in_test	Background	FALSE	19.902	0.069301	2_High_Diversification_Sites
+PF00144	116	ncldv	PF00144_NCLDV	NCLDVvsPhage	115	0.29076	0.21994	1.2418	0.016065	0.04977	0.75644	4.2709	lower_in_test	Background	FALSE	20.498	0.59311	2_High_Diversification_Sites
+PF00144	117	ncldv	PF00144_NCLDV	NCLDVvsPhage	116	9389.1	0.20577	1.2036	0.012598	0.044232	2.1916e-05	0.00012819	lower_in_test	Background	FALSE	21.983	0.35629	3_Background_Core
+PF00144	118	ncldv	PF00144_NCLDV	NCLDVvsPhage	117	0.89825	0.27172	1.1056	0.010173	0.038271	0.3025	1.2309	lower_in_test	Background	FALSE	22.859	0.51036	3_Background_Core
+PF00144	119	ncldv	PF00144_NCLDV	NCLDVvsPhage	118	0.90616	0.1989	0.78112	0.07074	0.12488	0.2195	0.86202	lower_in_test	Background	FALSE	25.537	0.54106	2_High_Diversification_Sites
+PF00144	120	ncldv	PF00144_NCLDV	NCLDVvsPhage	119	1.2313	0.13089	0.47474	0.0097538	0.037135	0.1063	0.38555	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00144	121	ncldv	PF00144_NCLDV	NCLDVvsPhage	120	0.44364	0.32037	0.53278	0.61733	0.70425	0.72215	1.2009	lower_in_test	Background	FALSE			3_Background_Core
+PF00144	122	ncldv	PF00144_NCLDV	NCLDVvsPhage	121	0.78919	0.29614	0.6263	0.14344	0.21897	0.37525	0.79359	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00144	123	ncldv	PF00144_NCLDV	NCLDVvsPhage	122	1.4031	0.2172	0.4557	0.088335	0.15007	0.1548	0.32478	lower_in_test	Background	FALSE			3_Background_Core
+PF00144	124	ncldv	PF00144_NCLDV	NCLDVvsPhage	123	1.2588	0.09639	0.28645	0.0032999	0.022669	0.076573	0.22756	lower_in_test	Background	FALSE	23.507	0.067628	3_Background_Core
+PF00144	125	ncldv	PF00144_NCLDV	NCLDVvsPhage	124	0.92208	0.097569	0.72689	1.1132e-06	0.00011726	0.10581	0.78832	lower_in_test	Background	FALSE	20.558	0.060081	2_High_Diversification_Sites
+PF00144	126	ncldv	PF00144_NCLDV	NCLDVvsPhage	125	0.89309	0.21297	0.36189	0.24759	0.33012	0.23846	0.40521	lower_in_test	Background	FALSE	23.167	0.21028	3_Background_Core
+PF00144	127	ncldv	PF00144_NCLDV	NCLDVvsPhage	126	2.0107	0.79015	0.52918	1	1	0.39296	0.26317	higher_in_test	Background	FALSE	24.909	0.45103	2_High_Diversification_Sites
+PF00144	128	ncldv	PF00144_NCLDV	NCLDVvsPhage	127	0.78634	14.496	1.4116	1	1	18.435	1.7952	higher_in_test	Background	FALSE	21.819	0.12969	2_High_Diversification_Sites
+PF00144	129	ncldv	PF00144_NCLDV	NCLDVvsPhage	128	0.81442	0.18072	0.2908	0.22354	0.30317	0.2219	0.35706	lower_in_test	Background	FALSE	21.384	0	3_Background_Core
+PF00144	130	ncldv	PF00144_NCLDV	NCLDVvsPhage	129	0.74339	0.1115	0.52075	0.022821	0.058157	0.14998	0.70051	lower_in_test	Background	FALSE	25.162	0.23193	2_High_Diversification_Sites
+PF00144	131	ncldv	PF00144_NCLDV	NCLDVvsPhage	130	0.95342	0.17761	0.37666	0.06196	0.11724	0.18629	0.39507	lower_in_test	Background	FALSE	25.722	0.59756	2_High_Diversification_Sites
+PF00144	132	ncldv	PF00144_NCLDV	NCLDVvsPhage	131	0.53511	0.17693	0.55811	0.19522	0.2754	0.33064	1.043	lower_in_test	Background	FALSE	23.01	0.050848	2_High_Diversification_Sites
+PF00144	133	ncldv	PF00144_NCLDV	NCLDVvsPhage	132	339.68	0.093713	0.16866	0.10287	0.1702	0.00027589	0.00049653	lower_in_test	Background	FALSE	24.743	0.64979	3_Background_Core
+PF00144	134	ncldv	PF00144_NCLDV	NCLDVvsPhage	133	1.1711	0.1072	0.1964	0.14645	0.22249	0.09154	0.16771	lower_in_test	Background	FALSE	23.204	0.27823	3_Background_Core
+PF00144	135	ncldv	PF00144_NCLDV	NCLDVvsPhage	134	1.0844	2.2156	0.37147	0.065958	0.12189	2.0432	0.34257	higher_in_test	Background	FALSE	23.835	0.49281	2_High_Diversification_Sites
+PF00144	136	ncldv	PF00144_NCLDV	NCLDVvsPhage	135	1.1164	0.14588	0.22351	0.34003	0.42638	0.13067	0.2002	lower_in_test	Background	FALSE	24.125	0.29437	3_Background_Core
+PF00144	137	ncldv	PF00144_NCLDV	NCLDVvsPhage	136	0.56475	0.2036	0.39629	0.1321	0.20563	0.36051	0.7017	lower_in_test	Background	FALSE	25.388	0.58033	2_High_Diversification_Sites
+PF00144	138	ncldv	PF00144_NCLDV	NCLDVvsPhage	137	0.77032	0.042178	0.037117	0.82778	0.90512	0.054754	0.048184	higher_in_test	Background	FALSE	23.101	0.34413	3_Background_Core
+PF00144	139	ncldv	PF00144_NCLDV	NCLDVvsPhage	138	0.78455	0.057929	0.027867	0.26557	0.34677	0.073837	0.035519	higher_in_test	Background	FALSE	22.241	0.20736	3_Background_Core
+PF00144	140	ncldv	PF00144_NCLDV	NCLDVvsPhage	139	0.98646	0.10672	0.38276	0.0020783	0.01775	0.10819	0.38801	lower_in_test	Background	FALSE	23.117	0.26047	3_Background_Core
+PF00144	141	ncldv	PF00144_NCLDV	NCLDVvsPhage	140	0.69883	0.086024	0.58583	0.00012008	0.0034497	0.1231	0.8383	lower_in_test	Background	FALSE	20.217	0.088795	3_Background_Core
+PF00144	142	ncldv	PF00144_NCLDV	NCLDVvsPhage	141	0.94022	0.082687	0.35256	0.0014768	0.013726	0.087944	0.37498	lower_in_test	Background	FALSE	16.526	0.043903	3_Background_Core
+PF00144	143	ncldv	PF00144_NCLDV	NCLDVvsPhage	142	1.177	0.2295	0.72557	0.026258	0.063341	0.19498	0.61646	lower_in_test	Background	FALSE	14.503	0.13751	2_High_Diversification_Sites
+PF00144	144	ncldv	PF00144_NCLDV	NCLDVvsPhage	143	1.1935	0.0030482	3.4659e-06	0.5573	0.64984	0.0025541	2.904e-06	higher_in_test	Motif2_SDN_YAN_SXN	TRUE	10.687	0.099465	1_Catalytic_Motif_Core
+PF00144	145	ncldv	PF00144_NCLDV	NCLDVvsPhage	144	1.3788	0.098827	0.36311	0.00055594	0.0076381	0.071674	0.26334	lower_in_test	Motif2_SDN_YAN_SXN	TRUE	10.164	0	1_Catalytic_Motif_Core
+PF00144	146	ncldv	PF00144_NCLDV	NCLDVvsPhage	145	31.25	0.027575	0.10459	0.014169	0.046641	0.00088238	0.0033467	lower_in_test	Motif2_SDN_YAN_SXN	TRUE	8.521	0.069637	1_Catalytic_Motif_Core
+PF00144	147	ncldv	PF00144_NCLDV	NCLDVvsPhage	146	0.85305	0.15698	0.10662	0.82522	0.90544	0.18403	0.12499	higher_in_test	Background	FALSE	12.245	0	2_High_Diversification_Sites
+PF00144	148	ncldv	PF00144_NCLDV	NCLDVvsPhage	147	0.71832	0.076948	0.19286	0.038409	0.083705	0.10712	0.26849	lower_in_test	Background	FALSE	12.689	0.014704	2_High_Diversification_Sites
+PF00144	149	ncldv	PF00144_NCLDV	NCLDVvsPhage	148	1.1137	0.091581	0.098951	0.89275	0.94986	0.082228	0.088846	lower_in_test	Background	FALSE	10.427	0.0061301	2_High_Diversification_Sites
+PF00144	150	ncldv	PF00144_NCLDV	NCLDVvsPhage	149	0.90015	0.12424	0.49074	0.00089111	0.01083	0.13803	0.54518	lower_in_test	Background	FALSE	10.672	0	3_Background_Core
+PF00144	151	ncldv	PF00144_NCLDV	NCLDVvsPhage	150	1.1984	0.068126	0.20603	0.021792	0.056912	0.056848	0.17192	lower_in_test	Background	FALSE	14.428	0.024032	3_Background_Core
+PF00144	152	ncldv	PF00144_NCLDV	NCLDVvsPhage	151	0.92454	0.032933	0.076774	0.1479	0.22362	0.035621	0.083041	lower_in_test	Background	FALSE	14.344	0.0050318	3_Background_Core
+PF00144	153	ncldv	PF00144_NCLDV	NCLDVvsPhage	152	10000	0.037289	0.11055	0.021599	0.056876	3.7289e-06	1.1055e-05	lower_in_test	Background	FALSE	13.234	0.011612	3_Background_Core
+PF00144	154	ncldv	PF00144_NCLDV	NCLDVvsPhage	153	0.89584	0.14237	0.72735	0.00010123	0.0031989	0.15892	0.81192	lower_in_test	Background	FALSE	15.714	0.16323	2_High_Diversification_Sites
+PF00144	155	ncldv	PF00144_NCLDV	NCLDVvsPhage	154	0.61679	0.056548	0.25792	0.00041767	0.0062849	0.091681	0.41816	lower_in_test	Background	FALSE	18.471	0.024032	3_Background_Core
+PF00144	156	ncldv	PF00144_NCLDV	NCLDVvsPhage	155	0.9222	0.057668	0.088187	0.43293	0.51625	0.062533	0.095627	lower_in_test	Background	FALSE	18.099	0.063419	3_Background_Core
+PF00144	157	ncldv	PF00144_NCLDV	NCLDVvsPhage	156	1.2153	0.061589	0.10753	0.23252	0.314	0.050676	0.088477	lower_in_test	Background	FALSE	19.017	0.062464	3_Background_Core
+PF00144	158	ncldv	PF00144_NCLDV	NCLDVvsPhage	157	1.1906	0.13631	0.50348	0.0037993	0.023541	0.11449	0.42289	lower_in_test	Background	FALSE	22.165	0.48198	3_Background_Core
+PF00144	159	ncldv	PF00144_NCLDV	NCLDVvsPhage	158	0.85486	0.10075	0.2885	0.0065954	0.029774	0.11785	0.33748	lower_in_test	Background	FALSE	24.697	0.37514	3_Background_Core
+PF00144	160	ncldv	PF00144_NCLDV	NCLDVvsPhage	159	0.55611	0.076261	0.24523	0.0022334	0.018096	0.13713	0.44098	lower_in_test	Background	FALSE	23.966	0.17282	3_Background_Core
+PF00144	161	ncldv	PF00144_NCLDV	NCLDVvsPhage	160	10000	0.091827	0.19879	0.049934	0.098007	9.1827e-06	1.9879e-05	lower_in_test	Background	FALSE	25.251	0.65988	3_Background_Core
+PF00144	162	ncldv	PF00144_NCLDV	NCLDVvsPhage	161	1.3084	0.12029	0.27491	0.035254	0.079009	0.091938	0.21012	lower_in_test	Background	FALSE	22.76	0.1845	3_Background_Core
+PF00144	163	ncldv	PF00144_NCLDV	NCLDVvsPhage	162	0.63152	0.18709	0.4804	0.012524	0.044469	0.29625	0.76071	lower_in_test	Background	FALSE	20.327	0.51575	3_Background_Core
+PF00144	164	ncldv	PF00144_NCLDV	NCLDVvsPhage	163	1.1344	0.11836	0.24236	0.077938	0.13607	0.10434	0.21365	lower_in_test	Background	FALSE	16.658	0.062116	3_Background_Core
+PF00144	165	ncldv	PF00144_NCLDV	NCLDVvsPhage	164	0.89983	0.12643	0.30748	0.041885	0.088829	0.14051	0.34171	lower_in_test	Background	FALSE	16.478	0.32543	3_Background_Core
+PF00144	166	ncldv	PF00144_NCLDV	NCLDVvsPhage	165	1.9155	0.16663	0.35118	0.049619	0.097997	0.08699	0.18334	lower_in_test	Background	FALSE	19.716	0.44652	3_Background_Core
+PF00144	167	ncldv	PF00144_NCLDV	NCLDVvsPhage	166	1.3824	0.09266	0.205	0.10696	0.17604	0.067028	0.14829	lower_in_test	Background	FALSE	19.019	0	3_Background_Core
+PF00144	168	ncldv	PF00144_NCLDV	NCLDVvsPhage	167	1.6237	0.076543	0.20725	0.014155	0.047085	0.047141	0.12764	lower_in_test	Background	FALSE	15.915	0.016527	3_Background_Core
+PF00144	169	ncldv	PF00144_NCLDV	NCLDVvsPhage	168	0.94459	0.18358	0.31067	0.21451	0.29472	0.19435	0.32889	lower_in_test	Background	FALSE	18.105	0.24088	3_Background_Core
+PF00144	170	ncldv	PF00144_NCLDV	NCLDVvsPhage	169	0.88471	0.12977	0.27341	0.042562	0.089069	0.14669	0.30904	lower_in_test	Background	FALSE	21.164	0.38358	3_Background_Core
+PF00144	171	ncldv	PF00144_NCLDV	NCLDVvsPhage	170	1.213	0.13698	0.22933	0.25143	0.33383	0.11292	0.18906	lower_in_test	Background	FALSE	20.031	0.10527	3_Background_Core
+PF00144	172	ncldv	PF00144_NCLDV	NCLDVvsPhage	171	0.67923	0.043902	0.093349	0.17789	0.25786	0.064635	0.13743	lower_in_test	Background	FALSE	17.389	0	3_Background_Core
+PF00144	173	ncldv	PF00144_NCLDV	NCLDVvsPhage	172	1.2854	0.082948	0.19918	0.030619	0.072206	0.06453	0.15495	lower_in_test	Background	FALSE	17.351	0.078105	3_Background_Core
+PF00144	174	ncldv	PF00144_NCLDV	NCLDVvsPhage	173	1.2955	0.22696	0.32522	0.3537	0.44003	0.17519	0.25103	lower_in_test	Background	FALSE	21.16	0.47821	3_Background_Core
+PF00144	175	ncldv	PF00144_NCLDV	NCLDVvsPhage	174	0.5947	0.046551	0.047933	0.99416	1	0.078277	0.0806	lower_in_test	Background	FALSE	22.23	0.24296	3_Background_Core
+PF00144	176	ncldv	PF00144_NCLDV	NCLDVvsPhage	175	1.4158	0.045018	0.077887	0.3307	0.41801	0.031797	0.055014	lower_in_test	Background	FALSE	20.214	0.12938	3_Background_Core
+PF00144	177	ncldv	PF00144_NCLDV	NCLDVvsPhage	176	2.0115	0.094054	0.13017	0.46803	0.55392	0.046757	0.06471	lower_in_test	Background	FALSE	21.408	0.60442	3_Background_Core
+PF00144	178	ncldv	PF00144_NCLDV	NCLDVvsPhage	177	0.62198	0.062911	0.020659	0.18447	0.26497	0.10115	0.033215	higher_in_test	Background	FALSE	18.081	0.022	3_Background_Core
+PF00144	179	ncldv	PF00144_NCLDV	NCLDVvsPhage	178	0.84737	0.13069	0.75459	0.00041084	0.0064913	0.15423	0.89051	lower_in_test	Background	FALSE	20.04	0.46238	3_Background_Core
+PF00144	180	ncldv	PF00144_NCLDV	NCLDVvsPhage	179	0.95209	0.086552	0.39061	7.0642e-05	0.0024803	0.090908	0.41026	lower_in_test	Background	FALSE	17.927	0.26914	2_High_Diversification_Sites
+PF00144	181	ncldv	PF00144_NCLDV	NCLDVvsPhage	180	1.0387	0.063111	0.1487	0.064433	0.11977	0.060762	0.14317	lower_in_test	Background	FALSE	14.581	0.056856	3_Background_Core
+PF00144	182	ncldv	PF00144_NCLDV	NCLDVvsPhage	181	0.92017	0.16558	0.38777	0.062472	0.11751	0.17994	0.42141	lower_in_test	Background	FALSE	14.328	0.19915	3_Background_Core
+PF00144	183	ncldv	PF00144_NCLDV	NCLDVvsPhage	182	1.9835	0.088846	0.2967	0.009055	0.035767	0.044792	0.14958	lower_in_test	Background	FALSE	12.948	0.12944	3_Background_Core
+PF00144	184	ncldv	PF00144_NCLDV	NCLDVvsPhage	183	0.80421	0.20458	1.1478	0.00016972	0.0035755	0.25438	1.4272	lower_in_test	Background	FALSE	16.095	0.48111	3_Background_Core
+PF00144	185	ncldv	PF00144_NCLDV	NCLDVvsPhage	184	1.166	0.42532	1.2577	0.068281	0.1233	0.36477	1.0786	lower_in_test	Background	FALSE	17.486	0.20082	2_High_Diversification_Sites
+PF00144	186	ncldv	PF00144_NCLDV	NCLDVvsPhage	185	0.75136	0.16195	0.27296	0.3292	0.41778	0.21554	0.36328	lower_in_test	Background	FALSE	21.229	0.25823	3_Background_Core
+PF00144	187	ncldv	PF00144_NCLDV	NCLDVvsPhage	186	0.8225	0.20573	0.42794	0.13576	0.20825	0.25013	0.52029	lower_in_test	Background	FALSE	23.851	0.65992	3_Background_Core
+PF00144	188	ncldv	PF00144_NCLDV	NCLDVvsPhage	187	0.47562	0.15502	0.88162	0.020336	0.056371	0.32594	1.8536	lower_in_test	Background	FALSE	25.13	0.76774	2_High_Diversification_Sites
+PF00144	189	ncldv	PF00144_NCLDV	NCLDVvsPhage	188	0.80218	0.12727	1.0716	0.00017743	0.0035043	0.15865	1.3358	lower_in_test	Background	FALSE	21.938	0.084123	3_Background_Core
+PF00144	190	ncldv	PF00144_NCLDV	NCLDVvsPhage	189	0.64241	0.197	0.70717	0.035109	0.079247	0.30665	1.1008	lower_in_test	Background	FALSE	21.527	0.3503	2_High_Diversification_Sites
+PF00144	191	ncldv	PF00144_NCLDV	NCLDVvsPhage	190	2.768	0.16032	0.57921	0.0085201	0.035426	0.057919	0.20925	lower_in_test	Background	FALSE	23.577	0.52836	3_Background_Core
+PF00144	192	ncldv	PF00144_NCLDV	NCLDVvsPhage	191	1.4563	0.16486	0.25603	0.32438	0.41332	0.11321	0.17582	lower_in_test	Background	FALSE	20.85	0.30557	3_Background_Core
+PF00144	193	ncldv	PF00144_NCLDV	NCLDVvsPhage	192	0.90149	0.63504	0.71709	0.8288	0.9031	0.70443	0.79545	lower_in_test	Background	FALSE	18.035	0.12747	2_High_Diversification_Sites
+PF00144	194	ncldv	PF00144_NCLDV	NCLDVvsPhage	193	0.84086	0.27566	0.2831	0.95849	0.99633	0.32782	0.33668	lower_in_test	Background	FALSE	17.807	0.0093615	3_Background_Core
+PF00144	195	ncldv	PF00144_NCLDV	NCLDVvsPhage	194	2.1377	0.17086	0.47626	0.034611	0.078684	0.079929	0.2228	lower_in_test	Background	FALSE	17.713	0.28557	2_High_Diversification_Sites
+PF00144	196	ncldv	PF00144_NCLDV	NCLDVvsPhage	195	0.90392	0.17835	0.45416	0.012813	0.044493	0.1973	0.50244	lower_in_test	Background	FALSE	15.357	0	2_High_Diversification_Sites
+PF00144	197	ncldv	PF00144_NCLDV	NCLDVvsPhage	196	2.0863	0.22011	0.33524	0.25944	0.34159	0.1055	0.16069	lower_in_test	Background	FALSE	17.439	0.089764	3_Background_Core
+PF00144	198	ncldv	PF00144_NCLDV	NCLDVvsPhage	197	0.5033	0.18669	3.9054	0.00081306	0.010705	0.37093	7.7595	lower_in_test	Background	FALSE			2_High_Diversification_Sites
+PF00144	199	ncldv	PF00144_NCLDV	NCLDVvsPhage	198	1.1592	0.23093	0.61358	0.092494	0.15547	0.19922	0.52933	lower_in_test	Background	FALSE	17.271	0.65048	2_High_Diversification_Sites
+PF00144	200	ncldv	PF00144_NCLDV	NCLDVvsPhage	199	1.2233	2.0449	6.888	0.66357	0.75428	1.6716	5.6308	lower_in_test	Background	FALSE	20.982	0.73238	3_Background_Core
+PF00144	201	ncldv	PF00144_NCLDV	NCLDVvsPhage	200	0.7076	0.6118	0.67237	0.91064	0.95921	0.86462	0.95022	lower_in_test	Background	FALSE	23.174	0.6318	3_Background_Core
+PF00144	202	ncldv	PF00144_NCLDV	NCLDVvsPhage	201	1.8049	0.15828	0.70012	0.022201	0.057036	0.087691	0.38789	lower_in_test	Background	FALSE	21.611	0.5504	2_High_Diversification_Sites
+PF00144	203	ncldv	PF00144_NCLDV	NCLDVvsPhage	202	0.78428	0.25532	0.71558	0.067919	0.12335	0.32554	0.91241	lower_in_test	Background	FALSE	19.962	0.37861	2_High_Diversification_Sites
+PF00144	204	ncldv	PF00144_NCLDV	NCLDVvsPhage	203	0.77075	1.3378	1.1936	0.96353	0.99828	1.7357	1.5487	higher_in_test	Background	FALSE	16.994	0.24985	2_High_Diversification_Sites
+PF00144	205	ncldv	PF00144_NCLDV	NCLDVvsPhage	204	0.59629	4.3032	1.6877	0.79845	0.8853	7.2166	2.8303	higher_in_test	Background	FALSE	14.64	0.26372	2_High_Diversification_Sites
+PF00144	206	ncldv	PF00144_NCLDV	NCLDVvsPhage	205	0.84953	0.30536	0.95609	0.021924	0.056786	0.35945	1.1254	lower_in_test	Background	FALSE	12.102	0.27506	2_High_Diversification_Sites
+PF00144	207	ncldv	PF00144_NCLDV	NCLDVvsPhage	206	0.86794	0.23406	2.1631	0.0033236	0.022346	0.26967	2.4922	lower_in_test	Background	FALSE	14.284	0.50203	2_High_Diversification_Sites
+PF00144	208	ncldv	PF00144_NCLDV	NCLDVvsPhage	207	8.9926	0.15007	0.90226	0.0022579	0.017838	0.016688	0.10033	lower_in_test	Background	FALSE	14.657	0.78039	2_High_Diversification_Sites
+PF00144	209	ncldv	PF00144_NCLDV	NCLDVvsPhage	208	0.84076	0.46057	1.4287	0.1869	0.26724	0.5478	1.6993	lower_in_test	Background	FALSE	13.883	0.31115	2_High_Diversification_Sites
+PF00144	210	ncldv	PF00144_NCLDV	NCLDVvsPhage	209	0.89724	0.14622	1.481	4.8506e-05	0.0021897	0.16297	1.6506	lower_in_test	Background	FALSE	14.615	0.2878	2_High_Diversification_Sites
+PF00144	211	ncldv	PF00144_NCLDV	NCLDVvsPhage	210	0.47623	0.1317	1.2137	0.0092951	0.036262	0.27655	2.5486	lower_in_test	Background	FALSE	12.199	0.13456	3_Background_Core
+PF00144	212	ncldv	PF00144_NCLDV	NCLDVvsPhage	211	0.87456	0.38056	0.55917	0.57301	0.66327	0.43514	0.63937	lower_in_test	Background	FALSE	10.038	0.25123	3_Background_Core
+PF00144	213	ncldv	PF00144_NCLDV	NCLDVvsPhage	212	0.98776	0.23446	0.70744	0.060906	0.11594	0.23737	0.71621	lower_in_test	Background	FALSE	10.209	0.11128	3_Background_Core
+PF00144	214	ncldv	PF00144_NCLDV	NCLDVvsPhage	213	0.60544	0.17042	2.1522	0.00012751	0.0033578	0.28148	3.5547	lower_in_test	Background	FALSE	9.2539	0.086995	2_High_Diversification_Sites
+PF00144	215	ncldv	PF00144_NCLDV	NCLDVvsPhage	214	0.19399	5.1281	109.25	3.3666e-05	0.0026596	26.435	563.15	lower_in_test	Background	FALSE	6.0755	0.0093615	2_High_Diversification_Sites
+PF00144	216	ncldv	PF00144_NCLDV	NCLDVvsPhage	215	0.93497	4.5326	0.77395	0.0078375	0.033927	4.8479	0.82778	higher_in_test	Background	FALSE	4.8241	0.17383	3_Background_Core
+PF00144	217	ncldv	PF00144_NCLDV	NCLDVvsPhage	216	9.996	0.11281	0.11227	1	1	0.011285	0.011232	higher_in_test	Background	FALSE			3_Background_Core
+PF00144	218	ncldv	PF00144_NCLDV	NCLDVvsPhage	217	0.73113	0.034831	0.13768	0.0053522	0.026427	0.047641	0.18831	lower_in_test	Background	FALSE			3_Background_Core
+PF00144	219	ncldv	PF00144_NCLDV	NCLDVvsPhage	218	0.77112	0.037068	0.16939	0.00046494	0.0066782	0.04807	0.21966	lower_in_test	Background	FALSE			3_Background_Core
+PF00144	220	ncldv	PF00144_NCLDV	NCLDVvsPhage	219	1.2916	0.079247	0.20014	0.020781	0.056126	0.061354	0.15495	lower_in_test	Background	FALSE	8.1025	0.068362	3_Background_Core
+PF00144	221	ncldv	PF00144_NCLDV	NCLDVvsPhage	220	1.2763	0.067356	0.10373	0.40448	0.48785	0.052775	0.081274	lower_in_test	Background	FALSE	8.7442	0.013881	3_Background_Core
+PF00144	222	ncldv	PF00144_NCLDV	NCLDVvsPhage	221	1.0198	0.1511	0.50162	0.0012233	0.01333	0.14816	0.49186	lower_in_test	Background	FALSE	10.938	0.062173	3_Background_Core
+PF00144	223	ncldv	PF00144_NCLDV	NCLDVvsPhage	222	0.56794	0.082463	0.19166	0.046828	0.094252	0.1452	0.33746	lower_in_test	Background	FALSE	12.892	0	3_Background_Core
+PF00144	224	ncldv	PF00144_NCLDV	NCLDVvsPhage	223	0.95604	0.067068	0.18475	0.010312	0.038335	0.070152	0.19324	lower_in_test	Background	FALSE	15.3	0	3_Background_Core
+PF00144	225	ncldv	PF00144_NCLDV	NCLDVvsPhage	224	0.80003	0.12647	0.22834	0.18976	0.2701	0.15808	0.28542	lower_in_test	Background	FALSE	15.942	0.0069404	3_Background_Core
+PF00144	226	ncldv	PF00144_NCLDV	NCLDVvsPhage	225	1.5499	0.1859	0.63414	0.024136	0.060056	0.11994	0.40915	lower_in_test	Background	FALSE	18.544	0.31218	2_High_Diversification_Sites
+PF00144	227	ncldv	PF00144_NCLDV	NCLDVvsPhage	226	2.3473	0.028265	1.4569e-06	0.020544	0.055965	0.012041	6.2067e-07	higher_in_test	Background	FALSE	16.379	0.072171	3_Background_Core
+PF00144	228	ncldv	PF00144_NCLDV	NCLDVvsPhage	227	1.139	0.082954	0.11689	0.44421	0.52771	0.072831	0.10263	lower_in_test	Background	FALSE	13.697	0	3_Background_Core
+PF00144	229	ncldv	PF00144_NCLDV	NCLDVvsPhage	228	0.65696	0.18094	0.70929	0.0048216	0.02673	0.27541	1.0796	lower_in_test	Background	FALSE	16.818	0.0093615	3_Background_Core
+PF00144	230	ncldv	PF00144_NCLDV	NCLDVvsPhage	229	7910.3	0.045126	0.17396	0.0022722	0.017096	5.7047e-06	2.1992e-05	lower_in_test	Background	FALSE	18.033	0.37491	2_High_Diversification_Sites
+PF00144	231	ncldv	PF00144_NCLDV	NCLDVvsPhage	230	1.4692	0.045619	0.064651	0.57782	0.66639	0.03105	0.044004	lower_in_test	Background	FALSE	14.837	0.0042373	3_Background_Core
+PF00144	232	ncldv	PF00144_NCLDV	NCLDVvsPhage	231	0.80964	0.086646	0.1884	0.097086	0.16147	0.10702	0.2327	lower_in_test	Background	FALSE	15.152	0.0069404	2_High_Diversification_Sites
+PF00144	233	ncldv	PF00144_NCLDV	NCLDVvsPhage	232	0.96338	0.17071	0.43095	0.054391	0.10544	0.17719	0.44733	lower_in_test	Background	FALSE	18.881	0.25523	3_Background_Core
+PF00144	234	ncldv	PF00144_NCLDV	NCLDVvsPhage	233	1.1203	0.13894	0.45653	0.024184	0.059704	0.12402	0.4075	lower_in_test	Background	FALSE	18.726	0.093615	2_High_Diversification_Sites
+PF00144	235	ncldv	PF00144_NCLDV	NCLDVvsPhage	234	1.4551	0.16164	0.28251	0.23782	0.31979	0.11109	0.19415	lower_in_test	Background	FALSE	16.706	0.0054947	3_Background_Core
+PF00144	236	ncldv	PF00144_NCLDV	NCLDVvsPhage	235	1.015	0.075215	0.51003	0.0014089	0.013491	0.074105	0.50251	lower_in_test	Background	FALSE	18.99	0.02574	3_Background_Core
+PF00144	237	ncldv	PF00144_NCLDV	NCLDVvsPhage	236	0.6106	0.11104	0.61538	0.0010472	0.011818	0.18186	1.0078	lower_in_test	Background	FALSE	22.141	0.11023	3_Background_Core
+PF00144	238	ncldv	PF00144_NCLDV	NCLDVvsPhage	237	0.9726	0.12155	0.3137	0.0079112	0.033783	0.12497	0.32254	lower_in_test	Background	FALSE	21.813	0.2194	2_High_Diversification_Sites
+PF00144	239	ncldv	PF00144_NCLDV	NCLDVvsPhage	238	139.44	0.079974	0.25716	0.0060015	0.028734	0.00057354	0.0018442	lower_in_test	Background	FALSE	25.602	0.44559	2_High_Diversification_Sites
+PF00144	240	ncldv	PF00144_NCLDV	NCLDVvsPhage	239	37.621	0.19269	0.3221	0.26313	0.34501	0.0051219	0.0085617	lower_in_test	Background	FALSE	25.712	0.64922	3_Background_Core
+PF00144	241	ncldv	PF00144_NCLDV	NCLDVvsPhage	240	0.99588	0.1888	0.50542	0.023801	0.05969	0.18958	0.50752	lower_in_test	Background	FALSE	23.901	0.069404	2_High_Diversification_Sites
+PF00144	242	ncldv	PF00144_NCLDV	NCLDVvsPhage	241	0.54738	0.13499	0.562	0.0037224	0.023526	0.24662	1.0267	lower_in_test	Background	FALSE	26.66	0.77516	2_High_Diversification_Sites
+PF00144	243	ncldv	PF00144_NCLDV	NCLDVvsPhage	242	1.0782	0.19302	0.54903	0.019067	0.054775	0.17901	0.50919	lower_in_test	Background	FALSE	25.295	0.3867	3_Background_Core
+PF00144	244	ncldv	PF00144_NCLDV	NCLDVvsPhage	243	0.56683	0.22104	1.0577	0.006181	0.028723	0.38996	1.866	lower_in_test	Background	FALSE	26.248	0.60588	3_Background_Core
+PF00144	245	ncldv	PF00144_NCLDV	NCLDVvsPhage	244	0.78701	0.13398	0.37545	0.0054441	0.026467	0.17024	0.47706	lower_in_test	Background	FALSE	23.706	0.14027	2_High_Diversification_Sites
+PF00144	246	ncldv	PF00144_NCLDV	NCLDVvsPhage	245	10000	0.29059	0.48762	0.31134	0.39993	2.9059e-05	4.8762e-05	lower_in_test	Background	FALSE	20.784	0.0060081	3_Background_Core
+PF00144	247	ncldv	PF00144_NCLDV	NCLDVvsPhage	246	1.4597	0.25216	0.58528	0.11173	0.18105	0.17275	0.40096	lower_in_test	Background	FALSE	22.237	0.31078	3_Background_Core
+PF00144	248	ncldv	PF00144_NCLDV	NCLDVvsPhage	247	1.0257	0.16557	0.41408	0.031273	0.072664	0.16142	0.40371	lower_in_test	Background	FALSE	22.417	0.40129	3_Background_Core
+PF00144	249	ncldv	PF00144_NCLDV	NCLDVvsPhage	248	1.3562	0.29786	0.30725	1	1	0.21962	0.22654	lower_in_test	Background	FALSE	19.005	0	2_High_Diversification_Sites
+PF00144	250	ncldv	PF00144_NCLDV	NCLDVvsPhage	249	0.44578	0.20151	0.28857	0.58583	0.67074	0.45205	0.64735	lower_in_test	Background	FALSE	17.6	0.0061301	2_High_Diversification_Sites
+PF00144	251	ncldv	PF00144_NCLDV	NCLDVvsPhage	250	0.99707	0.25524	0.78988	0.13416	0.2068	0.25599	0.7922	lower_in_test	Background	FALSE	19.923	0.16851	2_High_Diversification_Sites
+PF00144	252	ncldv	PF00144_NCLDV	NCLDVvsPhage	251	1.2869	0.20328	0.97817	0.019086	0.054334	0.15796	0.76009	lower_in_test	Background	FALSE	18.832	0.1502	2_High_Diversification_Sites
+PF00144	253	ncldv	PF00144_NCLDV	NCLDVvsPhage	252	0.30621	0.33101	0.30212	0.0018075	0.016319	1.081	0.98665	higher_in_test	Background	FALSE	15.109	0	3_Background_Core
+PF00144	254	ncldv	PF00144_NCLDV	NCLDVvsPhage	253	1.0935	1.1732	1.2607	0.94324	0.98697	1.0729	1.1529	lower_in_test	Background	FALSE	16.416	0.062512	2_High_Diversification_Sites
+PF00144	255	ncldv	PF00144_NCLDV	NCLDVvsPhage	254	0.4779	0.43426	0.46867	1	1	0.90868	0.98068	lower_in_test	Background	FALSE	18.957	0.05618	2_High_Diversification_Sites
+PF00144	256	ncldv	PF00144_NCLDV	NCLDVvsPhage	255	0.76762	0.38025	0.52944	0.74879	0.8361	0.49536	0.68972	lower_in_test	Background	FALSE	19.185	0.048727	2_High_Diversification_Sites
+PF00144	257	ncldv	PF00144_NCLDV	NCLDVvsPhage	256	1.1895	0.56748	0.58341	1	1	0.47709	0.49048	lower_in_test	Background	FALSE	19.454	0.056586	2_High_Diversification_Sites
+PF00144	258	ncldv	PF00144_NCLDV	NCLDVvsPhage	257	1.5869	0.72177	1.1351	1	1	0.45484	0.71531	lower_in_test	Background	FALSE	19.506	0.033898	3_Background_Core
+PF00144	259	ncldv	PF00144_NCLDV	NCLDVvsPhage	258	0.72434	0.5335	0.65033	0.78214	0.87027	0.73654	0.89782	lower_in_test	Background	FALSE	20.601	0.38916	2_High_Diversification_Sites
+PF00144	260	ncldv	PF00144_NCLDV	NCLDVvsPhage	259	0.8235	1.8713	1.2826	0.066085	0.12141	2.2724	1.5575	higher_in_test	Background	FALSE	19.324	0.11707	2_High_Diversification_Sites
+PF00144	261	ncldv	PF00144_NCLDV	NCLDVvsPhage	260	0.96319	5.571	0.51471	0.019359	0.054619	5.7839	0.53438	higher_in_test	Background	FALSE	21.551	0.53812	2_High_Diversification_Sites
+PF00144	262	ncldv	PF00144_NCLDV	NCLDVvsPhage	261	0.95199	2.3042	0.40529	0.089486	0.15122	2.4204	0.42572	higher_in_test	Background	FALSE	20.945	0.42684	2_High_Diversification_Sites
+PF00144	263	ncldv	PF00144_NCLDV	NCLDVvsPhage	262	1.1207	0.37285	1.0585	0.34802	0.43467	0.33268	0.94443	lower_in_test	Background	FALSE	17.552	0.1833	2_High_Diversification_Sites
+PF00144	264	ncldv	PF00144_NCLDV	NCLDVvsPhage	263	0.71951	1.5301	0.89381	0.68958	0.77824	2.1266	1.2422	higher_in_test	Background	FALSE	17.196	0.16051	2_High_Diversification_Sites
+PF00144	265	ncldv	PF00144_NCLDV	NCLDVvsPhage	264	0.73977	0.28395	0.71729	0.13224	0.20484	0.38384	0.96962	lower_in_test	Background	FALSE	14.628	0	2_High_Diversification_Sites
+PF00144	266	ncldv	PF00144_NCLDV	NCLDVvsPhage	265	0.73781	0.15632	0.33457	0.048868	0.097121	0.21187	0.45347	lower_in_test	Background	FALSE	14.234	0	3_Background_Core
+PF00144	267	ncldv	PF00144_NCLDV	NCLDVvsPhage	266	1.4798	0.10993	0.42723	0.00020616	0.0038322	0.074288	0.28871	lower_in_test	Background	FALSE	12.37	0.0060081	3_Background_Core
+PF00144	268	ncldv	PF00144_NCLDV	NCLDVvsPhage	267	0.86299	0.04307	0.21351	0.00013228	0.0032154	0.049908	0.24741	lower_in_test	Background	FALSE	15.402	0.010782	3_Background_Core
+PF00144	269	ncldv	PF00144_NCLDV	NCLDVvsPhage	268	1.0094	0.10609	0.3278	0.011686	0.042444	0.1051	0.32474	lower_in_test	Background	FALSE	18.329	0.060081	3_Background_Core
+PF00144	270	ncldv	PF00144_NCLDV	NCLDVvsPhage	269	2.4972	0.042289	0.15807	0.0048738	0.026554	0.016935	0.0633	lower_in_test	Background	FALSE	21.908	0.34971	2_High_Diversification_Sites
+PF00144	271	ncldv	PF00144_NCLDV	NCLDVvsPhage	270	10000	0.058885	0.094522	0.40584	0.48762	5.8885e-06	9.4522e-06	lower_in_test	Background	FALSE	23.165	0.23324	3_Background_Core
+PF00144	272	ncldv	PF00144_NCLDV	NCLDVvsPhage	271	0.62226	0.19274	0.74171	0.00090628	0.010607	0.30975	1.192	lower_in_test	Background	FALSE	24.938	0.69253	3_Background_Core
+PF00144	273	ncldv	PF00144_NCLDV	NCLDVvsPhage	272	0.91016	0.15709	0.34233	0.078569	0.13642	0.1726	0.37612	lower_in_test	Background	FALSE	23.049	0.10948	3_Background_Core
+PF00144	274	ncldv	PF00144_NCLDV	NCLDVvsPhage	273	0.37677	57.093	1.1508	0.086157	0.14717	151.53	3.0545	higher_in_test	Background	FALSE	24.014	0.62912	2_High_Diversification_Sites
+PF00144	275	ncldv	PF00144_NCLDV	NCLDVvsPhage	274	0.65432	0.18332	0.77677	0.036035	0.08019	0.28017	1.1871	lower_in_test	Background	FALSE	21.888	0.30522	2_High_Diversification_Sites
+PF00144	276	ncldv	PF00144_NCLDV	NCLDVvsPhage	275	1.4072	0.20644	0.72435	0.076537	0.13436	0.1467	0.51474	lower_in_test	Background	FALSE	22.329	0.42911	2_High_Diversification_Sites
+PF00144	277	ncldv	PF00144_NCLDV	NCLDVvsPhage	276	0.97803	0.2628	0.53909	0.39694	0.48058	0.26871	0.5512	lower_in_test	Background	FALSE	20.762	0.32028	3_Background_Core
+PF00144	278	ncldv	PF00144_NCLDV	NCLDVvsPhage	277	0.87617	0.18089	0.41478	0.097017	0.16221	0.20646	0.47341	lower_in_test	Background	FALSE	17.426	0.033137	2_High_Diversification_Sites
+PF00144	279	ncldv	PF00144_NCLDV	NCLDVvsPhage	278	1.7837	0.066034	0.6682	0.0041415	0.024693	0.037021	0.37461	lower_in_test	Background	FALSE	17.404	0.18583	2_High_Diversification_Sites
+PF00144	280	ncldv	PF00144_NCLDV	NCLDVvsPhage	279	1.1421	0.14046	0.87449	0.0044864	0.025777	0.12298	0.76566	lower_in_test	Background	FALSE	23.989	0.23104	2_High_Diversification_Sites
+PF00144	281	ncldv	PF00144_NCLDV	NCLDVvsPhage	280	1.2922	0.18586	0.32544	0.21226	0.2929	0.14383	0.25185	lower_in_test	Background	FALSE	20.359	0.014704	2_High_Diversification_Sites
+PF00144	282	ncldv	PF00144_NCLDV	NCLDVvsPhage	281	0.96339	0.23452	0.69543	0.042013	0.088506	0.24343	0.72185	lower_in_test	Background	FALSE	17.819	0.0084746	2_High_Diversification_Sites
+PF00144	283	ncldv	PF00144_NCLDV	NCLDVvsPhage	282	0.78191	0.12319	0.40799	0.0051358	0.027048	0.15755	0.52179	lower_in_test	Background	FALSE	14.582	0.0069404	3_Background_Core
+PF00144	284	ncldv	PF00144_NCLDV	NCLDVvsPhage	283	0.73626	0.15011	0.50286	0.015917	0.049801	0.20388	0.68299	lower_in_test	Background	FALSE	11.381	0.079341	3_Background_Core
+PF00144	285	ncldv	PF00144_NCLDV	NCLDVvsPhage	284	1.1339	0.023303	0.064729	0.082095	0.14099	0.020552	0.057086	lower_in_test	Motif3_KTG	TRUE	7.7147	0.024136	1_Catalytic_Motif_Core
+PF00144	286	ncldv	PF00144_NCLDV	NCLDVvsPhage	285	0.75733	0.13564	0.30491	0.031235	0.073112	0.17911	0.40261	lower_in_test	Motif3_KTG	TRUE	6.5388	0.17772	1_Catalytic_Motif_Core
+PF00144	287	ncldv	PF00144_NCLDV	NCLDVvsPhage	286	0.478	0.011127	4.7174e-08	0.2057	0.28509	0.023279	9.8689e-08	higher_in_test	Motif3_KTG	TRUE	4.0397	0	1_Catalytic_Motif_Core
+PF00144	288	ncldv	PF00144_NCLDV	NCLDVvsPhage	287	0.89391	0.13775	0.34366	0.081027	0.13992	0.1541	0.38444	lower_in_test	Background	FALSE	11.633	0.40204	2_High_Diversification_Sites
+PF00144	289	ncldv	PF00144_NCLDV	NCLDVvsPhage	288	1.1367	0.13777	0.24867	0.13038	0.20395	0.1212	0.21877	lower_in_test	Background	FALSE	12.998	0.021031	3_Background_Core
+PF00144	290	ncldv	PF00144_NCLDV	NCLDVvsPhage	289	1.4435	0.14718	0.21621	0.37701	0.46176	0.10197	0.14979	lower_in_test	Background	FALSE	10.657	0	3_Background_Core
+PF00144	291	ncldv	PF00144_NCLDV	NCLDVvsPhage	290	0.85383	0.04016	0.36073	2.6961e-07	8.5196e-05	0.047035	0.42249	lower_in_test	Background	FALSE	9.6819	0.010302	3_Background_Core
+PF00144	292	ncldv	PF00144_NCLDV	NCLDVvsPhage	291	0.47468	0.050983	0.19741	0.014852	0.047405	0.1074	0.41588	lower_in_test	Background	FALSE	8.807	0	3_Background_Core
+PF00144	293	ncldv	PF00144_NCLDV	NCLDVvsPhage	292	1.2104	0.22485	0.76991	0.005242	0.026717	0.18576	0.63609	lower_in_test	Background	FALSE	9.4312	0	3_Background_Core
+PF00144	294	ncldv	PF00144_NCLDV	NCLDVvsPhage	293	1.66	0.12622	0.22673	0.25529	0.33754	0.076036	0.13659	lower_in_test	Background	FALSE	10.961	0.0069404	3_Background_Core
+PF00144	295	ncldv	PF00144_NCLDV	NCLDVvsPhage	294	1.2467	0.13799	0.64719	0.0046124	0.026027	0.11068	0.51913	lower_in_test	Background	FALSE	13.778	0	3_Background_Core
+PF00144	296	ncldv	PF00144_NCLDV	NCLDVvsPhage	295	0.94011	0.092442	0.097902	0.92987	0.97621	0.098331	0.10414	lower_in_test	Background	FALSE	16.748	0	3_Background_Core
+PF00144	297	ncldv	PF00144_NCLDV	NCLDVvsPhage	296	1.626	0.071043	0.3113	0.0033631	0.02214	0.043693	0.19146	lower_in_test	Background	FALSE	19.904	0.0061301	3_Background_Core
+PF00144	298	ncldv	PF00144_NCLDV	NCLDVvsPhage	297	0.87351	0.072025	0.10708	0.36631	0.4504	0.082455	0.12259	lower_in_test	Background	FALSE	21.443	0.037976	3_Background_Core
+PF00144	299	ncldv	PF00144_NCLDV	NCLDVvsPhage	298	1.215	0.1134	0.49937	6.894e-05	0.0027231	0.093327	0.41099	lower_in_test	Background	FALSE	24.861	0.4602	3_Background_Core
+PF00144	300	ncldv	PF00144_NCLDV	NCLDVvsPhage	299	1.3272	0.13303	0.25322	0.15435	0.23226	0.10024	0.1908	lower_in_test	Background	FALSE	25.137	0.44029	3_Background_Core
+PF00144	301	ncldv	PF00144_NCLDV	NCLDVvsPhage	300	0.57262	0.095884	0.32905	0.0039245	0.023849	0.16745	0.57464	lower_in_test	Background	FALSE	23.465	0.29556	3_Background_Core
+PF00144	302	ncldv	PF00144_NCLDV	NCLDVvsPhage	301	1.0308	0.13793	0.42659	0.015876	0.050169	0.13381	0.41384	lower_in_test	Background	FALSE	21.806	0.036781	3_Background_Core
+PF00144	303	ncldv	PF00144_NCLDV	NCLDVvsPhage	302	0.82719	0.071852	0.22972	0.022986	0.058108	0.086863	0.27772	lower_in_test	Background	FALSE	18.211	0	2_High_Diversification_Sites
+PF00144	304	ncldv	PF00144_NCLDV	NCLDVvsPhage	303	1.0033	0.1015	0.29799	0.020529	0.056411	0.10117	0.29702	lower_in_test	Background	FALSE	16.445	0.0061301	3_Background_Core
+PF00144	305	ncldv	PF00144_NCLDV	NCLDVvsPhage	304	0.9539	0.097404	0.24682	0.055142	0.10625	0.10211	0.25875	lower_in_test	Background	FALSE	13.964	0	3_Background_Core
+PF00144	306	ncldv	PF00144_NCLDV	NCLDVvsPhage	305	1.1376	0.11403	0.34863	0.016698	0.050737	0.10023	0.30645	lower_in_test	Background	FALSE	13.465	0.010782	3_Background_Core
+PF00144	307	ncldv	PF00144_NCLDV	NCLDVvsPhage	306	1.1312	0.18149	0.20346	0.8045	0.88889	0.16043	0.17986	lower_in_test	Background	FALSE	12.437	0	3_Background_Core
+PF00144	308	ncldv	PF00144_NCLDV	NCLDVvsPhage	307	0.64699	0.19438	0.70677	0.069815	0.12464	0.30043	1.0924	lower_in_test	Background	FALSE	13.748	0	2_High_Diversification_Sites
+PF00144	309	ncldv	PF00144_NCLDV	NCLDVvsPhage	308	1.3849	0.03206	0.011512	1	1	0.023149	0.0083122	higher_in_test	Background	FALSE	14.576	0	3_Background_Core
+PF00144	310	ncldv	PF00144_NCLDV	NCLDVvsPhage	309	2.0507	0.18393	2.0573	0.016383	0.050262	0.08969	1.0032	lower_in_test	Background	FALSE	14.507	0.088003	2_High_Diversification_Sites
+PF00144	311	ncldv	PF00144_NCLDV	NCLDVvsPhage	310	0.69548	0.15908	1.1993	0.038852	0.08409	0.22874	1.7244	lower_in_test	Background	FALSE	12.18	0.35694	2_High_Diversification_Sites
+PF00144	312	ncldv	PF00144_NCLDV	NCLDVvsPhage	311	0.66327	0.26366	0.27993	0.90865	0.96031	0.39751	0.42204	lower_in_test	Background	FALSE	14.295	0.034145	3_Background_Core
+PF00144	313	ncldv	PF00144_NCLDV	NCLDVvsPhage	312	4.9442	0.20279	1.1807	0.037385	0.082039	0.041017	0.2388	lower_in_test	Background	FALSE	14.322	0.47018	2_High_Diversification_Sites
+PF00144	314	ncldv	PF00144_NCLDV	NCLDVvsPhage	313	0.96146	0.10352	0.4703	0.17768	0.25875	0.10767	0.48915	lower_in_test	Background	FALSE	12.181	0.19626	3_Background_Core
+PF00144	315	ncldv	PF00144_NCLDV	NCLDVvsPhage	314	0.71313	0.15995	0.90777	0.16572	0.24357	0.22429	1.2729	lower_in_test	Background	FALSE	15.51	0.24893	2_High_Diversification_Sites
+PF00144	316	ncldv	PF00144_NCLDV	NCLDVvsPhage	315	0.5508	0.074301	0.42649	0.06872	0.12338	0.1349	0.77431	lower_in_test	Background	FALSE	16.87	0.13637	3_Background_Core
+PF00144	317	ncldv	PF00144_NCLDV	NCLDVvsPhage	316	0.95316	9.2576e-06	11.755	0.044811	0.091357	9.7125e-06	12.333	lower_in_test	Background	FALSE	14.273	0.01239	2_High_Diversification_Sites
 PF00144	2	ncldv	PF00144_NCLDV_tiponly	NCLDVvsBact	1	8.8384	0.021082	0.50504	0.063763	0.16381	0.0023853	0.057142	lower_in_test	Background	FALSE	25.857	0.27043	3_Background_Core
 PF00144	3	ncldv	PF00144_NCLDV_tiponly	NCLDVvsBact	2	10000	0.42339	28.7	0.53612	0.6541	4.2339e-05	0.00287	lower_in_test	Background	FALSE	27.266	0.59673	3_Background_Core
 PF00144	4	ncldv	PF00144_NCLDV_tiponly	NCLDVvsBact	3	0.33456	0.19473	1.6273	0.0022326	0.016407	0.58203	4.8639	lower_in_test	Background	FALSE	23.82	0.15267	2_High_Diversification_Sites
