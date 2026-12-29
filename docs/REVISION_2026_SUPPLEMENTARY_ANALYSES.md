@@ -623,6 +623,7 @@ may not have held the gene. The clade-rule version of the same test is kept as a
 | **giant virus vs bacterial, terminal branches** | **1.374** | 18.89 | **1.4e-5** | **1.4e-5** | **0.109** | 0.370 | 45 / 15 |
 | phage vs bacterial, terminal branches *(control)* | 0.874 | 0.85 | 0.356 | 0.356 | 0.333 | 0.396 | 30 / 15 |
 | giant virus vs phage, clade rule *(sensitivity)* | 1.328 | 5.11 | 0.024 | 0.036 | 0.115 | 0.324 | 90 tips |
+| giant virus vs bacterial, clade rule *(sensitivity)* | **1.353** | 24.26 | **8.4e-7** | **1.7e-6** | **0.117** | 0.377 | 90 tips |
 | giant virus vs phage, shallow set † | 1.000 | −0.07 | 1.000 | 1.000 | 0.312 | 0.158 | 13 / 14 |
 
 † flat likelihood, K not interpretable — 27 tips is too little data for this fit.
@@ -636,6 +637,20 @@ phage-borne history into the giant-virus pool and dilutes the contrast. So the p
 tip-only one on the reasoning given above, and the clade-rule run is the check that the choice of
 rule is not doing the work. HyPhy restarted the fit three times on its own convergence check in
 that run, which is why it is reported as a sensitivity and not as a second independent result.
+
+The vs-bacterial contrast was run under both rules too, and there the agreement is closer and the
+fit cleaner: K = 1.353 under the clade rule against 1.374 under the tip-only rule, a difference of
+1.5%, with ω 0.117 against 0.109 and the same intensified verdict. That fit needed no restart at
+all — HyPhy's convergence check fired zero times, against three in the clade-rule vs-phage run — and
+its likelihood ratio is the largest in the table (LRT 24.26, p = 8.4e-7). It is worth saying why the
+two sensitivity runs behave so differently, because it is not noise: the vs-phage contrast puts the
+giant-virus branches against the group whose history the clade rule mixes into them, so a wrongly
+assigned internal branch moves sequence from one side of that comparison to the other and the
+contrast degrades twice over. The vs-bacterial contrast puts them against a third group that the
+tagging change does not touch, so the same mis-assignment only adds noise to one side. That the
+vs-bacterial answer barely moves under a rule change that visibly hurts the vs-phage one is
+therefore the expected pattern if the tagging argument is right, and it is the stronger of the two
+checks.
 
 The second and third rows are what make the first hard to explain away. Against the **bacterial**
 domains of the same tree the answer is the same and slightly stronger: K = 1.374, p = 1.4e-5, with
@@ -709,8 +724,10 @@ the pocket-avoidance as tidily as the primary one, and the honest summary is tha
 virus-versus-phage comparison is uninformative about the pocket under either tagging rule — one or
 two sites out of twenty-one is not a measurement. The claim that rests on pocket avoidance is the
 giant virus-versus-*bacterial* row, where the count is zero of twenty-one and the distance test
-points the same way. That row was initially run under the tip-only rule only; the clade-rule
-counterpart is running now and will be added here, pass or fail, when it lands.
+points the same way. That row was initially run under the tip-only rule only. Its clade-rule
+counterpart has now been run for RELAX, where it agrees closely (K = 1.353 against 1.374; see the
+selection table above); the matching Contrast-FEL is still running and will be added here, pass or
+fail, when it lands.
 
 Honesty about that p = 0.037: it is one Mann–Whitney among the three in the table, and across the
 three it would not survive a Benjamini–Hochberg correction (adjusted p ≈ 0.11). We do not lean on it
