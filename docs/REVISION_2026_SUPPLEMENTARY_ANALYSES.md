@@ -698,6 +698,7 @@ serine.
 | giant virus vs bacterial | 8 | **0 of 21** | 8 of 286 | 0 | 1 | **22.2 Å vs 19.2 Å** | **0.037** |
 | phage vs bacterial *(control)* | 5 | 1 of 21 | 4 of 286 | 3.5 | 0.30 | 21.8 Å vs 19.3 Å | 0.40 |
 | giant virus vs phage, clade rule *(sensitivity)* | 12 | 2 of 21 | 10 of 286 | 2.89 | 0.19 | 20.1 Å vs 19.3 Å | 0.92 |
+| giant virus vs bacterial, clade rule *(sensitivity)* | 11 | **0 of 21** | 11 of 286 | 0 | 1 | **21.6 Å vs 19.2 Å** | **0.048** |
 
 Two things to read off it.
 
@@ -724,14 +725,30 @@ the pocket-avoidance as tidily as the primary one, and the honest summary is tha
 virus-versus-phage comparison is uninformative about the pocket under either tagging rule — one or
 two sites out of twenty-one is not a measurement. The claim that rests on pocket avoidance is the
 giant virus-versus-*bacterial* row, where the count is zero of twenty-one and the distance test
-points the same way. That row was initially run under the tip-only rule only. Its clade-rule
-counterpart has now been run for RELAX, where it agrees closely (K = 1.353 against 1.374; see the
-selection table above); the matching Contrast-FEL is still running and will be added here, pass or
-fail, when it lands.
+points the same way. That row was initially run under the tip-only rule only, which left the one
+surviving pocket claim as the one with no tagging-rule check behind it. It has one now, and it
+passes on both halves. RELAX agrees closely (K = 1.353 against 1.374; see the selection table
+above), and Contrast-FEL reproduces the pocket result rather than merely pointing the same way:
+**zero of 21 pocket sites differ** under the clade rule, exactly as under the tip-only rule, with
+the differing sites a median 21.6 Å from the nucleophile against 19.2 Å for the rest
+(Mann–Whitney p = 0.048, against 22.2 Å / 19.2 Å and p = 0.037). The clade rule finds eleven
+differing sites where the tip-only rule found eight, and all eleven are on the scaffold; at the
+strict threshold it finds three against one, again none in the pocket.
 
-Honesty about that p = 0.037: it is one Mann–Whitney among the three in the table, and across the
-three it would not survive a Benjamini–Hochberg correction (adjusted p ≈ 0.11). We do not lean on it
-alone. It matters because it points the same way as evidence collected independently — the retained
+So the two tagging rules disagree where the signal was never there — the vs-phage pocket comparison,
+one site against two, neither significant — and agree where it was. That is the pattern a real
+spatial constraint produces and a tagging artefact does not: an artefact of how branches were
+assigned would have to move the vs-bacterial count off zero under a rule change that reassigns 45
+internal branches, and it does not move it at all.
+
+Honesty about that p = 0.037: it is one Mann–Whitney among the three primary tests in the table, and
+across the three it would not survive a Benjamini–Hochberg correction (adjusted p ≈ 0.11). The
+clade-rule p = 0.048 does not change that and should not be counted as a fourth test — it is the
+same hypothesis measured a second way on the same alignment, so it belongs in the sensitivity column
+and not in the correction family. For anyone who would pool all five Mann–Whitneys in the table
+anyway, both land at adjusted p ≈ 0.12, which is the same verdict: suggestive, not established on
+its own. We do not lean on it alone. It matters because it points the same way as evidence
+collected independently — the retained
 catalytic serine, the retained SxxK/SDN/KTG motifs, the bare cytoplasmic architecture — and because
 the direction is the informative one. A domain being repurposed as a non-catalytic scaffold would
 show the opposite: divergence concentrated at the pocket, where the constraint had been lifted.
@@ -791,7 +808,10 @@ natural centre of a new paragraph, and the thing most worth spending further ana
 - **The giant virus-versus-phage comparison says nothing usable about the catalytic pocket.** The
   primary run puts one differing site of twenty-one there, the clade-rule sensitivity run puts two,
   and neither is significant. Pocket avoidance is a claim about the giant virus-versus-*bacterial*
-  contrast only, and should be written that way wherever it appears in the main text.
+  contrast only, and should be written that way wherever it appears in the main text. That contrast
+  is now checked under both tagging rules and gives zero pocket sites under each, so what is still
+  soft about it is the distance test's p — 0.037 and 0.048, neither surviving correction on its own —
+  and not the branch assignment.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
 - "Catalytically competent" is a motif call, not an activity measurement, in every section.
