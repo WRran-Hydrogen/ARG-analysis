@@ -532,8 +532,81 @@ over-resolution.
 *Random scatter.* Shuffling the NCLDV labels among the 387 viral tips, 1,000 replicates, gives a
 null of 83 maximal clades (2.5–97.5 percentile 79–87). The observed 45 is far below it
 (p = 0.001). The giant-virus tips are therefore **clustered relative to chance while still falling
-in many separate lineages**: a modest number of acquisitions each followed by diversification, not
-one capture and not continual independent pickup.
+in many separate lineages** — not one capture and not continual independent pickup. How many
+acquisitions that actually implies is the next subsection, because 45 is not the answer to it.
+
+### How many acquisitions, with bounds
+
+"45 maximal clades" is routinely read as "45 independent acquisitions", and it is not that. Forty-five
+is what you get when every carrier change on the tree is counted as a transfer *into* the giant-virus
+pool and none is allowed out of it. Allow transfers out — a copy passing from a giant virus to a
+phage — and the same topology is compatible with far fewer acquisitions, bought by postulating more
+events of the other kind. The honest output is a pair of bounds plus the price of each, and script 71
+computes both exactly rather than estimating them.
+
+The character is the carrier of each gene copy mapped on the gene tree: a change along an edge is a
+transfer between carrier classes, and an acquisition is an edge whose parent is not a giant virus and
+whose child is. One dynamic program returns, for a given cost of an out-transfer, the minimum total
+cost and — among the reconstructions achieving it — the smallest and largest number of acquisition
+edges. Fitch parsimony alone cannot do this; it gives the cost, not the range of acquisition counts
+that share it. The program reproduces 45 exactly when out-transfers are forbidden, which is the
+check that it is counting the same thing script 62 counted.
+
+The out-transfer and total-event columns are both taken at the fewest-acquisitions end of each row,
+so that the three columns describe one reconstruction rather than a mixture:
+
+| cost of an out-transfer, relative to an in-transfer | acquisitions | out-transfers | total events |
+|---|---|---|---|
+| 0.01–0.05 | 1 | 154 | 155 |
+| 0.1 | 3 | 131 | 134 |
+| 0.15 | 10 | 72 | 82 |
+| 0.2 | 12 | 60 | 72 |
+| 0.3–0.5 | 19–23 | 28 | 47 |
+| **1.0 (equal cost)** | **28–36** | **12** | **40** |
+| 2.0 | 36–42 | 4 | 40 |
+| 3.0 | 42–45 | 1 | 43 |
+| ≥ 5.0 (out-transfer effectively forbidden) | 45 | 0 | 45 |
+
+**The answer does not need the cost ratio at all.** Count events and nothing else, and the
+fewest-events reconstruction of this tree uses **28 to 36 acquisitions** and, correspondingly, 12
+down to 4 transfers out — 40 events in total either way. Every story with fewer acquisitions needs
+*more* total events, monotonically:
+19 acquisitions costs 47 events, 12 costs 72, and a single ancient capture followed by divergence
+costs **155 events against 40** — one acquisition and 154 separate escapes from giant viruses into
+phage. So "a few acquisitions and then diversification" is not a cheaper explanation of this
+topology; it is a far more expensive one, and it is excluded on event count without any appeal to
+what a transfer in either direction ought to cost.
+
+If one does want the cost ratio, it runs against the single-capture story too. An in-transfer is a
+giant virus of a bacterivorous protist picking up a bacterial gene, which is the best-documented
+route of gene flow in this group. An out-transfer is the gene leaving a eukaryote-infecting virus for
+a bacteriophage, which first requires it to get into a bacterium. The single-capture story needs
+out-transfers to be 20 to 100 times *easier* than in-transfers, which is backwards.
+
+Four robustness passes bracket the interval rather than narrowing it, and the one that matters most
+pushes the count up, not down:
+
+| pass | tips | total changes | acquisitions |
+|---|---|---|---|
+| ASR tree, carrier call strict | 1,916 | 40 | 28–36 |
+| 29 unassigned viral tips treated as ambiguous | 1,916 | 35 | 27–31 |
+| viral-only subtree, bacterial tips dropped | 416 | 39 | 23–34 |
+| support-collapsed tree (SH-aLRT ≥ 80 and UFBoot ≥ 95) | 1,916 | 49 | **31–44** |
+| root left free *(sensitivity)* | 1,916 | 40 | 28–36 |
+
+Restricting to branches the primary tree supports gives **31 to 44**, the highest of the four — the
+same direction as the 55 collapsed maximal clades reported above, and for the same reason: trusting
+less of the backbone makes the giant-virus groups look more separate, not less. The root was fixed
+to the non-giant-virus state because a tree of 1,500 bacterial and 416 viral tips has a bacterial
+root; leaving it free changes nothing (last row), which disposes of that as an objection.
+
+**So: between 23 and 45 acquisitions across every pass, 28 to 36 on the fewest-events reconstruction
+of the full tree, and 31 to 44 if only supported branches are trusted.** Two limits belong with that.
+Parsimony on a saturated alignment undercounts changes, and these trees are saturated at third
+positions throughout, so the true count sits at or above the parsimony figure — which is the end of
+the interval nearer 45, not nearer 1. And a bound on a tree is a bound on that tree: no
+reconciliation against a host phylogeny was attempted, so these are counts of events on the gene
+tree and carry no dates.
 
 ### Against the phage-carried PF00144 pool
 
@@ -944,15 +1017,24 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    carboxylesterase-like and cytoplasmic; the fold assignments (family VIII esterase 122, DD-peptidase
    R61 41, class C 26) could be taken to pocket-geometry comparison against characterised esterases.
    This is the analysis that would turn "not cell-wall chemistry" into a positive statement.
-2. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
-   transfers followed by divergence; dating them against the host phylogeny would separate the two.
+2. **Dates for the acquisitions.** How many there were is now bounded (28–36 on the fewest-events
+   reconstruction, 31–44 on supported branches only, script 71), but nothing here is a date. A
+   reconciliation against a host phylogeny, or a relaxed clock on the giant-virus backbone, would say
+   whether the acquisitions are spread through the radiation or concentrated in part of it — which is
+   the question the count cannot answer and the one that would distinguish a standing capability from
+   a recurring one.
 3. **An independent PF00905 carrier contrast.** Saturation and assembly have both been answered
    where they could be, and the remaining softness is not a confound but a sample: one test on 10
    integrated branches. What would settle it is a second, non-nested set — the same contrast built
    from loci held out of the published set, or from a newer IMG/VR release — rather than another
    re-cut of the alignment already in hand.
 
-Five items have left this list, each after being checked rather than reasoned about. **The host side
+Six items have left this list, each after being checked rather than reasoned about. **The number of
+acquisitions has been bounded** (script 71), and the bounding corrected a phrase this document itself
+used: "45 maximal clades" is not "45 acquisitions", it is the count you get only when transfers out
+of the giant-virus pool are forbidden. On event count alone the answer is 28 to 36, and the
+single-capture reading is not the parsimonious one but the most expensive one in the table, at 155
+events against 40. **The host side
 has been searched** (script 69) and it did not divide the way the item assumed: the host genomes do
 encode the fold, often a dozen copies of it, and yet every one of the 45 viral domains is closer to a
 bacterium than to any of them. So the choice was not between an auxiliary metabolic gene and a novel

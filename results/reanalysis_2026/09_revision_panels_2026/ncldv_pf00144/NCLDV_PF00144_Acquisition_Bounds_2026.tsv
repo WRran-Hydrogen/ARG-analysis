@@ -1,0 +1,6 @@
+pass	tree	n_tips	parsimony_changes	edge_gains_lower	edge_gains_upper	root_in_state_1	acquisitions_lower	acquisitions_upper	out_transfers_at_lower
+ASR tree, carrier call strict	ASR	1916	40	28	36	0	28	36	12
+ASR tree, 29 unassigned viral tips ambiguous	ASR	1916	35	27	31	0	27	31	8
+viral-only subtree (bacterial tips dropped)	ASR/viral	416	39	23	34	0	23	34	16
+support-collapsed tree (SH-aLRT >= 80 and UFBoot >= 95)	primary, collapsed	1916	49	31	44	0	31	44	18
+root left free (sensitivity; gives a giant-virus root)	ASR	1916	40	28	36	0	28	36	12
