@@ -1,0 +1,16 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|A0E5E0|A0E5E0_PARTE -            371 Beta-lactamase       PF00144.31   329   2.4e-53  182.5   0.0   1   1   2.4e-57   3.2e-53  182.1   0.0     2   315    23   344    22   352 0.85 Beta-lactamase-related domain-containing protein OS=Paramecium tetraurelia OX=5888 GN=GSPATT00023684001 PE=4 SV=1
+tr|A0EGC8|A0EGC8_PARTE -            379 Beta-lactamase       PF00144.31   329   6.8e-28   98.8   0.0   1   1   9.1e-32   1.2e-27   98.0   0.0    37   317    60   340    42   345 0.78 Beta-lactamase-related domain-containing protein OS=Paramecium tetraurelia OX=5888 GN=GSPATT00026693001 PE=4 SV=1
+tr|A0CGD2|A0CGD2_PARTE -            349 Beta-lactamase       PF00144.31   329   1.4e-24   87.9   0.0   1   1   2.6e-28   3.4e-24   86.7   0.0    24   307    35   314    27   328 0.75 Beta-lactamase-related domain-containing protein OS=Paramecium tetraurelia OX=5888 GN=GSPATT00007289001 PE=4 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Paramecium_tetraurelia.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Paramecium_tetraurelia.e3.domtbl --noali -E 1e-3 --domE 1e-3 --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Paramecium_tetraurelia.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:22 2026
+# [ok]

@@ -1,0 +1,15 @@
+observation	tip	sister	sh_alrt	ufboot
+viral tip sister to eukaryote	NCLDV__SEQ0031	{'Euk': 1}	89.0	100.0
+viral tip sister to eukaryote	NCLDV__SEQ0032	{'NCLDV': 1, 'Euk': 4}	98.7	100.0
+maximal all-eukaryote clade	16 tips	{'Acanthamoeba_castellanii': 8, 'Cafeteria_roenbergensis': 2, 'Homo_sapiens': 1, 'Dictyostelium_discoideum': 3, 'Naegleria_gruberi': 2}	93.7	98.0
+maximal all-eukaryote clade	6 tips	{'Aureococcus_anophagefferens': 4, 'Emiliania_huxleyi': 2}	94.9	97.0
+maximal all-eukaryote clade	6 tips	{'Aureococcus_anophagefferens': 3, 'Paramecium_tetraurelia': 2, 'Tetrahymena_thermophila': 1}	90.9	97.0
+maximal all-eukaryote clade	4 tips	{'Aureococcus_anophagefferens': 1, 'Emiliania_huxleyi': 3}	84.9	99.0
+maximal all-eukaryote clade	4 tips	{'Emiliania_huxleyi': 4}	89.0	94.0
+maximal all-eukaryote clade	4 tips	{'Acanthamoeba_castellanii': 1, 'Dictyostelium_discoideum': 1, 'Paramecium_tetraurelia': 1, 'Tetrahymena_thermophila': 1}	100.0	100.0
+maximal all-eukaryote clade	2 tips	{'Acanthamoeba_castellanii': 1, 'Chlamydomonas_reinhardtii': 1}	98.2	100.0
+maximal all-eukaryote clade	2 tips	{'Arabidopsis_thaliana': 2}	100.0	100.0
+eukaryotic tip sister to virus only	Euk__Phaeodactylum_tricornutum__B7G1Q6	{'NCLDV': 4}	56.1	94.0
+eukaryotic tip sister to virus only	Euk__Naegleria_gruberi__D2V270	{'NCLDV': 3, 'Phage': 1}	0.0	20.0
+eukaryotic tip sister to virus only	Euk__Emiliania_huxleyi__A0A0D3KPM7	{'Phage': 1}	0.0	62.0
+eukaryotic tip sister to virus only	Euk__Emiliania_huxleyi__A0A0D3I712	{'NCLDV': 1}	89.0	100.0

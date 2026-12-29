@@ -1,0 +1,3 @@
+group	n	closer_to_bacterial	closer_to_eukaryotic	median_bitscore_advantage_bacterial	median_pct_id_best_eukaryotic	median_pct_id_best_bacterial
+ncldv	45	45	0	68.8	26.4	32.1
+phage	30	30	0	235.0	26.9	53.2

@@ -1,0 +1,25 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|D2VUD7|D2VUD7_NAEGR -            963 Beta-lactamase       PF00144.31   329   1.8e-66  224.3   0.0   1   2   4.1e-39   9.2e-36  123.4   0.0    16   318    58   372    47   382 0.79 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_72626 PE=3 SV=1
+tr|D2VUD7|D2VUD7_NAEGR -            963 Beta-lactamase       PF00144.31   329   1.8e-66  224.3   0.0   2   2   1.7e-31   3.9e-28   98.3   0.0    19   315   553   824   541   834 0.79 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_72626 PE=3 SV=1
+tr|D2V0C6|D2V0C6_NAEGR -           1018 Beta-lactamase       PF00144.31   329   8.4e-51  172.8   0.0   1   2   8.2e-19   1.8e-15   56.7   0.0    18   308    47   329    40   348 0.82 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_62245 PE=3 SV=1
+tr|D2V0C6|D2V0C6_NAEGR -           1018 Beta-lactamase       PF00144.31   329   8.4e-51  172.8   0.0   2   2   3.3e-36   7.4e-33  113.8   0.0    26   313   547   845   528   855 0.80 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_62245 PE=3 SV=1
+tr|D2VI81|D2VI81_NAEGR -            628 Beta-lactamase       PF00144.31   329   1.4e-41  142.5   0.0   1   2   2.5e-15   5.5e-12   45.2   0.0    69   308     3   243     1   262 0.81 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_49762 PE=3 SV=1
+tr|D2VI81|D2VI81_NAEGR -            628 Beta-lactamase       PF00144.31   329   1.4e-41  142.5   0.0   2   2   1.6e-30   3.6e-27   95.1   0.0    26   184   376   544   358   550 0.77 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_49762 PE=3 SV=1
+tr|D2VIL3|D2VIL3_NAEGR -            476 Beta-lactamase       PF00144.31   329   1.5e-36  126.0   0.0   1   2   1.9e-27   4.3e-24   85.0   0.0     2   158    36   210    35   224 0.89 Beta-lactamase OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_80101 PE=4 SV=1
+tr|D2VIL3|D2VIL3_NAEGR -            476 Beta-lactamase       PF00144.31   329   1.5e-36  126.0   0.0   2   2   1.9e-13   4.2e-10   39.0   0.0   164   323   246   412   240   418 0.74 Beta-lactamase OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_80101 PE=4 SV=1
+tr|D2VG37|D2VG37_NAEGR -            466 Beta-lactamase       PF00144.31   329   1.5e-35  122.7   0.0   1   2   6.6e-25   1.5e-21   76.7   0.0     2   160    72   247    71   256 0.88 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_36745 PE=4 SV=1
+tr|D2VG37|D2VG37_NAEGR -            466 Beta-lactamase       PF00144.31   329   1.5e-35  122.7   0.0   2   2   5.4e-15   1.2e-11   44.1   0.0   164   325   282   451   269   455 0.81 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_36745 PE=4 SV=1
+tr|D2V270|D2V270_NAEGR -            853 Beta-lactamase       PF00144.31   329   1.2e-18   67.2   0.0   1   1   1.5e-21   3.3e-18   65.7   0.0    16   307    98   444    93   453 0.79 Predicted protein OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_46092 PE=4 SV=1
+tr|D2VCP0|D2VCP0_NAEGR -            637 Beta-lactamase       PF00144.31   329   1.3e-14   53.9   0.0   1   1   8.6e-18   1.9e-14   53.3   0.0    42   313   182   466   139   472 0.80 Beta-lactamase OS=Naegleria gruberi OX=5762 GN=NAEGRDRAFT_79453 PE=4 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Naegleria_gruberi.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Naegleria_gruberi.ga.domtbl --noali --cut_ga --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Naegleria_gruberi.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:15 2026
+# [ok]

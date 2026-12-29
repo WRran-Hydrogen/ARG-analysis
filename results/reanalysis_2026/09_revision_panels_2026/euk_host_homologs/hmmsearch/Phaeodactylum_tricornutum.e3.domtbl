@@ -1,0 +1,14 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|B7G1Q6|B7G1Q6_PHATC -            472 Beta-lactamase       PF00144.31   329   7.8e-30  103.4   0.1   1   1   1.7e-33   1.9e-29  102.1   0.1    32   292    76   359    62   377 0.78 Beta-lactamase-related domain-containing protein OS=Phaeodactylum tricornutum (strain CCAP 1055/1) OX=556484 GN=PHATRDRAFT_36570 PE=4 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Phaeodactylum_tricornutum.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Phaeodactylum_tricornutum.e3.domtbl --noali -E 1e-3 --domE 1e-3 --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Phaeodactylum_tricornutum.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:18 2026
+# [ok]

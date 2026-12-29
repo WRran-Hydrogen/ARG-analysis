@@ -1,0 +1,21 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|B0G0Z7|B0G0Z7_DICDI -            440 Beta-lactamase       PF00144.31   329   1.4e-52  178.4   0.0   1   1   1.1e-55   1.9e-52  177.9   0.0    14   314    85   422    79   435 0.93 Beta-lactamase family protein OS=Dictyostelium discoideum OX=44689 GN=DDB_G0294597 PE=4 SV=1
+tr|C7G020|C7G020_DICDI -            897 Beta-lactamase       PF00144.31   329   9.3e-45  152.7   0.0   1   1   9.6e-48   1.7e-44  151.8   0.0    33   309    45   386    13   402 0.79 Beta-lactamase family protein OS=Dictyostelium discoideum OX=44689 GN=DDB_G0282095 PE=3 SV=1
+tr|Q8T2U3|Q8T2U3_DICDI -            451 Beta-lactamase       PF00144.31   329   5.3e-37  127.2   0.0   1   1   6.4e-40   1.2e-36  126.0   0.0     2   317    51   428    50   436 0.85 Beta-lactamase-related domain-containing protein OS=Dictyostelium discoideum OX=44689 GN=DDB_G0275107 PE=4 SV=1
+sp|Q54VJ1|BLML2_DICDI  -            548 Beta-lactamase       PF00144.31   329   7.7e-37  126.6   0.0   1   1   5.5e-40     1e-36  126.3   0.0     1   305    48   363    48   380 0.85 Beta-lactamase-like protein 2 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0280307 PE=3 SV=1
+sp|Q54SB5|BLML4_DICDI  -            569 Beta-lactamase       PF00144.31   329     1e-36  126.2   0.0   1   1   7.2e-40   1.3e-36  125.9   0.0     2   316    44   383    43   394 0.81 Beta-lactamase-like protein 4 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0282557 PE=3 SV=2
+sp|Q54SB6|BLML3_DICDI  -            552 Beta-lactamase       PF00144.31   329   1.4e-35  122.5   0.0   1   1   9.7e-39   1.8e-35  122.2   0.0     1   301    45   374    45   389 0.76 Beta-lactamase-like protein 3 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0282555 PE=3 SV=1
+sp|Q7KWX1|BLML1_DICDI  -            628 Beta-lactamase       PF00144.31   329   5.5e-29  100.8   0.0   1   2   7.2e-21   1.3e-17   63.4   0.0     3   158    58   237    56   241 0.80 Beta-lactamase-like protein 1 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0276787 PE=3 SV=1
+sp|Q7KWX1|BLML1_DICDI  -            628 Beta-lactamase       PF00144.31   329   5.5e-29  100.8   0.0   2   2   2.7e-12   4.9e-09   35.2   0.0   163   310   296   464   290   478 0.79 Beta-lactamase-like protein 1 OS=Dictyostelium discoideum OX=44689 GN=DDB_G0276787 PE=3 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Dictyostelium_discoideum.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Dictyostelium_discoideum.ga.domtbl --noali --cut_ga --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Dictyostelium_discoideum.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:14 2026
+# [ok]

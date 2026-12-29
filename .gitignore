@@ -73,3 +73,6 @@ data/structures/esmfold_2026/
 *.a2m
 *_blastdb.p??
 *_blastdb.p?
+
+# UniProt reference proteomes for the host homolog search (script 69; ~170 MB, re-downloadable)
+data/euk_host_proteomes_2026/

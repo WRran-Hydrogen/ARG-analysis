@@ -1,0 +1,17 @@
+organism	clade	role	proteome	n_proteins	busco	n_ga	n_e3
+Paramecium_tetraurelia	Alveolata	ciliate	UP000000600	39349	C:98.8%[S:30.4%,D:68.4%],F:0.6%,M:0.6%,n:171	3	3
+Tetrahymena_thermophila	Alveolata	ciliate	UP000009168	26878	C:98.2%[S:96.5%,D:1.8%],F:0.6%,M:1.2%,n:171	3	3
+Acanthamoeba_castellanii	Amoebozoa	Mimiviridae host (canonical)	UP000011083	14936	C:77.6%[S:76.1%,D:1.6%],F:6.3%,M:16.1%,n:255	11	11
+Dictyostelium_discoideum	Amoebozoa	amoebozoan reference	UP000002195	12726	C:93.7%[S:89.8%,D:3.9%],F:1.6%,M:4.7%,n:255	7	7
+Arabidopsis_thaliana	Chloroplastida	outgroup control	UP000006548	39144	C:100.0%[S:64.3%,D:35.7%],F:0.0%,M:0.0%,n:4596	2	2
+Chlamydomonas_reinhardtii	Chloroplastida	green alga reference	UP000006906	18840	C:98.9%[S:92.9%,D:6.1%],F:0.3%,M:0.7%,n:1519	3	3
+Chlorella_variabilis	Chloroplastida	chlorovirus host	UP000008141	9751	C:92.9%[S:91.9%,D:1.0%],F:2.6%,M:4.5%,n:1519	0	0
+Micromonas_pusilla	Chloroplastida	prasinovirus host	UP000001876	10250	C:97.0%[S:96.6%,D:0.4%],F:1.1%,M:1.8%,n:1519	0	0
+Ostreococcus_tauri	Chloroplastida	prasinovirus host	taxid:70448	7811		2	2
+Naegleria_gruberi	Discoba	free-living amoeba	UP000006671	15631	C:79.6%[S:77.6%,D:2.0%],F:8.2%,M:12.2%,n:255	7	7
+Saccharomyces_cerevisiae	Fungi	outgroup control	UP000002311	6067	C:99.6%[S:97.4%,D:2.2%],F:0.1%,M:0.3%,n:2137	0	0
+Emiliania_huxleyi	Haptista	coccolithovirus host	UP000013827	35617	C:56.1%[S:40.4%,D:15.7%],F:17.3%,M:26.7%,n:255	25	25
+Homo_sapiens	Metazoa	positive control (LACTB)	UP000005640+reviewed	20414	C:99.5%[S:37.0%,D:62.5%],F:0.0%,M:0.4%,n:13780	2	2
+Aureococcus_anophagefferens	Stramenopiles	pelagophyte, bloom alga	taxid:44056	23888		12	14
+Cafeteria_roenbergensis	Stramenopiles	CroV host	taxid:33653	8532		5	5
+Phaeodactylum_tricornutum	Stramenopiles	diatom	taxid:2850	10737		1	1

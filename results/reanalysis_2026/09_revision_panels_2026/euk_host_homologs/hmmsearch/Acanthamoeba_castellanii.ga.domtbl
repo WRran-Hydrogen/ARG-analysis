@@ -1,0 +1,24 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|L8GGS0|L8GGS0_ACACF -            339 Beta-lactamase       PF00144.31   329   2.2e-47  161.5   3.0   1   1   1.9e-50   2.6e-47  161.3   3.0    17   313     1   315     1   327 0.90 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_400010 PE=4 SV=1
+tr|L8HCW1|L8HCW1_ACACF -            603 Beta-lactamase       PF00144.31   329     6e-42  143.7   0.1   1   1     7e-45   9.5e-42  143.0   0.1     2   312    94   431    93   442 0.88 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_069740 PE=3 SV=1
+tr|L8GU04|L8GU04_ACACF -            568 Beta-lactamase       PF00144.31   329   7.3e-42  143.4   0.1   1   1     8e-45   1.1e-41  142.8   0.1    10   311    97   419    83   428 0.88 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_088960 PE=3 SV=1
+tr|L8GX66|L8GX66_ACACF -            580 Beta-lactamase       PF00144.31   329   9.3e-42  143.0   0.0   1   1   1.2e-44   1.6e-41  142.3   0.0     6   311   100   431    95   440 0.88 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_089130 PE=3 SV=1
+tr|L8H9P2|L8H9P2_ACACF -            589 Beta-lactamase       PF00144.31   329   1.2e-38  132.8   0.0   1   1   1.5e-41     2e-38  132.0   0.0     2   312    86   441    85   453 0.80 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_035640 PE=3 SV=1
+tr|L8GJA8|L8GJA8_ACACF -            498 Beta-lactamase       PF00144.31   329   3.3e-38  131.4   0.0   1   1     4e-41   5.4e-38  130.7   0.0     2   312     3   338     2   346 0.90 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_372650 PE=3 SV=1
+tr|L8GF12|L8GF12_ACACF -            425 Beta-lactamase       PF00144.31   329   3.7e-37  127.9   0.0   1   1   4.2e-40   5.7e-37  127.3   0.0     6   281   100   398    95   418 0.85 Beta-lactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_190250 PE=3 SV=1
+tr|L8GJE1|L8GJE1_ACACF -            435 Beta-lactamase       PF00144.31   329   7.6e-36  123.6   0.3   1   1   1.7e-38   2.3e-35  122.0   0.3     1   320    32   406    32   414 0.79 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_118740 PE=4 SV=1
+tr|L8GZ04|L8GZ04_ACACF -            464 Beta-lactamase       PF00144.31   329     2e-30  105.8   1.6   1   1   2.1e-33   2.9e-30  105.3   1.6    14   307   145   438   129   452 0.90 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_065890 PE=4 SV=1
+tr|L8GL17|L8GL17_ACACF -            382 Beta-lactamase       PF00144.31   329   1.8e-23   82.9   0.0   1   1   1.8e-26   2.4e-23   82.5   0.0   104   315     2   226     1   238 0.82 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_247500 PE=3 SV=1
+tr|L8GNE4|L8GNE4_ACACF -            349 Beta-lactamase       PF00144.31   329   2.9e-21   75.7   0.0   1   1   1.3e-23   1.8e-20   73.1   0.0   104   315     2   193     1   205 0.72 Betalactamase OS=Acanthamoeba castellanii (strain ATCC 30010 / Neff) OX=1257118 GN=ACA1_018000 PE=3 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Acanthamoeba_castellanii.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Acanthamoeba_castellanii.ga.domtbl --noali --cut_ga --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Acanthamoeba_castellanii.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:14 2026
+# [ok]

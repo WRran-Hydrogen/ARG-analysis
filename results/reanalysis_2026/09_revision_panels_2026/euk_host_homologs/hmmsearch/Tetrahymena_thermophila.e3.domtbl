@@ -1,0 +1,16 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|I7LWC2|I7LWC2_TETTS -            411 Beta-lactamase       PF00144.31   329   2.6e-56  191.7   0.0   1   1   3.7e-60   3.4e-56  191.3   0.0     9   318    57   390    49   399 0.84 Beta-lactamase OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_00149680 PE=4 SV=1
+tr|Q229E2|Q229E2_TETTS -            333 Beta-lactamase       PF00144.31   329   3.2e-28   99.4   0.0   1   1   5.9e-32   5.3e-28   98.7   0.0    40   320    19   296     4   304 0.75 Beta-lactamase OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_01423430 PE=4 SV=2
+tr|Q239S9|Q239S9_TETTS -            345 Beta-lactamase       PF00144.31   329   1.4e-24   87.4   0.0   1   1   2.2e-28     2e-24   86.9   0.0    43   249    22   217    12   304 0.76 Beta-lactamase OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_00748990 PE=4 SV=2
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Tetrahymena_thermophila.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Tetrahymena_thermophila.e3.domtbl --noali -E 1e-3 --domE 1e-3 --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Tetrahymena_thermophila.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:23 2026
+# [ok]

@@ -1,0 +1,20 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|A0A5A8CVV3|A0A5A8CVV3_CAFRO -            437 Beta-lactamase       PF00144.31   329   1.5e-41  141.5   1.7   1   1   1.2e-44   2.1e-41  141.1   1.7    17   316     1   303     1   313 0.82 Beta-lactamase-related domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_00517 PE=3 SV=1
+tr|A0A5A8CE01|A0A5A8CE01_CAFRO -            437 Beta-lactamase       PF00144.31   329     4e-41  140.1   1.5   1   1     3e-44   5.1e-41  139.8   1.5    19   316     4   303     1   313 0.80 Beta-lactamase-related domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_04678 PE=3 SV=1
+tr|A0A5A8CK15|A0A5A8CK15_CAFRO -            434 Beta-lactamase       PF00144.31   329   1.4e-35  121.9   1.9   1   2   4.1e-24     7e-21   73.6   0.0     5   160    32   215    28   229 0.75 Beta-lactamase-related domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_04019 PE=4 SV=1
+tr|A0A5A8CK15|A0A5A8CK15_CAFRO -            434 Beta-lactamase       PF00144.31   329   1.4e-35  121.9   1.9   2   2   2.9e-16   4.9e-13   47.8   0.4   164   317   247   410   235   420 0.80 Beta-lactamase-related domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_04019 PE=4 SV=1
+tr|A0A5A8CSS8|A0A5A8CSS8_CAFRO -           1208 Beta-lactamase       PF00144.31   329   1.6e-25   88.8  19.6   1   2   1.6e-22   2.8e-19   68.4   1.5     5   161   694   885   690   966 0.84 ABC1 atypical kinase-like domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_00992 PE=4 SV=1
+tr|A0A5A8CSS8|A0A5A8CSS8_CAFRO -           1208 Beta-lactamase       PF00144.31   329   1.6e-25   88.8  19.6   2   2   5.1e-10   8.8e-07   27.3   4.7   216   313  1023  1184   978  1198 0.64 ABC1 atypical kinase-like domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_00992 PE=4 SV=1
+tr|A0A5A8C8B5|A0A5A8C8B5_CAFRO -           1490 Beta-lactamase       PF00144.31   329   1.9e-17   62.3   2.8   1   1   8.2e-17   1.4e-13   49.6   0.0     2   135   881  1014   880  1019 0.92 ABC1 atypical kinase-like domain-containing protein OS=Cafeteria roenbergensis OX=33653 GN=FNF29_06193 PE=4 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Cafeteria_roenbergensis.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Cafeteria_roenbergensis.ga.domtbl --noali --cut_ga --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Cafeteria_roenbergensis.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:15 2026
+# [ok]

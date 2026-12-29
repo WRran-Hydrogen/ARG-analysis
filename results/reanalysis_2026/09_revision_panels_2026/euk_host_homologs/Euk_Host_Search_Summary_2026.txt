@@ -1,0 +1,17 @@
+PF00144 in the hosts of giant viruses: search summary
+============================================================
+
+proteomes searched            : 16
+proteins searched             : 300571
+PF00144 hits at Pfam GA       : 83
+PF00144 hits at E < 1e-3      : 85
+organisms with >= 1 hit       : 13 of 16
+positive control (human LACTB): recovered
+host hits with signal peptide : 37 of 83 (45%)
+
+ncldv: 45 of 45 domains closer to a bacterium than to any host hit (median bitscore advantage 68.8; %id 32.1 vs 26.4)
+phage: 30 of 30 domains closer to a bacterium than to any host hit (median bitscore advantage 235.0; %id 53.2 vs 26.9)
+
+joint tree: 145 sequences over 329 match columns, LG+F+R4, logL -79780.2537
+dropped below 50% HMM coverage: 28 eukaryotic fragments
+UFBoot did not converge after 1001 iterations; read SH-aLRT.

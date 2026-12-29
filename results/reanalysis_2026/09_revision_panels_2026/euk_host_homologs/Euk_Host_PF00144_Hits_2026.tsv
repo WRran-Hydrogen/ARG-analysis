@@ -1,0 +1,84 @@
+organism	clade	accession	i_evalue	protein_len	domain_len	signal_peptide	transit_peptide	pfam	description	uniprot_name
+Acanthamoeba_castellanii	Amoebozoa	L8GGS0	2.6e-47	339	315	FALSE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8HCW1	9.5e-42	603	338	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GU04	1.1e-41	568	323	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GX66	1.6e-41	580	332	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8H9P2	2.0e-38	589	356	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GJA8	5.4e-38	498	336	FALSE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GF12	5.7e-37	425	299	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GJE1	2.3e-35	435	375	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GZ04	2.9e-30	464	294	TRUE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GL17	2.4e-23	382	225	FALSE	FALSE	PF00144	Betalactamase	Betalactamase
+Acanthamoeba_castellanii	Amoebozoa	L8GNE4	1.8e-20	349	192	FALSE	FALSE	PF00144	Betalactamase	Betalactamase
+Dictyostelium_discoideum	Amoebozoa	B0G0Z7	1.9e-52	440	338	TRUE	FALSE	PF00144	Beta-lactamase family protein	Beta-lactamase family protein
+Dictyostelium_discoideum	Amoebozoa	C7G020	1.7e-44	897	342	FALSE	FALSE	PF00144;PF01427	Beta-lactamase family protein	Beta-lactamase family protein
+Dictyostelium_discoideum	Amoebozoa	Q54VJ1	1.0e-36	548	316	TRUE	FALSE	PF00144	Beta-lactamase-like protein 2	Beta-lactamase-like protein 2
+Dictyostelium_discoideum	Amoebozoa	Q8T2U3	1.2e-36	451	378	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Dictyostelium_discoideum	Amoebozoa	Q54SB5	1.3e-36	569	340	TRUE	FALSE	PF00144	Beta-lactamase-like protein 4	Beta-lactamase-like protein 4
+Dictyostelium_discoideum	Amoebozoa	Q54SB6	1.8e-35	552	330	TRUE	FALSE	PF00144	Beta-lactamase-like protein 3	Beta-lactamase-like protein 3
+Dictyostelium_discoideum	Amoebozoa	Q7KWX1	1.3e-17	628	180	TRUE	FALSE	PF00144	Beta-lactamase-like protein 1	Beta-lactamase-like protein 1
+Naegleria_gruberi	Discoba	D2VUD7	9.2e-36	963	315	TRUE	FALSE	PF00144	Predicted protein	Predicted protein
+Naegleria_gruberi	Discoba	D2V0C6	7.4e-33	1018	299	TRUE	FALSE	PF00144	Predicted protein	Predicted protein
+Naegleria_gruberi	Discoba	D2VI81	3.6e-27	628	169	FALSE	FALSE	PF00144	Predicted protein	Predicted protein
+Naegleria_gruberi	Discoba	D2VIL3	4.3e-24	476	175	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Naegleria_gruberi	Discoba	D2VG37	1.5e-21	466	176	TRUE	FALSE	PF00144	Predicted protein	Predicted protein
+Naegleria_gruberi	Discoba	D2V270	3.3e-18	853	347	FALSE	FALSE	PF00144	Predicted protein	Predicted protein
+Naegleria_gruberi	Discoba	D2VCP0	1.9e-14	637	285	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Cafeteria_roenbergensis	Stramenopiles	A0A5A8CVV3	2.1e-41	437	303	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Cafeteria_roenbergensis	Stramenopiles	A0A5A8CE01	5.1e-41	437	300	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Cafeteria_roenbergensis	Stramenopiles	A0A5A8CK15	7.0e-21	434	184	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Cafeteria_roenbergensis	Stramenopiles	A0A5A8CSS8	2.8e-19	1208	192	TRUE	FALSE	PF03109;PF00144	ABC1 atypical kinase-like domain-containing protein	ABC1 atypical kinase-like domain-containing protein
+Cafeteria_roenbergensis	Stramenopiles	A0A5A8C8B5	1.4e-13	1490	134	FALSE	FALSE	PF03109;PF00144;PF02036	ABC1 atypical kinase-like domain-containing protein	ABC1 atypical kinase-like domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3KPM7	6.2e-56	455	368	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3JFP9	1.6e-50	736	236	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IQG8	2.1e-50	794	236	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3I712	1.1e-46	499	376	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3KQ75	7.7e-36	693	343	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3I0P8	2.4e-32	315	168	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IT61	2.6e-32	362	210	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IYS7	2.6e-32	362	210	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3J8T2	3.5e-25	725	313	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IXA8	1.1e-23	501	360	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3I1K5	2.2e-23	276	201	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IM03	2.4e-23	464	359	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3I296	6.0e-23	445	349	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3ING5	1.5e-19	397	169	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IRC3	2.6e-19	397	169	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3KHF9	4.5e-19	418	211	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3J9N7	6.5e-15	295	94	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3I9T8	4.5e-14	483	128	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3JXD0	2.1e-12	223	155	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IK43	8.4e-12	769	107	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IRI8	2.1e-11	776	247	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3IUU8	1.2e-10	169	110	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3JDP9	6.2e-08	3724	252	FALSE	FALSE	PF08031;PF00144;PF01565	FAD-binding PCMH-type domain-containing protein	FAD-binding PCMH-type domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3KTJ0	8.4e-08	4920	252	FALSE	FALSE	PF08031;PF00144;PF01565;PF00059	FAD-binding PCMH-type domain-containing protein	FAD-binding PCMH-type domain-containing protein
+Emiliania_huxleyi	Haptista	A0A0D3JCS0	5.2e-07	488	164	FALSE	FALSE	PF00144;PF01549	ShKT domain-containing protein	ShKT domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FXK6	4.7e-31	326	277	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FQB8	1.5e-25	441	296	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Aureococcus_anophagefferens	Stramenopiles	F0YP65	5.0e-25	373	299	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein (Fragment)	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FUP9	8.6e-25	386	220	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Aureococcus_anophagefferens	Stramenopiles	F0Y8R7	2.2e-24	1142	307	TRUE	FALSE	PF00144;PF04657	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	F0Y556	2.5e-24	587	218	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FJ34	3.3e-24	435	300	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Aureococcus_anophagefferens	Stramenopiles	F0XWV3	6.0e-20	434	150	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FYG1	6.2e-20	429	274	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Aureococcus_anophagefferens	Stramenopiles	F0YRJ8	3.8e-19	303	213	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	F0YRF4	4.0e-12	408	173	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Aureococcus_anophagefferens	Stramenopiles	A0ABR1FND0	1.6e-09	203	157	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Phaeodactylum_tricornutum	Stramenopiles	B7G1Q6	1.9e-29	472	284	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Ostreococcus_tauri	Chloroplastida	A0A090M181	2.0e-08	802	148	FALSE	FALSE	PF00144	Beta-lactamase-related	Beta-lactamase-related
+Ostreococcus_tauri	Chloroplastida	A0A090N4X7	4.0e-07	1008	166	TRUE	FALSE	PF00144	Beta-lactamase-related	Beta-lactamase-related
+Chlamydomonas_reinhardtii	Chloroplastida	A8IRM2	5.6e-28	899	292	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Chlamydomonas_reinhardtii	Chloroplastida	A0A2K3DGN5	4.5e-22	652	307	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Chlamydomonas_reinhardtii	Chloroplastida	A0A2K3CZG8	2.2e-15	1220	150	FALSE	FALSE	PF00144;PF00975	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Paramecium_tetraurelia	Alveolata	A0E5E0	3.2e-53	371	322	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Paramecium_tetraurelia	Alveolata	A0EGC8	1.2e-27	379	281	TRUE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Paramecium_tetraurelia	Alveolata	A0CGD2	3.4e-24	349	280	FALSE	FALSE	PF00144	Beta-lactamase-related domain-containing protein	Beta-lactamase-related domain-containing protein
+Tetrahymena_thermophila	Alveolata	I7LWC2	3.4e-56	411	334	TRUE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Tetrahymena_thermophila	Alveolata	Q229E2	5.3e-28	333	278	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Tetrahymena_thermophila	Alveolata	Q239S9	2.0e-24	345	196	FALSE	FALSE	PF00144	Beta-lactamase	Beta-lactamase
+Arabidopsis_thaliana	Chloroplastida	F4KIJ1	4.6e-46	1009	285	FALSE	FALSE	PF03109;PF00144	ABC1 family protein	ABC1 family protein
+Arabidopsis_thaliana	Chloroplastida	F4KIJ2	4.8e-46	1040	285	FALSE	FALSE	PF03109;PF00144	ABC1 family protein	ABC1 family protein
+Homo_sapiens	Metazoa	P83111	1.7e-49	547	408	FALSE	TRUE	PF00144	Serine beta-lactamase-like protein LACTB, mitochondrial	Serine beta-lactamase-like protein LACTB, mitochondrial (EC 3.4.-.-)
+Homo_sapiens	Metazoa	A8MY62	1.3e-41	579	350	FALSE	FALSE	PF00144	Beta-lactamase-like protein 1	Beta-lactamase-like protein 1

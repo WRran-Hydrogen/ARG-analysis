@@ -1,0 +1,17 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|A8IRM2|A8IRM2_CHLRE         -            899 Beta-lactamase       PF00144.31   329   5.6e-28   98.1   6.9   1   1   8.9e-32   5.6e-28   98.1   6.9     6   240   351   642   348   737 0.76 Beta-lactamase-related domain-containing protein OS=Chlamydomonas reinhardtii OX=3055 GN=CHLRE_03g186250v5 PE=4 SV=1
+tr|A0A2K3DGN5|A0A2K3DGN5_CHLRE -            652 Beta-lactamase       PF00144.31   329   6.4e-23   81.4   5.3   1   1   7.2e-26   4.5e-22   78.7   5.3    44   317    52   358    35   362 0.77 Beta-lactamase-related domain-containing protein OS=Chlamydomonas reinhardtii OX=3055 GN=CHLRE_08g362600v5 PE=4 SV=1
+tr|A0A2K3CZG8|A0A2K3CZG8_CHLRE -           1220 Beta-lactamase       PF00144.31   329   1.3e-20   73.8  13.0   1   2   3.5e-19   2.2e-15   56.7   2.8     6   123    19   168    13   186 0.84 Beta-lactamase-related domain-containing protein OS=Chlamydomonas reinhardtii OX=3055 GN=CHLRE_13g568250v5 PE=3 SV=1
+tr|A0A2K3CZG8|A0A2K3CZG8_CHLRE -           1220 Beta-lactamase       PF00144.31   329   1.3e-20   73.8  13.0   2   2   1.1e-11   6.8e-08   32.1   2.7   112   217   385   517   369   615 0.72 Beta-lactamase-related domain-containing protein OS=Chlamydomonas reinhardtii OX=3055 GN=CHLRE_13g568250v5 PE=3 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Chlamydomonas_reinhardtii.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Chlamydomonas_reinhardtii.e3.domtbl --noali -E 1e-3 --domE 1e-3 --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Chlamydomonas_reinhardtii.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:21 2026
+# [ok]

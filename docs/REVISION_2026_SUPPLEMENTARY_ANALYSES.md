@@ -760,6 +760,126 @@ a different context", not "the same scaffold with a repurposed active site" — 
 composition result already pointed to, now with the site-level test agreeing rather than merely
 failing to disagree.
 
+### What the host already had
+
+Everything above compares the giant-virus copies with other viral and bacterial copies. It does not
+say what the host cell was doing before the virus arrived, and that is the question that decides how
+the co-option should be described. If the host genome encodes no β-lactamase-fold protein, the virus
+is supplying a capability the cell did not have. If the host encodes a dozen, the virus is adding to
+a pool that already exists, and the claim has to become a narrower one about which kind it is adding.
+
+Two different things have to be established to tell those apart, and presence alone establishes
+neither. The first is whether the fold is there at all. The second is where the viral copy came
+from — because a host that already has the fold does not make the viral copy redundant if the viral
+copy came from somewhere else and is built differently. Script 69 does both.
+
+**The fold is there, and in most of the relevant hosts.** Searching 16 reference proteomes
+(300,571 proteins) with the official PF00144 model at Pfam's own gathering threshold:
+
+| host lineage | organism | proteins | BUSCO complete | PF00144 hits |
+|---|---|---|---|---|
+| Amoebozoa | *Acanthamoeba castellanii* — the canonical Mimiviridae host | 14,936 | 77.6% | **11** |
+| Amoebozoa | *Dictyostelium discoideum* | 12,726 | 93.7% | 7 |
+| Discoba | *Naegleria gruberi* | 15,631 | 79.6% | 7 |
+| Haptista | *Emiliania huxleyi* | 35,617 | 56.1% | **25** |
+| Stramenopiles | *Aureococcus anophagefferens* | 23,888 | — | 12 |
+| Stramenopiles | *Cafeteria roenbergensis* — the CroV host | 8,532 | — | 5 |
+| Stramenopiles | *Phaeodactylum tricornutum* | 10,737 | — | 1 |
+| Alveolata | *Paramecium tetraurelia* / *Tetrahymena thermophila* | 39,349 / 26,878 | 98.8% / 98.2% | 3 / 3 |
+| Chloroplastida | *Chlamydomonas reinhardtii* | 18,840 | 98.9% | 3 |
+| Chloroplastida | *Ostreococcus tauri* | 7,811 | — | 2 |
+| Chloroplastida | *Chlorella variabilis* — the chlorovirus host | 9,751 | 92.9% | **0** |
+| Chloroplastida | *Micromonas pusilla* | 10,250 | 97.0% | **0** |
+| Chloroplastida | *Arabidopsis thaliana* *(control)* | 39,144 | 100.0% | 2 |
+| Fungi | *Saccharomyces cerevisiae* *(control)* | 6,067 | 99.6% | **0** |
+| Metazoa | *Homo sapiens* *(positive control)* | 20,414 | 99.5% | 2 (LACTB, LACTBL1) |
+
+The positive control matters more than it looks: human has exactly two PF00144 proteins, LACTB and
+LACTBL1, and the search recovers both. A search that cannot find LACTB in a complete proteome could
+not support an absence call anywhere, so the zeros above are reportable only because that control
+passes. Completeness then decides how much each cell is worth, and it cuts the helpful way here: all
+three zeros sit in proteomes that are 92.9% complete or better, so they are real absences rather than
+gaps, while *Emiliania*'s 25 hits come out of a 56.1%-complete assembly and are therefore a floor,
+not a count. *Acanthamoeba*'s 11, at 77.6%, are a floor too.
+
+Read across lineages, the family is well represented in the amoebae (7 to 11 copies), the haptophyte
+(25), the pelagophyte (12) and the CroV host (5), and thin or missing in the Chloroplastida, where
+three of five genomes carry two or three copies and two carry none, as does baker's yeast. That
+gradient matters because 197 of our 202 giant-virus carriers are Megaviricetes and 170 of 202 come
+from aquatic environmental samples, which puts their likely hosts among the amoebae and the marine
+protists rather than among the chlorophytes.
+
+A census of all of UniProt says what those host copies are doing, which the proteome counts cannot:
+19,540 eukaryotic PF00144 entries against 118,308 across all taxa, and among the 27 curated
+(Swiss-Prot) eukaryotic entries the recognisable groups are LACTB in animals, a set of fungal
+secondary-metabolite acyltransferases and esterases — lovastatin and monacolin tailoring enzymes,
+polyglycine hydrolases — and four β-lactamase-like proteins in *Dictyostelium*. **None of the 27 is
+a β-lactamase and none acts on a cell wall.** That is the expected answer for organisms with no
+peptidoglycan, and it means the host's own copies and the virus's are plausibly doing the same
+*kind* of thing: hydrolase or acyltransferase chemistry on small molecules, not envelope chemistry.
+
+**But the viral copies are not the host's gene.** Every one of the 45 giant-virus domains in the
+selection set scores closer to a bacterial PF00144 domain than to any of the 83 host hits — 45 of 45,
+with a median bitscore advantage of 68.8 and no exceptions. The 30 phage domains do the same, 30 of
+30, but far more emphatically: a median advantage of 235.0, and 53.2% identity to their best
+bacterial hit against 26.9% to their best eukaryotic one. The giant-virus copies sit at 32.1% against
+26.4%. So both pools are bacterial in origin, and the giant-virus pool is the one that has travelled
+much further from any sampled bacterium — which is the same thing the patristic-distance result
+above says, measured a different way, and it is what one expects of an older acquisition held under
+constraint for a long time. The alternative reading, that the donor lineage simply is not sampled,
+cannot be excluded and should be stated.
+
+So the answer to "supplement or addition" is **both, at different levels, and the distinction is the
+interesting part**. At the level of the fold the virus adds nothing new: its host already runs
+β-lactamase-fold chemistry, often on a dozen genes. At the level of the gene it adds something the
+host does not have — a bacterial-derived copy, not a eukaryotic one — and it carries it in a
+different form. The host copies are embedded in larger proteins, carrying a mean of 390 amino
+acids outside the matched domain (83 in the ciliates to 714 in the Chloroplastida), and 37 of the 83
+carry an annotated signal peptide (45%). The giant-virus copies are 97.7% bare single domain and
+21% export-signalled. The same chemistry arrives in the host cell twice over, from two directions,
+built two ways.
+
+**The tree agrees, and it also clears the contamination worry.** A pairwise score is one sequence
+against one sequence, so it can be right about similarity and wrong about history. One joint tree of
+all 145 domains — 45 giant virus, 30 phage, 15 bacterial, 55 host, over the 329 HMM match columns,
+LG+F+R4, logL −79,780 — puts 43 of the 45 giant-virus tips with no eukaryote in their sister group
+at all: 29 sister to another giant-virus tip, 6 to a phage tip, 6 to a mixture of the two, and 2
+hanging off the root unplaced. Only two sit beside eukaryotes, and both do so at the edge of what
+this alignment can resolve: `SEQ0031` next to an *Emiliania huxleyi* protein at **25.7% identity**
+(SH-aLRT 89.0), and `SEQ0032` in a clade with that pair plus an *Aureococcus* protein and two
+*Arabidopsis* ABC1-family proteins, at 25.7% identity to the nearest of them. Both are still closer
+to a bacterium by score than to any of those eukaryotes (29.1% and 28.6%). So there is **no
+well-supported case of exchange in either direction**: the reciprocal count is four eukaryotic tips
+with an all-viral sister group, of which three are supported at SH-aLRT 56.1, 0.0 and 0.0, and the
+fourth is the other half of the `SEQ0031` pair.
+
+The contamination check is the cleaner result. *Acanthamoeba* is a bacterivore whose assembly is
+77.6% complete, so its eleven hits could in principle be bacterial contigs. They are not: the host
+sequences form eight maximal all-eukaryote clades covering 44 of 55 tips, and the clades are
+coherent *across supergroups* rather than within single assemblies. The largest (16 tips, SH-aLRT
+93.7) holds 8 *Acanthamoeba*, 3 *Dictyostelium*, 2 *Naegleria*, 2 *Cafeteria* and human LACTB
+together — Amoebozoa, Discoba, Stramenopiles and Metazoa in one group — and a second (4 tips,
+SH-aLRT 100) spans *Acanthamoeba*, *Dictyostelium*, *Paramecium* and *Tetrahymena*. A clade of
+assembly contaminants does not contain a curated human Swiss-Prot protein. These are ancient
+eukaryotic genes.
+
+One caveat on the support column: IQ-TREE reports that the bootstrap analysis of this alignment did
+not converge after 1,001 iterations, which is the expected behaviour for a family whose deep
+relationships are unresolved and is consistent with Section 4.2. The UFBoot numbers above are
+therefore the more optimistic of the two measures, and SH-aLRT is the one to read.
+
+Four limits belong with this. The tree is one tree: no alternative-topology test was run against it,
+and the two eukaryote-adjacent viral tips sit in a subclade supported at SH-aLRT 74 to 84, so they
+are reported as unresolved rather than as evidence either way. The signal-peptide comparison is the
+softest of the numbers here:
+the host side is UniProt annotation, mostly computational (ECO:0000255), and the viral side is our
+own prediction under a different tool, so the two columns are indicative and not interchangeable.
+The host set is 16 proteomes chosen from what Megaviricetes are known or inferred to infect, not a
+census of eukaryotes, and no host prediction exists for any of our 202 carriers — IMG/VR returns
+none for them — so the host assignment is by viral taxonomy and ecosystem, not by evidence per locus.
+And an absence is a statement about the search as much as about the genome; the BUSCO column is in
+the table so that each zero can be weighed rather than counted.
+
 ---
 
 ## What the three say together
@@ -824,17 +944,20 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    carboxylesterase-like and cytoplasmic; the fold assignments (family VIII esterase 122, DD-peptidase
    R61 41, class C 26) could be taken to pocket-geometry comparison against characterised esterases.
    This is the analysis that would turn "not cell-wall chemistry" into a positive statement.
-2. **The host side.** If the giant-virus host genomes are reachable, whether the host already encodes
-   a homologue decides between an auxiliary metabolic gene and a genuinely novel capability.
-3. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
+2. **Age of the acquisitions.** The 45 separate groups are either 45 independent transfers or fewer
    transfers followed by divergence; dating them against the host phylogeny would separate the two.
-4. **An independent PF00905 carrier contrast.** Saturation and assembly have both been answered
+3. **An independent PF00905 carrier contrast.** Saturation and assembly have both been answered
    where they could be, and the remaining softness is not a confound but a sample: one test on 10
    integrated branches. What would settle it is a second, non-nested set — the same contrast built
    from loci held out of the published set, or from a newer IMG/VR release — rather than another
    re-cut of the alignment already in hand.
 
-Four items have left this list, each after being checked rather than reasoned about. The
+Five items have left this list, each after being checked rather than reasoned about. **The host side
+has been searched** (script 69) and it did not divide the way the item assumed: the host genomes do
+encode the fold, often a dozen copies of it, and yet every one of the 45 viral domains is closer to a
+bacterium than to any of them. So the choice was not between an auxiliary metabolic gene and a novel
+capability — it is an auxiliary metabolic gene *of bacterial provenance*, delivered into a cell that
+already ran the same chemistry on its own eukaryotic genes, and built differently from them. The
 Contrast-FEL companion to the giant-virus RELAX has run; its answer is in Section 3, and it
 sharpened the conclusion rather than changing it. A cluster-aware resample for PF00905 was
 **withdrawn as unnecessary**: every pool already holds one branch per nr85 cluster, so it would

@@ -1,0 +1,15 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+tr|A0A090M181|A0A090M181_OSTTA -            802 Beta-lactamase       PF00144.31   329   8.1e-10   37.1   0.0   1   1   5.2e-12     2e-08   32.5   0.0    19   183    93   240    77   399 0.72 Beta-lactamase-related OS=Ostreococcus tauri OX=70448 GN=OT_ostta05g01990 PE=4 SV=1
+tr|A0A090N4X7|A0A090N4X7_OSTTA -           1008 Beta-lactamase       PF00144.31   329   4.8e-08   31.3   2.2   1   1     1e-10     4e-07   28.3   2.2    19   232    78   243    76   372 0.66 Beta-lactamase-related OS=Ostreococcus tauri OX=70448 GN=OT_ostta08g03470 PE=4 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm
+# Target file:     /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Ostreococcus_tauri.fa
+# Option settings: /home/hydrogen/.pixi/envs/hmmer/bin/hmmsearch -o /dev/null --domtblout /home/hydrogen/Koofr/SBL_research/results/reanalysis_2026/09_revision_panels_2026/euk_host_homologs/hmmsearch/Ostreococcus_tauri.e3.domtbl --noali -E 1e-3 --domE 1e-3 --cpu 2 /home/hydrogen/Koofr/SBL_research/data/hmm_models/PF00144_official.hmm /home/hydrogen/Koofr/SBL_research/data/euk_host_proteomes_2026/Ostreococcus_tauri.fa 
+# Current dir:     /home/hydrogen/Koofr/SBL_research
+# Date:            Tue Dec 29 22:40:19 2026
+# [ok]
