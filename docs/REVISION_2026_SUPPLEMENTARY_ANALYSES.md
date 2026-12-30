@@ -953,6 +953,81 @@ none for them — so the host assignment is by viral taxonomy and ecosystem, not
 And an absence is a statement about the search as much as about the genome; the BUSCO column is in
 the table so that each zero can be weighed rather than counted.
 
+### What the pocket can and cannot say about substrate
+
+The question left over from all of the above is substrate. The selection and architecture work says
+what these enzymes are *not* doing — every differing site avoids the pocket, under both tagging
+rules — without saying what they *are* doing, and the structural route to that is pocket-residue
+comparison against enzymes of known substrate. Script 36 built the material for it: 38 reference
+structures in 11 anchor groups, a 30-column consensus pocket (≤ 10 Å from the catalytic serine OG in
+at least half the references), every reference pair scored, and a best-group call for each of 387
+viral domains. What it never did was ask whether the pocket call can be trusted, and that has to come
+first: a classifier that cannot recover the substrate of a characterised enzyme cannot assign one to
+an uncharacterised virus. Script 72 validates before it infers.
+
+**The validation passes.** Leave-one-out nearest-neighbour over the 38 references, scored on which
+bond the serine attacks rather than on the 11-way family label, recovers the right class for **32 of
+33** — base rate 66.7%, p = 2.7e-5. Twenty-two of 22 amide-bond enzymes and 10 of 11 ester-bond
+enzymes are placed correctly. So pocket comparison is not useless in principle, and the eleven-way
+question is simply the wrong one to ask of it: anchor-group accuracy is 68.4%.
+
+| similarity | level | scored | correct | accuracy | base rate | p |
+|---|---|---|---|---|---|---|
+| pocket lDDT | anchor group | 38 | 26 | 68.4% | 15.8% | 5.4e-13 |
+| **pocket lDDT** | **substrate class** | **33** | **32** | **97.0%** | **66.7%** | **2.7e-5** |
+| pocket identity | anchor group | 38 | 26 | 68.4% | 15.8% | 5.4e-13 |
+| pocket identity | substrate class | 33 | 30 | 90.9% | 66.7% | 1.3e-3 |
+| global lDDT | anchor group | 38 | 28 | **73.7%** | 15.8% | 3.3e-15 |
+| global lDDT | substrate class | 33 | 31 | 93.9% | 66.7% | 2.3e-4 |
+| global identity | anchor group | 38 | 26 | 68.4% | 15.8% | 5.4e-13 |
+| **global identity** | **substrate class** | **33** | **32** | **97.0%** | **66.7%** | **2.7e-5** |
+
+**And the validation is what sinks the analysis, for the first of three reasons.** Global identity
+scores 97.0% as well — exactly the same 32 of 33 — and at the anchor-group level whole-structure lDDT
+(73.7%) *beats* the pocket (68.4%). The pocket carries no substrate information that the rest of the
+fold does not already carry. Whatever is being classified here is family relatedness, and calling it
+pocket-residue substrate inference overstates what the comparison is doing: it is a nearest-relative
+assignment with extra steps.
+
+**Second, and this is the measurement that settles it, the accuracy does not transfer.** Two
+classifiers that are each 97% accurate on the references — pocket lDDT and global identity — agree on
+the substrate class of only **56 of 83** giant-virus domains (67%), and on the anchor group of only 34
+(41%). Where two variants of a validated method part company on two thirds of the group calls, the
+validation does not carry over, and this holds whatever one believes about similarity ranges.
+
+The reason is the margin rather than a gap in absolute similarity. On the measure actually used, the
+giant-virus domains are not far outside the reference range: their best-group pocket lDDT has a median
+of 0.729 (IQR 0.684–0.778) against 0.832 for each reference's nearest same-group partner, and 17 of
+the 59 genuine same-group reference pairs fall *below* the giant-virus median. What separates them is
+that a reference sits decisively with its own group while a giant-virus domain does not: the median
+margin to the runner-up group is **0.019**, so most of these calls are near-ties between families
+whose substrates differ. A near-tie classified at 97% accuracy is still a near-tie.
+
+**Third, the single largest destination is a group whose own substrate is unknown.** Of the 83, 19
+are called to the structure-backed-function-unassigned set and 11 to eukaryotic LACTB, whose
+substrate nobody has established — 30 of 83 pointing at an answer that does not exist yet.
+
+Stacking the three gates leaves very little. Of 83 confident domains, 53 are called to a group of
+known substrate; 46 of those have the pocket and global calls agreeing on the class; and **21** of
+those clear a margin of 0.02. Those 21 split **17 amide to 4 ester**, and raising the margin bar is
+what removes three quarters of the cohort rather than any shortfall in similarity.
+
+**So the verdict is that this route does not support a substrate claim for the giant-virus copies,
+and the leaning of the 21 that survive is reported as a direction rather than a result.** It points
+the same way as everything else in this section — amide-bond chemistry rather than ester — but 21 of
+83, at a similarity where the method is not validated, is not evidence, and the architecture and
+selection results already say more about these proteins than a 25% subset of weak structural calls
+can add.
+
+One chemical limit stands independently of all the statistics, and would survive a better classifier.
+Family VIII esterases hydrolyse both esters and β-lactams; the fold's whole difficulty is that active
+sites which look alike act on different bonds and active sites which look different act on the same
+one. A confident ester call on this fold would therefore not exclude amide activity, and a confident
+amide call would not exclude ester activity. Substrate here is a question for an assay, not for a
+comparison of coordinates — which is why this was the weakest of the three analyses before it was
+run, and why running it properly was still worth doing: the negative is now measured rather than
+assumed.
+
 ---
 
 ## What the three say together
@@ -1007,16 +1082,26 @@ natural centre of a new paragraph, and the thing most worth spending further ana
   and not the branch assignment.
 - Every tree here is saturated at third positions. Directions are interpretable, magnitudes are not,
   and that applies to the giant-virus ω of 0.102 as much as to the rest.
+- **No substrate is assigned to the giant-virus copies, and none can be from this data.** Pocket
+  comparison was run and validated rather than waved away (script 72): it is 97% accurate on
+  characterised enzymes, and it still does not transfer: the pocket adds nothing over the whole fold,
+  and two classifiers that are each 97% accurate agree on the substrate class of only 67% of the
+  giant-virus domains, because the median margin between the best and second-best family is 0.019.
+  The 21 domains that clear every gate lean 17 amide to 4 ester, which is consistent
+  with the rest of this section but is a direction, not a result, and is written that way.
 - "Catalytically competent" is a motif call, not an activity measurement, in every section.
 
 ### What would follow naturally
 
 Listed so the choice of what to run next is a choice, not a default. None of these is started.
 
-1. **Which substrates the giant-virus copies could plausibly act on.** The composition result says
-   carboxylesterase-like and cytoplasmic; the fold assignments (family VIII esterase 122, DD-peptidase
-   R61 41, class C 26) could be taken to pocket-geometry comparison against characterised esterases.
-   This is the analysis that would turn "not cell-wall chemistry" into a positive statement.
+1. **An assay, for substrate.** Pocket comparison has now been tried and measured (script 72, Section
+   3): it classifies characterised enzymes by scissile bond at 97%, but the pocket adds nothing over
+   the whole fold, two 97%-accurate variants agree on only 67% of the giant-virus calls because most
+   are near-ties, and 21 of 83 survive the gates. Nothing further from coordinates will fix that — on this
+   fold, alike-looking active sites act on different bonds. Turning "not cell-wall chemistry" into a
+   positive statement needs a purified protein and a panel of substrates, which is a wet-lab
+   proposal, not a bioinformatic one.
 2. **Dates for the acquisitions.** How many there were is now bounded (28–36 on the fewest-events
    reconstruction, 31–44 on supported branches only, script 71), but nothing here is a date. A
    reconciliation against a host phylogeny, or a relaxed clock on the giant-virus backbone, would say
@@ -1029,7 +1114,12 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    from loci held out of the published set, or from a newer IMG/VR release — rather than another
    re-cut of the alignment already in hand.
 
-Six items have left this list, each after being checked rather than reasoned about. **The number of
+Seven items have left this list, each after being checked rather than reasoned about. **Substrate
+inference from the pocket has been tried and has failed in a way worth recording** (script 72): the
+method validates at 97% on enzymes of known substrate, and still does not transfer, because the
+pocket turns out to carry no substrate signal beyond the whole fold and the viral domains sit far
+outside the range where the validation was measured. That is a stronger negative than declining to
+run it would have been, and it moves the question from the analysis list to the bench. **The number of
 acquisitions has been bounded** (script 71), and the bounding corrected a phrase this document itself
 used: "45 maximal clades" is not "45 acquisitions", it is the count you get only when transfers out
 of the giant-virus pool are forbidden. On event count alone the answer is 28 to 36, and the

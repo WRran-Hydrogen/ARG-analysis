@@ -1,0 +1,9 @@
+similarity	level	n_scored	n_correct	accuracy	base_rate	p_binom
+lddt_pocket	anchor_group	38	26	0.6842	0.1579	5.39e-13
+lddt_pocket	substrate_class	33	32	0.9697	0.6667	2.7e-05
+ident_pocket	anchor_group	38	26	0.6842	0.1579	5.39e-13
+ident_pocket	substrate_class	33	30	0.9091	0.6667	0.00128
+lddt_global	anchor_group	38	28	0.7368	0.1579	3.25e-15
+lddt_global	substrate_class	33	31	0.9394	0.6667	0.000231
+ident_global	anchor_group	38	26	0.6842	0.1579	5.39e-13
+ident_global	substrate_class	33	32	0.9697	0.6667	2.7e-05
