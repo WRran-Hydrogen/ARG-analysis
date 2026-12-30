@@ -1020,13 +1020,23 @@ selection results already say more about these proteins than a 25% subset of wea
 can add.
 
 One chemical limit stands independently of all the statistics, and would survive a better classifier.
-Family VIII esterases hydrolyse both esters and β-lactams; the fold's whole difficulty is that active
-sites which look alike act on different bonds and active sites which look different act on the same
-one. A confident ester call on this fold would therefore not exclude amide activity, and a confident
-amide call would not exclude ester activity. Substrate here is a question for an assay, not for a
-comparison of coordinates — which is why this was the weakest of the three analyses before it was
-run, and why running it properly was still worth doing: the negative is now measured rather than
-assumed.
+Family VIII esterases share the catalytic apparatus of class C β-lactamases — a Ser-Lys-Tyr triad with
+the nucleophile in an S-x-x-K motif, rather than the G-x-S-x-G of most bacterial esterases — and the
+family splits on β-lactamase activity *internally*. PsEstA from *Paenibacillus* hydrolyses esters and
+β-lactams both, including nitrocefin, cefotaxime and 7-aminocephalosporanic acid; metagenome-derived
+members hydrolyse third- and fourth-generation cephalosporins; EstC acts on nitrocefin alone; and
+EstB from *Burkholderia gladioli* — the type member this document's own anchor group is named
+after — has **no** β-lactamase activity at all, which a 2022 structure attributes to a motif in the
+R2 region beside the active site. Family VIII is accordingly classified into three types by β-lactam
+activity, and which type a member belongs to is not read off the fold.
+
+That is the limit, stated precisely: within a single esterase family sharing the fold and the
+catalytic motif, some members cleave β-lactams and some cannot, and the difference sits in local
+active-site detail below the resolution of anything compared here. A confident ester call on this fold
+would therefore not exclude amide activity, and a confident amide call would not exclude ester
+activity. Substrate here is a question for an assay, not for a comparison of coordinates — which is
+why this was the weakest of the three analyses before it was run, and why running it properly was
+still worth doing: the negative is now measured rather than assumed.
 
 ---
 
