@@ -1,0 +1,5 @@
+statistic	cluster_a	cluster_b	n_sites_union_of_runs	n_gu_sites	n_contrastfel_sites	n_shared	expected_shared	hypergeom_p	shared_hmm_cols	gu_hmm_cols
+type_I	NCLDV	Bacterial	233	10	6	2	0.2575107296137339	0.02274556148357879	90;193	31;90;102;179;192;193;223;229;231;306
+type_I	NCLDV	Phage	219	4	9	1	0.1643835616438356	0.15552816820517806	102	102;179;193;306
+type_I	Phage	Bacterial	233	0	4	0	0.0			
+type_II	NCLDV	Bacterial	163	4	6	0	0.147239263803681	1.0		69;97;101;127

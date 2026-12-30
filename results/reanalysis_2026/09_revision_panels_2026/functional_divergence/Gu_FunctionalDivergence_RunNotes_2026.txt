@@ -1,0 +1,9 @@
+Gu type-I / type-II functional divergence, PF00144 giant-virus cohort
+primary set: results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets/PF00144_NCLDV_tiponly
+shallow set: results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets/PF00144_NCLDV_shallow
+primary alignment: 90 sequences, 316 columns (translated from codon.fna)
+tagging rules assign identical tip->pool maps: True
+occupancy thresholds: 0.60, 0.70, 0.80, 0.90
+DIVERGE deletes any column gapped or X in any loaded sequence, so the
+number of scored sites is set by the union of gap patterns, not by any
+single sequence.
