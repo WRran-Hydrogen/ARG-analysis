@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨病毒 PF00144：方法学走查</title>
+<meta name="claude:search" content="A methods audit page for a phylogenetics and molecular evolution result: how a claim about giant-virus beta-lactamase-fold domains avoiding the catalytic pocket was actually produced. Shows the sequence filtering chain, the structure-to-alignment-column mapping that every spatial claim rests on, charts of the distance gradient and of eleven alternative pocket definitions, a ledger of negative and unestimable results, and a list of known weaknesses. For a researcher reviewing whether the methodology is appropriate.">
+<style>
+  :root { color-scheme: light; }
+  .viz-root, body {
+    --surface-0:#fbfaf9; --surface-1:#ffffff; --surface-2:#f4f2f0;
+    --text-primary:#191919; --text-secondary:#5c5c5c; --text-muted:#8a8a8a;
+    --border:#e3e0dc; --border-strong:#cfcac4;
+    --series-1:#257de0; --series-2:#f47230; --series-3:#00b894;
+    --good:#008a17; --warn:#f2a600; --bad:#ec4647;
+    --accent-soft:#eef4fd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) { color-scheme: dark; }
+    :root:where(:not([data-theme="light"])) body, :root:where(:not([data-theme="light"])) .viz-root {
+      --surface-0:#141414; --surface-1:#191919; --surface-2:#232323;
+      --text-primary:#efefef; --text-secondary:#a8a8a8; --text-muted:#7d7d7d;
+      --border:#2f2f2f; --border-strong:#444444;
+      --series-1:#338ced; --series-2:#e76624; --series-3:#00a888;
+      --good:#0aac23; --warn:#d28e05; --bad:#eb6263;
+      --accent-soft:#17242f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:var(--surface-0); color:var(--text-primary);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px 80px; }
+  header { padding: 56px 0 28px; border-bottom:1px solid var(--border); margin-bottom:36px; }
+  h1 { font-size:1.95rem; line-height:1.25; margin:0 0 14px; letter-spacing:-0.01em; }
+  .sub { color:var(--text-secondary); font-size:1.02rem; margin:0; }
+  .meta { color:var(--text-muted); font-size:0.85rem; margin-top:18px; font-variant-numeric:tabular-nums; }
+  h2 { font-size:1.3rem; margin:54px 0 10px; letter-spacing:-0.005em; }
+  h2 .num { color:var(--text-muted); font-weight:400; margin-right:10px; font-variant-numeric:tabular-nums; }
+  h3 { font-size:1.05rem; margin:30px 0 8px; }
+  p { margin:0 0 14px; }
+  a { color:var(--series-1); }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size:0.88em;
+         background:var(--surface-2); padding:1px 5px; border-radius:4px; }
+  pre { background:var(--surface-2); border:1px solid var(--border); border-radius:8px;
+        padding:14px 16px; overflow-x:auto; font-size:0.82rem; line-height:1.5; margin:0 0 16px; }
+  pre code { background:none; padding:0; }
+  table { border-collapse:collapse; width:100%; font-size:0.88rem; margin:0 0 18px;
+          font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+  th { color:var(--text-secondary); font-weight:600; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.04em; }
+  td.n, th.n { text-align:right; }
+  tbody tr:hover { background:var(--surface-2); }
+  .callout { border-left:3px solid var(--series-1); background:var(--accent-soft);
+             padding:14px 18px; border-radius:0 8px 8px 0; margin:0 0 20px; }
+  .callout.warn { border-left-color:var(--warn); background:color-mix(in srgb, var(--warn) 9%, var(--surface-1)); }
+  .callout strong { display:block; margin-bottom:4px; }
+  figure { margin:26px 0 30px; }
+  figcaption { color:var(--text-secondary); font-size:0.85rem; margin-top:10px; line-height:1.55; }
+  figcaption b { color:var(--text-primary); font-weight:600; }
+  .fig-title { font-size:0.95rem; font-weight:600; margin-bottom:2px; }
+  .fig-sub { color:var(--text-muted); font-size:0.83rem; margin-bottom:12px; }
+  svg { display:block; max-width:100%; height:auto; overflow:visible; }
+  .t  { font-size:13px; fill:var(--text-primary); }
+  .ts { font-size:11.5px; fill:var(--text-secondary); }
+  .tm { font-size:10.5px; fill:var(--text-muted); }
+  .grid { stroke:var(--border); stroke-width:1; }
+  .axis { stroke:var(--border-strong); stroke-width:1; }
+  .ref  { stroke:var(--text-muted); stroke-width:1.5; stroke-dasharray:4 4; }
+  details { border:1px solid var(--border); border-radius:8px; padding:0 14px; margin:0 0 18px;
+            background:var(--surface-1); }
+  details[open] { padding-bottom:6px; }
+  summary { cursor:pointer; padding:10px 0; font-size:0.86rem; color:var(--text-secondary); }
+  summary:hover { color:var(--text-primary); }
+  .legend { display:flex; gap:18px; flex-wrap:wrap; font-size:0.83rem; color:var(--text-secondary);
+            margin-bottom:10px; align-items:center; }
+  .swatch { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:6px;
+            vertical-align:-1px; }
+  .pill { display:inline-block; font-size:0.72rem; padding:1px 7px; border-radius:99px;
+          border:1px solid var(--border-strong); color:var(--text-secondary); margin-left:6px;
+          text-transform:uppercase; letter-spacing:0.04em; }
+  .pill.ok { color:var(--good); border-color:color-mix(in srgb, var(--good) 45%, transparent); }
+  .pill.no { color:var(--bad); border-color:color-mix(in srgb, var(--bad) 45%, transparent); }
+  .pill.nr { color:var(--warn); border-color:color-mix(in srgb, var(--warn) 45%, transparent); }
+  #tip { position:fixed; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface-1); border:1px solid var(--border-strong); border-radius:7px;
+         padding:7px 10px; font-size:0.79rem; line-height:1.45; box-shadow:0 4px 16px rgba(0,0,0,.14);
+         z-index:50; max-width:260px; font-variant-numeric:tabular-nums; }
+  .hit { cursor:crosshair; }
+  hr.sec { border:none; border-top:1px solid var(--border); margin:46px 0 0; }
+  .note { font-size:0.84rem; color:var(--text-muted); }
+  ol.chain { padding-left:1.2em; }
+  ol.chain li { margin-bottom:10px; }
+</style>
+</head>
+<body class="viz-root">
+<div id="tip"></div>
+<div class="wrap">
+
+<header>
+  <h1>巨病毒 PF00144：这个结论是怎么做出来的</h1>
+  <p class="sub">一份供审阅方法学的走查。不复述结论，只交代每一步用了什么、参数是多少、哪里是弱的。</p>
+  <p class="meta">2026-12-31 · 所有数字于当日从脚本和结果文件中重新读出 · 仓库文档：<code>docs/REVISION_2026_METHODS_WALKTHROUGH.md</code></p>
+</header>
+
+<div class="callout">
+  <strong>如果只看一节，看第 3 节。</strong>
+  五条主张里有四条是空间主张，这四条全部挂在同一个映射上：一个晶体结构到 HMM 柱的对应关系。
+  第 3 节末尾那张敏感性图，是检验它们站不站得住的地方。
+</div>
+
+<h2><span class="num">0</span>谁靠谁</h2>
+<p>每条主张实际站在什么上面。一条主张的强度等于它上面最弱的那一步。</p>
+<table>
+  <thead><tr><th class="n">#</th><th>主张</th><th>所依赖的</th></tr></thead>
+  <tbody>
+    <tr><td class="n">1</td><td>细菌来源的辅助基因，反复被获得</td><td>PF00144 ASR 树（1,916 个叶）、逐叶的携带者判定、带上下界的简约法计数</td></tr>
+    <tr><td class="n">2</td><td>巨病毒那一支选择压力形态不同</td><td>RELAX，90 叶 × 316 密码子，一棵树，两套分支标注规则</td></tr>
+    <tr><td class="n">3</td><td>确有功能分化，但系统性避开催化口袋</td><td>Contrast-FEL、Gu type-I、口袋几何、tdg09 —— <b>四者共用同一个 21/286 柱划分</b></td></tr>
+    <tr><td class="n">4</td><td>巨病毒内部几乎没有架构分化</td><td>架构分类器、信号肽判定、Foldseek 折叠判定</td></tr>
+    <tr><td class="n">5</td><td>理化性质那一维是平的</td><td>Gu type-II（拟合不出来）与 tdg09 类别位移（拟合出来了，阴性，带功效下限）</td></tr>
+  </tbody>
+</table>
+<p>第 3 条是论文最吃重、也是共用机器最多的一条：<b>如果柱划分是错的，四个结果会一起错，而不是各自独立地错。</b>所以它单独成节，并且单独做了敏感性分析。</p>
+
+<hr class="sec">
+<h2><span class="num">1</span>序列从哪来</h2>
+<h3>三个池子，每道筛子掉了多少</h3>
+<p>以下全部是 PF00144，来自 Slurm 作业 <code>5120575</code>，这一批的输出就是后面一切的输入。</p>
+<table>
+  <thead><tr><th>步骤</th><th class="n">病毒</th><th class="n">细菌</th></tr></thead>
+  <tbody>
+    <tr><td>Clan <code>CL0013</code> 内按最高结构域 bitscore 判给 PF00144</td><td class="n">2,105</td><td class="n">13,312</td></tr>
+    <tr><td>本家官方种子 FIMO 5.5.9，<code>p ≤ 1e-5</code></td><td class="n">2,086 <span class="note">(−19)</span></td><td class="n">13,225 <span class="note">(−87)</span></td></tr>
+    <tr><td>HMM 覆盖度 <code>hmm_cov ≥ 0.65</code></td><td class="n">1,876 <span class="note">(−210)</span></td><td class="n">12,851 <span class="note">(−374)</span></td></tr>
+    <tr><td>MMseqs2 <code>nr85</code>（<code>--min-seq-id 0.85 -c 0.80</code>），病毒与细菌分开聚</td><td class="n"><b>416</b></td><td class="n">12,149</td></tr>
+    <tr><td>分类学均衡的建树输入 <code>rep1</code></td><td class="n">416（全留）</td><td class="n"><b>1,500</b></td></tr>
+  </tbody>
+</table>
+<p>这张表里有三处选择值得追问，而且三处都只是"说得通"，不是"显然对"：</p>
+<ol class="chain">
+  <li><b>归属严格按 clan 内最高 bitscore。</b>PF00144/PF00905/PF13354/PF00768 相互重叠，一条序列只归最高分的那一家。这修掉了一个真实的假象（原先 764 条 PF00768 最高分的病毒蛋白被归到 PF13354），代价是真正居中的序列被强行归到一边。</li>
+  <li><b>覆盖度算的是合并共线同家命中的并集</b>，不是最好的单个命中。合并救回 9 条病毒与 27 条细菌的 PF00144。真正的内部缺失仍然过不了这道筛子。</li>
+  <li><b>病毒与细菌切片在 85% 下分别聚类，从不混聚。</b>这是刻意保留近期跨域 HGT 配对。代价是两池之间没有去冗余，相似度 90% 的一对病毒/细菌序列会同时留下。</li>
+</ol>
+<p>细菌池被砍到 1,500，病毒池一条不砍。这个不对称是有意的（病毒池是研究对象），但它意味着<b>细菌背景是细菌多样性的一个样本，病毒池是找到了什么就是什么的一次普查。</b></p>
+
+<h3>90 个叶是怎么选出来的</h3>
+<p>416 条病毒 PF00144 代表序列里，<b>88 条</b>由 Nucleocytoviricota 携带（这是对携带 contig 的分类学判定，不是对结构域本身的判定）。这 88 个叶落在 <b>45 个极大全-NCLDV 分支</b>里，所以是 45 个谱系被观察到 88 次；论文里每个计数都按谱系报，不按序列报。</p>
+<p>主论文里没有任何一个 HyPhy 集合含 NCLDV 叶，所以这个集合是为此新建的：</p>
+<ul>
+  <li><b>45 个 NCLDV 叶</b> —— 每个极大全-NCLDV 分支取一个；</li>
+  <li><b>30 个噬菌体携带</b>的单结构域叶；</li>
+  <li><b>15 个细菌</b>单结构域叶，取按平均 patristic 距离离 NCLDV 集最近的。</li>
+</ul>
+<div class="callout warn">
+  <strong>细菌参照只有 15 条，而且是按"最近"挑的。</strong>
+  每一个"对细菌"的比较都靠这 15 条。按最近挑是为了避免把对比吹大，代价是它不代表细菌的多样性。
+  这是我列的第 2 号弱点。
+</div>
+<p>三个对比跑在同一套比对和同一棵树上：NCLDV vs 细菌（问题本身）、NCLDV vs 噬菌体、以及 <b>噬菌体 vs 细菌 —— 对照</b>，它问的是同一套机器在不该找到信号的地方会不会也找到信号。第 3 节每一条主张都附着这个对照报。</p>
+
+<hr class="sec">
+<h2><span class="num">2</span>比对、柱号与树</h2>
+<p><b>比对。</b><code>hmmalign</code> 对 Pfam PF00144 HMM（<code>LENG 329</code> 个 match state），再用 PAL2NAL 回译成密码子；插入态丢弃，所以比对就是 HMM 的 match-state 栅格，三个池子的柱号可比是<b>构造出来的</b>，不是靠导向树凑出来的。构建时断言 match 柱数等于 <code>LENG</code> 并精确切出 <code>3 × LENG</code> nt，所以一个静默的移框或错位会让程序停下来而不是传下去。各集合保留该集合内非全空的 match 柱：<code>PF00144_NCLDV</code> 与 <code>_tiponly</code> 为 <b>316</b> 个密码子，<code>_shallow</code> 为 <b>318</b>。</p>
+<p class="note">代价：某个谱系独有的插入是看不见的。如果某个巨病毒谱系带了一段插入环，它不贡献任何一柱，因此在本文任何地方都无法表现为分化。</p>
+<p><b>树。</b>IQ-TREE 2.4.0，<code>-m MFP -mset LG,WAG,Q.pfam,VT,JTT -B 1000 --bnni -alrt 1000</code>，支持度为 SH-aLRT / UFBoot。</p>
+<p><b>根。</b>去外群后用 MAD 定根。这是<b>对预注册方案的偏离</b>，并作为偏离记录在案：24 条 sister-PRE 外群在五棵主树中的四棵里不是单系，而从结构导向的 <code>CL0013</code> 树取来的科级根位置支持度很弱（PF00144 的重复抽样 root-split UFBoot 为 66 和 81）。<b>根只对第 1 条主张有影响</b>：第 4 节的选择与分化检验用的是带分支标注的修剪后拓扑，而 RELAX、Contrast-FEL 和 tdg09 都是可逆模型检验，似然不依赖根的位置。</p>
+<p><b>分支标注，两套规则，处处并排报：</b><em>仅叶</em>（只有叶带池子标签，内部分支一律当 HyPhy 冗余分支，保守，不对祖先作任何断言）与<em>极大分支</em>（其下全属一池时该分支带标签，功效更高，但默认了 ASR 判定）。只在其中一套下出现的结果，都会说明。</p>
+
+<hr class="sec">
+<h2><span class="num">3</span>口袋：所有空间主张共用的那一个映射</h2>
+
+<h3>链条，一步一步</h3>
+<pre><code>1bls_P99.pdb  --Bio.PDB-->  逐残基 CA 坐标
+     |
+     |  把晶体自己的序列 hmmalign 到 PF00144 HMM
+     v
+{HMM 柱 1..329} -> {1BLS 残基}            329 柱中 318 柱有对应
+     |
+     |  催化丝氨酸 = 离 HMM 柱 54 最近的 [ST]..[KRH] 命中
+     v
+1BLS 的 Ser64
+     |
+     |  d(柱 i) = || CA(残基 i) - CA(Ser64) ||
+     v
+PerSite_3D_Biophysics_2026.tsv 里的 ref_dist_ser_A
+     |
+     |  口袋 := d <= 10.0 A
+     v
+21 个口袋柱 / 286 个骨架柱（集合内有距离的 307 柱中）</code></pre>
+
+<p><b>结构是 1BLS</b>，<i>Enterobacter cloacae</i> P99 C 类 β-内酰胺酶。一个结构、一种构象、一个科内成员。而巨病毒结构域按折叠判定多数是 family VIII 酯酶样、不是 AmpC 样，所以这是把<b>细菌参照几何</b>套在它们身上。没有巨病毒晶体结构可用，ESMFold 系综是模型不是测量。</p>
+<p><b>催化丝氨酸解析到 Ser64。</b>这是整条链条锚定正确的独立旁证：Ser64 是文献里 P99 AmpC 的已知亲核残基，而流程里没有任何地方把这件事告诉过它。如果映射移了框，不会正好落在 Ser64 上。</p>
+
+<h3>映射拿什么核过</h3>
+<p><code>78_pocket_definition_sensitivity_2026.py</code> 重新读 <code>1bls_P99.pdb</code>，顺着存档的柱-残基对应重算 CA 距离，再跟各面板真正用的 <code>ref_dist_ser_A</code> 比：</p>
+<pre><code># 1BLS: 318 HMM columns mapped to a residue
+# C-alpha distance check against stored ref_dist_ser_A: worst |delta| = 0.0000 A over 318 columns</code></pre>
+<p>所以算术在每一柱上都能复现到打印精度，映射是可审的而不是口头保证的。这个核验<b>不能</b>做的事：它验不了 <code>hmmalign</code> 那一步本身 —— 它是在给定映射的前提下复现距离，而 Ser64 这个落点是映射正确的唯一独立证据。</p>
+
+<h3>边界问题，挑明了说</h3>
+<p>按 CA 规则，<b>十个催化基序核心柱里有两个落在口袋之外</b>。</p>
+
+<figure>
+  <div class="fig-title">图 1 · 同一批催化残基，两种量法</div>
+  <div class="fig-sub">CA–CA 量的是主链在哪；最小重原子到 Ser64 OG 量的是侧链伸到哪。催化发生在后者。</div>
+  <div class="legend">
+    <span><span class="swatch" style="background:var(--series-1)"></span>CA–CA 到 Ser64</span>
+    <span><span class="swatch" style="background:var(--series-2)"></span>最小重原子到 Ser64 OG</span>
+    <span><span class="swatch" style="background:var(--text-muted);height:2px;border-radius:0"></span>10 Å 口袋边界</span>
+  </div>
+  <div id="fig-dumbbell"></div>
+  <figcaption>
+    最糟的一例不是擦边，而是<b>诊断性的</b>。<b>Tyr150 是 C 类 β-内酰胺酶的通用碱</b>。它的主链离丝氨酸主链 10.69 Å —— 在 10 Å 的 CA 口袋之外 —— 而它的侧链伸到离丝氨酸 OG <b>2.92 Å</b>，那是跟亲核残基形成氢键的距离。在这个结构上，对该结构域里催化上最重要的非丝氨酸残基，两种量法差了 7.8 Å。
+  </figcaption>
+</figure>
+
+<div class="callout warn">
+  <strong>这不是修辞问题。</strong>
+  它意味着已发表的 21 柱口袋<b>排除了它本来要圈出的那部分催化机器</b>，而 HMM 145 —— 增补分析里标为在 NCLDV-对-噬菌体对比下显著的那一柱 —— 是以 0.16 Å 之差被判成骨架的。
+</div>
+
+<p>同一个项目里本来就存在另一种口径，而直到现在才对上：图 4A 的 lDDT 面板（<code>37_fig4_pocket_scaffold_lddt_2026.py</code>）把口袋定义为"任一重原子离催化 Ser OG 10 Å 以内"，那样得到 <b>34 柱，并且包含全部十个基序柱</b>。也就是说，论文在结构面板上一直用着较松的口袋，在每一个选择与分化面板上用着较紧的那个，并且没有说明过。</p>
+
+<h3>分化落在哪里</h3>
+<figure>
+  <div class="fig-title">图 2 · 每一柱的氨基酸偏好改变量，按到催化丝氨酸的距离排开</div>
+  <div class="fig-sub">tdg09，full 队列，NCLDV 对细菌；303 个可打分柱，其中 19 柱在口袋内</div>
+  <div class="legend">
+    <span><span class="swatch" style="background:var(--series-1)"></span>口袋（CA ≤ 10 Å）</span>
+    <span><span class="swatch" style="background:var(--series-2)"></span>骨架</span>
+    <span><span class="swatch" style="background:var(--text-secondary);height:2px;border-radius:0"></span>5 Å 分箱中位数</span>
+  </div>
+  <div id="fig-scatter"></div>
+  <figcaption>
+    梯度是这张图的要点：显著性随离亲核丝氨酸的距离上升，Spearman <b>ρ = 0.245，p = 1.6e-5</b>。
+    换成侧链口径也几乎不动（重原子到 OG：ρ = 0.243；重原子到重原子：ρ = 0.238）。
+    两个对照都是平的（NCLDV 对噬菌体 ρ = 0.062，p = 0.28）—— 只有噬菌体对细菌那个对照带一个较弱的同向梯度（ρ = 0.137，p = 0.018），而逐位点扣掉它之后剩下的部分仍然成立。
+  </figcaption>
+</figure>
+
+<h3>十一种口袋口径，以及每一种下的结果</h3>
+<p>诚实的做法不是挑一个合用的定义，而是十一个都跑。</p>
+
+<figure>
+  <div class="fig-title">图 3 · 口袋与骨架的差异，在十一种口袋口径下</div>
+  <div class="fig-sub">tdg09 −log10 p 中位数的 Mann–Whitney 检验；纵轴为该检验的 p 值（对数轴，越低越强）</div>
+  <div id="fig-sweep"></div>
+  <figcaption>
+    主对比在<b>十一种口径下全部成立</b>（p 从 3.4e-4 到 0.042），两个对照在<b>任何一种口径下都不成立</b>。
+    而且它在<b>只取催化基序那十柱时最强</b>（0.200 对 0.713，p = 0.0012）—— 这跟边界假象该有的表现正好相反。
+    但要注意：<b>这十一种定义是嵌套的，不是独立的。</b>十一行一致是一次稳健性扫描，不是十一次验证，p 值也不可合并。
+    它排除掉的只是一个具体的失效方式（结论是靠边界画在哪里造出来的），仅此而已。
+  </figcaption>
+</figure>
+
+<p>Contrast-FEL 那边同样：主对比里<b>口袋内的差异位点在每一种口径下都是 0</b>，包括 CA14 —— 那时口袋有 59 柱、占结构域五分之一、期望命中 1.54 个。</p>
+
+<div class="callout warn">
+  <strong>这个扫描没有解决的事。</strong>
+  十一种定义都来自同一个晶体结构。如果 1BLS 对一个 family VIII 酯酶样的巨病毒结构域根本不是对的几何模型，上面每一行会一起错。
+</div>
+
+<hr class="sec">
+<h2><span class="num">4</span>四个检验的真实调用</h2>
+<p>四个都跑在同一批 90 个叶、同一套 316 密码子比对、同一个拓扑上。<b>它们不是四份独立数据，而是同一份数据上的四个不同统计量。</b>彼此一致是对"数据说了什么"的一致，不是重复验证。</p>
+
+<h3>RELAX <span class="pill">HyPhy 2.5.93(MP)，分析版本 4.6</span></h3>
+<pre><code>hyphy CPU=$CPUS relax --alignment codon.fna --tree tree.nwk \
+      --test NCLDV --reference Bacterial --models Minimal --srv Yes \
+      --output relax_NCLDVvsBact.json</code></pre>
+<p>Universal 遗传密码，Classic 模式。<code>--models Minimal</code> 拟合三 ω 类形式，<code>--srv Yes</code> 允许同义速率变异。统计量是 K：K&gt;1 表示检验支上的选择被<b>加强</b>（ω 被往 1 的两侧推），LRT <b>1 个自由度</b>。</p>
+<table>
+  <thead><tr><th>集合</th><th>对比</th><th class="n">K</th><th class="n">LRT</th><th class="n">p</th><th class="n">q (BH)</th><th class="n">ω 检验</th><th class="n">ω 参照</th></tr></thead>
+  <tbody>
+    <tr><td>仅叶</td><td>NCLDV vs 细菌</td><td class="n">1.374</td><td class="n">18.89</td><td class="n">1.39e-5</td><td class="n">1.4e-5</td><td class="n">0.109</td><td class="n">0.370</td></tr>
+    <tr><td>仅叶</td><td>NCLDV vs 噬菌体</td><td class="n">1.389</td><td class="n">14.17</td><td class="n">1.67e-4</td><td class="n">5.0e-4</td><td class="n">0.102</td><td class="n">0.322</td></tr>
+    <tr><td>仅叶</td><td><b>噬菌体 vs 细菌（对照）</b></td><td class="n">0.874</td><td class="n">0.853</td><td class="n">0.356</td><td class="n">0.356</td><td class="n">0.333</td><td class="n">0.396</td></tr>
+    <tr><td>极大分支</td><td>NCLDV vs 细菌</td><td class="n">1.353</td><td class="n">24.26</td><td class="n">8.4e-7</td><td class="n">2e-6</td><td class="n">0.117</td><td class="n">0.377</td></tr>
+    <tr><td>极大分支</td><td>NCLDV vs 噬菌体</td><td class="n">1.328</td><td class="n">5.105</td><td class="n">0.024</td><td class="n">0.036</td><td class="n">0.115</td><td class="n">0.324</td></tr>
+  </tbody>
+</table>
+<p><b>K&gt;1 是"加强"，不是"更保守"。</b>它说的是 ω 的离散程度，正确口径是"该紧的更紧、该松的更松"（约 76% 位点同等或更强约束，24% 更发散）。把它说成"更强的纯化选择"是 K 这个统计量不支持的简化。</p>
+<div class="callout warn">
+  <strong>这里该做而没做的事。</strong>
+  主论文的架构集合重跑过 <code>--starting-points 10</code> 和多种子稳定性审计（Slurm 作业 <code>5511446</code>）。<b>NCLDV 集合没有。</b>
+  <code>64_run_ncldv_hyphy_2026.sh</code> 里 <code>RELAX_EXTRA</code> 每次都是空的，所以上面五行都是单起点拟合。
+  RELAX 自己的文档之所以加了 K 稳定性检查，就是因为这个模型有收敛问题。五行的 <code>unreliable_K</code> 都是 False，这让人略放心，但那不是同一回事。这是 3 号弱点，补起来只要三次重跑。
+</div>
+
+<h3>Contrast-FEL</h3>
+<pre><code>hyphy CPU=$CPUS contrast-fel --alignment codon.fna --tree tree.nwk \
+      --branch-set NCLDV --branch-set Bacterial --output contrast_fel_NCLDVvsBact.json</code></pre>
+<p>逐位点对"两组共用一个 ω"对"各一个 ω"做似然比检验，<b>1 个自由度</b>，q 值用 HyPhy 自己的位点级 q。本次修改通用的差异位点判据：</p>
+<pre><code>differing := q &lt; 0.2  &amp;  shift == "higher_in_test"     # shift := beta_test &gt; beta_reference</code></pre>
+<p><code>q &lt; 0.2</code> 是 Contrast-FEL 自己报告的水平，在看到计数之前就定死了，<code>q &lt; 0.05</code> 并排报。限定 <code>higher_in_test</code> 使这成为<b>单侧</b>判据：巨病毒比细菌<i>更</i>受约束的位点不算差异位点。这是有意的（问题是口袋有没有变），但也意味着"8 个差异位点"不是"有 8 个位点不同"，而是"有 8 个朝一个方向不同"。全 316 柱上的计数为 8（NCLDV vs 细菌）、12（NCLDV vs 噬菌体）、7（噬菌体 vs 细菌，对照）。</p>
+
+<h3>Gu type-I / type-II <span class="pill">DIVERGE 4.1.0，commit 1b327f3</span></h3>
+<p><b>空位问题决定了这个检验的一切。</b>DIVERGE 会删掉<b>任何一条</b>已载入序列上带空位或 X 的比对柱（<code>src/*/sequence.cpp</code>，<code>clean_gaps</code>）。在 90 序列 316 柱的集合上这只剩 <b>57 柱，而 21 个口袋柱里只剩 1 个</b>。单个结构域其实并不特别多空位（316 柱里占了 186–309 柱），是 45 种不同空位模式的并集把比对掏空了。所以在全队列上跑一次<b>根本答不了口袋问题</b> —— 那是没有测量，不是阴性结果，也没有当成阴性结果来报。</p>
+<p>因此检验跑在一道预先指定的逐序列占据率阶梯上（0.60 / 0.70 / 0.80 / 0.90，对三个池子对称施加），用队列大小换可打分柱数：</p>
+<table>
+  <thead><tr><th class="n">占据率</th><th class="n">NCLDV 序列数</th><th class="n">打分柱数</th><th class="n">其中口袋柱</th><th>NCLDV vs 细菌 θ (ML)</th><th>噬菌体 vs 细菌（对照）</th></tr></thead>
+  <tbody>
+    <tr><td class="n">0.60</td><td class="n">44</td><td class="n">57</td><td class="n">14</td><td>0.211，z=2.57</td><td>0.003，z=0.04</td></tr>
+    <tr><td class="n">0.70</td><td class="n">36</td><td class="n">86</td><td class="n">23</td><td>0.170，z=3.09</td><td>0.019，z=0.79</td></tr>
+    <tr><td class="n">0.80</td><td class="n">23</td><td class="n">111</td><td class="n">28</td><td>0.040，z=0.52</td><td>0.001，z=0.04</td></tr>
+    <tr><td class="n">0.90</td><td class="n">13</td><td class="n">200</td><td class="n">18</td><td>0.158，z=2.84</td><td>0.001，z=0.04</td></tr>
+  </tbody>
+</table>
+<p>对照在每一级都是平的（z ≤ 0.79），这是把 NCLDV 那几行读作信号而不是方法假象的主要理由。0.80 那一级是 NCLDV-对-细菌列里的例外，没有藏：在那个阈值下 NCLDV 簇只剩 23 条，θ 掉到 0.040。</p>
+<div class="callout warn">
+  <strong>type-II 不是阴性结果，它多半根本不是结果。</strong>
+  <code>typeII_estimable</code> 在 <b>24 格里有 22 格是 False</b>。多数格子里 <code>Theta-II</code> 被钉死在恰好 <code>1.000000</code>、标准误恰好 <code>0.000000</code> —— 那是参数边界而不是估计，于是报出来的 z 字面上是 <code>inf</code>。
+  <b>这里的无穷大 z 意思是优化器撞到了参数空间的边，绝不能读成压倒性证据。</b>另一些格子里 Theta-II 是负的（低到 −10.56），在参数定义域之外。
+  只有一个配置可估：shallow 队列、占据率 0.60/0.70、NCLDV 对细菌，Theta-II = 0.226 ± 0.772 —— 标准误是估计值的三倍。
+</div>
+<p>24 个 type-I ML 格子里有 4 个不可用：两个为负（shallow 0.80 NCLDV-对-噬菌体、shallow 0.90 噬菌体-对-细菌），两个完全拟合不出来（shallow 0.90 的 NCLDV-对-细菌与 NCLDV-对-噬菌体）。</p>
+<p class="note">有一项敏感性对这个方法不存在：Gu 的检验定义在<b>序列簇</b>上，两套分支标注规则把这 90 条序列分到完全相同的三个池子（已核验，<code>tagging rules assign identical tip-&gt;pool maps: True</code>）。没有可变的东西，也没有伪造。</p>
+
+<h3>tdg09 <span class="pill">Tamuri et al. 2009</span></h3>
+<pre><code>java -cp dist/tdg09.jar tdg09.Analyse -alignment aln.phy -tree tree_clade.nwk \
+     -groups Nc Ba -threads 8 &gt; out_clade.yaml</code></pre>
+<p>逐位点先拟合"全树共用一个氨基酸频率向量"（model B，WAG+ssF），再拟合"每组一个向量、共享一个速率缩放因子"（model C，WAG+lssF），报似然比。<b>自由度 = k × (组数 − 1) = k</b>，k 是该位点删去单例后出现的残基数减一；跨位点 dof 从 1 到 15，中位数 7。</p>
+<p>有四件事是从源码里读出来的，不是猜的：</p>
+<ol class="chain">
+  <li><b>空位是缺失数据，不是被删的柱</b>（<code>PhyloAlignment.loadAlignmentAtSite</code> 把任何非氨基酸状态映到 20，似然对其积分）。这正是 tdg09 能回答 DIVERGE 回答不了的问题的原因：316 柱全部可打分，主对比里 <b>21 个口袋柱有 19 个可检验</b>，不需要占据率阶梯。</li>
+  <li><b>某位点只出现一次的残基会被删掉</b>（<code>Constants.DELETE_SINGLES = true</code>），这决定了 k，因而决定了 dof。</li>
+  <li><b>分组靠序列名前两个字母</b>，所以这个方法天生是分支规则，仅叶规则<b>根本无法表达</b> —— 跟 Gu 面板撞上的是同一个结构性限制，在第二个程序里独立复现。仅叶敏感性因此换成了第二个更浅的队列。</li>
+  <li><b>tdg09 自己的 <code>fdr</code> 列不是 q 值。</b><code>Analyse.doLRT</code> 算的是 <code>r.fdr = r.lrt * polySites.size() / rank</code>，源码注释写着 "naive method"，没有 step-up 约束，因此不单调。它与正确的 Benjamini–Hochberg q 最多差 0.62。下游一律用重算的 BH q，原列只作对照保留。</li>
+</ol>
+<p><b>枝长按氨基酸模型重优化过</b>，因为 HyPhy 的树是密码子替换单位：phangorn 的 <code>pml</code>/<code>optim.pml</code>，WAG+G4，拓扑固定。这是必要而非修饰 —— 三个 full 对比的总树长从 96.95 降到 66.54（×0.686）、120.32 到 80.32（×0.668）、58.79 到 48.30（×0.822），gamma α 在 1.42–1.80。</p>
+<table>
+  <thead><tr><th>队列</th><th>对比</th><th class="n">序列</th><th class="n">柱</th><th class="n">可检验</th><th class="n">保守</th><th class="n">口袋可检验</th><th class="n">q&lt;0.2</th><th class="n">q&lt;0.05</th><th class="n">口袋内显著</th></tr></thead>
+  <tbody>
+    <tr><td>full</td><td>NCLDV vs 细菌</td><td class="n">60 (45+15)</td><td class="n">316</td><td class="n">312</td><td class="n">4</td><td class="n">19</td><td class="n">6</td><td class="n">2</td><td class="n">0</td></tr>
+    <tr><td>full</td><td>NCLDV vs 噬菌体</td><td class="n">75 (45+30)</td><td class="n">316</td><td class="n">312</td><td class="n">4</td><td class="n">19</td><td class="n">19</td><td class="n">0</td><td class="n">1</td></tr>
+    <tr><td>full</td><td>噬菌体 vs 细菌</td><td class="n">45 (30+15)</td><td class="n">316</td><td class="n">308</td><td class="n">8</td><td class="n">18</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+    <tr><td>shallow</td><td>NCLDV vs 细菌</td><td class="n">16 (8+8)</td><td class="n">318</td><td class="n">271</td><td class="n">47</td><td class="n">14</td><td class="n">135</td><td class="n">0</td><td class="n">9</td></tr>
+    <tr><td>shallow</td><td>NCLDV vs 噬菌体</td><td class="n">19 (8+11)</td><td class="n">318</td><td class="n">287</td><td class="n">31</td><td class="n">15</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+    <tr><td>shallow</td><td>噬菌体 vs 细菌</td><td class="n">19 (11+8)</td><td class="n">318</td><td class="n">276</td><td class="n">42</td><td class="n">15</td><td class="n">3</td><td class="n">2</td><td class="n">0</td></tr>
+  </tbody>
+</table>
+<p><b>似然计算器被重写了一遍，并与 tdg09 自己的输出逐位点核对。</b><code>77_tdg09_parametric_bootstrap_2026.py</code> 用 tdg09 打印出来的参数在 Python 里重算两个模型的似然，覆盖六个 run 的每一个位点。model B 的最大绝对误差为 <b>3.0e-5</b> 对数似然单位；model C 除 1,766 个位点里的 3 个之外也一致，那 3 个是 Flanagan 的 <code>Minimisation</code> 报告它见过的最优函数值、却交回最后一个单纯形的参数所致（三个都是不显著位点）。复现这套算术需要两个容易漏掉的细节，而且都是先被核验失败揪出来的：非同质模型的根频率向量取<b>命令行上第一个</b>组，以及父子标签不同的那条枝按<b>各一半长度</b>分别建模。</p>
+
+<hr class="sec">
+<h2><span class="num">5</span>多重检验的记账</h2>
+<p>四个程序出四种 p 值，于是在用四种约定。族的边界划在哪里是判断，判断如下：</p>
+<table>
+  <thead><tr><th>检验</th><th>一族是什么</th><th>校正</th></tr></thead>
+  <tbody>
+    <tr><td>RELAX</td><td><code>(block, run_id)</code> —— 同一个对比跨三种集合定义</td><td>Benjamini–Hochberg</td></tr>
+    <tr><td>Contrast-FEL</td><td>一次运行的 316 个位点</td><td>HyPhy 自己的位点级 q</td></tr>
+    <tr><td>tdg09</td><td>一个 <code>(队列, 对比)</code> 的可检验位点</td><td>重算的 Benjamini–Hochberg</td></tr>
+    <tr><td>Gu / DIVERGE</td><td><b>没有</b></td><td>无 —— 24 格的 z 原样报</td></tr>
+    <tr><td>口袋检验（Fisher / Mann–Whitney / Spearman）</td><td><b>没有</b></td><td>无 —— 作为声明过的一整套检验报</td></tr>
+  </tbody>
+</table>
+<p><b>RELAX 把敏感性变体归进了同一族。</b>按 <code>(block, run_id)</code> 分组意味着"NCLDV vs 细菌"的仅叶、极大分支和 shallow 三个版本互相校正。它们不是对不同假设的独立检验，而是同一个假设的三种标注规则，所以这种做法保守得难以解释。按 block 单独分组同样说得通。此处影响很小（p = 1.39e-5 变成 q = 1.4e-5），但这是一个选择，不是标准。</p>
+<p><b>Gu 和口袋那几套没有校正。</b>24 个 Gu 格子和口袋统计量（两个 q 档的富集、三种 Mann–Whitney 变体、Spearman、催化核心汇总、与 Contrast-FEL 的超几何一致性、跨对比比较、扣对照那一组）是作为声明过的一整套来报的，没有校正。从里面单取一个 p 值，应当当作约三十个检验里的一个来读。辩护理由是结论靠的是整套检验上的<b>形态</b>加一个平的对照，而不是某一格；但想要一个做过多重校正的单一数字的读者，在这里找不到。</p>
+
+<hr class="sec">
+<h2><span class="num">6</span>所有阴性与退化的格子</h2>
+<p>分成<b>无读数</b>（方法给不出估计）与<b>阴性</b>（给出了估计，答案是否）。把这两者混为一谈是增补表格最常见的误导方式，所以分开列。</p>
+
+<h3>无读数 <span class="pill nr">no readout</span></h3>
+<table>
+  <thead><tr><th>在哪</th><th>发生了什么</th></tr></thead>
+  <tbody>
+    <tr><td>Gu type-II，24 格里 22 格</td><td><code>typeII_estimable = False</code>。<code>Theta-II</code> 钉在恰好 1.000000、标准误恰好 0.000000（参数边界），报出的 z 为 <code>inf</code>；或为负，低到 −10.56，在参数定义域之外</td></tr>
+    <tr><td>Gu type-I ML，shallow 0.90 的两个 NCLDV 对比</td><td>完全没有返回拟合（<code>ThetaML</code> 为空）</td></tr>
+    <tr><td>Gu type-I ML，shallow 0.80 NCLDV-对-噬菌体、shallow 0.90 噬菌体-对-细菌</td><td>θ 为负（−0.266、−0.204），在定义域之外</td></tr>
+    <tr><td>Gu 在全队列上不走阶梯</td><td>316 柱里打分 57 柱，<b>21 个口袋柱里打分 1 柱</b>。口袋问题无法回答，不是被否定地回答</td></tr>
+    <tr><td>RELAX，shallow NCLDV-对-噬菌体</td><td>K = 1.000，<b>LRT = −0.0749</b>（备择模型拟合得比零模型还差 —— 优化失败），p = 1，<code>unreliable_K = True</code></td></tr>
+    <tr><td>tdg09，HMM 柱 54（亲核残基），full NCLDV-对-细菌</td><td>不可检验：除最常见残基外没有变异 —— 45 份巨病毒拷贝里有 43 份带着那个丝氨酸</td></tr>
+    <tr><td>tdg09，model C 收敛</td><td>Flanagan 优化器在三个 full 对比里分别有 <b>162/312（51.9%）、207/312（66.3%）、114/308（37.0%）</b> 个位点报未收敛（shallow 为 0.0%、0.3%、1.4%）</td></tr>
+    <tr><td>tdg09，shallow 队列的位点计数</td><td>该队列<b>在自己的对照上就失败</b>（3 个显著、2 个到 q&lt;0.05，本不该有任何一个），膨胀因子 2.08；它在 NCLDV-对-细菌里的 135 个"显著"位点是 8 对 8 条序列拟合出来的假象，只引用它的免阈值检验</td></tr>
+    <tr><td>口袋底物推断，巨病毒的判定</td><td>83 个结构域散在 10 个锚定组上，最大的一组是 <code>Structure_backed_function_unassigned</code>（19 个），另有 30 个落在被判为 <code>unknown</code> 的底物类别；最优与次优组之间的中位差距 0.002–0.08。<b>分类器叫不出这些病毒。</b></td></tr>
+  </tbody>
+</table>
+
+<h3>阴性 <span class="pill no">negative</span></h3>
+<table>
+  <thead><tr><th>在哪</th><th>结果</th></tr></thead>
+  <tbody>
+    <tr><td>Contrast-FEL，口袋，NCLDV vs 细菌</td><td>8 个差异位点里 0 个在口袋内，期望 0.55 —— 而且在十一种口袋口径下全是 0</td></tr>
+    <tr><td>Contrast-FEL 与 tdg09 在主对比里的一致性</td><td>6 个 tdg09 显著位点里，0 个落在 8 个 Contrast-FEL 差异位点中（期望 0.158，p = 1）。<b>两个方法没有互相找到对方</b>，这一点没有被包装成互相印证。</td></tr>
+    <tr><td>tdg09 类别位移（理化维度），全部对比</td><td>口袋对骨架 0.268/0.220（p=0.59）、0.129/0.189（p=0.40）、对照 0.240/0.232（p=0.76）。平的，并附 80% 功效下限 0.121（全变差距离），而中位位移是 0.224 —— 约一半</td></tr>
+    <tr><td>tdg09，NCLDV vs 噬菌体</td><td>完全没有口袋缺口（p = 0.71）。这条主张只能说"对细菌"这一对</td></tr>
+    <tr><td>tdg09，催化基序各柱单独看</td><td>最好的是 HMM 287（Motif3 KTG）p = 0.237、q = 0.425；SxxK 55/56 为 0.304/0.631；YxN 145/146 为 0.630/0.793；KTG 285/286 为 0.952/0.641。没有任何单柱显著</td></tr>
+    <tr><td>底物分类器，口袋到底加了什么</td><td><code>lddt_pocket</code> 与 <code>lddt_global</code> 的留一法底物类别准确率<b>完全相同</b>（都是 32/33 = 96.97%）。全域相似度干得跟口袋相似度一样好，所以没有证据表明存在口袋<b>特异</b>的信息。相对 66.7% 的基线，增益是真的但不大</td></tr>
+    <tr><td>RELAX，噬菌体 vs 细菌（对照）</td><td>K = 0.874，p = 0.356 —— 平的，本该如此</td></tr>
+  </tbody>
+</table>
+
+<hr class="sec">
+<h2><span class="num">7</span>已知的薄弱点，以及各自的代价</h2>
+<p>按结论压在上面的分量排序。</p>
+<ol class="chain">
+  <li><b>一个晶体结构扛着四条主张。</b>所有空间陈述都来自 1BLS —— 一个 C 类酶的单一构象，套在折叠判定多为 family VIII 酯酶样的结构域上。第 3 节的扫描说明结论不取决于<i>边界画在哪</i>，它没说 1BLS 是不是对的几何。如果不是，Contrast-FEL 的口袋计数、Gu type-I 的位点位置、距离梯度和 tdg09 的口袋缺口会一起错。<em>补法：</em>在一个巨病毒结构域的 ESMFold 模型上、以及在一个酯酶晶体上重做映射，报两个划分的重叠度。用仓库里已有的文件就能做。</li>
+  <li><b>细菌参照只有 15 条，而且按"最近"挑。</b><em>补法：</em>从细菌单结构域池里随机重抽 15 条若干次，给出 K 和各口袋检验的离散范围。</li>
+  <li><b>NCLDV 的 RELAX 是单起点拟合。</b><em>补法：</em>三次 <code>--starting-points 10</code> 重跑。便宜，投稿前应该做。</li>
+  <li><b>tdg09 的逐位点卡方零分布偏松，而且偏多少没量过。</b>对照在名义 p = 0.05 下给出 12.4% 的位点，膨胀因子 1.35。所以位点计数被当作弱证据报，每一条吃重的比较都放在一次运行<i>之内</i>的口袋与骨架之间，让偏差抵消掉。写这份文档时参数自举正在跑；一次重复的试跑已显示：在完全没有组间差异的模拟数据上，仍有 8.2% 的位点落在 p = 0.05 以下，低自由度处最严重（dof = 1 时 2·ΔlnL 中位数是其卡方期望的 3.7 倍）。注意这个试跑还意味着：<b>自举只解释了观察到的膨胀的约一半，剩下那半是模型设定偏误</b>，而在同一个模型下做的参数自举标定不掉它。</li>
+  <li><b>full 队列里 model C 有三分之一到三分之二的位点不收敛。</b>这多半让检验偏<i>保守</i>（提前停住的优化器会低估 ΔlnL），即是说它在往反方向起作用，而且自举会吸收掉它。它可能带偏口袋比较的方式是在口袋与骨架之间有差别 —— 这一条直接查过了：<b>没有差别</b>（口袋对骨架 9/21 对 153/295，Fisher p = 0.50；12/21 对 195/295，p = 0.48；6/21 对 108/295，p = 0.64；三个 shallow 对比为 p = 0.24–1.00）。收敛问题是真的，但不是产生口袋结果的原因。</li>
+  <li><b>差异位点判据是单侧的。</b>"8 个差异位点"不等于"8 个位点有差异"。</li>
+  <li><b>两个队列不是两份独立样本。</b>shallow 是同一套比对同一棵树的子集，为占据率更好而抽，不是重复实验。两者一致时，那是同一份数据被分析了两遍。</li>
+  <li><b>插入是看不见的。</b>比对是 HMM 的 match-state 栅格。</li>
+  <li><b>Gu type-II 这一维只测到了中等大小的位移。</b>阴性现在带功效下限（0.121，对中位位移 0.224），比"没测过"强，但那是效应的天花板而不是它的缺席。</li>
+  <li><b>45 个 NCLDV 谱系是每个极大分支取一个。</b>防住了克隆性膨胀，也完全丢掉了分支内变异。</li>
+</ol>
+
+<hr class="sec">
+<p class="note" style="margin-top:28px">
+全部数字可在仓库中复核：<code>docs/REVISION_2026_METHODS_WALKTHROUGH.md</code>（本页的完整版），
+<code>results/reanalysis_2026/09_revision_panels_2026/functional_divergence/Pocket_Definition_Sensitivity_2026.tsv</code>（第 3.4 节），
+<code>Pocket_Definition_Distances_2026.tsv</code>（图 1 与图 2），
+<code>Tdg09_AminoAcidShift_Sites_2026.tsv</code>（逐位点分数）。
+</p>
+
+</div>
+
+<script id="vizdata" type="application/json">{"scatter":[{"c":53,"d":3.82,"y":0.278,"p":true,"m":null,"r":"G63"},{"c":55,"d":3.84,"y":0.516,"p":true,"m":"Motif1_SXXK","r":"I65"},{"c":287,"d":4.04,"y":0.626,"p":true,"m":"Motif3_KTG","r":"G317"},{"c":56,"d":4.79,"y":0.2,"p":true,"m":"Motif1_SXXK","r":"S66"},{"c":216,"d":4.82,"y":0.209,"p":true,"m":null,"r":"Y221"},{"c":215,"d":6.08,"y":0.862,"p":true,"m":null,"r":"A220"},{"c":52,"d":6.22,"y":0.108,"p":true,"m":null,"r":"L62"},{"c":286,"d":6.54,"y":0.193,"p":true,"m":"Motif3_KTG","r":"T316"},{"c":285,"d":7.71,"y":0.021,"p":true,"m":"Motif3_KTG","r":"K315"},{"c":58,"d":7.96,"y":0.443,"p":true,"m":null,"r":"T68"},{"c":220,"d":8.1,"y":0.687,"p":true,"m":null,"r":"G222"},{"c":146,"d":8.52,"y":0.101,"p":true,"m":"Motif2_SDN_YAN_SXN","r":"N152"},{"c":221,"d":8.74,"y":0.209,"p":true,"m":null,"r":"V223"},{"c":292,"d":8.81,"y":0.262,"p":true,"m":null,"r":"S324"},{"c":214,"d":9.25,"y":0.822,"p":true,"m":null,"r":"Q219"},{"c":51,"d":9.29,"y":0.159,"p":true,"m":null,"r":"E61"},{"c":293,"d":9.43,"y":0.848,"p":true,"m":null,"r":"Y325"},{"c":291,"d":9.68,"y":1.523,"p":true,"m":null,"r":"G323"},{"c":59,"d":9.78,"y":0.943,"p":true,"m":null,"r":"F69"},{"c":212,"d":10.04,"y":0.548,"p":false,"m":null,"r":"D217"},{"c":60,"d":10.05,"y":0.818,"p":false,"m":null,"r":"T70"},{"c":145,"d":10.16,"y":0.201,"p":false,"m":"Motif2_SDN_YAN_SXN","r":"A151"},{"c":213,"d":10.21,"y":1.152,"p":false,"m":null,"r":"A218"},{"c":149,"d":10.43,"y":1.062,"p":false,"m":null,"r":"I155"},{"c":290,"d":10.66,"y":0.924,"p":false,"m":null,"r":"F322"},{"c":150,"d":10.67,"y":1.884,"p":false,"m":null,"r":"G156"},{"c":222,"d":10.94,"y":0.782,"p":false,"m":null,"r":"K224"},{"c":294,"d":10.96,"y":0.091,"p":false,"m":null,"r":"V326"},{"c":284,"d":11.38,"y":0.444,"p":false,"m":null,"r":"H314"},{"c":61,"d":11.46,"y":0.047,"p":false,"m":null,"r":"G71"},{"c":288,"d":11.63,"y":1.184,"p":false,"m":null,"r":"G320"},{"c":109,"d":11.71,"y":0.454,"p":false,"m":null,"r":"L119"},{"c":110,"d":11.83,"y":0.407,"p":false,"m":null,"r":"Q120"},{"c":206,"d":12.1,"y":1.194,"p":false,"m":null,"r":"V211"},{"c":311,"d":12.18,"y":0.62,"p":false,"m":null,"r":"S343"},{"c":314,"d":12.18,"y":0.381,"p":false,"m":null,"r":"N346"},{"c":211,"d":12.2,"y":1.893,"p":false,"m":null,"r":"L216"},{"c":147,"d":12.24,"y":1.341,"p":false,"m":null,"r":"A153"},{"c":50,"d":12.36,"y":0.226,"p":false,"m":null,"r":"F60"},{"c":267,"d":12.37,"y":0.634,"p":false,"m":null,"r":"L269"},{"c":307,"d":12.44,"y":0.231,"p":false,"m":null,"r":"L339"},{"c":148,"d":12.69,"y":0.504,"p":false,"m":null,"r":"S154"},{"c":223,"d":12.89,"y":0.515,"p":false,"m":null,"r":"T225"},{"c":183,"d":12.95,"y":0.211,"p":false,"m":null,"r":"I189"},{"c":289,"d":13.0,"y":0.121,"p":false,"m":null,"r":"G321"},{"c":153,"d":13.23,"y":0.384,"p":false,"m":null,"r":"G159"},{"c":100,"d":13.44,"y":0.107,"p":false,"m":null,"r":"A110"},{"c":306,"d":13.46,"y":0.686,"p":false,"m":null,"r":"M338"},{"c":101,"d":13.67,"y":0.628,"p":false,"m":null,"r":"T111"},{"c":228,"d":13.7,"y":0.073,"p":false,"m":null,"r":"M230"},{"c":308,"d":13.75,"y":0.663,"p":false,"m":null,"r":"A340"},{"c":102,"d":13.75,"y":0.779,"p":false,"m":null,"r":"Y112"},{"c":62,"d":13.76,"y":0.822,"p":false,"m":null,"r":"V72"},{"c":295,"d":13.78,"y":1.175,"p":false,"m":null,"r":"A327"},{"c":209,"d":13.88,"y":0.649,"p":false,"m":null,"r":"G214"},{"c":305,"d":13.96,"y":0.29,"p":false,"m":null,"r":"V337"},{"c":111,"d":14.2,"y":0.183,"p":false,"m":null,"r":"V121"},{"c":266,"d":14.23,"y":0.602,"p":false,"m":null,"r":"G268"},{"c":317,"d":14.27,"y":0.632,"p":false,"m":null,"r":"R349"},{"c":207,"d":14.28,"y":0.789,"p":false,"m":null,"r":"S212"},{"c":312,"d":14.29,"y":0.056,"p":false,"m":null,"r":"Y344"},{"c":313,"d":14.32,"y":1.323,"p":false,"m":null,"r":"P345"},{"c":182,"d":14.33,"y":1.076,"p":false,"m":null,"r":"W188"},{"c":152,"d":14.34,"y":0.3,"p":false,"m":null,"r":"F158"},{"c":151,"d":14.43,"y":0.245,"p":false,"m":null,"r":"L157"},{"c":143,"d":14.5,"y":0.583,"p":false,"m":null,"r":"L149"},{"c":310,"d":14.51,"y":1.064,"p":false,"m":null,"r":"T342"},{"c":309,"d":14.58,"y":0.191,"p":false,"m":null,"r":"N341"},{"c":181,"d":14.58,"y":0.421,"p":false,"m":null,"r":"T187"},{"c":283,"d":14.58,"y":0.751,"p":false,"m":null,"r":"V313"},{"c":210,"d":14.62,"y":1.243,"p":false,"m":null,"r":"M215"},{"c":265,"d":14.63,"y":1.094,"p":false,"m":null,"r":"Q267"},{"c":205,"d":14.64,"y":1.642,"p":false,"m":null,"r":"R210"},{"c":208,"d":14.66,"y":0.635,"p":false,"m":null,"r":"P213"},{"c":231,"d":14.84,"y":0.154,"p":false,"m":null,"r":"W233"},{"c":63,"d":14.89,"y":0.565,"p":false,"m":null,"r":"L73"},{"c":108,"d":14.96,"y":0.459,"p":false,"m":null,"r":"P118"},{"c":253,"d":15.11,"y":0.256,"p":false,"m":null,"r":"A255"},{"c":232,"d":15.15,"y":0.824,"p":false,"m":null,"r":"V234"},{"c":224,"d":15.3,"y":1.694,"p":false,"m":null,"r":"N226"},{"c":196,"d":15.36,"y":0.389,"p":false,"m":null,"r":"G202"},{"c":268,"d":15.4,"y":0.732,"p":false,"m":null,"r":"M273"},{"c":49,"d":15.45,"y":0.712,"p":false,"m":null,"r":"L59"},{"c":99,"d":15.47,"y":0.286,"p":false,"m":null,"r":"L109"},{"c":315,"d":15.51,"y":0.743,"p":false,"m":null,"r":"P347"},{"c":64,"d":15.67,"y":0.524,"p":false,"m":null,"r":"G74"},{"c":154,"d":15.71,"y":0.13,"p":false,"m":null,"r":"A160"},{"c":168,"d":15.92,"y":0.743,"p":false,"m":null,"r":"M174"},{"c":225,"d":15.94,"y":1.741,"p":false,"m":null,"r":"V227"},{"c":184,"d":16.1,"y":0.801,"p":false,"m":null,"r":"N190"},{"c":227,"d":16.38,"y":0.8,"p":false,"m":null,"r":"D229"},{"c":254,"d":16.42,"y":1.097,"p":false,"m":null,"r":"Q256"},{"c":107,"d":16.43,"y":0.574,"p":false,"m":null,"r":"L117"},{"c":304,"d":16.45,"y":1.254,"p":false,"m":null,"r":"I336"},{"c":165,"d":16.48,"y":0.567,"p":false,"m":null,"r":"E171"},{"c":142,"d":16.53,"y":0.585,"p":false,"m":null,"r":"R148"},{"c":164,"d":16.66,"y":0.409,"p":false,"m":null,"r":"Y170"},{"c":235,"d":16.71,"y":0.596,"p":false,"m":null,"r":"N237"},{"c":296,"d":16.75,"y":1.934,"p":false,"m":null,"r":"F328"},{"c":229,"d":16.82,"y":0.134,"p":false,"m":null,"r":"A231"},{"c":316,"d":16.87,"y":1.035,"p":false,"m":null,"r":"A348"},{"c":204,"d":16.99,"y":1.363,"p":false,"m":null,"r":"V209"},{"c":264,"d":17.2,"y":1.08,"p":false,"m":null,"r":"Y266"},{"c":112,"d":17.23,"y":0.349,"p":false,"m":null,"r":"P122"},{"c":199,"d":17.27,"y":0.394,"p":false,"m":null,"r":"R204"},{"c":173,"d":17.35,"y":0.438,"p":false,"m":null,"r":"L179"},{"c":172,"d":17.39,"y":0.74,"p":false,"m":null,"r":"V178"},{"c":279,"d":17.4,"y":0.236,"p":false,"m":null,"r":"V284"},{"c":278,"d":17.43,"y":0.543,"p":false,"m":null,"r":"V283"},{"c":197,"d":17.44,"y":0.945,"p":false,"m":null,"r":"Y203"},{"c":65,"d":17.45,"y":1.191,"p":false,"m":null,"r":"G75"},{"c":18,"d":17.47,"y":0.484,"p":false,"m":null,"r":"A29"},{"c":185,"d":17.49,"y":1.199,"p":false,"m":null,"r":"V191"},{"c":17,"d":17.53,"y":0.65,"p":false,"m":null,"r":"M28"},{"c":263,"d":17.55,"y":0.308,"p":false,"m":null,"r":"M265"},{"c":103,"d":17.55,"y":0.88,"p":false,"m":null,"r":"T113"},{"c":250,"d":17.6,"y":0.556,"p":false,"m":null,"r":"I252"},{"c":195,"d":17.71,"y":1.535,"p":false,"m":null,"r":"W201"},{"c":194,"d":17.81,"y":0.435,"p":false,"m":null,"r":"A200"},{"c":282,"d":17.82,"y":0.169,"p":false,"m":null,"r":"W312"},{"c":19,"d":17.88,"y":0.714,"p":false,"m":null,"r":"V30"},{"c":180,"d":17.93,"y":1.883,"p":false,"m":null,"r":"H186"},{"c":98,"d":18.0,"y":0.566,"p":false,"m":null,"r":"D108"},{"c":230,"d":18.03,"y":1.945,"p":false,"m":null,"r":"N232"},{"c":193,"d":18.03,"y":0.768,"p":false,"m":null,"r":"Y199"},{"c":178,"d":18.08,"y":0.792,"p":false,"m":null,"r":"L184"},{"c":156,"d":18.1,"y":0.13,"p":false,"m":null,"r":"A162"},{"c":169,"d":18.1,"y":0.956,"p":false,"m":null,"r":"T175"},{"c":113,"d":18.14,"y":0.199,"p":false,"m":null,"r":"D123"},{"c":303,"d":18.21,"y":1.089,"p":false,"m":null,"r":"G335"},{"c":269,"d":18.33,"y":2.713,"p":false,"m":null,"r":"L274"},{"c":106,"d":18.37,"y":0.39,"p":false,"m":null,"r":"G116"},{"c":97,"d":18.42,"y":0.615,"p":false,"m":null,"r":"L107"},{"c":155,"d":18.47,"y":0.023,"p":false,"m":null,"r":"L161"},{"c":226,"d":18.54,"y":0.896,"p":false,"m":null,"r":"Q228"},{"c":48,"d":18.56,"y":0.439,"p":false,"m":null,"r":"T58"},{"c":20,"d":18.63,"y":0.856,"p":false,"m":null,"r":"A31"},{"c":234,"d":18.73,"y":0.878,"p":false,"m":null,"r":"A236"},{"c":252,"d":18.83,"y":0.931,"p":false,"m":null,"r":"L254"},{"c":233,"d":18.88,"y":1.597,"p":false,"m":null,"r":"M235"},{"c":104,"d":18.94,"y":0.076,"p":false,"m":null,"r":"A114"},{"c":255,"d":18.96,"y":0.179,"p":false,"m":null,"r":"S257"},{"c":236,"d":18.99,"y":0.609,"p":false,"m":null,"r":"M238"},{"c":249,"d":19.0,"y":2.331,"p":false,"m":null,"r":"G251"},{"c":157,"d":19.02,"y":0.686,"p":false,"m":null,"r":"V163"},{"c":167,"d":19.02,"y":0.395,"p":false,"m":null,"r":"A173"},{"c":256,"d":19.18,"y":0.785,"p":false,"m":null,"r":"R258"},{"c":14,"d":19.19,"y":0.385,"p":false,"m":null,"r":"V25"},{"c":16,"d":19.24,"y":0.029,"p":false,"m":null,"r":"G27"},{"c":260,"d":19.32,"y":1.561,"p":false,"m":null,"r":"I262"},{"c":96,"d":19.34,"y":1.694,"p":false,"m":null,"r":"M106"},{"c":257,"d":19.45,"y":0.659,"p":false,"m":null,"r":"Y259"},{"c":66,"d":19.5,"y":1.466,"p":false,"m":null,"r":"D76"},{"c":258,"d":19.51,"y":0.096,"p":false,"m":null,"r":"W260"},{"c":166,"d":19.72,"y":1.247,"p":false,"m":null,"r":"Q172"},{"c":115,"d":19.9,"y":0.268,"p":false,"m":null,"r":"V125"},{"c":297,"d":19.9,"y":0.967,"p":false,"m":null,"r":"I329"},{"c":251,"d":19.92,"y":0.237,"p":false,"m":null,"r":"A253"},{"c":203,"d":19.96,"y":1.516,"p":false,"m":null,"r":"A208"},{"c":171,"d":20.03,"y":0.487,"p":false,"m":null,"r":"R177"},{"c":179,"d":20.04,"y":0.804,"p":false,"m":null,"r":"D185"},{"c":176,"d":20.21,"y":0.419,"p":false,"m":null,"r":"L182"},{"c":141,"d":20.22,"y":0.752,"p":false,"m":null,"r":"T147"},{"c":36,"d":20.25,"y":0.485,"p":false,"m":null,"r":"A46"},{"c":21,"d":20.28,"y":0.578,"p":false,"m":null,"r":"V32"},{"c":163,"d":20.33,"y":0.609,"p":false,"m":null,"r":"P169"},{"c":12,"d":20.34,"y":0.097,"p":false,"m":null,"r":"Q23"},{"c":281,"d":20.36,"y":1.448,"p":false,"m":null,"r":"S311"},{"c":116,"d":20.5,"y":1.226,"p":false,"m":null,"r":"T126"},{"c":67,"d":20.51,"y":1.302,"p":false,"m":null,"r":"A77"},{"c":47,"d":20.52,"y":0.747,"p":false,"m":null,"r":"Q57"},{"c":125,"d":20.56,"y":0.06,"p":false,"m":null,"r":"L131"},{"c":259,"d":20.6,"y":0.228,"p":false,"m":null,"r":"R261"},{"c":15,"d":20.61,"y":0.059,"p":false,"m":null,"r":"P26"},{"c":277,"d":20.76,"y":0.56,"p":false,"m":null,"r":"T282"},{"c":246,"d":20.78,"y":0.891,"p":false,"m":null,"r":"L248"},{"c":192,"d":20.85,"y":0.881,"p":false,"m":null,"r":"H198"},{"c":46,"d":20.92,"y":1.236,"p":false,"m":null,"r":"P56"},{"c":262,"d":20.94,"y":0.829,"p":false,"m":null,"r":"S264"},{"c":200,"d":20.98,"y":0.918,"p":false,"m":null,"r":"D205"},{"c":174,"d":21.16,"y":1.062,"p":false,"m":null,"r":"K180"},{"c":170,"d":21.16,"y":0.871,"p":false,"m":null,"r":"T176"},{"c":186,"d":21.23,"y":0.056,"p":false,"m":null,"r":"P192"},{"c":9,"d":21.32,"y":0.851,"p":false,"m":null,"r":"M20"},{"c":75,"d":21.33,"y":1.159,"p":false,"m":null,"r":"L85"},{"c":114,"d":21.36,"y":0.488,"p":false,"m":null,"r":"E124"},{"c":129,"d":21.38,"y":3.797,"p":false,"m":null,"r":"Y135"},{"c":177,"d":21.41,"y":0.417,"p":false,"m":null,"r":"K183"},{"c":22,"d":21.43,"y":0.877,"p":false,"m":null,"r":"I33"},{"c":298,"d":21.44,"y":0.311,"p":false,"m":null,"r":"P330"},{"c":190,"d":21.53,"y":0.566,"p":false,"m":null,"r":"E196"},{"c":44,"d":21.55,"y":0.587,"p":false,"m":null,"r":"V54"},{"c":261,"d":21.55,"y":1.03,"p":false,"m":null,"r":"G263"},{"c":202,"d":21.61,"y":0.948,"p":false,"m":null,"r":"K207"},{"c":8,"d":21.65,"y":0.605,"p":false,"m":null,"r":"L19"},{"c":13,"d":21.65,"y":0.046,"p":false,"m":null,"r":"S24"},{"c":5,"d":21.7,"y":0.836,"p":false,"m":null,"r":"I16"},{"c":68,"d":21.77,"y":2.039,"p":false,"m":null,"r":"I78"},{"c":302,"d":21.81,"y":1.034,"p":false,"m":null,"r":"I334"},{"c":238,"d":21.81,"y":0.331,"p":false,"m":null,"r":"P240"},{"c":128,"d":21.82,"y":1.218,"p":false,"m":null,"r":"F134"},{"c":275,"d":21.89,"y":1.024,"p":false,"m":null,"r":"A280"},{"c":270,"d":21.91,"y":0.094,"p":false,"m":null,"r":"N275"},{"c":189,"d":21.94,"y":0.888,"p":false,"m":null,"r":"E195"},{"c":31,"d":21.98,"y":0.097,"p":false,"m":null,"r":"T42"},{"c":117,"d":21.98,"y":1.85,"p":false,"m":null,"r":"D127"},{"c":95,"d":22.07,"y":1.054,"p":false,"m":null,"r":"R105"},{"c":237,"d":22.14,"y":0.78,"p":false,"m":null,"r":"A239"},{"c":158,"d":22.16,"y":1.271,"p":false,"m":null,"r":"K164"},{"c":175,"d":22.23,"y":0.417,"p":false,"m":null,"r":"P181"},{"c":247,"d":22.24,"y":1.156,"p":false,"m":null,"r":"K249"},{"c":139,"d":22.24,"y":0.206,"p":false,"m":null,"r":"G145"},{"c":29,"d":22.26,"y":0.786,"p":false,"m":null,"r":"Y40"},{"c":45,"d":22.31,"y":0.593,"p":false,"m":null,"r":"T55"},{"c":276,"d":22.33,"y":0.7,"p":false,"m":null,"r":"N281"},{"c":248,"d":22.42,"y":0.768,"p":false,"m":null,"r":"Q250"},{"c":37,"d":22.46,"y":0.088,"p":false,"m":null,"r":"D47"},{"c":30,"d":22.54,"y":2.131,"p":false,"m":null,"r":"Y41"},{"c":27,"d":22.54,"y":0.218,"p":false,"m":null,"r":"P38"},{"c":32,"d":22.58,"y":1.326,"p":false,"m":null,"r":"F43"},{"c":79,"d":22.65,"y":0.96,"p":false,"m":null,"r":"V89"},{"c":35,"d":22.67,"y":0.434,"p":false,"m":null,"r":"K45"},{"c":162,"d":22.76,"y":0.342,"p":false,"m":null,"r":"M168"},{"c":118,"d":22.86,"y":0.824,"p":false,"m":null,"r":"N128"},{"c":132,"d":23.01,"y":0.678,"p":false,"m":null,"r":"W138"},{"c":273,"d":23.05,"y":0.25,"p":false,"m":null,"r":"V278"},{"c":94,"d":23.08,"y":0.371,"p":false,"m":null,"r":"I104"},{"c":138,"d":23.1,"y":0.897,"p":false,"m":null,"r":"P144"},{"c":140,"d":23.12,"y":0.329,"p":false,"m":null,"r":"T146"},{"c":271,"d":23.17,"y":0.427,"p":false,"m":null,"r":"W276"},{"c":126,"d":23.17,"y":0.622,"p":false,"m":null,"r":"L132"},{"c":201,"d":23.17,"y":1.277,"p":false,"m":null,"r":"G206"},{"c":73,"d":23.19,"y":0.138,"p":false,"m":null,"r":"I83"},{"c":134,"d":23.2,"y":0.399,"p":false,"m":null,"r":"P140"},{"c":34,"d":23.27,"y":0.592,"p":false,"m":null,"r":"G44"},{"c":301,"d":23.47,"y":1.102,"p":false,"m":null,"r":"Q333"},{"c":124,"d":23.51,"y":1.224,"p":false,"m":null,"r":"S130"},{"c":74,"d":23.54,"y":0.82,"p":false,"m":null,"r":"S84"},{"c":191,"d":23.58,"y":0.11,"p":false,"m":null,"r":"A197"},{"c":69,"d":23.61,"y":0.689,"p":false,"m":null,"r":"A79"},{"c":245,"d":23.71,"y":0.236,"p":false,"m":null,"r":"S247"},{"c":28,"d":23.71,"y":0.548,"p":false,"m":null,"r":"H39"},{"c":11,"d":23.79,"y":1.68,"p":false,"m":null,"r":"A22"},{"c":4,"d":23.82,"y":0.622,"p":false,"m":null,"r":"T15"},{"c":135,"d":23.83,"y":0.485,"p":false,"m":null,"r":"Q141"},{"c":187,"d":23.85,"y":0.675,"p":false,"m":null,"r":"K193"},{"c":241,"d":23.9,"y":0.679,"p":false,"m":null,"r":"V243"},{"c":160,"d":23.97,"y":4.203,"p":false,"m":null,"r":"S166"},{"c":280,"d":23.99,"y":1.881,"p":false,"m":null,"r":"A310"},{"c":274,"d":24.01,"y":2.225,"p":false,"m":null,"r":"E279"},{"c":136,"d":24.12,"y":0.678,"p":false,"m":null,"r":"W142"},{"c":82,"d":24.13,"y":1.243,"p":false,"m":null,"r":"Y92"},{"c":83,"d":24.37,"y":0.201,"p":false,"m":null,"r":"W93"},{"c":76,"d":24.45,"y":1.137,"p":false,"m":null,"r":"D86"},{"c":10,"d":24.55,"y":0.621,"p":false,"m":null,"r":"K21"},{"c":43,"d":24.65,"y":0.076,"p":false,"m":null,"r":"P53"},{"c":6,"d":24.69,"y":0.833,"p":false,"m":null,"r":"T17"},{"c":159,"d":24.7,"y":0.42,"p":false,"m":null,"r":"P165"},{"c":133,"d":24.74,"y":0.788,"p":false,"m":null,"r":"Q139"},{"c":38,"d":24.79,"y":0.847,"p":false,"m":null,"r":"I48"},{"c":299,"d":24.86,"y":0.608,"p":false,"m":null,"r":"E331"},{"c":23,"d":24.9,"y":1.188,"p":false,"m":null,"r":"Y34"},{"c":72,"d":24.91,"y":0.207,"p":false,"m":null,"r":"E82"},{"c":127,"d":24.91,"y":1.034,"p":false,"m":null,"r":"R133"},{"c":77,"d":24.92,"y":1.65,"p":false,"m":null,"r":"D87"},{"c":272,"d":24.94,"y":0.73,"p":false,"m":null,"r":"P277"},{"c":188,"d":25.13,"y":2.241,"p":false,"m":null,"r":"A194"},{"c":300,"d":25.14,"y":0.421,"p":false,"m":null,"r":"K332"},{"c":78,"d":25.15,"y":0.702,"p":false,"m":null,"r":"A88"},{"c":130,"d":25.16,"y":0.593,"p":false,"m":null,"r":"Q136"},{"c":161,"d":25.25,"y":1.56,"p":false,"m":null,"r":"G167"},{"c":26,"d":25.28,"y":1.352,"p":false,"m":null,"r":"K37"},{"c":243,"d":25.29,"y":1.79,"p":false,"m":null,"r":"D245"},{"c":70,"d":25.34,"y":1.557,"p":false,"m":null,"r":"R80"},{"c":7,"d":25.34,"y":1.834,"p":false,"m":null,"r":"P18"},{"c":137,"d":25.39,"y":0.417,"p":false,"m":null,"r":"K143"},{"c":91,"d":25.43,"y":2.915,"p":false,"m":null,"r":"W101"},{"c":119,"d":25.54,"y":0.861,"p":false,"m":null,"r":"A129"},{"c":42,"d":25.55,"y":0.606,"p":false,"m":null,"r":"K52"},{"c":239,"d":25.6,"y":1.112,"p":false,"m":null,"r":"E241"},{"c":240,"d":25.71,"y":0.386,"p":false,"m":null,"r":"N242"},{"c":131,"d":25.72,"y":1.903,"p":false,"m":null,"r":"N137"},{"c":80,"d":25.73,"y":1.806,"p":false,"m":null,"r":"T90"},{"c":2,"d":25.86,"y":0.852,"p":false,"m":null,"r":"A13"},{"c":25,"d":25.88,"y":0.842,"p":false,"m":null,"r":"G36"},{"c":86,"d":26.09,"y":1.277,"p":false,"m":null,"r":"L96"},{"c":244,"d":26.25,"y":0.727,"p":false,"m":null,"r":"A246"},{"c":71,"d":26.45,"y":0.939,"p":false,"m":null,"r":"G81"},{"c":81,"d":26.58,"y":1.602,"p":false,"m":null,"r":"R91"},{"c":242,"d":26.66,"y":0.308,"p":false,"m":null,"r":"A244"},{"c":93,"d":26.82,"y":0.697,"p":false,"m":null,"r":"G103"},{"c":39,"d":27.15,"y":3.22,"p":false,"m":null,"r":"A49"},{"c":90,"d":27.17,"y":0.977,"p":false,"m":null,"r":"Q100"},{"c":3,"d":27.27,"y":0.806,"p":false,"m":null,"r":"N14"},{"c":40,"d":27.61,"y":0.855,"p":false,"m":null,"r":"A50"},{"c":24,"d":27.8,"y":0.28,"p":false,"m":null,"r":"Q35"},{"c":41,"d":27.83,"y":0.914,"p":false,"m":null,"r":"N51"},{"c":84,"d":27.95,"y":0.69,"p":false,"m":null,"r":"P94"},{"c":85,"d":27.99,"y":2.944,"p":false,"m":null,"r":"Q95"},{"c":92,"d":28.02,"y":0.909,"p":false,"m":null,"r":"Q102"},{"c":88,"d":28.69,"y":1.968,"p":false,"m":null,"r":"G98"},{"c":87,"d":29.49,"y":0.813,"p":false,"m":null,"r":"T97"},{"c":89,"d":30.27,"y":1.455,"p":false,"m":null,"r":"K99"}],"dumbbell":[{"c":54,"r":"S64","motif":"Motif1_SXXK","ca":0.0,"og":0.0},{"c":55,"r":"I65","motif":"Motif1_SXXK","ca":3.84,"og":4.73},{"c":56,"r":"S66","motif":"Motif1_SXXK","ca":4.79,"og":6.26},{"c":57,"r":"K67","motif":"Motif1_SXXK","ca":5.53,"og":3.4},{"c":144,"r":"Y150","motif":"Motif2_SDN_YAN_SXN","ca":10.69,"og":2.92},{"c":145,"r":"A151","motif":"Motif2_SDN_YAN_SXN","ca":10.16,"og":8.06},{"c":146,"r":"N152","motif":"Motif2_SDN_YAN_SXN","ca":8.52,"og":4.6},{"c":285,"r":"K315","motif":"Motif3_KTG","ca":7.71,"og":4.72},{"c":286,"r":"T316","motif":"Motif3_KTG","ca":6.54,"og":4.58},{"c":287,"r":"G317","motif":"Motif3_KTG","ca":4.04,"og":4.57}],"sweep":{"NcvBa":[{"d":"CA6","n":5,"mp":0.278,"ms":0.707,"p":0.042472308563988224},{"d":"CA8","n":10,"mp":0.244,"ms":0.714,"p":0.0031858598372795383},{"d":"CA9","n":14,"mp":0.236,"ms":0.73,"p":0.00033809849829785453},{"d":"CA10","n":19,"mp":0.278,"ms":0.721,"p":0.0057300293116085916},{"d":"CA11","n":28,"mp":0.532,"ms":0.712,"p":0.03755879941284862},{"d":"CA12","n":33,"mp":0.454,"ms":0.721,"p":0.014077777779598401},{"d":"CA14","n":56,"mp":0.516,"ms":0.743,"p":0.0017213020698551868},{"d":"OG10","n":31,"mp":0.516,"ms":0.728,"p":0.02679415931181588},{"d":"HH10","n":48,"mp":0.532,"ms":0.732,"p":0.009048234902930169},{"d":"CA10+motif","n":20,"mp":0.27,"ms":0.727,"p":0.0026879511320555636},{"d":"motif","n":7,"mp":0.2,"ms":0.713,"p":0.0011769499468324608}],"NcvPh":[{"d":"CA6","n":5,"mp":0.884,"ms":0.655,"p":0.9027156268436743},{"d":"CA8","n":10,"mp":0.554,"ms":0.656,"p":0.6086309861119474},{"d":"CA9","n":14,"mp":0.784,"ms":0.653,"p":0.7393967775875173},{"d":"CA10","n":19,"mp":0.75,"ms":0.651,"p":0.7099708880896158},{"d":"CA11","n":28,"mp":0.717,"ms":0.65,"p":0.5891943809039326},{"d":"CA12","n":33,"mp":0.692,"ms":0.647,"p":0.7402599206195855},{"d":"CA14","n":56,"mp":0.682,"ms":0.645,"p":0.6404309430945623},{"d":"OG10","n":31,"mp":0.85,"ms":0.64,"p":0.150504867963719},{"d":"HH10","n":48,"mp":0.688,"ms":0.642,"p":0.8300786892187234},{"d":"CA10+motif","n":20,"mp":0.8,"ms":0.65,"p":0.4492854643891645},{"d":"motif","n":7,"mp":0.684,"ms":0.655,"p":0.876121400756971}],"PhvBa":[{"d":"CA6","n":4,"mp":0.611,"ms":0.509,"p":0.9574432276504053},{"d":"CA8","n":9,"mp":0.302,"ms":0.512,"p":0.3880199701319932},{"d":"CA9","n":13,"mp":0.482,"ms":0.512,"p":0.5804812789624512},{"d":"CA10","n":18,"mp":0.498,"ms":0.51,"p":0.5114122929823308},{"d":"CA11","n":27,"mp":0.482,"ms":0.512,"p":0.4474626601105436},{"d":"CA12","n":32,"mp":0.498,"ms":0.51,"p":0.4612781631673827},{"d":"CA14","n":55,"mp":0.435,"ms":0.53,"p":0.0721617060689031},{"d":"OG10","n":30,"mp":0.559,"ms":0.507,"p":0.9352338040377223},{"d":"HH10","n":47,"mp":0.477,"ms":0.519,"p":0.3922956956018584},{"d":"CA10+motif","n":19,"mp":0.514,"ms":0.51,"p":0.8125119732177947},{"d":"motif","n":6,"mp":0.212,"ms":0.513,"p":0.3009754705447153}]},"order":["CA6","CA8","CA9","CA10","CA11","CA12","CA14","OG10","HH10","CA10+motif","motif"]}
+</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("vizdata").textContent);
+  var tip = document.getElementById("tip");
+  var NS = "http://www.w3.org/2000/svg";
+
+  function el(name, attrs, text) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) if (attrs[k] !== null && attrs[k] !== undefined) e.setAttribute(k, attrs[k]);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function svgRoot(w, h) {
+    var s = el("svg", { viewBox: "0 0 " + w + " " + h, width: w, height: h, role: "img" });
+    s.style.maxWidth = "100%"; s.style.height = "auto";
+    return s;
+  }
+  function hover(node, html) {
+    node.classList.add("hit");
+    node.addEventListener("pointerenter", function (ev) {
+      tip.innerHTML = html; tip.style.opacity = 1; move(ev);
+    });
+    node.addEventListener("pointermove", move);
+    node.addEventListener("pointerleave", function () { tip.style.opacity = 0; });
+    function move(ev) {
+      var x = ev.clientX + 14, y = ev.clientY + 14;
+      var r = tip.getBoundingClientRect();
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      tip.style.left = x + "px"; tip.style.top = y + "px";
+    }
+  }
+  function table(rows, head, caption) {
+    var d = document.createElement("details");
+    var s = document.createElement("summary"); s.textContent = caption; d.appendChild(s);
+    var t = document.createElement("table");
+    var th = document.createElement("thead"), tr = document.createElement("tr");
+    head.forEach(function (h, i) {
+      var c = document.createElement("th"); c.textContent = h;
+      if (i) c.className = "n"; tr.appendChild(c);
+    });
+    th.appendChild(tr); t.appendChild(th);
+    var tb = document.createElement("tbody");
+    rows.forEach(function (r) {
+      var x = document.createElement("tr");
+      r.forEach(function (v, i) {
+        var c = document.createElement("td"); c.textContent = v;
+        if (i) c.className = "n"; x.appendChild(c);
+      });
+      tb.appendChild(x);
+    });
+    t.appendChild(tb); d.appendChild(t);
+    return d;
+  }
+
+  // ---------- Figure 1: dumbbell, two distance definitions ----------
+  (function () {
+    var host = document.getElementById("fig-dumbbell");
+    if (!host) return;
+    var data = D.dumbbell;
+    var M = { t: 26, r: 24, b: 40, l: 128 }, rowH = 32;
+    var w = 820, h = M.t + data.length * rowH + M.b;
+    var x0 = M.l, x1 = w - M.r, dmax = 12;
+    var X = function (v) { return x0 + (v / dmax) * (x1 - x0); };
+    var s = svgRoot(w, h);
+
+    [0, 2, 4, 6, 8, 10, 12].forEach(function (g) {
+      s.appendChild(el("line", { x1: X(g), y1: M.t - 8, x2: X(g), y2: M.t + data.length * rowH, class: "grid" }));
+      s.appendChild(el("text", { x: X(g), y: M.t + data.length * rowH + 20, class: "tm", "text-anchor": "middle" }, g));
+    });
+    s.appendChild(el("text", { x: (x0 + x1) / 2, y: h - 6, class: "ts", "text-anchor": "middle" }, "到催化丝氨酸的距离 (Å)"));
+    var rl = el("line", { x1: X(10), y1: M.t - 12, x2: X(10), y2: M.t + data.length * rowH, class: "ref" });
+    s.appendChild(rl);
+    s.appendChild(el("text", { x: X(10), y: M.t - 16, class: "tm", "text-anchor": "middle" }, "10 Å 边界"));
+
+    data.forEach(function (d, i) {
+      var y = M.t + i * rowH + rowH / 2;
+      var outside = d.ca > 10;
+      s.appendChild(el("text", { x: x0 - 12, y: y + 4, class: outside ? "t" : "ts", "text-anchor": "end",
+        "font-weight": outside ? "600" : "400" }, d.r + " · " + d.c));
+      s.appendChild(el("line", { x1: X(Math.min(d.ca, d.og)), y1: y, x2: X(Math.max(d.ca, d.og)), y2: y,
+        stroke: "var(--border-strong)", "stroke-width": 2 }));
+      var a = el("circle", { cx: X(d.og), cy: y, r: 5.5, fill: "var(--series-2)",
+        stroke: "var(--surface-0)", "stroke-width": 2 });
+      var b = el("circle", { cx: X(d.ca), cy: y, r: 5.5, fill: "var(--series-1)",
+        stroke: "var(--surface-0)", "stroke-width": 2 });
+      var lab = d.r + "（HMM 柱 " + d.c + "，" + d.motif + "）<br>CA–CA <b>" + d.ca.toFixed(2) +
+        " Å</b><br>重原子→OG <b>" + d.og.toFixed(2) + " Å</b>" +
+        (outside ? "<br><span style='color:var(--bad)'>按 CA 规则判为骨架</span>" : "");
+      hover(a, lab); hover(b, lab);
+      s.appendChild(a); s.appendChild(b);
+    });
+    host.appendChild(s);
+    host.appendChild(table(data.map(function (d) {
+      return [d.r + " (" + d.c + ") " + d.motif, d.ca.toFixed(2), d.og.toFixed(2), (d.ca > 10 ? "骨架" : "口袋")];
+    }), ["残基 · HMM 柱 · 基序", "CA–CA (Å)", "重原子→OG (Å)", "CA 规则判定"], "表格视图 · 十个催化基序柱"));
+  })();
+
+  // ---------- Figure 2: distance vs amino-acid shift ----------
+  (function () {
+    var host = document.getElementById("fig-scatter");
+    if (!host) return;
+    var pts = D.scatter;
+    var M = { t: 22, r: 20, b: 48, l: 58 };
+    var w = 820, h = 380;
+    var x0 = M.l, x1 = w - M.r, y0 = h - M.b, y1 = M.t;
+    var dmax = 32, ymax = 4.4;
+    var X = function (v) { return x0 + (v / dmax) * (x1 - x0); };
+    var Y = function (v) { return y0 - (v / ymax) * (y0 - y1); };
+    var s = svgRoot(w, h);
+
+    [0, 1, 2, 3, 4].forEach(function (g) {
+      s.appendChild(el("line", { x1: x0, y1: Y(g), x2: x1, y2: Y(g), class: "grid" }));
+      s.appendChild(el("text", { x: x0 - 9, y: Y(g) + 4, class: "tm", "text-anchor": "end" }, g));
+    });
+    [0, 5, 10, 15, 20, 25, 30].forEach(function (g) {
+      s.appendChild(el("text", { x: X(g), y: y0 + 19, class: "tm", "text-anchor": "middle" }, g));
+    });
+    s.appendChild(el("line", { x1: x0, y1: y0, x2: x1, y2: y0, class: "axis" }));
+    s.appendChild(el("text", { x: (x0 + x1) / 2, y: h - 8, class: "ts", "text-anchor": "middle" }, "CA–CA 到催化丝氨酸的距离 (Å)"));
+    s.appendChild(el("text", { x: 14, y: (y0 + y1) / 2, class: "ts", "text-anchor": "middle",
+      transform: "rotate(-90 14 " + ((y0 + y1) / 2) + ")" }, "−log10 p（氨基酸偏好改变）"));
+
+    s.appendChild(el("line", { x1: X(10), y1: y1 - 6, x2: X(10), y2: y0, class: "ref" }));
+    s.appendChild(el("text", { x: X(10) + 6, y: y1 + 4, class: "tm" }, "10 Å"));
+
+    // 5 A binned medians
+    var bins = [];
+    for (var b0 = 0; b0 < dmax; b0 += 5) {
+      var inb = pts.filter(function (p) { return p.d >= b0 && p.d < b0 + 5; }).map(function (p) { return p.y; });
+      if (inb.length >= 4) {
+        inb.sort(function (a, b) { return a - b; });
+        bins.push({ x: b0 + 2.5, m: inb[Math.floor(inb.length / 2)], n: inb.length });
+      }
+    }
+    var dpath = bins.map(function (b, i) { return (i ? "L" : "M") + X(b.x) + " " + Y(b.m); }).join(" ");
+    s.appendChild(el("path", { d: dpath, fill: "none", stroke: "var(--text-secondary)", "stroke-width": 2,
+      "stroke-linejoin": "round" }));
+    bins.forEach(function (b) {
+      var c = el("circle", { cx: X(b.x), cy: Y(b.m), r: 3.5, fill: "var(--text-secondary)",
+        stroke: "var(--surface-0)", "stroke-width": 1.5 });
+      hover(c, (b.x - 2.5) + "–" + (b.x + 2.5) + " Å<br>中位数 <b>" + b.m.toFixed(3) + "</b><br>n = " + b.n);
+      s.appendChild(c);
+    });
+
+    pts.forEach(function (p) {
+      var c = el("circle", { cx: X(p.d), cy: Y(p.y), r: p.m ? 5 : 4,
+        fill: p.p ? "var(--series-1)" : "var(--series-2)",
+        "fill-opacity": p.p ? 0.95 : 0.5,
+        stroke: p.m ? "var(--text-primary)" : "var(--surface-0)", "stroke-width": p.m ? 1.4 : 1 });
+      hover(c, "HMM 柱 " + p.c + " · " + p.r + "<br>距离 <b>" + p.d.toFixed(2) + " Å</b>" +
+        "<br>−log10 p <b>" + p.y.toFixed(3) + "</b><br>" + (p.p ? "口袋" : "骨架") +
+        (p.m ? "<br>" + p.m : ""));
+      s.appendChild(c);
+    });
+    host.appendChild(s);
+    var rows = pts.filter(function (p) { return p.p || p.m; }).map(function (p) {
+      return [p.c + " · " + p.r + (p.m ? " · " + p.m : ""), p.d.toFixed(2), p.y.toFixed(3), p.p ? "口袋" : "骨架"];
+    });
+    host.appendChild(table(rows, ["HMM 柱 · 残基", "距离 (Å)", "−log10 p", "划分"],
+      "表格视图 · 口袋柱与催化基序柱（共 " + rows.length + " 行；全部 303 行见仓库 TSV）"));
+  })();
+
+  // ---------- Figure 3: p-value sweep across pocket definitions ----------
+  (function () {
+    var host = document.getElementById("fig-sweep");
+    if (!host) return;
+    var order = D.order;
+    var panels = [["NcvBa", "NCLDV vs 细菌（主对比）"], ["NcvPh", "NCLDV vs 噬菌体"], ["PhvBa", "噬菌体 vs 细菌（对照）"]];
+    var M = { t: 26, r: 14, b: 78, l: 50 };
+    var pw = 262, ph = 300, gap = 14;
+    var w = panels.length * pw + (panels.length - 1) * gap, h = ph;
+    var s = svgRoot(w, h);
+    var y0 = ph - M.b, y1 = M.t, lo = -4, hi = 0;
+    var Y = function (p) {
+      var v = Math.log10(Math.max(p, 1e-4));
+      return y0 - ((v - lo) / (hi - lo)) * (y0 - y1);
+    };
+
+    panels.forEach(function (pan, pi) {
+      var ox = pi * (pw + gap);
+      var ax0 = ox + M.l, ax1 = ox + pw - M.r;
+      var X = function (i) { return ax0 + ((i + 0.5) / order.length) * (ax1 - ax0); };
+      s.appendChild(el("text", { x: ox + pw / 2, y: 14, class: "ts", "text-anchor": "middle",
+        "font-weight": pi === 0 ? "600" : "400" }, pan[1]));
+      [-4, -3, -2, -1, 0].forEach(function (g) {
+        var yy = y0 - ((g - lo) / (hi - lo)) * (y0 - y1);
+        s.appendChild(el("line", { x1: ax0, y1: yy, x2: ax1, y2: yy, class: "grid" }));
+        if (pi === 0) s.appendChild(el("text", { x: ax0 - 8, y: yy + 4, class: "tm", "text-anchor": "end" },
+          g === 0 ? "1" : "1e" + g));
+      });
+      var y05 = Y(0.05);
+      s.appendChild(el("line", { x1: ax0, y1: y05, x2: ax1, y2: y05, class: "ref" }));
+      if (pi === 0) s.appendChild(el("text", { x: ax0 + 3, y: y05 - 5, class: "tm" }, "p = 0.05"));
+      s.appendChild(el("line", { x1: ax0, y1: y0, x2: ax1, y2: y0, class: "axis" }));
+
+      var series = D.sweep[pan[0]] || [];
+      var path = series.map(function (d, i) { return (i ? "L" : "M") + X(i) + " " + Y(d.p); }).join(" ");
+      s.appendChild(el("path", { d: path, fill: "none", stroke: "var(--series-1)", "stroke-width": 2,
+        "stroke-opacity": 0.45, "stroke-linejoin": "round" }));
+      series.forEach(function (d, i) {
+        var sig = d.p < 0.05;
+        var c = el("circle", { cx: X(i), cy: Y(d.p), r: 5,
+          fill: sig ? "var(--series-1)" : "var(--surface-0)",
+          stroke: "var(--series-1)", "stroke-width": 2 });
+        hover(c, d.d + "（" + d.n + " 柱）<br>口袋中位数 <b>" + d.mp.toFixed(3) + "</b><br>骨架中位数 <b>" +
+          d.ms.toFixed(3) + "</b><br>Mann–Whitney p = <b>" + d.p.toPrecision(2) + "</b>");
+        s.appendChild(c);
+        if (pi === 0) {
+          s.appendChild(el("text", { x: X(i), y: y0 + 12, class: "tm", "text-anchor": "end",
+            transform: "rotate(-55 " + X(i) + " " + (y0 + 12) + ")" }, d.d));
+        } else {
+          s.appendChild(el("text", { x: X(i), y: y0 + 12, class: "tm", "text-anchor": "end",
+            transform: "rotate(-55 " + X(i) + " " + (y0 + 12) + ")" }, d.d));
+        }
+      });
+    });
+    host.appendChild(s);
+    var rows = [];
+    order.forEach(function (o) {
+      panels.forEach(function (pan) {
+        var r = (D.sweep[pan[0]] || []).filter(function (x) { return x.d === o; })[0];
+        if (r) rows.push([o + " · " + pan[1], r.n, r.mp.toFixed(3), r.ms.toFixed(3), r.p.toPrecision(2)]);
+      });
+    });
+    host.appendChild(table(rows, ["口径 · 对比", "口袋柱数", "口袋中位数", "骨架中位数", "p"],
+      "表格视图 · 十一种口径 × 三个对比"));
+  })();
+})();
+</script>
+</body>
+</html>
