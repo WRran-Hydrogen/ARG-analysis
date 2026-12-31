@@ -32,6 +32,7 @@ Run with the project interpreter:
 from __future__ import annotations
 
 import csv
+import os
 from pathlib import Path
 
 import numpy as np
@@ -42,6 +43,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PANEL = ROOT / "results/reanalysis_2026/09_revision_panels_2026"
 FD = PANEL / "functional_divergence"
 CFEL = PANEL / "Carrier_ContrastFEL_Sites_2026.tsv"
+POCKET_DEFS = FD / "PerSite_PocketDefinitions_2026.tsv"
 SETS = PANEL / "ncldv_pf00144/sets"
 # The full and shallow sets have different column counts (316 against 318), so the
 # join to the structure runs through the HMM column, which is set-independent, not
@@ -51,7 +53,20 @@ SET_COL_MAP = {
     "shallow": SETS / "PF00144_NCLDV_shallow/col_map.tsv",
 }
 
-POCKET_A = 10.0  # the radius used everywhere else in this revision
+POCKET_A = 10.0
+
+# Which pocket rule this run uses.  The revision's primary definition is the
+# side-chain rule -- a column is in the pocket when ANY of its heavy atoms lies
+# within 10 A of the catalytic serine's OG -- because catalysis is side-chain
+# chemistry and the C-alpha rule put Tyr150, the general base of class C
+# beta-lactamases, outside the pocket while its side chain sits 2.92 A from the
+# Ser64 OG.  POCKET_DEF=ca10 reproduces the old C-alpha partition, which is kept
+# as one of the eleven declared sensitivity definitions in script 78.
+POCKET_DEF = os.environ.get("POCKET_DEF", "primary")
+if POCKET_DEF not in ("primary", "ca10"):
+    raise SystemExit(f"POCKET_DEF must be 'primary' or 'ca10', not {POCKET_DEF!r}")
+POCKET_FLAG = {"primary": "pocket_primary", "ca10": "pocket_ca10"}[POCKET_DEF]
+POCKET_DIST = {"primary": "d_heavy_og", "ca10": "d_ca_ca"}[POCKET_DEF]
 TIERS = [0.67, 0.90]  # posterior tiers, fixed before the counts were seen
 CFEL_RUN = {
     ("NCLDV", "Bacterial"): "NCLDVvsBact",
@@ -97,6 +112,17 @@ def load_structure() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def load_pocket_defs() -> pd.DataFrame:
+    """Both pocket rules for PF00144, from the one table that computes them.
+
+    Not recomputed here: script 79 derives both distances from the reference crystal
+    through the column-to-residue mapping script 07 committed to, and refuses to write
+    unless the C-alpha distances it recomputes reproduce the stored ones exactly."""
+    d = pd.read_csv(POCKET_DEFS, sep="\t")
+    d = d[d.family == "PF00144"]
+    return d[["hmm_col", "d_ca_ca", "d_heavy_og", "pocket_primary", "pocket_ca10"]]
+
+
 def load_col_maps() -> pd.DataFrame:
     """alignment column -> HMM column, per set."""
     rows = []
@@ -134,7 +160,9 @@ def main() -> int:
     ]
     sites = sites.merge(colmap, on=["set_label", "aln_column"], how="left", validate="many_to_one")
     merged = sites.merge(struct, on=["run_id", "hmm_col"], how="left", validate="many_to_one")
-    merged["in_pocket"] = merged.ref_dist_ser_A <= POCKET_A
+    merged = merged.merge(load_pocket_defs(), on="hmm_col", how="left", validate="many_to_one")
+    merged["in_pocket"] = merged[POCKET_FLAG].fillna(False).astype(bool)
+    merged["dist_ser_A"] = merged[POCKET_DIST]
     merged.to_csv(FD / "Gu_FunctionalDivergence_SiteStructure_2026.tsv", sep="\t", index=False)
 
     # theta, its standard error and the boundary-corrected LRT, per run.
@@ -189,7 +217,7 @@ def main() -> int:
             n_scored=int(len(g)),
             n_posterior_defined=int(g.posterior.notna().sum()),
         )
-        gg = g[g.posterior.notna() & g.ref_dist_ser_A.notna()]
+        gg = g[g.posterior.notna() & g.dist_ser_A.notna()]
         row["n_with_distance"] = int(len(gg))
         pocket = gg[gg.in_pocket]
         scaff = gg[~gg.in_pocket]
@@ -207,7 +235,7 @@ def main() -> int:
             row["median_posterior_scaffold"] = float(scaff.posterior.median())
             u, p = mannwhitneyu(pocket.posterior, scaff.posterior, alternative="two-sided")
             row["mw_posterior_pocket_vs_scaffold_p"] = float(p)
-        rho, prho = spearmanr(gg.posterior, gg.ref_dist_ser_A)
+        rho, prho = spearmanr(gg.posterior, gg.dist_ser_A)
         row["spearman_posterior_vs_distance_rho"] = float(rho)
         row["spearman_posterior_vs_distance_p"] = float(prho)
 
@@ -235,10 +263,10 @@ def main() -> int:
                 row[f"fisher_p_{key}"] = float(pf)
             if len(hi) and len(gg) - len(hi) > 0:
                 rest = gg[gg.posterior < tier]
-                row[f"median_dist_hi_{key}"] = float(hi.ref_dist_ser_A.median())
-                row[f"median_dist_rest_{key}"] = float(rest.ref_dist_ser_A.median())
+                row[f"median_dist_hi_{key}"] = float(hi.dist_ser_A.median())
+                row[f"median_dist_rest_{key}"] = float(rest.dist_ser_A.median())
                 u, p = mannwhitneyu(
-                    hi.ref_dist_ser_A, rest.ref_dist_ser_A, alternative="two-sided"
+                    hi.dist_ser_A, rest.dist_ser_A, alternative="two-sided"
                 )
                 row[f"mw_dist_hi_vs_rest_p_{key}"] = float(p)
 
@@ -272,7 +300,7 @@ def main() -> int:
             n_runs=("posterior", "size"),
             max_posterior=("posterior", "max"),
             median_posterior=("posterior", "median"),
-            ref_dist_ser_A=("ref_dist_ser_A", "first"),
+            dist_ser_A=("dist_ser_A", "first"),
             motif_role=("motif_role", "first"),
             in_catalytic_motif_core=("in_catalytic_motif_core", "first"),
         )

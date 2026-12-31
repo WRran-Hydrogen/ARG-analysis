@@ -48,6 +48,7 @@ Run after the six tdg09 runs have written their output:
 
 from __future__ import annotations
 
+import os
 import re
 from pathlib import Path
 
@@ -61,6 +62,7 @@ TD = PANELS / "functional_divergence/tdg09"
 SETS = PANELS / "ncldv_pf00144/sets"
 STRUCT = PANELS / "Carrier_ContrastFEL_Sites_2026.tsv"
 OUT = PANELS / "functional_divergence"
+POCKET_DEFS = OUT / "PerSite_PocketDefinitions_2026.tsv"
 
 COL_MAP = {
     "full": SETS / "PF00144_NCLDV_tiponly/col_map.tsv",
@@ -68,6 +70,29 @@ COL_MAP = {
 }
 
 POCKET_A = 10.0
+
+# The revision's primary pocket rule is the side-chain one: a column is in the pocket
+# when any of its heavy atoms lies within 10 A of the catalytic serine's OG.  The
+# C-alpha rule this panel used before put two of the ten catalytic motif columns
+# outside the pocket, one of them Tyr150, the general base of class C beta-lactamases,
+# whose side chain is 2.92 A from the Ser64 OG.  POCKET_DEF=ca10 reproduces that older
+# partition, which script 78 carries as one of eleven declared sensitivity definitions.
+# The distance used for the gradient follows the same rule: partitioning on one
+# distance while reporting a gradient in another is the inconsistency being removed.
+POCKET_DEF = os.environ.get("POCKET_DEF", "primary")
+if POCKET_DEF not in ("primary", "ca10"):
+    raise SystemExit(f"POCKET_DEF must be 'primary' or 'ca10', not {POCKET_DEF!r}")
+POCKET_FLAG = {"primary": "pocket_primary", "ca10": "pocket_ca10"}[POCKET_DEF]
+POCKET_DIST = {"primary": "d_heavy_og", "ca10": "d_ca_ca"}[POCKET_DEF]
+
+
+def load_pocket_defs() -> "pd.DataFrame":
+    """Both pocket rules for PF00144, from the one table that computes them (script 79),
+    which refuses to write unless the C-alpha distances it recomputes from the reference
+    crystal reproduce the ones the rest of the pipeline was built on."""
+    d = pd.read_csv(POCKET_DEFS, sep="\t")
+    d = d[d.family == "PF00144"]
+    return d[["hmm_col", "d_ca_ca", "d_heavy_og", "pocket_primary", "pocket_ca10"]]
 Q_MAIN, Q_STRICT = 0.2, 0.05
 AA = list("ARNDCQEGHILKMFPSTWYV")
 # Gu's four physicochemical classes, as DIVERGE's src/type2/type_two.cpp defines them.
@@ -281,14 +306,16 @@ def main() -> int:
             df = df.merge(cfel, on="hmm_col", how="left")
             df = df.merge(residue_counts(cohort, contrast), on="site", how="left")
 
-            df["in_pocket"] = df.ref_dist_ser_A <= POCKET_A
+            df = df.merge(load_pocket_defs(), on="hmm_col", how="left", validate="many_to_one")
+            df["in_pocket"] = df[POCKET_FLAG].fillna(False).astype(bool)
+            df["dist_ser_A"] = df[POCKET_DIST]
             df["sig_main"] = df.testable.fillna(False) & (df.q_bh < Q_MAIN)
             df["sig_strict"] = df.testable.fillna(False) & (df.q_bh < Q_STRICT)
             df["well_occupied"] = ((df.n_res_a >= 0.6 * df.n_res_a.max())
                                    & (df.n_res_b >= 0.6 * df.n_res_b.max()))
             site_rows.append(df)
 
-            has_d = df.ref_dist_ser_A.notna()
+            has_d = df.dist_ser_A.notna()
             scored = df[df.testable.fillna(False) & has_d]
             pocket = scored[scored.in_pocket]
             scaffold = scored[~scored.in_pocket]
@@ -348,7 +375,7 @@ def main() -> int:
                     max_pocket=float(np.max(vp)), max_scaffold=float(np.max(vs)),
                     p_value=float(stats.mannwhitneyu(vp, vs, alternative="two-sided").pvalue),
                     min_detectable_shift_sd=min_detectable_shift(vs, len(vp)))
-                sp = stats.spearmanr(sub["_v"].to_numpy(), sub.ref_dist_ser_A.to_numpy())
+                sp = stats.spearmanr(sub["_v"].to_numpy(), sub.dist_ser_A.to_numpy())
                 add(statistic, "spearman_vs_distance_to_serine",
                     n=len(sub), rho=float(sp.statistic), p_value=float(sp.pvalue))
 
@@ -436,7 +463,7 @@ def main() -> int:
     # what the giant viruses add.
     for cohort in COHORTS:
         sub = sites[(sites.cohort == cohort) & sites.testable.fillna(False)
-                    & sites.ref_dist_ser_A.notna()].copy()
+                    & sites.dist_ser_A.notna()].copy()
         sub["lp"] = -np.log10(np.clip(sub.p.to_numpy(), 1e-300, None))
         # inflation, per run
         for contrast, g in sub.groupby("contrast"):
@@ -452,13 +479,13 @@ def main() -> int:
                 n=len(g), rho=float(num / den) if den else float("nan"),
                 median_pocket=float((g.p < 0.05).mean()), median_scaffold=0.05))
 
-        w = sub.pivot_table(index=["hmm_col", "ref_dist_ser_A", "in_pocket"],
+        w = sub.pivot_table(index=["hmm_col", "dist_ser_A", "in_pocket"],
                             columns="contrast", values="lp").dropna().reset_index()
         if {"NcvBa", "PhvBa"} <= set(w.columns):
             w["excess"] = w["NcvBa"] - w["PhvBa"]
             pk = w[w.in_pocket].excess.to_numpy()
             sc = w[~w.in_pocket].excess.to_numpy()
-            sp = stats.spearmanr(w.excess.to_numpy(), w.ref_dist_ser_A.to_numpy())
+            sp = stats.spearmanr(w.excess.to_numpy(), w.dist_ser_A.to_numpy())
             test_rows.append(dict(
                 cohort=cohort, contrast="NcvBa_minus_PhvBa", group_a="", group_b="",
                 statistic="excess_neg_log10_p", test="spearman_vs_distance_to_serine",
@@ -480,7 +507,7 @@ def main() -> int:
     # dof counts the residue types a site has, so it is the power proxy, and the pocket
     # must be shown to be quieter than the scaffold at equal power, not merely quieter.
     for (cohort, contrast), g in sites[sites.testable.fillna(False)
-                                       & sites.ref_dist_ser_A.notna()].groupby(["cohort", "contrast"]):
+                                       & sites.dist_ser_A.notna()].groupby(["cohort", "contrast"]):
         g = g.copy()
         g["lp"] = -np.log10(np.clip(g.p.to_numpy(), 1e-300, None))
         g["ratio"] = g.delta_lnL / g.dof
@@ -522,7 +549,7 @@ def main() -> int:
 
     pk = sites[(sites.in_pocket == True) & sites.testable.fillna(False)]  # noqa: E712
     if len(pk):
-        (pk.groupby(["cohort", "contrast", "hmm_col", "motif_role", "ref_dist_ser_A"],
+        (pk.groupby(["cohort", "contrast", "hmm_col", "motif_role", "dist_ser_A"],
                     dropna=False)
            .agg(min_q=("q_bh", "min"), min_p=("p", "min"),
                 class_shift=("class_shift", "max"), aa_shift=("aa_shift", "max"),

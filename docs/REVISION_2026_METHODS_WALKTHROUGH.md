@@ -458,12 +458,25 @@ The test is therefore run over a pre-specified ladder of per-sequence occupancy
 thresholds — 0.60, 0.70, 0.80, 0.90 — applied symmetrically to all three pools, trading
 cohort size for scored columns:
 
-| occupancy | NCLDV sequences | columns scored | pocket columns scored |
-|---:|---:|---:|---:|
-| 0.60 | 44 | 57 | 14 |
-| 0.70 | 36 | 86 | 23 |
-| 0.80 | 23 | 111 | 28 |
-| 0.90 | 13 | 200 | 18 |
+| occupancy | NCLDV sequences | columns scored | pocket columns scored | of which catalytic motif |
+|---:|---:|---:|---:|---:|
+| 0.60 | 44 | 57 | **6** of 34 | 3 of 10 |
+| 0.70 | 36 | 86 | 15 of 34 | 7 of 10 |
+| 0.80 | 23 | 111 | 15 of 34 | 7 of 10 |
+| 0.90 | 13 | 200 | 23 of 34 | 9 of 10 |
+
+> **Correction.** An earlier version of this table gave the pocket column counts as
+> 14 / 23 / 28 / 18. Those numbers were wrong — only the last was right. Under the
+> C-alpha pocket the true counts were 2 / 11 / 11 / 18 of 21, and under the side-chain
+> pocket now in use they are the 6 / 15 / 15 / 23 of 34 above. The error mattered: it
+> made the lowest rung of the ladder look like it had reasonable pocket coverage when
+> **it had two columns**, and still has only six.
+
+This changes how the ladder should be read. The bottom rung keeps the most NCLDV
+sequences (44) and is the one with the least to say about the pocket; the top rung sees
+most of the pocket (23 of 34 columns, 9 of 10 motif columns) on thirteen sequences. There
+is no rung that has both, which is the structural limit in weakness 3 below, and it means
+**no single row of this table answers the pocket question on its own**.
 
 The ladder is reported whole rather than cut at one point. **Type-I ML coefficient
 theta** (the mixture maximum likelihood, with its z-score):

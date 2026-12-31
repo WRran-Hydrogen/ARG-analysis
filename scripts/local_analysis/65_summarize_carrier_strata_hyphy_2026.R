@@ -39,6 +39,18 @@ if (!dir.exists(file.path(root, "results"))) root <- normalizePath(getwd(), wins
 REV <- file.path(root, "results/reanalysis_2026/09_revision_panels_2026")
 BIO <- fread(file.path(root, "results/reanalysis_2026/06_structure_and_ecology/PerSite_3D_Biophysics_2026.tsv"))
 
+# The revision's pocket is the side-chain one: a column counts as pocket when any of its
+# heavy atoms lies within 10 A of the catalytic serine's OG, which is how Figure 4A's
+# lDDT panel always drew it.  The C-alpha rule this script used before put two of the ten
+# PF00144 catalytic motif columns outside the pocket -- one of them Tyr150, the general
+# base of class C beta-lactamases, whose side chain reaches 2.92 A of the Ser64 OG -- so
+# it is kept only as a declared sensitivity.  POCKET_DEF=ca10 reproduces it.
+POCKETS <- fread(file.path(REV, "functional_divergence/PerSite_PocketDefinitions_2026.tsv"))
+POCKET_DEF <- Sys.getenv("POCKET_DEF", "primary")
+stopifnot(POCKET_DEF %in% c("primary", "ca10"))
+POCKETS[, in_pocket := if (POCKET_DEF == "primary") pocket_primary else pocket_ca10]
+POCKETS <- POCKETS[, .(family, hmm_col, in_pocket)]
+
 jobs <- rbindlist(list(
   if (file.exists(file.path(REV, "carrier_strata/carrier_strata_contrasts.tsv")))
     merge(fread(file.path(REV, "carrier_strata/carrier_strata_contrasts.tsv")),
@@ -131,15 +143,17 @@ if (length(site_rows)) {
   st <- rbindlist(site_rows, fill = TRUE)
   st <- merge(st, BIO[, .(family, hmm_col, motif_role, in_catalytic_motif_core, ref_dist_ser_A, ref_rsa, site_class)],
               by = c("family", "hmm_col"), all.x = TRUE, sort = FALSE)
+  st <- merge(st, POCKETS, by = c("family", "hmm_col"), all.x = TRUE, sort = FALSE)
+  st[is.na(in_pocket), in_pocket := FALSE]
   setorder(st, block, set_id, run_id, hyphy_site)
   num <- names(st)[vapply(st, is.double, TRUE)]
   st[, (num) := lapply(.SD, signif, 5), .SDcols = num]
   fwrite(st, file.path(REV, "Carrier_ContrastFEL_Sites_2026.tsv"), sep = "\t")
 
-  POCKET_A <- 10; Q_MAIN <- 0.2; Q_STRICT <- 0.05
+  Q_MAIN <- 0.2; Q_STRICT <- 0.05
   pocket_counts <- function(x, thr) {
     x[, up := q < thr & shift == "higher_in_test"]
-    x[, near := ref_dist_ser_A < POCKET_A]
+    x[, near := in_pocket]
     tb <- matrix(c(sum(x$near & x$up), sum(x$near & !x$up), sum(!x$near & x$up), sum(!x$near & !x$up)), 2, 2, byrow = TRUE)
     ft <- tryCatch(fisher.test(tb), error = function(e) list(p.value = NA_real_, estimate = NA_real_))
     list(n_up = sum(x$up), n_up_near = tb[1, 1], n_up_far = tb[2, 1], n_near = sum(x$near), n_far = sum(!x$near),
