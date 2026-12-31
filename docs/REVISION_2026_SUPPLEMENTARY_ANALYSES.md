@@ -1211,6 +1211,185 @@ giant-virus domains, so pocket coverage and cohort size are never both high at o
 
 ---
 
+### The property shift itself, with a test that survives the divergence
+
+Gu's type-II could not be fitted on this cohort, and that left the one dimension the reviewer's
+objection actually points at — whether the giant-virus copies prefer chemically different residues,
+which dN/dS cannot see — measured by nothing. tdg09 asks the same question from the other side. It
+fits site-specific amino-acid frequencies under WAG with one vector for the whole tree, then with one
+vector per group and a shared rate scaling factor, and tests between them per site
+(Tamuri, dos Reis, Hay & Goldstein 2009, *PLoS Comput Biol* 5:e1000564). It needs no class of sites
+unchanged inside both groups, which is exactly the class 7.7 to 48.7 substitutions per site had
+emptied.
+
+Two properties of the implementation were read off the source before anything was run, because both
+decide what the result can claim. **Gaps are missing data, not deleted columns**:
+`PhyloAlignment.loadAlignmentAtSite` maps any state outside the twenty amino acids to state 20, and
+the likelihood integrates over it. So all 316 columns are scorable and the occupancy ladder DIVERGE
+forced is not needed — 19 of the 21 pocket sites are testable in the primary contrast, the other two
+having no variation beyond their commonest residue, and 18 in the control. **And group membership is a property of the
+sequence, not of the branch**: `Analyse.validate` checks each named group against the taxon names and
+drops any group no tip carries, after which internal nodes labelled with it match nothing and the run
+dies. A background class for internal branches, which is what the tip-only rule needs, has nowhere to
+live. That is the same structural fact the Gu panel ran into, found independently in a second
+program, and it is worth saying plainly: **this family of methods cannot express the tip-only rule at
+all.** The shallow cohort stands in as the sensitivity, as it did there.
+
+Two further things were fixed rather than inherited. tdg09's own FDR column is `p * n / rank` with no
+step-up enforcement — the source comment calls it the "naive method" — so it is not monotone in p and
+is not a q-value; everything below is thresholded on a proper Benjamini–Hochberg q computed from the
+same p-values. And its internal node labeller is a single sweep, which cannot finish on a pool this
+interleaved: where mixed nodes are nested, a child whose parent is also mixed is still unlabelled
+when the sweep reaches it, and the program crashes. Script 75 applies the published rule and
+completes it, which on the full giant-virus-versus-bacterial tree takes seven group-shift nodes.
+
+#### The calibration, before any count is quoted
+
+The χ² null is anti-conservative on per-site data this sparse, and it has to be measured rather than
+hoped about, because it governs how much the significant-site counts are worth.
+
+| cohort | contrast | inflation λ | sites with p < 0.05 | significant at q < 0.2 |
+|---|---|---|---|---|
+| full | giant virus vs bacterial | 1.53 | 15.2% | 6 |
+| full | giant virus vs phage | 1.42 | 18.8% | 19 |
+| full | **phage vs bacterial (control)** | 1.35 | 12.4% | **0** |
+| shallow | giant virus vs bacterial | 3.15 | 34.4% | 135 |
+| shallow | giant virus vs phage | 2.03 | 17.2% | 0 |
+| shallow | **phage vs bacterial (control)** | 2.08 | 17.3% | 3 |
+
+λ is median(2ΔlnL) over median(χ²) at matched degrees of freedom; 1.00 would mean the calibration
+holds. λ and the p < 0.05 fraction are over the structurally annotated sites, the 299 to 303 columns
+the pocket tests use; the significant-site count is over all testable sites, 308 to 312. It does not, anywhere. **The shallow cohort is not interpretable for counts and is not quoted
+for them**: at 8 against 8 sequences the per-group frequency vectors are over-parameterised, λ
+reaches 3.15, and its own control — a comparison Contrast-FEL says is doing nothing — returns three
+significant sites, two of them at q < 0.05. Its cutoff-free tests are reported, and they agree with
+the full cohort; its 135 "significant" sites are an artefact of the calibration and are reported as
+one.
+
+The full cohort is inflated too, more mildly. So the counts below are given, but the result does not
+rest on them. It rests on comparisons in which the pocket and the scaffold share whatever the
+calibration error is.
+
+#### The counts, and what they could have shown
+
+Six sites reach q < 0.2 in the primary contrast. **All six are Background, all six lie 18.3 to 28.0 Å
+from the catalytic serine, and none is in the pocket**: HMM columns 160, 129, 39, 85, 91 and 269.
+Random placement would have put 0.38 of them inside, so Fisher returns p = 1 and the count proves
+nothing on its own — but the detection floor is not vacuous here. With six significant sites, **two
+of them in the pocket would have been enough for p < 0.05**, and the observed number is zero. The
+control returns no significant site anywhere, at any threshold, with a minimum q of 0.358.
+
+#### The result that does not depend on the calibration
+
+The pocket is not merely free of the top hits. **Across all 303 scored sites, pocket sites carry
+significantly less evidence of a changed amino-acid preference than scaffold sites, in the primary
+contrast only.**
+
+| run | −log10 p, pocket | scaffold | Mann–Whitney p |
+|---|---|---|---|
+| giant virus vs bacterial | 0.278 | 0.721 | **0.0057** |
+| giant virus vs phage | 0.750 | 0.651 | 0.71 |
+| phage vs bacterial (control) | 0.498 | 0.510 | 0.51 |
+
+The obvious objection is that pocket sites are conserved and therefore underpowered, so they would
+look quiet whatever happened. That was checked three ways and it is not the explanation.
+
+- **Power is equal.** The degrees of freedom — which count the residue types a site actually has, and
+  so are the power proxy — have the same median in pocket and scaffold, 7 and 7, Mann–Whitney
+  p = 0.77.
+- **The effect survives power-normalisation.** ΔlnL per degree of freedom is 0.437 in the pocket
+  against 0.710 on the scaffold, p = 0.0028. In the control the same quantity is 0.573 against 0.594,
+  p = 0.33.
+- **It survives stratification on power.** A rank test combined across degrees-of-freedom strata
+  gives z = −2.87, p = 0.0041, the negative sign meaning the pocket is quieter.
+- **Restricting to well-occupied sites strengthens it**, to p = 0.0023.
+
+And it is a gradient, not only a binary split: −log10 p rises with distance from the catalytic
+serine, Spearman ρ = +0.245, p = 1.6 × 10⁻⁵.
+
+#### Subtracting the control, which removes the last generic explanation
+
+Some gradient with distance is generic — buried pocket residues are more conserved than surface
+scaffold residues in any carrier — and the control carries a weaker version of it, ρ = +0.137,
+p = 0.018. The way to remove it is to subtract the control site by site: for each of the 299 sites
+scored in both, the giant viruses' excess is (−log10 p against bacteria) minus (−log10 p for phage
+against the same bacteria). This cancels both the generic conservation gradient and whatever the
+calibration error is, since both terms carry them.
+
+- The excess **grows with distance** from the serine: Spearman ρ = +0.159, p = 0.0059.
+- **On the scaffold the excess is real**: median +0.148, Wilcoxon p = 9.8 × 10⁻⁷.
+- **In the pocket there is no excess at all**: median −0.182, Wilcoxon p = 0.37 against zero.
+- Pocket against scaffold on the excess: p = 0.032.
+
+Relative to what a phage carrier does to the very same columns, the giant viruses add divergence on
+the scaffold and add none in the pocket.
+
+#### The physicochemical dimension, which is the type-II question, is flat
+
+tdg09 fits a frequency vector per group at every site, so the physicochemical composition of each
+group's preference can be read off directly and compared without any test — which is the type-II
+quantity, obtained without the site class the type-II estimator needed. Classes are Gu's own four,
+taken from DIVERGE's `type_two.cpp` (KRH, DE, STNQCGP, AILMFWVY); the statistic is the
+total-variation distance between the two groups' class compositions.
+
+It shows nothing, anywhere.
+
+| run | class shift, pocket | scaffold | Mann–Whitney p |
+|---|---|---|---|
+| giant virus vs bacterial | 0.268 | 0.220 | 0.59 |
+| giant virus vs phage | 0.129 | 0.189 | 0.40 |
+| phage vs bacterial (control) | 0.240 | 0.232 | 0.76 |
+
+Restricting to well-occupied sites changes nothing (p = 0.73, 0.38, 0.68). Against the phage control
+across contrasts, the giant-virus pocket is indistinguishable (p = 0.84) and so is its scaffold
+(p = 0.95). Spearman against distance to the serine gives ρ = +0.103, p = 0.073 — and the control's
+is *larger*, ρ = +0.131, p = 0.024, so even that trend is not giant-virus-specific.
+
+**This negative comes with its power stated.** The cutoff-free test would have found a shift of 0.7
+standard deviations at 80% power with these group sizes, which on this statistic is 0.121 of
+total-variation distance — about half the median class shift itself. So a moderate property shift
+confined to the pocket would have been seen. A small one would not. That is the honest ceiling, and
+it is a ceiling on a measured quantity rather than, as before, on an unmeasurable one.
+
+#### The catalytic motif columns, one at a time
+
+Ten columns carry motif roles; seven are testable. In the primary contrast **not one approaches
+significance** — the best is the third KTG column at p = 0.237, q = 0.425, and the SxxK columns sit
+at p = 0.30 and 0.63, the YxN columns at p = 0.63 and 0.79, the remaining KTG columns at p = 0.64 and
+0.95. The nucleophile column itself is not testable: it has no variation beyond its commonest
+residue, which is the serine in 43 of 45 giant-virus copies. Class shifts in the core are small, with
+a median of 0.064.
+
+#### Three things that complicate this and are not hidden
+
+**A motif-2 column is significant, but against phage, not bacteria.** HMM column 145, the YxN motif
+column, sits at 10.164 Å — 0.16 Å outside the 10 Å pocket cut, so it is scored as scaffold. It
+reaches q = 0.119 in the giant-virus-versus-phage contrast and p = 0.008 in the phage-versus-bacterial
+control, while in the primary contrast it is p = 0.63. A reviewer will find that column; it does not
+touch the primary claim, and the pocket cut not being a physical boundary is why it is stated rather
+than left to be found.
+
+**The two methods do not re-find each other here.** None of the six sites overlaps the eight
+Contrast-FEL differing sites, against 0.16 expected, so there is no concordance beyond chance in the
+primary contrast — unlike Gu's type-I, which overlapped at p = 0.023. In the giant-virus-versus-phage
+contrast there is concordance, 3 of 19 against 0.75 expected, p = 0.032. Two tests of different
+quantities agreeing on *where the change is not* while naming different sites is the expected
+pattern, but it should not be dressed up as mutual confirmation.
+
+**The giant-virus-versus-phage contrast shows no pocket deficit** (p = 0.71). The deficit appears
+only against the bacterial relatives. That is consistent with the rest of Section 3 — the phage pool
+is itself a viral carrier doing nothing special to the pocket — but it means the statement is about
+the giant-virus-versus-bacterial comparison specifically, and it is written that way.
+
+#### What this adds
+
+The Gu panel could say the pocket showed no detectable change. This one says something stronger and
+in the dimension the objection was actually about: **with power matched and the phage control
+subtracted, the giant viruses' divergence from their bacterial relatives rises with distance from the
+catalytic serine and reaches zero at the pocket** — while the physicochemical character of what each
+group prefers is unchanged everywhere, pocket included, down to a shift of about half the median.
+The one dimension recorded in this document as unmeasured is now measured, and it is flat.
+
 ## What the three say together
 
 Each analysis was commissioned to close a hole, and two of them closed it with a negative. Worth
@@ -1242,17 +1421,25 @@ and where the host's biology rules out the obvious alternative explanation. That
 natural centre of a new paragraph, and the thing most worth spending further analysis on.
 
 **Pocket avoidance is now the most-tested statement in the revision, and the most consistently
-supported.** Three methods have been pointed at it on the same partition, and they are not variations
+supported.** Four methods have been pointed at it on the same partition, and they are not variations
 on one test. Contrast-FEL asks whether dN/dS differs site by site, and puts zero of twenty-one pocket
 sites among the differing ones under both tagging rules. Gu's type-I asks whether the constraint on a
 site has been rearranged between the two lineages, which is a rate-correlation question and not a
 dN/dS one, and finds divergence — a sixth of scored sites — with none of it in the pocket and the
-pocket residues scoring half what the scaffold's best score. Pocket geometry asks whether the active
-sites themselves can be told apart, and finds that the giant-virus pockets cannot be assigned to a
-substrate class at all, because they are near-ties between families that cleave different bonds. The
-first two agree that the pocket is the part that has *not* changed; the third says that this is not
-enough to say what the pocket does. Both halves of that are now measured rather than argued, and both
-belong in the main text.
+pocket residues scoring half what the scaffold's best score. tdg09 asks whether the amino acid a site
+prefers has changed, which is neither a rate nor a dN/dS question, and gives the one positive form of
+the claim: with power matched and the phage control subtracted site by site, the giant viruses' excess
+divergence from their bacterial relatives *rises with distance from the catalytic serine* and falls to
+zero in the pocket. Pocket geometry asks whether the active sites themselves can be told apart, and
+finds that the giant-virus pockets cannot be assigned to a substrate class at all, because they are
+near-ties between families that cleave different bonds.
+
+The first three agree that the pocket is the part that has *not* changed, and they are no longer all
+saying it as an absence: three independent statistics find real divergence in these domains, and all
+three put it on the scaffold. The fourth says this is not enough to say what the pocket *does*. Both
+halves of that are now measured rather than argued, and both belong in the main text. The sentence
+the main text can now carry is stronger than "no change was detected in the pocket": the change that
+is there has a spatial organisation, and the catalytic machinery is the part it avoids.
 
 ### What is still soft
 
@@ -1283,15 +1470,25 @@ belong in the main text.
   giant-virus domains, because the median margin between the best and second-best family is 0.019.
   The 21 domains that clear every gate lean 17 amide to 4 ester, which is consistent
   with the rest of this section but is a direction, not a result, and is written that way.
-- **The property-swap dimension is unmeasured, not shown absent.** Gu's type-II statistic is the one
-  test here that looks for amino-acid *class* turnover rather than rate or dN/dS, and it cannot be
-  fitted on this cohort: it is built on the class of sites unchanged inside both clusters, and with
-  7.7 to 48.7 substitutions per site between the clusters that class is empty, so θ_II comes out at
-  exactly 1 or negative in 22 of 24 cells. The single cell where it fits returns 0.226 ± 0.772 —
-  no detection and no power. Type-I *is* estimable and finds divergence that avoids the pocket
-  entirely, and the descriptive class-turnover fraction is identical across all three comparisons
-  including the control, so nothing points the other way; but the statistic that would most directly
-  address "changed substrate" has not been made to work, and should not be cited as a negative.
+- **The property-swap dimension is now measured and flat, but only down to a moderate shift.** Gu's
+  type-II estimator still cannot be fitted on this cohort — it is built on the class of sites
+  unchanged inside both clusters, and with 7.7 to 48.7 substitutions per site between them that class
+  is empty, so θ_II comes out at exactly 1 or negative in 22 of 24 cells. That gap has been closed
+  from the other side: tdg09 fits a frequency vector per group at every site, so the physicochemical
+  composition of each group's preference can be compared directly, and it is indistinguishable
+  between pocket and scaffold in every run, indistinguishable from the phage control, and has a
+  weaker trend with distance to the serine than the control does. What remains soft is the floor
+  rather than the direction. The test would have caught a shift of 0.7 standard deviations, which on
+  this statistic is 0.121 of total-variation distance — roughly half the median shift itself. A
+  moderate property change confined to the pocket would have been seen; a small one would not.
+- **tdg09's per-site χ² null is anti-conservative here, so its site counts are weak evidence.** The
+  phage-versus-bacterial control, which Contrast-FEL says is doing nothing, still places 12.4% of
+  sites under p = 0.05 and carries an inflation factor of 1.35; the full giant-virus contrasts run at
+  1.42 to 1.53. The shallow cohort is worse — 3.15, with three significant sites in its own control —
+  and its counts are reported as an artefact rather than a result. Everything the pocket conclusion
+  rests on is therefore a comparison in which pocket and scaffold share the same calibration error,
+  or a difference against the control that cancels it. The counts are quoted for completeness only,
+  and the main text should not lean on "six differing sites" as though the six were calibrated.
 - "Catalytically competent" is a motif call, not an activity measurement, in every section.
 
 ### What would follow naturally
@@ -1316,20 +1513,14 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    integrated branches. What would settle it is a second, non-nested set — the same contrast built
    from loci held out of the published set, or from a newer IMG/VR release — rather than another
    re-cut of the alignment already in hand.
-4. **A property-shift test that tolerates deep divergence.** Gu's type-II estimator has been run and
-   cannot be fitted here, for a reason specific to how it is built rather than to this data being
-   uninformative: it needs sites unchanged inside *both* clusters, and this tree is too deep to have
-   any (Section 3). Two published methods model site-specific amino-acid composition or fitness as
-   differing between groups directly, instead of counting an unchanged class, and so have no such
-   requirement:
-   - **tdg09** (Tamuri, dos Reis, Hay and Goldstein 2009, *PLoS Comput Biol* 5:e1000564;
-     `github.com/tamuri/tdg09`) fits site-specific amino-acid frequencies under a homogeneous model
-     and then under a non-homogeneous one, and reports a per-site LRT ranked by FDR — the same shape
-     of output as Contrast-FEL's q, so it would drop straight into the table in Section 3. It
-     partitions by a prefix on the sequence name, so the polyphyly that forced the induced-subtree
-     construction here would not arise. It wants branch lengths optimised under an amino-acid model,
-     which the existing codon-model tree does not provide, so the one preparation step is a
-     fixed-topology branch-length re-optimisation.
+4. **A second property-shift model, to see whether tdg09's answer is the model's or the data's.**
+   tdg09 has now been run (Section 3) and has closed the gap Gu's type-II left, finding the pocket
+   quieter than the scaffold once power is matched and the control subtracted, and finding no
+   physicochemical shift anywhere. Two things would still be worth having. Its per-site χ² null is
+   inflated on data this sparse, which a parametric bootstrap under the fitted homogeneous model
+   would calibrate directly instead of leaving to the control to absorb. And its model is one
+   particular way of writing "the preferred residue changed" — frequencies free per group, rate
+   shared — so an independent formulation is the real check:
    - **FunDi** (Gaston, Susko and Roger 2011, *Bioinformatics* 27:2655, doi:10.1093/bioinformatics/btr470)
      handles type-I and type-II in one mixture model and was benchmarked against this exact class of
      predictor.
@@ -1337,7 +1528,7 @@ Listed so the choice of what to run next is a choice, not a default. None of the
    This is the one remaining way to put a number on the dimension dN/dS cannot see, and unlike item 1
    it does not need a bench.
 
-Eight items have left this list, each after being checked rather than reasoned about. **Site-specific
+Nine items have left this list, each after being checked rather than reasoned about. **Site-specific
 functional divergence has been tested in Gu's sense** (scripts 73 and 74), which was the one way left
 of asking the pocket question without dN/dS. Type-I finds real divergence between the giant-virus and
 bacterial copies, θ_I = 0.16 to 0.21 with p down to 0.001, against a phage-versus-bacterial control

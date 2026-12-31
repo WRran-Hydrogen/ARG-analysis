@@ -50,3 +50,79 @@ zero-length branches throughout; it is not used here.
 Script 73 writes the DIVERGE summary and per-site posteriors; script 74 joins them to the structural
 partition and runs the pocket tests. Script 74 also appends the estimability flags and the
 boundary-corrected LRT p-values to the summary file, so run it after 73 and before reading anything.
+
+---
+
+# tdg09
+
+`scripts/local_analysis/75_tdg09_prepare_inputs_2026.py` and `76_map_tdg09_to_pocket_2026.py`
+run and read tdg09, which covers the dimension Gu's type-II estimator could not be fitted
+for on this cohort: whether the amino acid a site prefers differs between two groups.
+
+## What it is
+
+  Tamuri AU, dos Reis M, Hay AJ, Goldstein RA (2009) Identifying Changes in Selective
+  Constraints: Host Shifts in Influenza.  PLoS Comput Biol 5(11): e1000564.
+  doi:10.1371/journal.pcbi.1000564
+
+Per site it fits WAG with one set of site-specific amino-acid frequencies across the whole
+tree, then WAG with one frequency vector per group and a shared rate scaling factor, and
+reports the likelihood-ratio test between them.  Java, no build step needed: the
+repository ships `dist/tdg09.jar` with its dependencies in `lib/`.
+
+## Where it came from
+
+```bash
+git clone https://github.com/tamuri/tdg09.git
+java -cp dist/tdg09.jar tdg09.Analyse \
+  -alignment aln.phy -tree tree_clade.nwk -groups Nc Ba -threads 8 > out_clade.yaml
+```
+
+Sequential PHYLIP alignment, Newick tree, groups named by a two-letter prefix on the
+sequence names.  Output is YAML-ish on stdout, with a per-site progress log interleaved,
+which is why script 76 parses the `FullResults` block directly instead of loading the file
+as YAML.
+
+## Three things read out of the source, not assumed
+
+Each changed what the analysis could claim, so each is recorded with where it was found.
+
+**Gaps are missing data, not deleted columns.**  `PhyloAlignment.loadAlignmentAtSite`
+maps any state outside the twenty amino acids to state 20, which the likelihood treats as
+missing.  All 316 columns are therefore scorable and all 21 pocket sites are in - the
+occupancy ladder DIVERGE forced was not needed here.
+
+**Groups are a property of the sequence, so the tip-only rule cannot be expressed.**
+`Analyse.validate` checks every named group against the taxon names and drops any group no
+tip carries, printing `WARNING: group(s) [Bg] unused and will be ignored`; internal nodes
+labelled with a dropped group then match nothing and the run dies with a
+NullPointerException in `printGroupChanges`.  Internal branches must inherit a tip group,
+and `TreeNodeLabeller` assigns them by child unanimity, so the labelling is the
+maximal-clade rule by construction.  The sensitivity analysis uses the shallow cohort
+instead, as the Gu type-I panel did for the same reason.
+
+**The FDR column is not a q-value.**  `Analyse.doLRT` computes `p * n / rank` with no
+step-up enforcement and the comment in the source calls it the "naive method", so it is
+not monotone in p.  Script 76 recomputes a proper Benjamini-Hochberg q from the same
+p-values and thresholds on that, keeping tdg09's own column alongside.
+
+The p-values themselves were checked rather than trusted: PAL's
+`LikelihoodRatioTest.getSignificance` doubles the log-likelihood difference internally, so
+the reported p equals `chi2.sf(2 * delta lnL, dof)`.  Verified on the package's own
+example output - site 2, delta lnL 8.109321, dof 2, reported 0.0003007, and
+`exp(-8.109321) = 3.006e-4` - and again on every site of every run here, where script 76
+prints the largest discrepancy.
+
+One behaviour is left alone and reported rather than changed: tdg09 runs with
+`Constants.DELETE_SINGLES = true`, so a residue occurring exactly once at a site is
+converted to missing before the models are fitted.  On 45 giant-virus sequences that
+discards real observations, and it is the published behaviour.
+
+## Branch lengths
+
+tdg09 takes branch lengths as given.  The trees in `ncldv_pf00144/sets` carry HyPhy's
+codon-model lengths, so each pruned topology is re-fitted under WAG+G4 with `optEdge` only
+by `75b_tdg09_optimise_branch_lengths_2026.R`, leaving the topology and with it the clade
+structure untouched.  This was not cosmetic: total tree length fell by 18 to 33 per cent
+(for example 96.95 to 66.54 for the full giant-virus-versus-bacterial contrast), so codon
+lengths would have inflated every transition probability.

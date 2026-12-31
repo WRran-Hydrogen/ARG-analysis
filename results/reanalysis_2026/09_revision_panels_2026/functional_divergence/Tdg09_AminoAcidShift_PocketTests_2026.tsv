@@ -1,0 +1,117 @@
+cohort	contrast	group_a	group_b	statistic	test	n_significant	n_pocket_hit	expected_pocket	odds_ratio	p_value	min_pocket_hits_for_p05	n_pocket	n_scaffold	median_pocket	median_scaffold	max_pocket	max_scaffold	min_detectable_shift_sd	n	rho	min_q	min_p	median_class_shift	max_class_shift	n_contrastfel	n_both	expected_both
+full	NcvBa	NCLDV	Bacterial	LRT	fisher_pocket_qmain	6.0	0.0	0.37623762376237624	0.0	1.0	2.0																
+full	NcvBa	NCLDV	Bacterial	LRT	fisher_pocket_qstrict	2.0	0.0	0.1254125412541254	0.0	1.0	2.0																
+full	NcvBa	NCLDV	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold					0.5912574244628057		19.0	284.0	0.2680436394734038	0.21958984064023573	0.5704558510930506	0.8474298246368474	0.7									
+full	NcvBa	NCLDV	Bacterial	class_shift	spearman_vs_distance_to_serine					0.07327271936546623									303.0	0.10304946022851752							
+full	NcvBa	NCLDV	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.7252554600957654		18.0	237.0	0.2501224545752133	0.2099818660900082	0.5704558510930506	0.8474298246368474	0.7									
+full	NcvBa	NCLDV	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold					0.7795268750576841		19.0	284.0	0.5281283355099448	0.507201186029734	0.8192321508430219	0.9633416360376883	0.7									
+full	NcvBa	NCLDV	Bacterial	aa_shift	spearman_vs_distance_to_serine					0.5266066823402228									303.0	0.036514861838222855							
+full	NcvBa	NCLDV	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.6969125328753675		18.0	237.0	0.5348337270391006	0.5068410824545404	0.8192321508430219	0.9633416360376883	0.7									
+full	NcvBa	NCLDV	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.0057300293116085916		19.0	284.0	0.27835225515220086	0.7205597827878126	1.5231278121893006	4.20342566678957	0.6									
+full	NcvBa	NCLDV	Bacterial	neg_log10_p	spearman_vs_distance_to_serine					1.571083243823865e-05									303.0	0.24530315527195798							
+full	NcvBa	NCLDV	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.0023294037206596286		18.0	237.0	0.2701648392791736	0.7430545856488662	1.5231278121893006	4.20342566678957	0.6									
+full	NcvBa	NCLDV	Bacterial	LRT	catalytic_core_summary	0.0						7.0									0.42546961363636365	0.2366498	0.06357612893424669	0.47295495987233704			
+full	NcvBa	NCLDV	Bacterial	LRT	hypergeom_concordance_with_contrastfel	6.0				1.0															8.0	0.0	0.15841584158415842
+full	NcvPh	NCLDV	Phage	LRT	fisher_pocket_qmain	19.0	1.0	1.1914191419141915	0.8209876543209876	0.7191224293296611	4.0																
+full	NcvPh	NCLDV	Phage	LRT	fisher_pocket_qstrict	0.0	0.0	0.0		1.0																	
+full	NcvPh	NCLDV	Phage	class_shift	mannwhitney_pocket_vs_scaffold					0.40403382079371064		19.0	284.0	0.1290219051148829	0.1894258604668944	0.5768362488018728	0.9999521477969774	0.6									
+full	NcvPh	NCLDV	Phage	class_shift	spearman_vs_distance_to_serine					0.27695682860090853									303.0	0.06265450171223758							
+full	NcvPh	NCLDV	Phage	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.3845565693424232		18.0	240.0	0.12313556383294089	0.18582021122655018	0.5768362488018728	0.8376501479695748	0.7									
+full	NcvPh	NCLDV	Phage	aa_shift	mannwhitney_pocket_vs_scaffold					0.22822630755091267		19.0	284.0	0.5114798039230231	0.427645815057311	0.9134703938386216	0.9999521477969774	0.7									
+full	NcvPh	NCLDV	Phage	aa_shift	spearman_vs_distance_to_serine					0.04237857848404697									303.0	-0.11669165783779492							
+full	NcvPh	NCLDV	Phage	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.16848193121825705		18.0	240.0	0.5299743315522483	0.4270482576648288	0.9134703938386216	0.9062848828842311	0.7									
+full	NcvPh	NCLDV	Phage	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.7099708880896158		19.0	284.0	0.7496605204246396	0.6514396728869543	2.098890562074498	3.3689623034632596	0.6									
+full	NcvPh	NCLDV	Phage	neg_log10_p	spearman_vs_distance_to_serine					0.28326031930608864									303.0	0.061840207199527895							
+full	NcvPh	NCLDV	Phage	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.5676803215746836		18.0	240.0	0.7997336702117588	0.6474466819257207	2.098890562074498	3.333294863880101	0.6									
+full	NcvPh	NCLDV	Phage	LRT	catalytic_core_summary	1.0						7.0									0.11930489999999999	0.0022401	0.11240710856306209	0.39365323465926194			
+full	NcvPh	NCLDV	Phage	LRT	hypergeom_concordance_with_contrastfel	19.0				0.032172853418747524															12.0	3.0	0.7524752475247525
+full	PhvBa	Phage	Bacterial	LRT	fisher_pocket_qmain	0.0	0.0	0.0		1.0																	
+full	PhvBa	Phage	Bacterial	LRT	fisher_pocket_qstrict	0.0	0.0	0.0		1.0																	
+full	PhvBa	Phage	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold					0.762312164279878		18.0	281.0	0.24039772888442634	0.23199600987008118	0.6716946311323041	0.790415558926864	0.7									
+full	PhvBa	Phage	Bacterial	class_shift	spearman_vs_distance_to_serine					0.023759811969826804									299.0	0.13074238134806326							
+full	PhvBa	Phage	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.6843958514191246		18.0	263.0	0.24039772888442634	0.22724126245366869	0.6716946311323041	0.790415558926864	0.7									
+full	PhvBa	Phage	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold					0.07715376157292726		18.0	281.0	0.5922022250619221	0.454194622543741	0.8813991044087451	0.88566637086515	0.8									
+full	PhvBa	Phage	Bacterial	aa_shift	spearman_vs_distance_to_serine					0.6739430032433252									299.0	-0.024430876972458528							
+full	PhvBa	Phage	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.060746415496443544		18.0	263.0	0.5922022250619221	0.44654021734791194	0.8813991044087451	0.88566637086515	0.8									
+full	PhvBa	Phage	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.5114122929823308		18.0	281.0	0.49800699269401316	0.51008888796091	1.5680093742138592	2.519059321751429	0.6									
+full	PhvBa	Phage	Bacterial	neg_log10_p	spearman_vs_distance_to_serine					0.017859480382811963									299.0	0.1369028753563332							
+full	PhvBa	Phage	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.5925336702966246		18.0	263.0	0.49800699269401316	0.50679409423262	1.5680093742138592	2.519059321751429	0.6									
+full	PhvBa	Phage	Bacterial	LRT	catalytic_core_summary	0.0						6.0									0.3578434588235294	0.0080084	0.15204959304833432	0.46419295611959555			
+shallow	NcvBa	NCLDV	Bacterial	LRT	fisher_pocket_qmain	135.0	9.0	7.213740458015267	1.7428571428571429	0.24091714593059538	11.0																
+shallow	NcvBa	NCLDV	Bacterial	LRT	fisher_pocket_qstrict	0.0	0.0	0.0		1.0																	
+shallow	NcvBa	NCLDV	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold					0.492876445977838		14.0	248.0	0.3038201758877755	0.28507753877217656	0.7994653330642512	0.9999766243756516	0.9									
+shallow	NcvBa	NCLDV	Bacterial	class_shift	spearman_vs_distance_to_serine					0.10064284571822424									262.0	0.10165050575266658							
+shallow	NcvBa	NCLDV	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.5141225548547466		14.0	238.0	0.3038201758877755	0.2852736187728668	0.7994653330642512	0.9999766243756516	0.8									
+shallow	NcvBa	NCLDV	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold					0.35057754010966613		14.0	248.0	0.7078997037008673	0.5336822608406997	0.9971322237165365	0.9999813692981706	0.9									
+shallow	NcvBa	NCLDV	Bacterial	aa_shift	spearman_vs_distance_to_serine					0.8999850798544408									262.0	0.007801734196901066							
+shallow	NcvBa	NCLDV	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.3622106838053869		14.0	238.0	0.7078997037008673	0.5336822608406997	0.9971322237165365	0.9999813692981706	0.9									
+shallow	NcvBa	NCLDV	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.19126118911328538		14.0	248.0	1.4102870446353712	1.001930591970926	1.7775306528960462	3.2683306681713638	0.8									
+shallow	NcvBa	NCLDV	Bacterial	neg_log10_p	spearman_vs_distance_to_serine					0.9954503719489195									262.0	0.00035397214462748027							
+shallow	NcvBa	NCLDV	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.22803013545095885		14.0	238.0	1.4102870446353712	1.0159654157525098	1.7775306528960462	3.2683306681713638	0.8									
+shallow	NcvBa	NCLDV	Bacterial	LRT	catalytic_core_summary	1.0						3.0									0.13007716865671642	0.0218683	0.39941471676872653	0.5112709562087376			
+shallow	NcvBa	NCLDV	Bacterial	LRT	hypergeom_concordance_with_contrastfel	135.0				0.16162514338942296															8.0	6.0	4.122137404580153
+shallow	NcvPh	NCLDV	Phage	LRT	fisher_pocket_qmain	0.0	0.0	0.0		1.0																	
+shallow	NcvPh	NCLDV	Phage	LRT	fisher_pocket_qstrict	0.0	0.0	0.0		1.0																	
+shallow	NcvPh	NCLDV	Phage	class_shift	mannwhitney_pocket_vs_scaffold					0.7820058791128524		15.0	264.0	0.2577591039603505	0.22558610347295102	0.6702068060425765	0.9999542667085923	0.7									
+shallow	NcvPh	NCLDV	Phage	class_shift	spearman_vs_distance_to_serine					0.006784119987999958									279.0	0.16173703819802615							
+shallow	NcvPh	NCLDV	Phage	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.7455591275242277		15.0	253.0	0.2577591039603505	0.2229424016495549	0.6702068060425765	0.9998918616564223	0.8									
+shallow	NcvPh	NCLDV	Phage	aa_shift	mannwhitney_pocket_vs_scaffold					0.9018173112375933		15.0	264.0	0.4864025030048994	0.4996874574013078	0.9918475303137118	0.9999721100839105	0.8									
+shallow	NcvPh	NCLDV	Phage	aa_shift	spearman_vs_distance_to_serine					0.8012500940677888									279.0	-0.015137753641016407							
+shallow	NcvPh	NCLDV	Phage	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.9945288925186868		15.0	253.0	0.4864025030048994	0.49922425010481775	0.9918475303137118	0.9999721100839105	0.8									
+shallow	NcvPh	NCLDV	Phage	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.6228473799710332		15.0	264.0	0.8210544035725063	0.6869990130646186	2.0047993171764675	2.378491371178401	0.8									
+shallow	NcvPh	NCLDV	Phage	neg_log10_p	spearman_vs_distance_to_serine					0.43942874364627765									279.0	-0.04647139431312093							
+shallow	NcvPh	NCLDV	Phage	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.5833035938903405		15.0	253.0	0.8210544035725063	0.6830656264404654	2.0047993171764675	2.378491371178401	0.8									
+shallow	NcvPh	NCLDV	Phage	LRT	catalytic_core_summary	0.0						5.0									0.2275140318181818	0.0088269	0.0	0.4403502476246542			
+shallow	PhvBa	Phage	Bacterial	LRT	fisher_pocket_qmain	3.0	0.0	0.16917293233082706	0.0	1.0	2.0																
+shallow	PhvBa	Phage	Bacterial	LRT	fisher_pocket_qstrict	2.0	0.0	0.11278195488721804	0.0	1.0	2.0																
+shallow	PhvBa	Phage	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold					0.7304167010998652		15.0	251.0	0.2393691868743561	0.24984487191705362	0.7036409339546814	0.9996352151342611	0.8									
+shallow	PhvBa	Phage	Bacterial	class_shift	spearman_vs_distance_to_serine					0.21077827752017683									266.0	0.076978612449369							
+shallow	PhvBa	Phage	Bacterial	class_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.7686763464885114		15.0	237.0	0.2393691868743561	0.24976413214841667	0.7036409339546814	0.99943093813871	0.8									
+shallow	PhvBa	Phage	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold					0.6409078996762763		15.0	251.0	0.5003785352531613	0.4548093195739783	0.8331484822223957	0.9999729575007901	0.8									
+shallow	PhvBa	Phage	Bacterial	aa_shift	spearman_vs_distance_to_serine					0.20104287728992207									266.0	0.07864403429604326							
+shallow	PhvBa	Phage	Bacterial	aa_shift	mannwhitney_pocket_vs_scaffold_well_occupied					0.4808317011991362		15.0	237.0	0.5003785352531613	0.4358971415652632	0.8331484822223957	0.9999729575007901	0.8									
+shallow	PhvBa	Phage	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold					0.20112142857837723		15.0	251.0	0.9043185180397532	0.723715626426176	1.8286217063577788	4.081445469449727	0.7									
+shallow	PhvBa	Phage	Bacterial	neg_log10_p	spearman_vs_distance_to_serine					0.6351055454282786									266.0	0.02922814774906314							
+shallow	PhvBa	Phage	Bacterial	neg_log10_p	mannwhitney_pocket_vs_scaffold_well_occupied					0.18245800209670782		15.0	237.0	0.9043185180397532	0.7192243299501239	1.8286217063577788	4.081445469449727	0.7									
+shallow	PhvBa	Phage	Bacterial	LRT	catalytic_core_summary	0.0						4.0									0.26172557837837834	0.025181	0.0	0.26652358385901276			
+shallow	PhvBa	Phage	Bacterial	LRT	hypergeom_concordance_with_contrastfel	3.0				1.0															7.0	0.0	0.07894736842105263
+full	NcvBa			class_shift	mannwhitney_pocket_vs_phage_control					0.8432413595236072		19.0	18.0	0.2680436394734038	0.24039772888442634	0.5704558510930506	0.6716946311323041										
+full	NcvBa			class_shift	mannwhitney_scaffold_vs_phage_control					0.9541048501616741		293.0	290.0	0.2180940496336371	0.23183642239422875	0.8474298246368474	0.790415558926864										
+full	NcvPh			class_shift	mannwhitney_pocket_vs_phage_control					0.2939059846048999		19.0	18.0	0.1290219051148829	0.24039772888442634	0.5768362488018728	0.6716946311323041										
+full	NcvPh			class_shift	mannwhitney_scaffold_vs_phage_control					0.01958345183911302		293.0	290.0	0.19094786894238344	0.23183642239422875	0.9999521477969774	0.790415558926864										
+shallow	NcvBa			class_shift	mannwhitney_pocket_vs_phage_control					0.3017109017482319		14.0	15.0	0.3038201758877755	0.2393691868743561	0.7994653330642512	0.7036409339546814										
+shallow	NcvBa			class_shift	mannwhitney_scaffold_vs_phage_control					0.2856451752843414		257.0	261.0	0.28546066095536954	0.2503765407395846	0.9999766243756516	0.9996352151342611										
+shallow	NcvPh			class_shift	mannwhitney_pocket_vs_phage_control					0.8008413629658512		15.0	15.0	0.2577591039603505	0.2393691868743561	0.6702068060425765	0.7036409339546814										
+shallow	NcvPh			class_shift	mannwhitney_scaffold_vs_phage_control					0.7761300822336875		272.0	261.0	0.22837604735044525	0.2503765407395846	0.9999542667085923	0.9996352151342611										
+full	NcvBa			calibration	inflation_factor									0.15181518151815182	0.05				303.0	1.532475096506904							
+full	NcvPh			calibration	inflation_factor									0.18811881188118812	0.05				303.0	1.4203587912539657							
+full	PhvBa			calibration	inflation_factor									0.12374581939799331	0.05				299.0	1.3498669014245328							
+full	NcvBa_minus_PhvBa			excess_neg_log10_p	spearman_vs_distance_to_serine					0.005910847002667417									299.0	0.15884536822966935							
+full	NcvBa_minus_PhvBa			excess_neg_log10_p	mannwhitney_pocket_vs_scaffold					0.03223675264708888		18.0	281.0	-0.1818673010889905	0.1481485887230607												
+full	NcvBa_minus_PhvBa			excess_neg_log10_p	wilcoxon_pocket_excess_vs_zero					0.3692169189453125				-0.1818673010889905					18.0								
+full	NcvBa_minus_PhvBa			excess_neg_log10_p	wilcoxon_scaffold_excess_vs_zero					9.808199803664284e-07				0.1481485887230607					281.0								
+shallow	NcvBa			calibration	inflation_factor									0.3435114503816794	0.05				262.0	3.148859752430447							
+shallow	NcvPh			calibration	inflation_factor									0.17204301075268819	0.05				279.0	2.034028650346034							
+shallow	PhvBa			calibration	inflation_factor									0.17293233082706766	0.05				266.0	2.0767451323417805							
+shallow	NcvBa_minus_PhvBa			excess_neg_log10_p	spearman_vs_distance_to_serine					0.23288524176158945									243.0	-0.07681133240000601							
+shallow	NcvBa_minus_PhvBa			excess_neg_log10_p	mannwhitney_pocket_vs_scaffold					0.6657949254188888		13.0	230.0	0.45571024832612617	0.23742600029979555												
+shallow	NcvBa_minus_PhvBa			excess_neg_log10_p	wilcoxon_pocket_excess_vs_zero					0.09423828125				0.45571024832612617					13.0								
+shallow	NcvBa_minus_PhvBa			excess_neg_log10_p	wilcoxon_scaffold_excess_vs_zero					2.818160798424963e-06				0.23742600029979555					230.0								
+full	NcvBa			dof	mannwhitney_pocket_vs_scaffold					0.7702624982837039		19.0	284.0	7.0	7.0												
+full	NcvBa			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.0028392345134660357		19.0	284.0	0.43652942857142857	0.7103006833333333												
+full	NcvBa			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.004109344297656568									303.0	-2.869643801101519							
+full	NcvPh			dof	mannwhitney_pocket_vs_scaffold					0.3003873975350504		19.0	284.0	7.0	9.0												
+full	NcvPh			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.4660539227667354		19.0	284.0	0.743566	0.6491292884615385												
+full	NcvPh			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.3622526298910118									303.0	0.9110811267286832							
+full	PhvBa			dof	mannwhitney_pocket_vs_scaffold					0.6561782608744255		18.0	281.0	5.5	6.0												
+full	PhvBa			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.33124832579481533		18.0	281.0	0.5733695	0.5941906666666666												
+full	PhvBa			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.3174151438518955									299.0	-0.9997838071534566							
+shallow	NcvBa			dof	mannwhitney_pocket_vs_scaffold					0.8336681632108824		14.0	248.0	2.0	2.0												
+shallow	NcvBa			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.2840685519721565		14.0	248.0	1.4613288333333334	1.100226625												
+shallow	NcvBa			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.37705238683463993									262.0	0.8833403909999362							
+shallow	NcvPh			dof	mannwhitney_pocket_vs_scaffold					0.7589853436103139		15.0	264.0	3.0	3.0												
+shallow	NcvPh			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.658147315128617		15.0	264.0	0.8711618	0.76097925												
+shallow	NcvPh			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.7537172128728368									279.0	-0.3137417181625913							
+shallow	PhvBa			dof	mannwhitney_pocket_vs_scaffold					0.6783587615826008		15.0	251.0	3.0	3.0												
+shallow	PhvBa			delta_lnL_per_dof	mannwhitney_pocket_vs_scaffold					0.2161232168822177		15.0	251.0	0.9617778333333334	0.8003263333333334												
+shallow	PhvBa			neg_log10_p	stratified_rank_test_pocket_vs_scaffold_by_dof					0.34663050027598385									266.0	0.9411451116682761							

@@ -1,0 +1,7 @@
+cohort	contrast	group_a	group_b	prefix_a	prefix_b	n_a	n_b	n_seq	n_columns	dir	n_group_shift_nodes
+full	NcvBa	NCLDV	Bacterial	Nc	Ba	45	15	60	316	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/full/NcvBa	7
+full	NcvPh	NCLDV	Phage	Nc	Ph	45	30	75	316	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/full/NcvPh	17
+full	PhvBa	Phage	Bacterial	Ph	Ba	30	15	45	316	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/full/PhvBa	10
+shallow	NcvBa	NCLDV	Bacterial	Nc	Ba	8	8	16	318	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/shallow/NcvBa	1
+shallow	NcvPh	NCLDV	Phage	Nc	Ph	8	11	19	318	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/shallow/NcvPh	3
+shallow	PhvBa	Phage	Bacterial	Ph	Ba	11	8	19	318	results/reanalysis_2026/09_revision_panels_2026/functional_divergence/tdg09/shallow/PhvBa	3
