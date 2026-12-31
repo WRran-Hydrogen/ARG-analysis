@@ -688,32 +688,53 @@ world with no group difference at all, and refitted by the same jar, tree and gr
 ([`81_calibrate_tdg09_bootstrap_2026.py`](../scripts/local_analysis/81_calibrate_tdg09_bootstrap_2026.py)).
 What it shows:
 
-| | chi-square null | calibrated |
-|:---|---:|---:|
-| sites under nominal p = 0.05 (full/NcvBa) | 14.74% | 4.81% |
-| significant sites, q < 0.2 | 6 | **1** |
-| median -log10 p, pocket | 0.516 | 0.323 |
-| median -log10 p, scaffold | 0.728 | 0.466 |
-| pocket vs scaffold, Mann-Whitney | **p = 0.027** | **p = 0.025** |
+All six contrasts have now been simulated and calibrated. Each row is its own bootstrap:
+between 6,056 and 26,428 simulated sites, drawn under that site's own fitted model B and
+refitted with the same jar, tree and grouping.
 
-Read both rows of that table. **The site counts collapse**: of six sites significant at
-q < 0.2 under chi-square, one survives, and it sits at q = 0.192. The honest statement is
-that no individual site in the primary contrast survives correction once the null is
-calibrated, and any sentence resting on a count of shifted sites has to go. **The
-pocket-scaffold gap does not move**: both medians shrink by about the same factor and the
-comparison between them is unchanged, which is what a uniform miscalibration must do and
-is the reason the load-bearing reading of this test was always the within-run contrast
-rather than the counts.
+| cohort / contrast | λ obs | λ sim | residual | sites q<0.2, chi-square | **calibrated** | pocket vs scaffold, chi-square | **calibrated** |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| full / NCLDV vs Bact | 1.524 | 1.282 | 1.188 | 6 | **1** | p = 0.027 | **p = 0.025** |
+| full / NCLDV vs Phage | 1.420 | 1.326 | 1.070 | 19 | **0** | p = 0.15 | p = 0.17 |
+| full / Phage vs Bact *(control)* | 1.345 | 1.353 | **0.994** | 0 | 0 | p = 0.94 | p = 0.87 |
+| shallow / NCLDV vs Bact | 3.091 | 1.758 | 1.758 | 135 | **0** | p = 0.33 | p = 0.16 |
+| shallow / NCLDV vs Phage | 1.971 | 1.630 | 1.209 | 0 | 0 | p = 0.24 | p = 0.22 |
+| shallow / Phage vs Bact *(control)* | 2.089 | 1.728 | 1.209 | 3 | **0** | p = 0.80 | p = 0.65 |
 
-The calibration does not fix everything. The simulated inflation is 1.282 against 1.524
-observed in this run, leaving a residual of 1.188 that is **model misspecification** — the
+**The per-site counts were almost entirely an artefact of the chi-square null.** Across all
+six contrasts, 163 sites significant at q < 0.2 become **one**, and that one is not in the
+pocket. The worst case is the shallow NCLDV-vs-bacterial contrast, which reported 135
+significant sites and now reports none; it also carries the largest observed inflation
+(λ = 3.09). Any sentence anywhere in the paper resting on a count of tdg09-shifted sites
+has to go, and the supplementary tables that list those sites need the calibrated column
+beside the raw one.
+
+**The pocket-scaffold comparison is what survives.** The primary contrast holds at
+p = 0.025 after calibration, essentially unchanged from 0.027, because both medians shrink
+by about the same factor — which is what a uniform miscalibration must do, and the reason
+the load-bearing reading of this test was always the within-run contrast rather than the
+counts. Both controls stay flat (p = 0.87 and p = 0.65). The distance gradient also
+survives: within the primary contrast, calibrated significance still rises with distance
+from the nucleophile, Spearman ρ = 0.236, p = 3.5e-5.
+
+**The control validates the bootstrap, and the cases that fail it are informative.** For
+phage versus bacterial in the full cohort the residual is **0.994** — the simulation
+reproduces the observed inflation almost exactly, so for that grouping the chi-square
+excess is fully explained by the boundary mechanism and nothing else. Every NCLDV contrast
+has residual inflation left over (1.07 to 1.76). That extra is **ambiguous and should not
+be claimed as signal**: it is equally consistent with genuine widespread divergence and
+with WAG+ssF fitting the more divergent NCLDV sequences worse than it fits the phage and
+bacterial ones. The shallow NCLDV-vs-bacterial cohort, with the largest residual of all
+(1.758) and the least credible raw result (135 sites), argues for the second reading.
+
+The calibration does not fix everything. A residual above 1 is model misspecification — the
 real data are not WAG+ssF — which a parametric bootstrap under the same model cannot
-calibrate away. The calibrated p-values are therefore still slightly anti-conservative, by
-a factor now measured rather than assumed. Two estimates are reported per site, a
-Bartlett-type scaling defined at every dof and the plain empirical tail where a dof stratum
-has at least 100 simulated sites, and the strata too sparse for their own lambda borrow it
-by interpolation with every borrowed value labelled — about a tenth of observed sites sit
-at degrees of freedom the simulation barely reaches.
+calibrate away, so the calibrated p-values remain slightly anti-conservative, by a factor
+now measured rather than assumed. Two estimates are reported per site: a Bartlett-type
+scaling defined at every dof, and the plain empirical tail where a dof stratum has at least
+100 simulated sites. Strata too sparse for their own lambda borrow it by interpolation,
+with every borrowed value labelled — about a tenth of observed sites sit at degrees of
+freedom the simulation barely reaches.
 
 **5. Model C does not converge at a third to two thirds of sites in the full cohorts.**
 This probably makes the test conservative — an optimiser that stops early understates
