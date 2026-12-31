@@ -1,0 +1,7 @@
+block	set_id	run_id	contrast	K_1start	p_1start	LRT_1start	logL_1start	w3_test_1start	K_sp10	p_sp10	LRT_sp10	logL_sp10	w3_test_sp10	delta_logL	delta_K	selected_source	same_direction	verdict_changed
+tip-only	PF00144_NCLDV_tiponly	NCLDVvsBact	NCLDV vs Bacterial	1.373997780749145	1.386014463844454e-05	18.88828189423657	-81482.67673241475	5.911665504555883								relax.json (sp10 not finished)		
+tip-only	PF00144_NCLDV_tiponly	NCLDVvsPhage	NCLDV vs Phage	1.389161885046374	0.0001669129077989107	14.17111935070716	-81531.5182561918	3.899950171164227								relax.json (sp10 not finished)		
+tip-only	PF00144_NCLDV_tiponly	PhageVsBact	Phage vs Bacterial (control)	0.8740495286661732	0.3556016448563064	0.8533667402225547	-81460.59010351804	2.818875185187985								relax.json (sp10 not finished)		
+maximal-clade	PF00144_NCLDV	NCLDVvsBact	NCLDV vs Bacterial	1.353111852653406	8.405054373605836e-07	24.26271155610448	-81500.90468355162	5.840376618318211								relax.json (sp10 not finished)		
+maximal-clade	PF00144_NCLDV	NCLDVvsPhage	NCLDV vs Phage	1.327621088886908	0.02385477681466341	5.105160143517423	-81543.13928482852	4.758128143110437								relax.json (sp10 not finished)		
+shallow	PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV vs Phage	1.0	1.0	-0.07491391404619208	-26567.39953645675	1.0								relax.json (sp10 not finished)		

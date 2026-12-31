@@ -1,0 +1,6 @@
+PF00144_NCLDV_tiponly	NCLDVvsBact	NCLDV	Bacterial
+PF00144_NCLDV_tiponly	NCLDVvsPhage	NCLDV	Phage
+PF00144_NCLDV_tiponly	PhageVsBact	Phage	Bacterial
+PF00144_NCLDV	NCLDVvsBact	NCLDV	Bacterial
+PF00144_NCLDV	NCLDVvsPhage	NCLDV	Phage
+PF00144_NCLDV_shallow	NCLDVvsPhage	NCLDV	Phage
