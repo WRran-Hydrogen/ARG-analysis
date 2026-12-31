@@ -1,0 +1,95 @@
+Pocket-definition sensitivity, PF00144 giant-virus cohort (2026 revision)
+reference structure 1bls_P99, catalytic serine at HMM column 54
+C-alpha check against the stored distances: worst |delta| = 0.0000 A
+
+definition   n_pocket   motif core inside
+CA6                 7             5 of 10
+CA8                12             7 of 10
+CA9                16             8 of 10
+CA10               21             8 of 10
+CA11               31            10 of 10
+CA12               36            10 of 10
+CA14               59            10 of 10
+OG10               34            10 of 10
+HH10               51            10 of 10
+CA10+motif         23            10 of 10
+motif              10            10 of 10
+
+
+tdg09 full NcvBa: median -log10 p, pocket vs scaffold
+  CA6          n=  5    0.278 vs   0.707  p=0.04247 
+  CA8          n= 10    0.244 vs   0.714  p=0.003186 
+  CA9          n= 14    0.236 vs   0.730  p=0.0003381 
+  CA10         n= 19    0.278 vs   0.721  p=0.00573 
+  CA11         n= 28    0.532 vs   0.712  p=0.03756 
+  CA12         n= 33    0.454 vs   0.721  p=0.01408 
+  CA14         n= 56    0.516 vs   0.743  p=0.001721 
+  OG10         n= 31    0.516 vs   0.728  p=0.02679 
+  HH10         n= 48    0.532 vs   0.732  p=0.009048 
+  CA10+motif   n= 20    0.270 vs   0.727  p=0.002688 
+  motif        n=  7    0.200 vs   0.713  p=0.001177 
+
+tdg09 full NcvPh: median -log10 p, pocket vs scaffold
+  CA6          n=  5    0.884 vs   0.655  p=0.9027 
+  CA8          n= 10    0.554 vs   0.656  p=0.6086 
+  CA9          n= 14    0.784 vs   0.653  p=0.7394 
+  CA10         n= 19    0.750 vs   0.651  p=0.71 
+  CA11         n= 28    0.717 vs   0.650  p=0.5892 
+  CA12         n= 33    0.692 vs   0.647  p=0.7403 
+  CA14         n= 56    0.682 vs   0.645  p=0.6404 
+  OG10         n= 31    0.850 vs   0.640  p=0.1505 
+  HH10         n= 48    0.688 vs   0.642  p=0.8301 
+  CA10+motif   n= 20    0.800 vs   0.650  p=0.4493 
+  motif        n=  7    0.684 vs   0.655  p=0.8761 
+
+tdg09 full PhvBa: median -log10 p, pocket vs scaffold
+  CA6          n=  4    0.611 vs   0.509  p=0.9574 
+  CA8          n=  9    0.302 vs   0.512  p=0.388 
+  CA9          n= 13    0.482 vs   0.512  p=0.5805 
+  CA10         n= 18    0.498 vs   0.510  p=0.5114 
+  CA11         n= 27    0.482 vs   0.512  p=0.4475 
+  CA12         n= 32    0.498 vs   0.510  p=0.4613 
+  CA14         n= 55    0.435 vs   0.530  p=0.07216 
+  OG10         n= 30    0.559 vs   0.507  p=0.9352 
+  HH10         n= 47    0.477 vs   0.519  p=0.3923 
+  CA10+motif   n= 19    0.514 vs   0.510  p=0.8125 
+  motif        n=  6    0.212 vs   0.513  p=0.301 
+
+tdg09 shallow NcvBa: median -log10 p, pocket vs scaffold
+  CA6          n=  3    0.873 vs   1.013  p=0.6482 
+  CA8          n=  7    1.592 vs   0.995  p=0.2209 
+  CA9          n= 10    1.384 vs   1.002  p=0.3856 
+  CA10         n= 14    1.410 vs   0.994  p=0.1791 
+  CA11         n= 23    1.361 vs   0.993  p=0.2712 
+  CA12         n= 28    1.132 vs   1.002  p=0.4392 
+  CA14         n= 47    1.088 vs   1.009  p=0.3819 
+  OG10         n= 27    1.176 vs   0.995  p=0.3302 
+  HH10         n= 41    1.272 vs   0.991  p=0.1062 
+  CA10+motif   n= 15    1.364 vs   0.995  p=0.3898 
+  motif        n=  3    0.873 vs   1.013  p=0.6592 
+
+tdg09 shallow NcvPh: median -log10 p, pocket vs scaffold
+  CA6          n=  4    1.429 vs   0.685  p=0.04248 
+  CA8          n=  8    0.869 vs   0.685  p=0.318 
+  CA9          n= 11    0.792 vs   0.696  p=0.9681 
+  CA10         n= 15    0.821 vs   0.687  p=0.6228 
+  CA11         n= 24    0.903 vs   0.682  p=0.1504 
+  CA12         n= 28    0.861 vs   0.671  p=0.2128 
+  CA14         n= 49    0.832 vs   0.640  p=0.2955 
+  OG10         n= 26    0.865 vs   0.682  p=0.2408 
+  HH10         n= 41    0.821 vs   0.640  p=0.2294 
+  CA10+motif   n= 16    0.869 vs   0.685  p=0.3656 
+  motif        n=  5    1.101 vs   0.687  p=0.194 
+
+tdg09 shallow PhvBa: median -log10 p, pocket vs scaffold
+  CA6          n=  4    0.959 vs   0.724  p=0.5033 
+  CA8          n=  8    0.922 vs   0.724  p=0.1656 
+  CA9          n= 11    0.904 vs   0.724  p=0.1967 
+  CA10         n= 15    0.904 vs   0.722  p=0.1938 
+  CA11         n= 23    0.844 vs   0.722  p=0.3739 
+  CA12         n= 28    0.878 vs   0.717  p=0.1791 
+  CA14         n= 46    0.848 vs   0.717  p=0.4474 
+  OG10         n= 26    0.812 vs   0.724  p=0.7952 
+  HH10         n= 41    0.844 vs   0.719  p=0.5198 
+  CA10+motif   n= 16    0.922 vs   0.721  p=0.1122 
+  motif        n=  4    1.232 vs   0.724  p=0.2796 

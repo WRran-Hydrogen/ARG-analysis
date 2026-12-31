@@ -1,0 +1,635 @@
+method	cohort	contrast	definition	n_pocket	n_scaffold	statistic	median_pocket	median_scaffold	p_value	note
+tdg09	full	NcvBa	CA6	5	298	mannwhitney_neglog10p	0.2783522992097029	0.70747754487107	0.042472308563988224	
+tdg09	full	NcvBa	CA8	10	293	mannwhitney_neglog10p	0.24351110240992585	0.7140281104791788	0.0031858598372795383	
+tdg09	full	NcvBa	CA9	14	289	mannwhitney_neglog10p	0.23567322733882357	0.7298575900559712	0.00033809849829785453	
+tdg09	full	NcvBa	CA10	19	284	mannwhitney_neglog10p	0.2783522992097029	0.720559952061739	0.0057300293116085916	
+tdg09	full	NcvBa	CA11	28	275	mannwhitney_neglog10p	0.5323405399583196	0.712481627525259	0.03755879941284862	
+tdg09	full	NcvBa	CA12	33	270	mannwhitney_neglog10p	0.4542309432591326	0.720559952061739	0.014077777779598401	
+tdg09	full	NcvBa	CA14	56	247	mannwhitney_neglog10p	0.5159805976083088	0.7430543910666321	0.0017213020698551868	
+tdg09	full	NcvBa	OG10	31	272	mannwhitney_neglog10p	0.516472031275233	0.7284746918501351	0.02679415931181588	
+tdg09	full	NcvBa	HH10	48	255	mannwhitney_neglog10p	0.5323405399583196	0.73167424438688	0.009048234902930169	
+tdg09	full	NcvBa	CA10+motif	20	283	mannwhitney_neglog10p	0.2701648711836166	0.7270917936442991	0.0026879511320555636	
+tdg09	full	NcvBa	motif	7	296	mannwhitney_neglog10p	0.2000534101439139	0.7132548690022189	0.0011769499468324608	
+tdg09	full	NcvPh	CA6	5	298	mannwhitney_neglog10p	0.8839039771117595	0.6546173024593201	0.9027156268436743	
+tdg09	full	NcvPh	CA8	10	293	mannwhitney_neglog10p	0.5540850396427626	0.656405997873295	0.6086309861119474	
+tdg09	full	NcvPh	CA9	14	289	mannwhitney_neglog10p	0.7841146242971959	0.6528561232511476	0.7393967775875173	
+tdg09	full	NcvPh	CA10	19	284	mannwhitney_neglog10p	0.7496605634157696	0.6514397444963796	0.7099708880896158	
+tdg09	full	NcvPh	CA11	28	275	mannwhitney_neglog10p	0.7169929174492009	0.6500233657416117	0.5891943809039326	
+tdg09	full	NcvPh	CA12	33	270	mannwhitney_neglog10p	0.6919109683795793	0.6474466458465284	0.7402599206195855	
+tdg09	full	NcvPh	CA14	56	247	mannwhitney_neglog10p	0.682292743013942	0.6448699259514453	0.6404309430945623	
+tdg09	full	NcvPh	OG10	31	272	mannwhitney_neglog10p	0.849806936353911	0.6399245375000717	0.150504867963719	
+tdg09	full	NcvPh	HH10	48	255	mannwhitney_neglog10p	0.6881181199311058	0.6424719055367656	0.8300786892187234	
+tdg09	full	NcvPh	CA10+motif	20	283	mannwhitney_neglog10p	0.7997337498848403	0.6500233657416117	0.4492854643891645	
+tdg09	full	NcvPh	motif	7	296	mannwhitney_neglog10p	0.6843252714826323	0.6546173024593201	0.876121400756971	
+tdg09	full	PhvBa	CA6	4	295	mannwhitney_neglog10p	0.6111720819323079	0.5091405396569224	0.9574432276504053	
+tdg09	full	PhvBa	CA8	9	290	mannwhitney_neglog10p	0.3024070650499084	0.5116887849705053	0.3880199701319932	
+tdg09	full	PhvBa	CA9	13	286	mannwhitney_neglog10p	0.48232591722825097	0.5116887849705053	0.5804812789624512	
+tdg09	full	PhvBa	CA10	18	281	mannwhitney_neglog10p	0.4980069942704879	0.5100889952595492	0.5114122929823308	
+tdg09	full	PhvBa	CA11	27	272	mannwhitney_neglog10p	0.48232591722825097	0.5116887849705053	0.4474626601105436	
+tdg09	full	PhvBa	CA12	32	267	mannwhitney_neglog10p	0.4980069942704879	0.5100889952595492	0.4612781631673827	
+tdg09	full	PhvBa	CA14	55	244	mannwhitney_neglog10p	0.43542842479550126	0.5303131221335378	0.0721617060689031	
+tdg09	full	PhvBa	OG10	30	269	mannwhitney_neglog10p	0.558834999801177	0.5067940634175522	0.9352338040377223	
+tdg09	full	PhvBa	HH10	47	252	mannwhitney_neglog10p	0.47674077165086404	0.5187549962361901	0.3922956956018584	
+tdg09	full	PhvBa	CA10+motif	19	280	mannwhitney_neglog10p	0.5136880713127248	0.5096147674582359	0.8125119732177947	
+tdg09	full	PhvBa	motif	6	293	mannwhitney_neglog10p	0.21215684459034406	0.5132885746814614	0.3009754705447153	
+tdg09	shallow	NcvBa	CA6	3	261	mannwhitney_neglog10p	0.8731425414492593	1.0132585358512234	0.6481835877707691	
+tdg09	shallow	NcvBa	CA8	7	257	mannwhitney_neglog10p	1.592273855885025	0.9952873436229733	0.22088781753916553	
+tdg09	shallow	NcvBa	CA9	10	254	mannwhitney_neglog10p	1.384159762831854	1.0019305724489531	0.38556610486950016	
+tdg09	shallow	NcvBa	CA10	14	250	mannwhitney_neglog10p	1.4102870462921462	0.9943585989154665	0.17912346976845128	
+tdg09	shallow	NcvBa	CA11	23	241	mannwhitney_neglog10p	1.3613358003585172	0.9934298542079597	0.27115184754784605	
+tdg09	shallow	NcvBa	CA12	28	236	mannwhitney_neglog10p	1.132153378311041	1.0019305724489531	0.439195016915519	
+tdg09	shallow	NcvBa	CA14	47	217	mannwhitney_neglog10p	1.0882610868433986	1.008573801274933	0.3818709631650722	
+tdg09	shallow	NcvBa	OG10	27	237	mannwhitney_neglog10p	1.1760456697786832	0.9952873436229733	0.3302415767822653	
+tdg09	shallow	NcvBa	HH10	41	223	mannwhitney_neglog10p	1.2716488630798288	0.990610073315629	0.10615976018788346	
+tdg09	shallow	NcvBa	CA10+motif	15	249	mannwhitney_neglog10p	1.3637693300338243	0.9952873436229733	0.38976616760310634	
+tdg09	shallow	NcvBa	motif	3	261	mannwhitney_neglog10p	0.8731425414492593	1.0132585358512234	0.6591569174651382	
+tdg09	shallow	NcvPh	CA6	4	275	mannwhitney_neglog10p	1.4290745838339092	0.6853549889765408	0.042484407823638076	
+tdg09	shallow	NcvPh	CA8	8	271	mannwhitney_neglog10p	0.8688931778059445	0.6853549889765408	0.3180173180192484	
+tdg09	shallow	NcvPh	CA9	11	268	mannwhitney_neglog10p	0.7916451206897016	0.6958147405240033	0.9680654186195582	
+tdg09	shallow	NcvPh	CA10	15	264	mannwhitney_neglog10p	0.8210543002529889	0.6869990511129818	0.6228473799710332	
+tdg09	shallow	NcvPh	CA11	24	255	mannwhitney_neglog10p	0.9026790617510515	0.6815471983838823	0.15036213550983887	
+tdg09	shallow	NcvPh	CA12	28	251	mannwhitney_neglog10p	0.8605100306194629	0.671389302703176	0.2128287968778655	
+tdg09	shallow	NcvPh	CA14	49	230	mannwhitney_neglog10p	0.832393993095723	0.6399103357713826	0.29546352117896246	
+tdg09	shallow	NcvPh	OG10	26	253	mannwhitney_neglog10p	0.8652962378229998	0.6815471983838823	0.24084760523984294	
+tdg09	shallow	NcvPh	HH10	41	238	mannwhitney_neglog10p	0.8210543002529889	0.6399103357713826	0.22940625557254113	
+tdg09	shallow	NcvPh	CA10+motif	16	263	mannwhitney_neglog10p	0.8688931778059445	0.6853549889765408	0.36559981823060417	
+tdg09	shallow	NcvPh	motif	5	274	mannwhitney_neglog10p	1.1014473384544148	0.6869990511129818	0.19403810439947988	
+tdg09	shallow	PhvBa	CA6	4	264	mannwhitney_neglog10p	0.9586291533215299	0.7240147147865091	0.5033222724700842	
+tdg09	shallow	PhvBa	CA8	8	260	mannwhitney_neglog10p	0.9218696366948156	0.7237291784674078	0.16559576516094565	
+tdg09	shallow	PhvBa	CA9	11	257	mannwhitney_neglog10p	0.9043184710587981	0.723715631260505	0.19669471235760727	
+tdg09	shallow	PhvBa	CA10	15	253	mannwhitney_neglog10p	0.9043184710587981	0.7224000393083482	0.19380162151666191	
+tdg09	shallow	PhvBa	CA11	23	245	mannwhitney_neglog10p	0.8442004285497791	0.7224000393083482	0.37394494360279273	
+tdg09	shallow	PhvBa	CA12	28	240	mannwhitney_neglog10p	0.8776338479469188	0.7167096545926961	0.17906359196066823	
+tdg09	shallow	PhvBa	CA14	46	222	mannwhitney_neglog10p	0.8475748266924092	0.7167096545926961	0.447411579857414	
+tdg09	shallow	PhvBa	OG10	26	242	mannwhitney_neglog10p	0.8124473501686642	0.7237291784674078	0.795163088740262	
+tdg09	shallow	PhvBa	HH10	41	227	mannwhitney_neglog10p	0.8442004285497791	0.7192242051679042	0.51979551485391	
+tdg09	shallow	PhvBa	CA10+motif	16	252	mannwhitney_neglog10p	0.9218063665069831	0.7208121222381262	0.11222259981936604	
+tdg09	shallow	PhvBa	motif	4	264	mannwhitney_neglog10p	1.2320409052215413	0.7240147147865091	0.27964211231472885	
+gu_type_I	occ0.6	NCLDVvsBact	CA6	5	210	mannwhitney_posterior	0.05604165292514818	0.13606141432996882	0.2736281124410841	
+gu_type_I	occ0.6	NCLDVvsBact	CA6	5	210	pocket_hits_posterior_ge_0.67	0.0	0.11627906976744186	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA8	7	208	mannwhitney_posterior	0.12885857254734	0.13612512630065038	0.29508436226971235	
+gu_type_I	occ0.6	NCLDVvsBact	CA8	7	208	pocket_hits_posterior_ge_0.67	0.0	0.16279069767441862	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA9	12	203	mannwhitney_posterior	0.13685982059763852	0.13601028747325627	0.8279806474738942	
+gu_type_I	occ0.6	NCLDVvsBact	CA9	12	203	pocket_hits_posterior_ge_0.67	0.0	0.27906976744186046	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA10	14	201	mannwhitney_posterior	0.1415771662933829	0.13534435715523516	0.9875920537107808	
+gu_type_I	occ0.6	NCLDVvsBact	CA10	14	201	pocket_hits_posterior_ge_0.67	0.0	0.32558139534883723	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA11	23	192	mannwhitney_posterior	0.14416068487482764	0.13387184150742362	0.710892447305316	
+gu_type_I	occ0.6	NCLDVvsBact	CA11	23	192	pocket_hits_posterior_ge_0.67	0.0	0.5348837209302325	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA12	24	191	mannwhitney_posterior	0.1450078583950035	0.1323993258596121	0.5715833582847746	
+gu_type_I	occ0.6	NCLDVvsBact	CA12	24	191	pocket_hits_posterior_ge_0.67	0.0	0.5581395348837209	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA14	45	170	mannwhitney_posterior	0.14416068487482764	0.1322811916773773	0.5142961771496093	
+gu_type_I	occ0.6	NCLDVvsBact	CA14	45	170	pocket_hits_posterior_ge_0.67	2.0	1.0465116279069768	0.2810677208349967	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	OG10	23	192	mannwhitney_posterior	0.14416068487482764	0.13387184150742362	0.6613499713405976	
+gu_type_I	occ0.6	NCLDVvsBact	OG10	23	192	pocket_hits_posterior_ge_0.67	2.0	0.5348837209302325	0.08978816805445551	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	HH10	37	178	mannwhitney_posterior	0.14462053081598045	0.13212617930085493	0.16995704967929437	
+gu_type_I	occ0.6	NCLDVvsBact	HH10	37	178	pocket_hits_posterior_ge_0.67	3.0	0.8604651162790697	0.03684280210580861	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	CA10+motif	18	197	mannwhitney_posterior	0.13685982059763852	0.13601028747325627	0.750000868271938	
+gu_type_I	occ0.6	NCLDVvsBact	CA10+motif	18	197	pocket_hits_posterior_ge_0.67	0.0	0.4186046511627907	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsBact	motif	10	205	mannwhitney_posterior	0.1328559780835603	0.13611254118668137	0.42725528599456164	
+gu_type_I	occ0.6	NCLDVvsBact	motif	10	205	pocket_hits_posterior_ge_0.67	0.0	0.23255813953488372	1.0	n_high=5
+gu_type_I	occ0.6	NCLDVvsPhage	CA6	5	210	mannwhitney_posterior	0.03801657747024627	0.03562413102430796	0.3137221259382069	
+gu_type_I	occ0.6	NCLDVvsPhage	CA8	7	208	mannwhitney_posterior	0.03801657747024627	0.03562413102430796	0.7040259303060048	
+gu_type_I	occ0.6	NCLDVvsPhage	CA9	12	203	mannwhitney_posterior	0.035350627075935045	0.03572221929913405	0.5331440364489994	
+gu_type_I	occ0.6	NCLDVvsPhage	CA10	14	201	mannwhitney_posterior	0.03350037730858317	0.035735585972016495	0.40478045754827896	
+gu_type_I	occ0.6	NCLDVvsPhage	CA11	23	192	mannwhitney_posterior	0.035729421448636715	0.03562413102430796	0.7082559511196274	
+gu_type_I	occ0.6	NCLDVvsPhage	CA12	24	191	mannwhitney_posterior	0.035350627075935045	0.03572221929913405	0.6571385878671568	
+gu_type_I	occ0.6	NCLDVvsPhage	CA14	45	170	mannwhitney_posterior	0.03749527916662018	0.0352130959440501	0.3497302317202289	
+gu_type_I	occ0.6	NCLDVvsPhage	OG10	23	192	mannwhitney_posterior	0.03748419524490638	0.03550855089733862	0.780680183605479	
+gu_type_I	occ0.6	NCLDVvsPhage	HH10	37	178	mannwhitney_posterior	0.03749527916662018	0.0352130959440501	0.34893117942891816	
+gu_type_I	occ0.6	NCLDVvsPhage	CA10+motif	18	197	mannwhitney_posterior	0.035350627075935045	0.03572221929913405	0.6362111678794293	
+gu_type_I	occ0.6	NCLDVvsPhage	motif	10	205	mannwhitney_posterior	0.03826674741438986	0.03549105904519537	0.8964515230865577	
+gu_type_I	occ0.6	PhageVsBact	CA6	5	210	mannwhitney_posterior	0.0007298735782399756	0.000798019481227167	0.3612999500325116	
+gu_type_I	occ0.6	PhageVsBact	CA8	7	208	mannwhitney_posterior	0.0007298735782399756	0.000798019481227167	0.20985502781612153	
+gu_type_I	occ0.6	PhageVsBact	CA9	12	203	mannwhitney_posterior	0.0008039632628548809	0.0007922191512784512	0.425142669840754	
+gu_type_I	occ0.6	PhageVsBact	CA10	14	201	mannwhitney_posterior	0.0008039632628548809	0.0007922191512784512	0.47712672875919493	
+gu_type_I	occ0.6	PhageVsBact	CA11	23	192	mannwhitney_posterior	0.000804694536388696	0.0007897329030322634	0.5910167944638972	
+gu_type_I	occ0.6	PhageVsBact	CA12	24	191	mannwhitney_posterior	0.0008139115652471495	0.0007872466547860754	0.8142157114604747	
+gu_type_I	occ0.6	PhageVsBact	CA14	45	170	mannwhitney_posterior	0.0008158278525828058	0.0007864598349004985	0.8408796818678416	
+gu_type_I	occ0.6	PhageVsBact	OG10	23	192	mannwhitney_posterior	0.0008428419805361864	0.0007828768930887343	0.8121558649193609	
+gu_type_I	occ0.6	PhageVsBact	HH10	37	178	mannwhitney_posterior	0.0008903530385127792	0.0007738698571464619	0.4848569310685893	
+gu_type_I	occ0.6	PhageVsBact	CA10+motif	18	197	mannwhitney_posterior	0.0008139115652471495	0.0007872466547860754	0.861738247761567	
+gu_type_I	occ0.6	PhageVsBact	motif	10	205	mannwhitney_posterior	0.0010072153141563883	0.0007922191512784512	0.6099290707552655	
+gu_type_I	occ0.7	NCLDVvsBact	CA6	10	234	mannwhitney_posterior	0.0773145979726737	0.13159588501122654	0.015804900537664333	
+gu_type_I	occ0.7	NCLDVvsBact	CA6	10	234	pocket_hits_posterior_ge_0.67	0.0	0.2459016393442623	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA6	10	234	pocket_hits_posterior_ge_0.9	0.0	0.08196721311475409	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA8	14	230	mannwhitney_posterior	0.10915178057574546	0.13146286077839198	0.11110974548192742	
+gu_type_I	occ0.7	NCLDVvsBact	CA8	14	230	pocket_hits_posterior_ge_0.67	0.0	0.3442622950819672	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA8	14	230	pocket_hits_posterior_ge_0.9	0.0	0.11475409836065574	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA9	19	225	mannwhitney_posterior	0.12885857254734	0.13126029191569302	0.3363965630730552	
+gu_type_I	occ0.7	NCLDVvsBact	CA9	19	225	pocket_hits_posterior_ge_0.67	0.0	0.4672131147540984	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA9	19	225	pocket_hits_posterior_ge_0.9	0.0	0.1557377049180328	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA10	23	221	mannwhitney_posterior	0.13899364771193817	0.13113824157006126	0.8693187988510707	
+gu_type_I	occ0.7	NCLDVvsBact	CA10	23	221	pocket_hits_posterior_ge_0.67	0.0	0.5655737704918032	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA10	23	221	pocket_hits_posterior_ge_0.9	0.0	0.1885245901639344	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA11	34	210	mannwhitney_posterior	0.13685982059763852	0.12989255887202053	0.9613538949978837	
+gu_type_I	occ0.7	NCLDVvsBact	CA11	34	210	pocket_hits_posterior_ge_0.67	0.0	0.8360655737704918	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA11	34	210	pocket_hits_posterior_ge_0.9	0.0	0.2786885245901639	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA12	36	208	mannwhitney_posterior	0.13685982059763852	0.12989255887202053	0.9663391434512083	
+gu_type_I	occ0.7	NCLDVvsBact	CA12	36	208	pocket_hits_posterior_ge_0.67	0.0	0.8852459016393442	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA12	36	208	pocket_hits_posterior_ge_0.9	0.0	0.29508196721311475	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA14	59	185	mannwhitney_posterior	0.13438707167769193	0.1312439213184099	0.9316303019978894	
+gu_type_I	occ0.7	NCLDVvsBact	CA14	59	185	pocket_hits_posterior_ge_0.67	2.0	1.4508196721311475	0.4475484328629138	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA14	59	185	pocket_hits_posterior_ge_0.9	1.0	0.48360655737704916	0.42589219456250427	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	OG10	32	212	mannwhitney_posterior	0.13003883331678587	0.13129757382906154	0.5463524997212175	
+gu_type_I	occ0.7	NCLDVvsBact	OG10	32	212	pocket_hits_posterior_ge_0.67	1.0	0.7868852459016393	0.5738328930341312	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	OG10	32	212	pocket_hits_posterior_ge_0.9	0.0	0.26229508196721313	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	HH10	50	194	mannwhitney_posterior	0.136102342436747	0.12802836667665501	0.5858032844302052	
+gu_type_I	occ0.7	NCLDVvsBact	HH10	50	194	pocket_hits_posterior_ge_0.67	2.0	1.2295081967213115	0.35684086297265427	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	HH10	50	194	pocket_hits_posterior_ge_0.9	1.0	0.4098360655737705	0.3685151453821764	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	CA10+motif	27	217	mannwhitney_posterior	0.13113824157006126	0.13126029191569302	0.41984645212469496	
+gu_type_I	occ0.7	NCLDVvsBact	CA10+motif	27	217	pocket_hits_posterior_ge_0.67	0.0	0.6639344262295082	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	CA10+motif	27	217	pocket_hits_posterior_ge_0.9	0.0	0.22131147540983606	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsBact	motif	14	230	mannwhitney_posterior	0.10372733776122817	0.13166635107840574	0.026472826027479728	
+gu_type_I	occ0.7	NCLDVvsBact	motif	14	230	pocket_hits_posterior_ge_0.67	0.0	0.3442622950819672	1.0	n_high=6
+gu_type_I	occ0.7	NCLDVvsBact	motif	14	230	pocket_hits_posterior_ge_0.9	0.0	0.11475409836065574	1.0	n_high=2
+gu_type_I	occ0.7	NCLDVvsPhage	CA6	10	234	mannwhitney_posterior	0.009327588405112195	0.030411825953436916	0.04682474313162199	
+gu_type_I	occ0.7	NCLDVvsPhage	CA8	14	230	mannwhitney_posterior	0.009327588405112195	0.030411825953436916	0.07004530480940267	
+gu_type_I	occ0.7	NCLDVvsPhage	CA9	19	225	mannwhitney_posterior	0.010663611287626155	0.03025445372039552	0.0640950216219423	
+gu_type_I	occ0.7	NCLDVvsPhage	CA10	23	221	mannwhitney_posterior	0.010663611287626155	0.02994956706003928	0.12288323206866547	
+gu_type_I	occ0.7	NCLDVvsPhage	CA11	34	210	mannwhitney_posterior	0.011985773480954247	0.030789287802207257	0.09394529652147239	
+gu_type_I	occ0.7	NCLDVvsPhage	CA12	36	208	mannwhitney_posterior	0.011985773480954247	0.030789287802207257	0.061720604992842966	
+gu_type_I	occ0.7	NCLDVvsPhage	CA14	59	185	mannwhitney_posterior	0.01984602923274275	0.031009377417936208	0.47726702971311163	
+gu_type_I	occ0.7	NCLDVvsPhage	OG10	32	212	mannwhitney_posterior	0.011985773480954247	0.030411825953436916	0.18483013011616467	
+gu_type_I	occ0.7	NCLDVvsPhage	HH10	50	194	mannwhitney_posterior	0.026558520727926915	0.0301020103902174	0.43092520270919055	
+gu_type_I	occ0.7	NCLDVvsPhage	CA10+motif	27	217	mannwhitney_posterior	0.010663611287626155	0.03025445372039552	0.10792784849933787	
+gu_type_I	occ0.7	NCLDVvsPhage	motif	14	230	mannwhitney_posterior	0.01021334578602386	0.030411825953436916	0.18161470561990167	
+gu_type_I	occ0.7	PhageVsBact	CA6	10	234	mannwhitney_posterior	0.001437664421595361	0.001019166216612414	0.8998772540045971	
+gu_type_I	occ0.7	PhageVsBact	CA8	14	230	mannwhitney_posterior	0.001437664421595361	0.001019166216612414	0.6764449539935733	
+gu_type_I	occ0.7	PhageVsBact	CA9	19	225	mannwhitney_posterior	0.0012199557987883102	0.0010277631502509901	0.6271574780677842	
+gu_type_I	occ0.7	PhageVsBact	CA10	23	221	mannwhitney_posterior	0.0012199557987883102	0.0010277631502509901	0.43863349533752183	
+gu_type_I	occ0.7	PhageVsBact	CA11	34	210	mannwhitney_posterior	0.001437664421595361	0.001019166216612414	0.32279230571135464	
+gu_type_I	occ0.7	PhageVsBact	CA12	36	208	mannwhitney_posterior	0.0016553730444024118	0.0010013804700747782	0.23182549351689108	
+gu_type_I	occ0.7	PhageVsBact	CA14	59	185	mannwhitney_posterior	0.0016553730444024118	0.0009182685805093502	0.12986601465954786	
+gu_type_I	occ0.7	PhageVsBact	OG10	32	212	mannwhitney_posterior	0.0014847301287176356	0.0010013804700747782	0.26022563045119573	
+gu_type_I	occ0.7	PhageVsBact	HH10	50	194	mannwhitney_posterior	0.001528217516014744	0.000910462049738352	0.10985898464543642	
+gu_type_I	occ0.7	PhageVsBact	CA10+motif	27	217	mannwhitney_posterior	0.0016553730444024118	0.001010569282973838	0.3040085565984687	
+gu_type_I	occ0.7	PhageVsBact	motif	14	230	mannwhitney_posterior	0.0017022607999869284	0.0010013804700747782	0.3442539260456332	
+gu_type_I	occ0.8	NCLDVvsBact	CA6	10	308	mannwhitney_posterior	0.07460949609176164	0.169880601911637	0.06679799795711289	
+gu_type_I	occ0.8	NCLDVvsBact	CA6	10	308	pocket_hits_posterior_ge_0.67	0.0	0.06289308176100629	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA8	16	302	mannwhitney_posterior	0.11114382834470514	0.169880601911637	0.2082534306786853	
+gu_type_I	occ0.8	NCLDVvsBact	CA8	16	302	pocket_hits_posterior_ge_0.67	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA9	22	296	mannwhitney_posterior	0.11114382834470514	0.1692839146827101	0.35478706796887094	
+gu_type_I	occ0.8	NCLDVvsBact	CA9	22	296	pocket_hits_posterior_ge_0.67	0.0	0.13836477987421383	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA10	28	290	mannwhitney_posterior	0.11114382834470514	0.16874737970805553	0.5757371453834093	
+gu_type_I	occ0.8	NCLDVvsBact	CA10	28	290	pocket_hits_posterior_ge_0.67	0.0	0.1761006289308176	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA11	41	277	mannwhitney_posterior	0.11114382834470514	0.16890890416357482	0.6283035434159538	
+gu_type_I	occ0.8	NCLDVvsBact	CA11	41	277	pocket_hits_posterior_ge_0.67	0.0	0.2578616352201258	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA12	45	273	mannwhitney_posterior	0.11114382834470514	0.16890890416357482	0.5518672924199437	
+gu_type_I	occ0.8	NCLDVvsBact	CA12	45	273	pocket_hits_posterior_ge_0.67	0.0	0.2830188679245283	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA14	74	244	mannwhitney_posterior	0.1510925348660691	0.17095510328314056	0.6786852835323111	
+gu_type_I	occ0.8	NCLDVvsBact	CA14	74	244	pocket_hits_posterior_ge_0.67	1.0	0.46540880503144655	0.4118207249568478	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	OG10	38	280	mannwhitney_posterior	0.11114382834470514	0.169880601911637	0.4231253613079251	
+gu_type_I	occ0.8	NCLDVvsBact	OG10	38	280	pocket_hits_posterior_ge_0.67	0.0	0.2389937106918239	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	HH10	60	258	mannwhitney_posterior	0.12701805379539388	0.17117677999293218	0.37928673906802135	
+gu_type_I	occ0.8	NCLDVvsBact	HH10	60	258	pocket_hits_posterior_ge_0.67	0.0	0.37735849056603776	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	CA10+motif	32	286	mannwhitney_posterior	0.11114382834470514	0.1692839146827101	0.34219272245423726	
+gu_type_I	occ0.8	NCLDVvsBact	CA10+motif	32	286	pocket_hits_posterior_ge_0.67	0.0	0.20125786163522014	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsBact	motif	16	302	mannwhitney_posterior	0.11114382834470514	0.169880601911637	0.1711256942784709	
+gu_type_I	occ0.8	NCLDVvsBact	motif	16	302	pocket_hits_posterior_ge_0.67	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA6	10	308	mannwhitney_posterior	0.00013226745019198833	0.0	0.5897839007451335	
+gu_type_I	occ0.8	NCLDVvsPhage	CA6	10	308	pocket_hits_posterior_ge_0.67	0.0	0.06289308176100629	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA6	10	308	pocket_hits_posterior_ge_0.9	0.0	0.06289308176100629	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA8	16	302	mannwhitney_posterior	0.0	0.0	0.6787691489101852	
+gu_type_I	occ0.8	NCLDVvsPhage	CA8	16	302	pocket_hits_posterior_ge_0.67	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA8	16	302	pocket_hits_posterior_ge_0.9	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA9	22	296	mannwhitney_posterior	0.0	0.0	0.7874180576843627	
+gu_type_I	occ0.8	NCLDVvsPhage	CA9	22	296	pocket_hits_posterior_ge_0.67	0.0	0.13836477987421383	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA9	22	296	pocket_hits_posterior_ge_0.9	0.0	0.13836477987421383	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA10	28	290	mannwhitney_posterior	0.0	0.0	0.7608375246290702	
+gu_type_I	occ0.8	NCLDVvsPhage	CA10	28	290	pocket_hits_posterior_ge_0.67	0.0	0.1761006289308176	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA10	28	290	pocket_hits_posterior_ge_0.9	0.0	0.1761006289308176	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA11	41	277	mannwhitney_posterior	0.0	0.0	0.5621693422257575	
+gu_type_I	occ0.8	NCLDVvsPhage	CA11	41	277	pocket_hits_posterior_ge_0.67	0.0	0.2578616352201258	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA11	41	277	pocket_hits_posterior_ge_0.9	0.0	0.2578616352201258	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA12	45	273	mannwhitney_posterior	0.0	0.0	0.7411808921005227	
+gu_type_I	occ0.8	NCLDVvsPhage	CA12	45	273	pocket_hits_posterior_ge_0.67	0.0	0.2830188679245283	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA12	45	273	pocket_hits_posterior_ge_0.9	0.0	0.2830188679245283	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA14	74	244	mannwhitney_posterior	0.0	0.0	0.40464829696863513	
+gu_type_I	occ0.8	NCLDVvsPhage	CA14	74	244	pocket_hits_posterior_ge_0.67	1.0	0.46540880503144655	0.4118207249568478	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA14	74	244	pocket_hits_posterior_ge_0.9	1.0	0.46540880503144655	0.4118207249568478	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	OG10	38	280	mannwhitney_posterior	0.0	0.0	0.31949701528643903	
+gu_type_I	occ0.8	NCLDVvsPhage	OG10	38	280	pocket_hits_posterior_ge_0.67	1.0	0.2389937106918239	0.22504612820665434	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	OG10	38	280	pocket_hits_posterior_ge_0.9	1.0	0.2389937106918239	0.22504612820665434	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	HH10	60	258	mannwhitney_posterior	0.0	0.0	0.2931496434509655	
+gu_type_I	occ0.8	NCLDVvsPhage	HH10	60	258	pocket_hits_posterior_ge_0.67	1.0	0.37735849056603776	0.3422415332420689	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	HH10	60	258	pocket_hits_posterior_ge_0.9	1.0	0.37735849056603776	0.3422415332420689	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA10+motif	32	286	mannwhitney_posterior	0.0	0.0	0.5760276609853873	
+gu_type_I	occ0.8	NCLDVvsPhage	CA10+motif	32	286	pocket_hits_posterior_ge_0.67	0.0	0.20125786163522014	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	CA10+motif	32	286	pocket_hits_posterior_ge_0.9	0.0	0.20125786163522014	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	motif	16	302	mannwhitney_posterior	0.0	0.0	0.5961758640545244	
+gu_type_I	occ0.8	NCLDVvsPhage	motif	16	302	pocket_hits_posterior_ge_0.67	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	NCLDVvsPhage	motif	16	302	pocket_hits_posterior_ge_0.9	0.0	0.10062893081761007	1.0	n_high=2
+gu_type_I	occ0.8	PhageVsBact	CA6	10	308	mannwhitney_posterior	0.0005331670440420649	0.0006407535030670383	0.10984599794171047	
+gu_type_I	occ0.8	PhageVsBact	CA8	16	302	mannwhitney_posterior	0.0005406764975321888	0.0006443849138375324	0.07436766169098402	
+gu_type_I	occ0.8	PhageVsBact	CA9	22	296	mannwhitney_posterior	0.0005406764975321888	0.0006474301073641861	0.04311988044840685	
+gu_type_I	occ0.8	PhageVsBact	CA10	28	290	mannwhitney_posterior	0.0005718871697437051	0.0006488749735556838	0.1188978902505619	
+gu_type_I	occ0.8	PhageVsBact	CA11	41	277	mannwhitney_posterior	0.0005497208670162957	0.0006548309816626361	0.09157756867552189	
+gu_type_I	occ0.8	PhageVsBact	CA12	45	273	mannwhitney_posterior	0.0005446287364836367	0.000655357832643995	0.048893820890560644	
+gu_type_I	occ0.8	PhageVsBact	CA14	74	244	mannwhitney_posterior	0.00055324344044606	0.0006629348722495244	0.0435273064822718	
+gu_type_I	occ0.8	PhageVsBact	OG10	38	280	mannwhitney_posterior	0.0005522878122815997	0.0006550944071533156	0.03290679492393711	
+gu_type_I	occ0.8	PhageVsBact	HH10	60	258	mannwhitney_posterior	0.0005432119101510184	0.0006686447710906236	0.011053750230146436	
+gu_type_I	occ0.8	PhageVsBact	CA10+motif	32	286	mannwhitney_posterior	0.0005718871697437051	0.0006500392064873992	0.1253425551444484	
+gu_type_I	occ0.8	PhageVsBact	motif	16	302	mannwhitney_posterior	0.0005858036188705362	0.0006407535030670383	0.4371140130513125	
+gu_type_I	occ0.9	NCLDVvsBact	CA6	6	189	mannwhitney_posterior	0.12475571869781761	0.12086525158154417	0.5037192783525943	
+gu_type_I	occ0.9	NCLDVvsBact	CA6	6	189	pocket_hits_posterior_ge_0.67	0.0	0.12307692307692308	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA8	10	185	mannwhitney_posterior	0.12663472250520286	0.12018381441802407	0.7582546008704167	
+gu_type_I	occ0.9	NCLDVvsBact	CA8	10	185	pocket_hits_posterior_ge_0.67	0.0	0.20512820512820512	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA9	14	181	mannwhitney_posterior	0.12663472250520286	0.12018381441802407	0.8077629144177711	
+gu_type_I	occ0.9	NCLDVvsBact	CA9	14	181	pocket_hits_posterior_ge_0.67	0.0	0.28717948717948716	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA10	18	177	mannwhitney_posterior	0.12663472250520286	0.12009088852536848	0.7942236062446543	
+gu_type_I	occ0.9	NCLDVvsBact	CA10	18	177	pocket_hits_posterior_ge_0.67	0.0	0.36923076923076925	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA11	25	170	mannwhitney_posterior	0.12435334740027199	0.12052453299978412	0.9682105208116625	
+gu_type_I	occ0.9	NCLDVvsBact	CA11	25	170	pocket_hits_posterior_ge_0.67	0.0	0.5128205128205128	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA12	28	167	mannwhitney_posterior	0.12062464158988578	0.1209725744420283	0.49290103256202866	
+gu_type_I	occ0.9	NCLDVvsBact	CA12	28	167	pocket_hits_posterior_ge_0.67	0.0	0.5743589743589743	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA14	47	148	mannwhitney_posterior	0.1216458983982539	0.12091891301178623	0.8043470472470916	
+gu_type_I	occ0.9	NCLDVvsBact	CA14	47	148	pocket_hits_posterior_ge_0.67	0.0	0.9641025641025641	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	OG10	23	172	mannwhitney_posterior	0.12435334740027199	0.12052453299978412	0.7188756982479256	
+gu_type_I	occ0.9	NCLDVvsBact	OG10	23	172	pocket_hits_posterior_ge_0.67	0.0	0.4717948717948718	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	HH10	37	158	mannwhitney_posterior	0.11826347446216189	0.1213862139409203	0.4269132925177914	
+gu_type_I	occ0.9	NCLDVvsBact	HH10	37	158	pocket_hits_posterior_ge_0.67	0.0	0.7589743589743589	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	CA10+motif	20	175	mannwhitney_posterior	0.12475571869781761	0.12018381441802407	0.9150649429409039	
+gu_type_I	occ0.9	NCLDVvsBact	CA10+motif	20	175	pocket_hits_posterior_ge_0.67	0.0	0.41025641025641024	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsBact	motif	9	186	mannwhitney_posterior	0.12435334740027199	0.12091891301178623	0.42998537960666927	
+gu_type_I	occ0.9	NCLDVvsBact	motif	9	186	pocket_hits_posterior_ge_0.67	0.0	0.18461538461538463	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA6	6	189	mannwhitney_posterior	0.09582416224556116	0.10510919611392557	0.09605703998934652	
+gu_type_I	occ0.9	NCLDVvsPhage	CA6	6	189	pocket_hits_posterior_ge_0.67	0.0	0.12307692307692308	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA6	6	189	pocket_hits_posterior_ge_0.9	0.0	0.09230769230769231	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA8	10	185	mannwhitney_posterior	0.09582416224556116	0.10510919611392557	0.14317107113985844	
+gu_type_I	occ0.9	NCLDVvsPhage	CA8	10	185	pocket_hits_posterior_ge_0.67	0.0	0.20512820512820512	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA8	10	185	pocket_hits_posterior_ge_0.9	0.0	0.15384615384615385	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA9	14	181	mannwhitney_posterior	0.09582416224556116	0.10604893453500083	0.04111610491613231	
+gu_type_I	occ0.9	NCLDVvsPhage	CA9	14	181	pocket_hits_posterior_ge_0.67	0.0	0.28717948717948716	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA9	14	181	pocket_hits_posterior_ge_0.9	0.0	0.2153846153846154	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA10	18	177	mannwhitney_posterior	0.09978833222747345	0.10510919611392557	0.5264430466485087	
+gu_type_I	occ0.9	NCLDVvsPhage	CA10	18	177	pocket_hits_posterior_ge_0.67	0.0	0.36923076923076925	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA10	18	177	pocket_hits_posterior_ge_0.9	0.0	0.27692307692307694	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA11	25	170	mannwhitney_posterior	0.10435007042627972	0.1049181548698265	0.9138593485055191	
+gu_type_I	occ0.9	NCLDVvsPhage	CA11	25	170	pocket_hits_posterior_ge_0.67	0.0	0.5128205128205128	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA11	25	170	pocket_hits_posterior_ge_0.9	0.0	0.38461538461538464	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA12	28	167	mannwhitney_posterior	0.1033027008486326	0.1056553710446568	0.5020747119431099	
+gu_type_I	occ0.9	NCLDVvsPhage	CA12	28	167	pocket_hits_posterior_ge_0.67	0.0	0.5743589743589743	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA12	28	167	pocket_hits_posterior_ge_0.9	0.0	0.4307692307692308	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA14	47	148	mannwhitney_posterior	0.10604893453500083	0.10431338379954835	0.6986349647169445	
+gu_type_I	occ0.9	NCLDVvsPhage	CA14	47	148	pocket_hits_posterior_ge_0.67	2.0	0.9641025641025641	0.24546175007087895	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA14	47	148	pocket_hits_posterior_ge_0.9	1.0	0.7230769230769231	0.564950918959786	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	OG10	23	172	mannwhitney_posterior	0.10336625992264772	0.1049181548698265	0.4727835087638328	
+gu_type_I	occ0.9	NCLDVvsPhage	OG10	23	172	pocket_hits_posterior_ge_0.67	1.0	0.4717948717948718	0.3972110197104855	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	OG10	23	172	pocket_hits_posterior_ge_0.9	1.0	0.35384615384615387	0.31517464961191255	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	HH10	37	158	mannwhitney_posterior	0.10336625992264772	0.1060062997115003	0.6239333469522776	
+gu_type_I	occ0.9	NCLDVvsPhage	HH10	37	158	pocket_hits_posterior_ge_0.67	1.0	0.7589743589743589	0.5721237736588146	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	HH10	37	158	pocket_hits_posterior_ge_0.9	1.0	0.5692307692307692	0.46998557769349936	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	CA10+motif	20	175	mannwhitney_posterior	0.10510426033607677	0.10472711362572744	0.7458325839423634	
+gu_type_I	occ0.9	NCLDVvsPhage	CA10+motif	20	175	pocket_hits_posterior_ge_0.67	0.0	0.41025641025641024	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	CA10+motif	20	175	pocket_hits_posterior_ge_0.9	0.0	0.3076923076923077	1.0	n_high=3
+gu_type_I	occ0.9	NCLDVvsPhage	motif	9	186	mannwhitney_posterior	0.09621040453229918	0.1049181548698265	0.3854835660039043	
+gu_type_I	occ0.9	NCLDVvsPhage	motif	9	186	pocket_hits_posterior_ge_0.67	0.0	0.18461538461538463	1.0	n_high=4
+gu_type_I	occ0.9	NCLDVvsPhage	motif	9	186	pocket_hits_posterior_ge_0.9	0.0	0.13846153846153847	1.0	n_high=3
+gu_type_I	occ0.9	PhageVsBact	CA6	13	423	mannwhitney_posterior	0.0	0.0	0.8151444503079215	
+gu_type_I	occ0.9	PhageVsBact	CA6	13	423	pocket_hits_posterior_ge_0.67	0.0	0.02981651376146789	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA6	13	423	pocket_hits_posterior_ge_0.9	0.0	0.02981651376146789	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA8	21	415	mannwhitney_posterior	0.0	0.0	0.8679470448454129	
+gu_type_I	occ0.9	PhageVsBact	CA8	21	415	pocket_hits_posterior_ge_0.67	0.0	0.0481651376146789	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA8	21	415	pocket_hits_posterior_ge_0.9	0.0	0.0481651376146789	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA9	29	407	mannwhitney_posterior	0.0	0.0	0.9726733915869107	
+gu_type_I	occ0.9	PhageVsBact	CA9	29	407	pocket_hits_posterior_ge_0.67	0.0	0.06651376146788991	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA9	29	407	pocket_hits_posterior_ge_0.9	0.0	0.06651376146788991	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA10	37	399	mannwhitney_posterior	0.0	0.0	0.770209735143375	
+gu_type_I	occ0.9	PhageVsBact	CA10	37	399	pocket_hits_posterior_ge_0.67	0.0	0.08486238532110092	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA10	37	399	pocket_hits_posterior_ge_0.9	0.0	0.08486238532110092	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA11	54	382	mannwhitney_posterior	0.0	0.0	0.8625202192946875	
+gu_type_I	occ0.9	PhageVsBact	CA11	54	382	pocket_hits_posterior_ge_0.67	0.0	0.12385321100917432	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA11	54	382	pocket_hits_posterior_ge_0.9	0.0	0.12385321100917432	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA12	60	376	mannwhitney_posterior	0.0	0.0	0.9119397344153413	
+gu_type_I	occ0.9	PhageVsBact	CA12	60	376	pocket_hits_posterior_ge_0.67	0.0	0.13761467889908258	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA12	60	376	pocket_hits_posterior_ge_0.9	0.0	0.13761467889908258	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA14	99	337	mannwhitney_posterior	0.0	0.0	0.7167755207566449	
+gu_type_I	occ0.9	PhageVsBact	CA14	99	337	pocket_hits_posterior_ge_0.67	0.0	0.22706422018348624	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA14	99	337	pocket_hits_posterior_ge_0.9	0.0	0.22706422018348624	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	OG10	50	386	mannwhitney_posterior	0.0	0.0	0.9968720882348473	
+gu_type_I	occ0.9	PhageVsBact	OG10	50	386	pocket_hits_posterior_ge_0.67	0.0	0.11467889908256881	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	OG10	50	386	pocket_hits_posterior_ge_0.9	0.0	0.11467889908256881	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	HH10	80	356	mannwhitney_posterior	0.0	0.0	0.9828351700279737	
+gu_type_I	occ0.9	PhageVsBact	HH10	80	356	pocket_hits_posterior_ge_0.67	0.0	0.1834862385321101	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	HH10	80	356	pocket_hits_posterior_ge_0.9	0.0	0.1834862385321101	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA10+motif	41	395	mannwhitney_posterior	0.0	0.0	0.7726782892543343	
+gu_type_I	occ0.9	PhageVsBact	CA10+motif	41	395	pocket_hits_posterior_ge_0.67	0.0	0.09403669724770643	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	CA10+motif	41	395	pocket_hits_posterior_ge_0.9	0.0	0.09403669724770643	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	motif	19	417	mannwhitney_posterior	0.0	0.0	0.9707151408123424	
+gu_type_I	occ0.9	PhageVsBact	motif	19	417	pocket_hits_posterior_ge_0.67	0.0	0.04357798165137615	1.0	n_high=1
+gu_type_I	occ0.9	PhageVsBact	motif	19	417	pocket_hits_posterior_ge_0.9	0.0	0.04357798165137615	1.0	n_high=1
+gu_type_II	occ0.6	NCLDVvsBact	CA6	5	186	mannwhitney_posterior	0.0	0.06720616371761005	0.6063021811510356	
+gu_type_II	occ0.6	NCLDVvsBact	CA6	5	186	pocket_hits_posterior_ge_0.67	0.0	0.10471204188481675	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA8	7	184	mannwhitney_posterior	0.0	0.06757741718350499	0.24691035831945773	
+gu_type_II	occ0.6	NCLDVvsBact	CA8	7	184	pocket_hits_posterior_ge_0.67	0.0	0.14659685863874344	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA9	10	181	mannwhitney_posterior	0.0	0.06746353819400579	0.446812314243497	
+gu_type_II	occ0.6	NCLDVvsBact	CA9	10	181	pocket_hits_posterior_ge_0.67	0.0	0.2094240837696335	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA10	12	179	mannwhitney_posterior	0.0	0.06769129617300418	0.20917470540975824	
+gu_type_II	occ0.6	NCLDVvsBact	CA10	12	179	pocket_hits_posterior_ge_0.67	0.0	0.2513089005235602	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA11	21	170	mannwhitney_posterior	0.0	0.06920915874599382	0.05666248418740758	
+gu_type_II	occ0.6	NCLDVvsBact	CA11	21	170	pocket_hits_posterior_ge_0.67	0.0	0.4397905759162304	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA12	22	169	mannwhitney_posterior	0.0	0.06822210320703125	0.14037110622420498	
+gu_type_II	occ0.6	NCLDVvsBact	CA12	22	169	pocket_hits_posterior_ge_0.67	0.0	0.4607329842931937	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA14	40	151	mannwhitney_posterior	0.0	0.07320509494181311	0.11566446469715691	
+gu_type_II	occ0.6	NCLDVvsBact	CA14	40	151	pocket_hits_posterior_ge_0.67	1.0	0.837696335078534	0.6126446411971409	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	OG10	21	170	mannwhitney_posterior	0.0	0.06795669969001772	0.2102892231803699	
+gu_type_II	occ0.6	NCLDVvsBact	OG10	21	170	pocket_hits_posterior_ge_0.67	0.0	0.4397905759162304	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	HH10	33	158	mannwhitney_posterior	0.0	0.06757741718350499	0.6119839626261088	
+gu_type_II	occ0.6	NCLDVvsBact	HH10	33	158	pocket_hits_posterior_ge_0.67	0.0	0.6910994764397905	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	CA10+motif	16	175	mannwhitney_posterior	0.0	0.06822210320703125	0.09565741446511675	
+gu_type_II	occ0.6	NCLDVvsBact	CA10+motif	16	175	pocket_hits_posterior_ge_0.67	0.0	0.33507853403141363	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsBact	motif	9	182	mannwhitney_posterior	0.0	0.06720616371761005	0.5939484610907786	
+gu_type_II	occ0.6	NCLDVvsBact	motif	9	182	pocket_hits_posterior_ge_0.67	0.0	0.18848167539267016	1.0	n_high=4
+gu_type_II	occ0.6	NCLDVvsPhage	CA6	4	105	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA8	6	103	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA9	6	103	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA10	8	101	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA11	14	95	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA12	15	94	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA14	26	83	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	OG10	13	96	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	HH10	20	89	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	CA10+motif	11	98	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	NCLDVvsPhage	motif	6	103	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.6	PhageVsBact	CA6	5	210	mannwhitney_posterior	0.0	0.0	0.5731199741288068	
+gu_type_II	occ0.6	PhageVsBact	CA6	5	210	pocket_hits_posterior_ge_0.67	0.0	0.023255813953488372	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA8	7	208	mannwhitney_posterior	0.0	0.0	0.501019780917061	
+gu_type_II	occ0.6	PhageVsBact	CA8	7	208	pocket_hits_posterior_ge_0.67	0.0	0.03255813953488372	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA9	12	203	mannwhitney_posterior	0.0	0.0	0.1313943975998769	
+gu_type_II	occ0.6	PhageVsBact	CA9	12	203	pocket_hits_posterior_ge_0.67	0.0	0.05581395348837209	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA10	14	201	mannwhitney_posterior	0.0	0.0	0.20629432583727725	
+gu_type_II	occ0.6	PhageVsBact	CA10	14	201	pocket_hits_posterior_ge_0.67	0.0	0.06511627906976744	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA11	23	192	mannwhitney_posterior	0.0	0.0	0.6124502442395046	
+gu_type_II	occ0.6	PhageVsBact	CA11	23	192	pocket_hits_posterior_ge_0.67	0.0	0.10697674418604651	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA12	24	191	mannwhitney_posterior	0.0	0.0	0.6581764992486769	
+gu_type_II	occ0.6	PhageVsBact	CA12	24	191	pocket_hits_posterior_ge_0.67	0.0	0.11162790697674418	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA14	45	170	mannwhitney_posterior	0.0	0.0	0.5881985498041622	
+gu_type_II	occ0.6	PhageVsBact	CA14	45	170	pocket_hits_posterior_ge_0.67	0.0	0.20930232558139536	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	OG10	23	192	mannwhitney_posterior	0.0	0.0	0.6124502442395046	
+gu_type_II	occ0.6	PhageVsBact	OG10	23	192	pocket_hits_posterior_ge_0.67	0.0	0.10697674418604651	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	HH10	37	178	mannwhitney_posterior	0.0	0.0	0.8274666368929033	
+gu_type_II	occ0.6	PhageVsBact	HH10	37	178	pocket_hits_posterior_ge_0.67	0.0	0.17209302325581396	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	CA10+motif	18	197	mannwhitney_posterior	0.0	0.0	0.38063817066537387	
+gu_type_II	occ0.6	PhageVsBact	CA10+motif	18	197	pocket_hits_posterior_ge_0.67	0.0	0.08372093023255814	1.0	n_high=1
+gu_type_II	occ0.6	PhageVsBact	motif	10	205	mannwhitney_posterior	0.0	0.0	0.6053837289032187	
+gu_type_II	occ0.6	PhageVsBact	motif	10	205	pocket_hits_posterior_ge_0.67	0.0	0.046511627906976744	1.0	n_high=1
+gu_type_II	occ0.7	NCLDVvsBact	CA6	9	197	mannwhitney_posterior	0.0	0.0	0.14034944873610328	
+gu_type_II	occ0.7	NCLDVvsBact	CA6	9	197	pocket_hits_posterior_ge_0.67	0.0	0.17475728155339806	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA8	11	195	mannwhitney_posterior	0.0	0.0	0.05917272470296007	
+gu_type_II	occ0.7	NCLDVvsBact	CA8	11	195	pocket_hits_posterior_ge_0.67	0.0	0.21359223300970873	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA9	14	192	mannwhitney_posterior	0.0	0.0	0.15085505976870706	
+gu_type_II	occ0.7	NCLDVvsBact	CA9	14	192	pocket_hits_posterior_ge_0.67	0.0	0.27184466019417475	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA10	18	188	mannwhitney_posterior	0.0	0.0	0.031533877725734204	
+gu_type_II	occ0.7	NCLDVvsBact	CA10	18	188	pocket_hits_posterior_ge_0.67	0.0	0.34951456310679613	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA11	29	177	mannwhitney_posterior	0.0	0.06694878924121432	0.00546664239807738	
+gu_type_II	occ0.7	NCLDVvsBact	CA11	29	177	pocket_hits_posterior_ge_0.67	0.0	0.5631067961165048	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA12	30	176	mannwhitney_posterior	0.0	0.06658824520811445	0.01688558335182585	
+gu_type_II	occ0.7	NCLDVvsBact	CA12	30	176	pocket_hits_posterior_ge_0.67	0.0	0.5825242718446602	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA14	49	157	mannwhitney_posterior	0.0	0.06769129617300418	0.019869313930488314	
+gu_type_II	occ0.7	NCLDVvsBact	CA14	49	157	pocket_hits_posterior_ge_0.67	1.0	0.9514563106796117	0.6657053832989344	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	OG10	27	179	mannwhitney_posterior	0.0	0.0	0.05470175310730593	
+gu_type_II	occ0.7	NCLDVvsBact	OG10	27	179	pocket_hits_posterior_ge_0.67	0.0	0.5242718446601942	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	HH10	42	164	mannwhitney_posterior	0.0	0.033113850587507286	0.14689407713418617	
+gu_type_II	occ0.7	NCLDVvsBact	HH10	42	164	pocket_hits_posterior_ge_0.67	0.0	0.8155339805825242	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	CA10+motif	22	184	mannwhitney_posterior	0.0	0.033113850587507286	0.01655090925972354	
+gu_type_II	occ0.7	NCLDVvsBact	CA10+motif	22	184	pocket_hits_posterior_ge_0.67	0.0	0.42718446601941745	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsBact	motif	12	194	mannwhitney_posterior	0.0	0.0	0.28805132421098345	
+gu_type_II	occ0.7	NCLDVvsBact	motif	12	194	pocket_hits_posterior_ge_0.67	0.0	0.23300970873786409	1.0	n_high=4
+gu_type_II	occ0.7	NCLDVvsPhage	CA6	8	111	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA8	11	108	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA9	11	108	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA10	15	104	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA11	22	97	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA12	23	96	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA14	35	84	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	OG10	20	99	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	HH10	29	90	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	CA10+motif	18	101	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	NCLDVvsPhage	motif	9	110	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.7	PhageVsBact	CA6	10	234	mannwhitney_posterior	0.0	0.0	0.7877083222019053	
+gu_type_II	occ0.7	PhageVsBact	CA6	10	234	pocket_hits_posterior_ge_0.67	1.0	0.819672131147541	0.5819477701694779	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA8	14	230	mannwhitney_posterior	0.0	0.0	0.9281407319679655	
+gu_type_II	occ0.7	PhageVsBact	CA8	14	230	pocket_hits_posterior_ge_0.67	1.0	1.1475409836065573	0.708277118924509	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA9	19	225	mannwhitney_posterior	0.0	0.0	0.708733465956892	
+gu_type_II	occ0.7	PhageVsBact	CA9	19	225	pocket_hits_posterior_ge_0.67	2.0	1.5573770491803278	0.47563353463004787	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA10	23	221	mannwhitney_posterior	0.0	0.0	0.9349907707418984	
+gu_type_II	occ0.7	PhageVsBact	CA10	23	221	pocket_hits_posterior_ge_0.67	2.0	1.8852459016393444	0.5848030105190389	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA11	34	210	mannwhitney_posterior	0.0	0.0	0.8515070935750659	
+gu_type_II	occ0.7	PhageVsBact	CA11	34	210	pocket_hits_posterior_ge_0.67	3.0	2.7868852459016393	0.5487857043796885	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA12	36	208	mannwhitney_posterior	0.0	0.0	0.45976057005379145	
+gu_type_II	occ0.7	PhageVsBact	CA12	36	208	pocket_hits_posterior_ge_0.67	4.0	2.9508196721311477	0.3381694193835081	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA14	59	185	mannwhitney_posterior	0.0	0.0	0.5170404594457132	
+gu_type_II	occ0.7	PhageVsBact	CA14	59	185	pocket_hits_posterior_ge_0.67	6.0	4.836065573770492	0.34628585528389966	n_high=20
+gu_type_II	occ0.7	PhageVsBact	OG10	32	212	mannwhitney_posterior	0.0	0.0	0.6656682935312934	
+gu_type_II	occ0.7	PhageVsBact	OG10	32	212	pocket_hits_posterior_ge_0.67	2.0	2.622950819672131	0.7710004382606404	n_high=20
+gu_type_II	occ0.7	PhageVsBact	HH10	50	194	mannwhitney_posterior	0.0	0.0	0.994346619971248	
+gu_type_II	occ0.7	PhageVsBact	HH10	50	194	pocket_hits_posterior_ge_0.67	4.0	4.098360655737705	0.6179207686480706	n_high=20
+gu_type_II	occ0.7	PhageVsBact	CA10+motif	27	217	mannwhitney_posterior	0.0	0.0	0.8720424081092938	
+gu_type_II	occ0.7	PhageVsBact	CA10+motif	27	217	pocket_hits_posterior_ge_0.67	2.0	2.2131147540983607	0.6777688626229236	n_high=20
+gu_type_II	occ0.7	PhageVsBact	motif	14	230	mannwhitney_posterior	0.0	0.0	0.9281407319679655	
+gu_type_II	occ0.7	PhageVsBact	motif	14	230	pocket_hits_posterior_ge_0.67	1.0	1.1475409836065573	0.708277118924509	n_high=20
+gu_type_II	occ0.8	NCLDVvsBact	CA6	9	259	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA8	13	255	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA9	17	251	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA10	23	245	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA11	35	233	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA12	38	230	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA14	63	205	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	OG10	33	235	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	HH10	51	217	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	CA10+motif	27	241	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsBact	motif	14	254	mannwhitney_posterior	0.0	0.0	1.0	
+gu_type_II	occ0.8	NCLDVvsPhage	CA6	9	272	mannwhitney_posterior	0.0	0.0	0.37909459976776305	
+gu_type_II	occ0.8	NCLDVvsPhage	CA8	14	267	mannwhitney_posterior	0.0	0.0	0.1401500431197319	
+gu_type_II	occ0.8	NCLDVvsPhage	CA9	19	262	mannwhitney_posterior	0.0	0.0	0.8442024978706623	
+gu_type_II	occ0.8	NCLDVvsPhage	CA10	25	256	mannwhitney_posterior	0.0	0.0	0.9329884937162477	
+gu_type_II	occ0.8	NCLDVvsPhage	CA11	36	245	mannwhitney_posterior	0.0	0.0	0.30138177518495135	
+gu_type_II	occ0.8	NCLDVvsPhage	CA12	39	242	mannwhitney_posterior	0.0	0.0	0.47721291388384235	
+gu_type_II	occ0.8	NCLDVvsPhage	CA14	64	217	mannwhitney_posterior	0.0	0.0	0.09880248841572344	
+gu_type_II	occ0.8	NCLDVvsPhage	OG10	35	246	mannwhitney_posterior	0.0	0.0	0.3803020560409155	
+gu_type_II	occ0.8	NCLDVvsPhage	HH10	52	229	mannwhitney_posterior	0.0	0.0	0.7237061589900878	
+gu_type_II	occ0.8	NCLDVvsPhage	CA10+motif	29	252	mannwhitney_posterior	0.0	0.0	0.8509636686940777	
+gu_type_II	occ0.8	NCLDVvsPhage	motif	14	267	mannwhitney_posterior	0.0	0.0	0.994625313497703	
+gu_type_II	occ0.8	PhageVsBact	CA6	10	308	mannwhitney_posterior	0.0	0.0	0.5412933753852435	
+gu_type_II	occ0.8	PhageVsBact	CA6	10	308	pocket_hits_posterior_ge_0.67	1.0	0.5660377358490566	0.44642494210256023	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA6	10	308	pocket_hits_posterior_ge_0.9	0.0	0.031446540880503145	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA8	16	302	mannwhitney_posterior	0.0	0.0	0.9112403291330371	
+gu_type_II	occ0.8	PhageVsBact	CA8	16	302	pocket_hits_posterior_ge_0.67	1.0	0.9056603773584906	0.6154692610694139	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA8	16	302	pocket_hits_posterior_ge_0.9	0.0	0.050314465408805034	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA9	22	296	mannwhitney_posterior	0.0	0.0	0.4919736963377286	
+gu_type_II	occ0.8	PhageVsBact	CA9	22	296	pocket_hits_posterior_ge_0.67	2.0	1.2452830188679245	0.3586213849883041	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA9	22	296	pocket_hits_posterior_ge_0.9	0.0	0.06918238993710692	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA10	28	290	mannwhitney_posterior	0.0	0.0	0.7450610786893198	
+gu_type_II	occ0.8	PhageVsBact	CA10	28	290	pocket_hits_posterior_ge_0.67	2.0	1.5849056603773586	0.4838828265152425	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA10	28	290	pocket_hits_posterior_ge_0.9	0.0	0.0880503144654088	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA11	41	277	mannwhitney_posterior	0.0	0.0	0.6139526513790925	
+gu_type_II	occ0.8	PhageVsBact	CA11	41	277	pocket_hits_posterior_ge_0.67	3.0	2.3207547169811322	0.4167034835380682	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA11	41	277	pocket_hits_posterior_ge_0.9	1.0	0.1289308176100629	0.1289308176100629	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA12	45	273	mannwhitney_posterior	0.0	0.0	0.31176008470373806	
+gu_type_II	occ0.8	PhageVsBact	CA12	45	273	pocket_hits_posterior_ge_0.67	4.0	2.547169811320755	0.2402768541802781	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA12	45	273	pocket_hits_posterior_ge_0.9	1.0	0.14150943396226415	0.14150943396226415	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA14	74	244	mannwhitney_posterior	0.0	0.0	0.6601467689487849	
+gu_type_II	occ0.8	PhageVsBact	CA14	74	244	pocket_hits_posterior_ge_0.67	5.0	4.188679245283019	0.41175853358896486	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA14	74	244	pocket_hits_posterior_ge_0.9	1.0	0.23270440251572327	0.23270440251572325	n_high=1
+gu_type_II	occ0.8	PhageVsBact	OG10	38	280	mannwhitney_posterior	0.0	0.0	0.893552017368558	
+gu_type_II	occ0.8	PhageVsBact	OG10	38	280	pocket_hits_posterior_ge_0.67	2.0	2.150943396226415	0.6595680383940932	n_high=18
+gu_type_II	occ0.8	PhageVsBact	OG10	38	280	pocket_hits_posterior_ge_0.9	0.0	0.11949685534591195	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	HH10	60	258	mannwhitney_posterior	0.0	0.0	0.7071923822930148	
+gu_type_II	occ0.8	PhageVsBact	HH10	60	258	pocket_hits_posterior_ge_0.67	4.0	3.3962264150943398	0.45108963115577955	n_high=18
+gu_type_II	occ0.8	PhageVsBact	HH10	60	258	pocket_hits_posterior_ge_0.9	1.0	0.18867924528301888	0.18867924528301885	n_high=1
+gu_type_II	occ0.8	PhageVsBact	CA10+motif	32	286	mannwhitney_posterior	0.0	0.0	0.9012917137198999	
+gu_type_II	occ0.8	PhageVsBact	CA10+motif	32	286	pocket_hits_posterior_ge_0.67	2.0	1.8113207547169812	0.55977127056849	n_high=18
+gu_type_II	occ0.8	PhageVsBact	CA10+motif	32	286	pocket_hits_posterior_ge_0.9	0.0	0.10062893081761007	1.0	n_high=1
+gu_type_II	occ0.8	PhageVsBact	motif	16	302	mannwhitney_posterior	0.0	0.0	0.9112403291330371	
+gu_type_II	occ0.8	PhageVsBact	motif	16	302	pocket_hits_posterior_ge_0.67	1.0	0.9056603773584906	0.6154692610694139	n_high=18
+gu_type_II	occ0.8	PhageVsBact	motif	16	302	pocket_hits_posterior_ge_0.9	0.0	0.050314465408805034	1.0	n_high=1
+gu_type_II	occ0.9	NCLDVvsBact	CA6	11	318	mannwhitney_posterior	0.0	0.0	0.2913135582812143	
+gu_type_II	occ0.9	NCLDVvsBact	CA8	18	311	mannwhitney_posterior	0.0	0.0	0.26987480885072357	
+gu_type_II	occ0.9	NCLDVvsBact	CA9	23	306	mannwhitney_posterior	0.0	0.0	0.6311096731596368	
+gu_type_II	occ0.9	NCLDVvsBact	CA10	30	299	mannwhitney_posterior	0.0	0.0	0.5126130194753669	
+gu_type_II	occ0.9	NCLDVvsBact	CA11	44	285	mannwhitney_posterior	0.0	0.0	0.8377985847312963	
+gu_type_II	occ0.9	NCLDVvsBact	CA12	49	280	mannwhitney_posterior	0.0	0.0	0.8386442073879885	
+gu_type_II	occ0.9	NCLDVvsBact	CA14	73	256	mannwhitney_posterior	0.0	0.0	0.38618365964577983	
+gu_type_II	occ0.9	NCLDVvsBact	OG10	41	288	mannwhitney_posterior	0.0	0.0	0.7884893786602427	
+gu_type_II	occ0.9	NCLDVvsBact	HH10	63	266	mannwhitney_posterior	0.0	0.0	0.8682958820511499	
+gu_type_II	occ0.9	NCLDVvsBact	CA10+motif	34	295	mannwhitney_posterior	0.0	0.0	0.3197514758141359	
+gu_type_II	occ0.9	NCLDVvsBact	motif	17	312	mannwhitney_posterior	0.0	0.0	0.6531400094888474	
+gu_type_II	occ0.9	NCLDVvsPhage	CA6	9	325	mannwhitney_posterior	0.0	0.0	0.880737787954836	
+gu_type_II	occ0.9	NCLDVvsPhage	CA6	9	325	pocket_hits_posterior_ge_0.67	2.0	1.967065868263473	0.6210203491776146	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA8	16	318	mannwhitney_posterior	0.0	0.0	0.6690100279481053	
+gu_type_II	occ0.9	NCLDVvsPhage	CA8	16	318	pocket_hits_posterior_ge_0.67	3.0	3.497005988023952	0.7190401993124228	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA9	22	312	mannwhitney_posterior	0.0	0.0	0.6032597673038056	
+gu_type_II	occ0.9	NCLDVvsPhage	CA9	22	312	pocket_hits_posterior_ge_0.67	6.0	4.808383233532934	0.34230528240637026	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA10	29	305	mannwhitney_posterior	0.0	0.0	0.8651876675719716	
+gu_type_II	occ0.9	NCLDVvsPhage	CA10	29	305	pocket_hits_posterior_ge_0.67	7.0	6.338323353293413	0.45510213651672704	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA11	43	291	mannwhitney_posterior	0.0	0.0	0.6231480770151403	
+gu_type_II	occ0.9	NCLDVvsPhage	CA11	43	291	pocket_hits_posterior_ge_0.67	11.0	9.39820359281437	0.32367856543806434	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA12	48	286	mannwhitney_posterior	0.0	0.0	0.951012313131016	
+gu_type_II	occ0.9	NCLDVvsPhage	CA12	48	286	pocket_hits_posterior_ge_0.67	11.0	10.491017964071856	0.48843280717180015	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA14	75	259	mannwhitney_posterior	0.0	0.0	0.15348515319380512	
+gu_type_II	occ0.9	NCLDVvsPhage	CA14	75	259	pocket_hits_posterior_ge_0.67	21.0	16.392215568862277	0.09785192695261162	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	OG10	40	294	mannwhitney_posterior	0.0	0.0	0.3895179179186192	
+gu_type_II	occ0.9	NCLDVvsPhage	OG10	40	294	pocket_hits_posterior_ge_0.67	11.0	8.74251497005988	0.23249738752291624	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	HH10	64	270	mannwhitney_posterior	0.0	0.0	0.5956544677579296	
+gu_type_II	occ0.9	NCLDVvsPhage	HH10	64	270	pocket_hits_posterior_ge_0.67	16.0	13.988023952095809	0.30058729622659025	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	CA10+motif	33	301	mannwhitney_posterior	0.0	0.0	0.8253942100810601	
+gu_type_II	occ0.9	NCLDVvsPhage	CA10+motif	33	301	pocket_hits_posterior_ge_0.67	7.0	7.212574850299402	0.611894422906868	n_high=73
+gu_type_II	occ0.9	NCLDVvsPhage	motif	14	320	mannwhitney_posterior	0.0	0.0	0.648682062668094	
+gu_type_II	occ0.9	NCLDVvsPhage	motif	14	320	pocket_hits_posterior_ge_0.67	4.0	3.059880239520958	0.36593834208457093	n_high=73
+gu_type_II	occ0.9	PhageVsBact	CA6	13	423	mannwhitney_posterior	0.0	0.0	0.5783567998788532	
+gu_type_II	occ0.9	PhageVsBact	CA6	13	423	pocket_hits_posterior_ge_0.67	3.0	2.5344036697247705	0.4811128295369612	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA6	13	423	pocket_hits_posterior_ge_0.9	3.0	1.073394495412844	0.08318440689442053	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA8	21	415	mannwhitney_posterior	0.0	0.0	0.8272921095110933	
+gu_type_II	occ0.9	PhageVsBact	CA8	21	415	pocket_hits_posterior_ge_0.67	4.0	4.094036697247707	0.6122402335642122	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA8	21	415	pocket_hits_posterior_ge_0.9	4.0	1.7339449541284404	0.08476641012295427	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA9	29	407	mannwhitney_posterior	0.0	0.0	0.8720869171289004	
+gu_type_II	occ0.9	PhageVsBact	CA9	29	407	pocket_hits_posterior_ge_0.67	5.0	5.6536697247706424	0.7010323397336722	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA9	29	407	pocket_hits_posterior_ge_0.9	4.0	2.3944954128440368	0.2091840463352668	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA10	37	399	mannwhitney_posterior	0.0	0.0	0.41536600682325797	
+gu_type_II	occ0.9	PhageVsBact	CA10	37	399	pocket_hits_posterior_ge_0.67	5.0	7.213302752293578	0.8842113113460496	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA10	37	399	pocket_hits_posterior_ge_0.9	4.0	3.055045871559633	0.3650882320978501	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA11	54	382	mannwhitney_posterior	0.0	0.0	0.40464637425258165	
+gu_type_II	occ0.9	PhageVsBact	CA11	54	382	pocket_hits_posterior_ge_0.67	8.0	10.527522935779816	0.8685933614246384	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA11	54	382	pocket_hits_posterior_ge_0.9	4.0	4.458715596330276	0.67767223817247	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA12	60	376	mannwhitney_posterior	0.0	0.0	0.22871320364737202	
+gu_type_II	occ0.9	PhageVsBact	CA12	60	376	pocket_hits_posterior_ge_0.67	8.0	11.697247706422019	0.9346521685228323	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA12	60	376	pocket_hits_posterior_ge_0.9	4.0	4.954128440366972	0.7607266184045364	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA14	99	337	mannwhitney_posterior	0.0	0.0	0.08011368481194125	
+gu_type_II	occ0.9	PhageVsBact	CA14	99	337	pocket_hits_posterior_ge_0.67	13.0	19.30045871559633	0.978308686164533	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA14	99	337	pocket_hits_posterior_ge_0.9	7.0	8.174311926605505	0.7509954507918359	n_high=36
+gu_type_II	occ0.9	PhageVsBact	OG10	50	386	mannwhitney_posterior	0.0	0.0	0.3276624645891397	
+gu_type_II	occ0.9	PhageVsBact	OG10	50	386	pocket_hits_posterior_ge_0.67	7.0	9.747706422018348	0.8947291668073497	n_high=85
+gu_type_II	occ0.9	PhageVsBact	OG10	50	386	pocket_hits_posterior_ge_0.9	4.0	4.128440366972477	0.6130570496577461	n_high=36
+gu_type_II	occ0.9	PhageVsBact	HH10	80	356	mannwhitney_posterior	0.0	0.0	0.09150214656687991	
+gu_type_II	occ0.9	PhageVsBact	HH10	80	356	pocket_hits_posterior_ge_0.67	10.0	15.596330275229358	0.9756923318483711	n_high=85
+gu_type_II	occ0.9	PhageVsBact	HH10	80	356	pocket_hits_posterior_ge_0.9	5.0	6.605504587155964	0.8271865409976643	n_high=36
+gu_type_II	occ0.9	PhageVsBact	CA10+motif	41	395	mannwhitney_posterior	0.0	0.0	0.27231802318665677	
+gu_type_II	occ0.9	PhageVsBact	CA10+motif	41	395	pocket_hits_posterior_ge_0.67	5.0	7.993119266055046	0.9328303456077472	n_high=85
+gu_type_II	occ0.9	PhageVsBact	CA10+motif	41	395	pocket_hits_posterior_ge_0.9	4.0	3.385321100917431	0.44538911632363926	n_high=36
+gu_type_II	occ0.9	PhageVsBact	motif	19	417	mannwhitney_posterior	0.0	0.0	0.6472099342887514	
+gu_type_II	occ0.9	PhageVsBact	motif	19	417	pocket_hits_posterior_ge_0.67	4.0	3.7041284403669725	0.5253473906362583	n_high=85
+gu_type_II	occ0.9	PhageVsBact	motif	19	417	pocket_hits_posterior_ge_0.9	4.0	1.5688073394495412	0.06189123765838626	n_high=36
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA6	7	300	differing_sites_in_pocket	0.0	0.250814332247557	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA8	12	295	differing_sites_in_pocket	0.0	0.42996742671009774	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA9	16	291	differing_sites_in_pocket	0.0	0.5732899022801303	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA10	21	286	differing_sites_in_pocket	0.0	0.752442996742671	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA11	31	276	differing_sites_in_pocket	0.0	1.1107491856677525	0.6106006602543956	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA12	36	271	differing_sites_in_pocket	0.0	1.289902280130293	0.37370239512786363	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA14	59	248	differing_sites_in_pocket	0.0	2.1140065146579805	0.13171887188324063	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	OG10	34	273	differing_sites_in_pocket	0.0	1.218241042345277	0.6178344523112171	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	HH10	51	256	differing_sites_in_pocket	0.0	1.8273615635179152	0.221546487084732	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	CA10+motif	23	284	differing_sites_in_pocket	0.0	0.8241042345276873	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsBact	motif	10	297	differing_sites_in_pocket	0.0	0.3583061889250814	1.0	n_differing=11
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA6	7	300	differing_sites_in_pocket	2.0	0.2736156351791531	0.026422911573925772	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA8	12	295	differing_sites_in_pocket	2.0	0.46905537459283386	0.07438254669273629	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA9	16	291	differing_sites_in_pocket	2.0	0.6254071661237784	0.12386677471884422	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA10	21	286	differing_sites_in_pocket	2.0	0.8208469055374593	0.1943035792131697	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA11	31	276	differing_sites_in_pocket	2.0	1.211726384364821	0.3463124858804125	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA12	36	271	differing_sites_in_pocket	2.0	1.4071661237785016	0.6388081332710202	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA14	59	248	differing_sites_in_pocket	3.0	2.3061889250814334	0.7066370541647427	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	OG10	34	273	differing_sites_in_pocket	3.0	1.3289902280130292	0.13606089847078515	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	HH10	51	256	differing_sites_in_pocket	3.0	1.993485342019544	0.4277581426607424	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	CA10+motif	23	284	differing_sites_in_pocket	2.0	0.8990228013029316	0.2241004015723167	n_differing=12
+contrast_fel	PF00144_NCLDV	NCLDVvsPhage	motif	10	297	differing_sites_in_pocket	1.0	0.39087947882736157	0.3328998068933582	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA6	7	300	differing_sites_in_pocket	0.0	0.18241042345276873	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA8	12	295	differing_sites_in_pocket	0.0	0.3127035830618892	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA9	16	291	differing_sites_in_pocket	0.0	0.4169381107491857	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA10	21	286	differing_sites_in_pocket	0.0	0.5472312703583062	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA11	31	276	differing_sites_in_pocket	0.0	0.8078175895765473	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA12	36	271	differing_sites_in_pocket	0.0	0.9381107491856677	0.6027345081326632	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA14	59	248	differing_sites_in_pocket	0.0	1.5374592833876222	0.36118164161156796	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	OG10	34	273	differing_sites_in_pocket	0.0	0.8859934853420195	0.6047596284818049	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	HH10	51	256	differing_sites_in_pocket	0.0	1.3289902280130292	0.360725778151406	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	CA10+motif	23	284	differing_sites_in_pocket	0.0	0.5993485342019544	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsBact	motif	10	297	differing_sites_in_pocket	0.0	0.26058631921824105	1.0	n_differing=8
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA6	7	300	differing_sites_in_pocket	1.0	0.2736156351791531	0.24567351593797465	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA8	12	295	differing_sites_in_pocket	1.0	0.46905537459283386	0.3858052412634045	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA9	16	291	differing_sites_in_pocket	1.0	0.6254071661237784	0.480259951104399	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA10	21	286	differing_sites_in_pocket	1.0	0.8208469055374593	0.5795701789063032	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA11	31	276	differing_sites_in_pocket	1.0	1.211726384364821	1.0	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA12	36	271	differing_sites_in_pocket	1.0	1.4071661237785016	1.0	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA14	59	248	differing_sites_in_pocket	2.0	2.3061889250814334	1.0	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	OG10	34	273	differing_sites_in_pocket	2.0	1.3289902280130292	0.62957172343188	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	HH10	51	256	differing_sites_in_pocket	2.0	1.993485342019544	1.0	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	CA10+motif	23	284	differing_sites_in_pocket	1.0	0.8990228013029316	1.0	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	NCLDVvsPhage	motif	10	297	differing_sites_in_pocket	1.0	0.39087947882736157	0.3328998068933582	n_differing=12
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA6	7	300	differing_sites_in_pocket	0.0	0.11400651465798045	1.0	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA8	12	295	differing_sites_in_pocket	1.0	0.19543973941368079	0.18184242865760375	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA9	16	291	differing_sites_in_pocket	1.0	0.26058631921824105	0.23618644602865013	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA10	21	286	differing_sites_in_pocket	1.0	0.34201954397394135	0.30001469375073037	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA11	31	276	differing_sites_in_pocket	1.0	0.504885993485342	0.4148758323092528	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA12	36	271	differing_sites_in_pocket	1.0	0.5863192182410424	0.4663512002038607	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA14	59	248	differing_sites_in_pocket	1.0	0.9609120521172638	1.0	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	OG10	34	273	differing_sites_in_pocket	1.0	0.5537459283387622	0.44621519819914296	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	HH10	51	256	differing_sites_in_pocket	1.0	0.8306188925081434	1.0	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	CA10+motif	23	284	differing_sites_in_pocket	1.0	0.3745928338762215	0.32431794999763786	n_differing=5
+contrast_fel	PF00144_NCLDV_tiponly	PhageVsBact	motif	10	297	differing_sites_in_pocket	0.0	0.16286644951140064	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA6	7	303	differing_sites_in_pocket	0.0	0.11290322580645161	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA8	12	298	differing_sites_in_pocket	0.0	0.1935483870967742	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA9	16	294	differing_sites_in_pocket	0.0	0.25806451612903225	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA10	21	289	differing_sites_in_pocket	0.0	0.3387096774193548	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA11	31	279	differing_sites_in_pocket	1.0	0.5	0.41164445285403617	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA12	36	274	differing_sites_in_pocket	1.0	0.5806451612903226	0.4628637322110728	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA14	59	251	differing_sites_in_pocket	2.0	0.9516129032258065	0.24223707478320478	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	OG10	34	276	differing_sites_in_pocket	0.0	0.5483870967741935	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	HH10	51	259	differing_sites_in_pocket	2.0	0.8225806451612904	0.1910306955086302	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	CA10+motif	23	287	differing_sites_in_pocket	0.0	0.3709677419354839	1.0	n_differing=5
+contrast_fel	PF00144_VirionFusion_Carrier	IntVsFree	motif	10	300	differing_sites_in_pocket	0.0	0.16129032258064516	1.0	n_differing=5
+tdg09	full	NcvBa	d_ca_ca	303	0	spearman_neglog10p_vs_distance	0.24530315527195798		1.571083243823865e-05	rho in median_pocket
+tdg09	full	NcvBa	d_heavy_og	303	0	spearman_neglog10p_vs_distance	0.24310614662023886		1.8807872630708996e-05	rho in median_pocket
+tdg09	full	NcvBa	d_heavy_heavy	303	0	spearman_neglog10p_vs_distance	0.23848824408408076		2.7303253581137282e-05	rho in median_pocket
+tdg09	full	NcvPh	d_ca_ca	303	0	spearman_neglog10p_vs_distance	0.061840207199527895		0.28326031930608864	rho in median_pocket
+tdg09	full	NcvPh	d_heavy_og	303	0	spearman_neglog10p_vs_distance	0.054065479744210033		0.34829146532644206	rho in median_pocket
+tdg09	full	NcvPh	d_heavy_heavy	303	0	spearman_neglog10p_vs_distance	0.05626205701783144		0.3290282051623975	rho in median_pocket
+tdg09	full	PhvBa	d_ca_ca	299	0	spearman_neglog10p_vs_distance	0.1369028753563332		0.017859480382811963	rho in median_pocket
+tdg09	full	PhvBa	d_heavy_og	299	0	spearman_neglog10p_vs_distance	0.13321631388745483		0.021213903088695876	rho in median_pocket
+tdg09	full	PhvBa	d_heavy_heavy	299	0	spearman_neglog10p_vs_distance	0.14051805795605035		0.01502882690806938	rho in median_pocket
+tdg09	shallow	NcvBa	d_ca_ca	264	0	spearman_neglog10p_vs_distance	0.006237894696680863		0.919650618082579	rho in median_pocket
+tdg09	shallow	NcvBa	d_heavy_og	264	0	spearman_neglog10p_vs_distance	-0.003798694930296167		0.9510176944582651	rho in median_pocket
+tdg09	shallow	NcvBa	d_heavy_heavy	264	0	spearman_neglog10p_vs_distance	-0.0028093189822732834		0.9637649511951231	rho in median_pocket
+tdg09	shallow	NcvPh	d_ca_ca	279	0	spearman_neglog10p_vs_distance	-0.04656311816905922		0.43852527186027745	rho in median_pocket
+tdg09	shallow	NcvPh	d_heavy_og	279	0	spearman_neglog10p_vs_distance	-0.0486937638829029		0.41783938938304827	rho in median_pocket
+tdg09	shallow	NcvPh	d_heavy_heavy	279	0	spearman_neglog10p_vs_distance	-0.04989446231033606		0.4064384747931282	rho in median_pocket
+tdg09	shallow	PhvBa	d_ca_ca	268	0	spearman_neglog10p_vs_distance	0.03258258642047271		0.5953857054818834	rho in median_pocket
+tdg09	shallow	PhvBa	d_heavy_og	268	0	spearman_neglog10p_vs_distance	0.005166307471040437		0.9329122599701245	rho in median_pocket
+tdg09	shallow	PhvBa	d_heavy_heavy	268	0	spearman_neglog10p_vs_distance	0.022672028936807954		0.7117776249744094	rho in median_pocket
