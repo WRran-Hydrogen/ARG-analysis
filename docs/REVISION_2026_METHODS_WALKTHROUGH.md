@@ -248,6 +248,42 @@ gives **34 columns and contains all ten motif columns**. The paper has therefore
 using a looser pocket for the structural panel and a tighter one for every selection and
 divergence panel, without saying so.
 
+### 3.3b How this was resolved
+
+The revision now uses **one** pocket, and it is the side-chain one:
+
+> A column is in the pocket when **any of its heavy atoms lies within 10 A of the
+> catalytic serine's OG**. For PF00144 on 1BLS that is **34 of 318 mapped columns**, and
+> it contains all ten catalytic motif columns.
+
+That is the rule Fig. 4A was already using, so adopting it makes the paper internally
+consistent instead of requiring Fig. 4A to change. The C-alpha rule is kept and reported
+as one of the eleven declared sensitivity definitions in 3.4, reachable in every script
+with `POCKET_DEF=ca10`.
+
+Three things about the switch that should not be glossed:
+
+1. **It costs significance.** Under the C-alpha rule the tdg09 pocket-vs-scaffold gap in
+   the primary contrast is p = 0.0057; under the side-chain rule it is p = 0.027. The
+   definition that is enzymologically right is the weaker one. It is still the right one,
+   and reporting the stronger number from a rule that excludes the general base would not
+   have been defensible.
+2. **The two rules are not nested.** Switching gains 15 columns and *drops* 2 (HMM 59 and
+   293, whose backbones are near the serine's backbone but whose side chains point away).
+   So this is a different partition, not a wider one.
+3. **The same defect is in another family.** PF13354 D168, in the omega loop, is 11.20 A
+   from the catalytic serine by C-alpha and 9.88 A by side chain — outside the C-alpha
+   pocket, inside the side-chain one. Whatever the first case was, it was not specific to
+   PF00144.
+
+The partition now comes from one table
+([`79_pocket_definition_primary_2026.py`](../scripts/local_analysis/79_pocket_definition_primary_2026.py)
+-> `PerSite_PocketDefinitions_2026.tsv`) that every panel joins, rather than from a
+threshold each script applied for itself. That script does not re-derive the
+structure-to-column mapping; it joins through the one script 07 committed to and refuses
+to write unless its recomputed C-alpha distances reproduce the stored ones, which they do
+to 0.0000 A across all three families with reference crystals.
+
 ### 3.4 Eleven pocket definitions, and the result under each
 
 The honest response is not to pick the definition that suits the conclusion, but to run
@@ -631,17 +667,40 @@ of the pocket tests.
 convergence problems and that is why the option exists. *Cost to fix:* three re-runs with
 `--starting-points 10`. Cheap, and it should be done before submission.
 
-**4. tdg09's per-site chi-square null is anti-conservative, and by an unmeasured amount.**
-The control puts 12.4% of sites under nominal p = 0.05 at an inflation factor of 1.35.
-The site counts are therefore reported as weak evidence and every load-bearing comparison
-is made between pocket and scaffold *within* a run, where the miscalibration cancels. A
-parametric bootstrap under each site's own fitted homogeneous model is running as this is
-written; a one-replicate probe already shows 8.2% of sites under p = 0.05 on data
-simulated with no group difference at all, with the worst excess at low degrees of freedom
-(2*dlnL median 3.7x its chi-square expectation at dof 1). Note what that probe also
-implies: the bootstrap accounts for about half the observed inflation, so the remainder is
-**model misspecification**, which a parametric bootstrap under the same model cannot
-calibrate away.
+**4. tdg09's per-site chi-square null is anti-conservative. Now measured, and the site
+counts do not survive it.** The control puts 12.4% of sites under nominal p = 0.05 at an
+inflation factor of 1.35. The parametric bootstrap has now run for the primary contrast —
+6,146 sites simulated under each site's own fitted homogeneous model, that is, under a
+world with no group difference at all, and refitted by the same jar, tree and groups
+([`81_calibrate_tdg09_bootstrap_2026.py`](../scripts/local_analysis/81_calibrate_tdg09_bootstrap_2026.py)).
+What it shows:
+
+| | chi-square null | calibrated |
+|:---|---:|---:|
+| sites under nominal p = 0.05 (full/NcvBa) | 14.74% | 4.81% |
+| significant sites, q < 0.2 | 6 | **1** |
+| median -log10 p, pocket | 0.516 | 0.323 |
+| median -log10 p, scaffold | 0.728 | 0.466 |
+| pocket vs scaffold, Mann-Whitney | **p = 0.027** | **p = 0.025** |
+
+Read both rows of that table. **The site counts collapse**: of six sites significant at
+q < 0.2 under chi-square, one survives, and it sits at q = 0.192. The honest statement is
+that no individual site in the primary contrast survives correction once the null is
+calibrated, and any sentence resting on a count of shifted sites has to go. **The
+pocket-scaffold gap does not move**: both medians shrink by about the same factor and the
+comparison between them is unchanged, which is what a uniform miscalibration must do and
+is the reason the load-bearing reading of this test was always the within-run contrast
+rather than the counts.
+
+The calibration does not fix everything. The simulated inflation is 1.282 against 1.524
+observed in this run, leaving a residual of 1.188 that is **model misspecification** — the
+real data are not WAG+ssF — which a parametric bootstrap under the same model cannot
+calibrate away. The calibrated p-values are therefore still slightly anti-conservative, by
+a factor now measured rather than assumed. Two estimates are reported per site, a
+Bartlett-type scaling defined at every dof and the plain empirical tail where a dof stratum
+has at least 100 simulated sites, and the strata too sparse for their own lambda borrow it
+by interpolation with every borrowed value labelled — about a tenth of observed sites sit
+at degrees of freedom the simulation barely reaches.
 
 **5. Model C does not converge at a third to two thirds of sites in the full cohorts.**
 This probably makes the test conservative — an optimiser that stops early understates
