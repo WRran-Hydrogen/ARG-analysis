@@ -5,8 +5,9 @@ paper's text has been edited. It records the decision, gives a Methods paragraph
 Results sentences that move, and lists every file and figure the switch touches, marked by
 who owns it.
 
-Status: **2026-12-31**, written against the panels re-run on this date. Cells still waiting
-on a re-run are marked `[pending]` and are the only things in here that are not final.
+Status: **2026-12-31**, written against the panels re-run on this date. Every panel listed
+below has now been re-run under both rules; there are no pending cells. The RELAX ten-start
+audit is still on the cluster and is a separate matter from the pocket.
 
 ---
 
@@ -83,12 +84,33 @@ Three things that should be said plainly rather than smoothed over:
 
 | Panel | Old (Cα, 21 columns) | New (side chain, 34 columns) |
 |:---|:---|:---|
-| tdg09, pocket vs scaffold median −log10 *p*, NCLDV vs bacterial | 0.278 / 0.721, p = 0.0057 | **0.516 / 0.728, p = 0.027** |
-| the same, after bootstrap calibration | — | **0.323 / 0.466, p = 0.025** |
-| tdg09 testable pocket columns, primary contrast | 19 of 21 | `[pending]` |
-| Contrast-FEL differing sites inside the pocket, primary contrast | 0 of 8 | **0 of 8** (and 0 under all eleven definitions) |
-| Gu type-I, pocket columns scored per occupancy level | 14 / 23 / 28 / 18 | `[pending]` |
-| Carrier-stratified Contrast-FEL pocket Fisher test | — | `[pending]` |
+| tdg09, pocket vs scaffold median −log10 *p*, NCLDV vs bacterial | 0.278 / 0.721, **p = 0.0057** | 0.516 / 0.728, **p = 0.027** |
+| the same, after bootstrap calibration | — | 0.323 / 0.466, **p = 0.025** |
+| tdg09, the same, NCLDV vs phage | 0.750 / 0.651, p = 0.71 | 0.850 / 0.640, p = 0.15 |
+| tdg09, the same, **phage vs bacterial (control)** | 0.498 / 0.510, p = 0.51 | 0.559 / 0.507, **p = 0.94** |
+| tdg09 pocket columns scored, primary contrast | 19 of 21 | **31 of 34** |
+| tdg09 significant sites inside the pocket, primary contrast | 0 of 6 | **0 of 6** |
+| tdg09 significant sites inside the pocket, NCLDV vs phage | 1 of 19 | 3 of 19 |
+| Contrast-FEL differing sites inside the pocket, primary contrast | 0 of 8, Fisher p = 1.00 | **0 of 8, Fisher p = 0.61** |
+| Gu type-I, pocket columns scored per occupancy rung | 2 / 11 / 11 / 18 of 21 | **6 / 15 / 15 / 23 of 34** |
+
+Three things to read out of that table.
+
+**The primary result weakens but holds**, and the controls go the right way: the
+phage-vs-bacterial control becomes *flatter* under the new rule (p 0.51 → 0.94), which is
+what should happen if the pocket signal is real and the control has none.
+
+**The central negative gets stronger, not weaker.** Zero differing Contrast-FEL sites and
+zero significant tdg09 sites inside the pocket now means zero out of a 34-column pocket
+rather than a 21-column one — a wider target, the same empty result. That is why the
+Contrast-FEL Fisher p moves from 1.00 to 0.61: finding none is more surprising when more
+was expected.
+
+**The NCLDV-vs-phage contrast gains pocket hits** (1 → 3 for tdg09, 1 → 2 for
+Contrast-FEL). Those are columns the Cα rule had excluded, HMM 145 among them — the one
+that was scored as scaffold on a margin of 0.16 Å. This is the switch working as intended,
+and it means the giant-virus-versus-phage comparison now has *more* pocket signal than
+before, which should be said rather than left for a reader to notice.
 
 A second change, independent of the pocket but landing in the same sentences: tdg09's
 per-site *p*-values are now calibrated against a parametric bootstrap of its own null
