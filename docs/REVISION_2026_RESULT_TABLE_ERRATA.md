@@ -1,4 +1,4 @@
-# Errata: six things to check before quoting the 2026 result tables
+# Errata: seven things to check before quoting the 2026 result tables
 
 Written 2026-12-31, while tracing candidate figure panels back to their sources.
 
@@ -19,6 +19,7 @@ turned out to be wrong or overstated, and the corrected forms are what appear he
 | 4 | `carrier_median_orfs_on_contig` is broadcast across families | **Yes** — 10 of 15 rows describe another cohort |
 | 5 | What the repository does not contain | n/a |
 | 6 | The NCLDV RELAX K and p values are single-start fits | **Yes** — all five fitted rows; no verdict changes |
+| 7 | `signalp6_*` is empty for the phage arm of the PF00144 single-domain set | **Yes**, if a signal-peptide rate is read per host group from those columns |
 
 ---
 
@@ -280,6 +281,44 @@ single-start pipeline that happened to draw that start would have reported a con
 the edge of significance, and there was no check in place that would have caught it.
 Full detail in
 [`REVISION_2026_METHODS_WALKTHROUGH.md`](REVISION_2026_METHODS_WALKTHROUGH.md) §4.1.
+
+---
+
+## 7. The SignalP 6 columns cover only one side of the host comparison
+
+*Added 2027-01-01, while checking what the export-signal result can carry.*
+
+`Export_Signal_Per_Sequence_2026.tsv` holds three predictors side by side. Two of them,
+PEFT-SP and DeepTMHMM, ran on every sequence. The third, the SignalP 6 web run, did not:
+on the PF00144 single-domain set it covers **219 of 219 NCLDV rows and 0 of 276 phage
+rows**. Reading a signal-peptide rate per host group off the `signalp6_*` columns
+therefore returns NCLDV 7.3% against phage 0.0%, Fisher p = 1.6e-06 — which is the
+absence of a prediction, not the absence of a signal peptide, and it happens to point
+the **opposite way** from the real result.
+
+Use `deeptmhmm_class`, `peft_class_std` or the `consensus_localisation` call, all of
+which cover both arms:
+
+| predictor | organism setting | NCLDV (n=219) | phage (n=276) | OR | Fisher p |
+|---|---|---|---|---|---|
+| consensus `export_signal` | — | 19.6% | 43.8% | 0.313 | 1.1e-08 |
+| DeepTMHMM 1.0, SP called | none | 16.0% | 43.5% | 0.247 | 3.6e-11 |
+| PEFT-SP (LoRA/ESM2-3B), any SP | none | 5.5% | 37.0% | 0.099 | 3.2e-18 |
+| DeepTMHMM, any TM helix | none | 3.7% | 2.9% | 1.27 | 0.80 |
+
+Two things worth carrying with those numbers. The `organism_mode` field marks the NCLDV
+sequences `eukarya` and the phage sequences `other`, which looks like a model mismatch
+driving the gap — it is not, because `RUN_NOTES.md` records that PEFT-SP takes no
+kingdom input and DeepTMHMM has no organism setting, so the field only ever affected the
+SignalP 6 submission. And the gap is specific to the cleavable signal: transmembrane
+helices are equally rare in both arms (p = 0.80).
+
+N-terminal truncation does not explain the NCLDV side either. Only 3 of 219 sit at a
+contig 5-prime edge, and 115 of 219 (52.5%) are `no_hydrophobic_segment_long_Nterm` —
+a long N-terminal extension with no hydrophobic stretch anywhere in it, so there was
+room for a signal peptide and there is none. The truncation check was run on the NCLDV
+arm only, but that asymmetry is conservative for this comparison: truncated phage
+sequences would lose signals and shrink the gap, not create it.
 
 ---
 
