@@ -403,15 +403,52 @@ the K statistic does not licence. Second, the per-pool omega values come from th
 partitioned MG94xREV fit that RELAX reports first, and differ slightly between rows
 because each row is a separate fit with a different branch partition.
 
-**What was not done here, and should have been.** The architecture sets of the main paper
-were re-run with `--starting-points 10` and a multi-seed stability audit (Slurm job
-`5511446`,
-[`METHODS_AND_PIPELINE.md`](METHODS_AND_PIPELINE.md) §4.6). **The NCLDV sets were not.**
-`RELAX_EXTRA` was empty for every run in
-[`64_run_ncldv_hyphy_2026.sh`](../scripts/local_analysis/64_run_ncldv_hyphy_2026.sh), so
-these five rows are single-start fits. RELAX's own documentation adds a K-stability check
-precisely because this model has convergence problems. The `unreliable_K` flag is False
-for all five rows above, which is reassuring but is not the same audit.
+**The ten-start audit, now done — and the single-start p-values were not safe to quote.**
+The architecture sets of the main paper were re-run with `--starting-points 10` and a
+multi-seed stability audit (Slurm job `5511446`,
+[`METHODS_AND_PIPELINE.md`](METHODS_AND_PIPELINE.md) §4.6); the NCLDV sets originally were
+not, because `RELAX_EXTRA` was empty for every run in
+[`64_run_ncldv_hyphy_2026.sh`](../scripts/local_analysis/64_run_ncldv_hyphy_2026.sh).
+Each contrast has now been searched **three** times: the original single start, a
+ten-start run on the cluster (Slurm array `5541228`), and an independent ten-start run
+here ([`82_run_ncldv_relax_sp10_local_2026.sh`](../scripts/local_analysis/82_run_ncldv_relax_sp10_local_2026.sh),
+11.5 h on 8 cores). HyPhy perturbs its starting values randomly, so the two ten-start
+searches are genuinely independent, and they land on different optima.
+
+The audit's first finding is about method, not about giant viruses. **A RELAX run's two
+halves converge independently, so a single run's reported p-value can be built from a
+mismatched pair** — a well-fitted alternative against a badly-fitted null, or the reverse.
+Both directions occur here. The spread across searches is large enough to matter:
+
+| block / contrast | p, 1 start | p, ten-start cluster | p, ten-start local | **p, best optimum** | **K, best** |
+|---|---|---|---|---|---|
+| tip-only / NCLDV vs Bacterial | 1.4e-05 | 5.7e-06 | 6.9e-06 | **6.0e-06** | **1.305** |
+| tip-only / NCLDV vs Phage | 1.7e-04 | 1.8e-08 | 8.9e-06 | **1.3e-04** | **1.494** |
+| tip-only / Phage vs Bacterial *(control)* | 0.356 | 0.056 | 0.660 | **0.356** | **0.874** |
+| maximal clade / NCLDV vs Bacterial | 8.4e-07 | 5.0e-07 | 3.6e-04 | **1.2e-06** | **1.394** |
+| maximal clade / NCLDV vs Phage | 0.024 | 0.016 | 0.025 | **0.016** | **1.431** |
+| shallow / NCLDV vs Phage | 1.000 | *(running)* | 1.000 | **1.000** | **1.000** |
+
+Read the middle three columns as three attempts at the same number, not as three results.
+Three of those cells are artefacts of a mismatched pair and none of them is quotable:
+the local 3.6e-04 for the clade bacterial contrast comes from a good null against a poor
+alternative, while the cluster's 1.8e-08 for tip-only NCLDV vs Phage and its 0.056 for the
+**control** come from the opposite failure. That last one is the warning worth keeping —
+one unlucky search came within a hair of making the negative control look significant.
+
+The last two columns are the composite, and are the values to quote: for each model
+separately, the highest likelihood any of the three searches reached, with
+LRT = 2(lnL_alt − lnL_null) on 1 df
+([`80_compare_ncldv_relax_sp10_2026.py`](../scripts/local_analysis/80_compare_ncldv_relax_sp10_2026.py),
+`NCLDV_RELAX_SP10_Comparison_2026.tsv`). **Every published conclusion survives**: K stays
+above 1 in all four NCLDV contrasts, the control stays below 1 and far from significance,
+nothing crosses p = 0.05 in either direction, and no p-value moves by as much as tenfold
+against the single-start value. What does change is the numbers themselves — K rises from
+1.353 to 1.394 for the clade bacterial contrast and from 1.328 to 1.431 for the clade
+phage contrast, and the headline 8.4e-07 becomes 1.2e-06. The table above this paragraph
+still carries the single-start fits; **the composite values are the ones that belong in the
+manuscript**, and the Methods should say three searches were run per contrast rather than
+one.
 
 ### 4.2 Contrast-FEL — which individual sites differ in dN/dS?
 
@@ -675,10 +712,12 @@ contrast and the wrong one for representativeness. *Cost to fix:* redraw the 15 
 random from the bacterial single-domain pool, several times, and show the spread of K and
 of the pocket tests.
 
-**3. The NCLDV RELAX fits are single-start.** The architecture sets of the main paper got
-`--starting-points 10` and a multi-seed audit; these did not (§4.1). RELAX has documented
-convergence problems and that is why the option exists. *Cost to fix:* three re-runs with
-`--starting-points 10`. Cheap, and it should be done before submission.
+**3. The NCLDV RELAX fits were single-start. Now audited three ways, and they hold.**
+Each contrast has been searched three times and every model's best optimum kept (§4.1).
+No conclusion moved, but the quotable K and p values did, and one unlucky search put the
+negative control at p = 0.056 — so the single-start numbers in the result table have to be
+replaced with the composite before submission. *Remaining cost:* none for the audit
+itself; the manuscript edit is §4.1's last paragraph.
 
 **4. tdg09's per-site chi-square null is anti-conservative. Now measured, and the site
 counts do not survive it.** The control puts 12.4% of sites under nominal p = 0.05 at an

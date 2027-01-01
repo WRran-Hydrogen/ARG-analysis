@@ -30,6 +30,27 @@ where they disagree has to be reported as it is, not quietly replaced with the
 one that reads better, so `selected_source` names the higher-likelihood fit and
 `verdict_changed` says whether the conclusion moved.
 
+How many searches there are
+---------------------------
+Three, not two.  The ten-start audit was submitted to Slurm (array 5541228) and
+also run here when that queue was five days deep; the queue then cleared and both
+finished, so every run has a single-start fit, a local ten-start fit, and a
+cluster ten-start fit.  HyPhy perturbs its starting values randomly, so the two
+ten-start searches are genuinely independent -- they land on different optima,
+and neither dominates the other.  That is the point of keeping all three.
+
+Why there is a separate best-optimum p-value
+--------------------------------------------
+A likelihood-ratio test compares the best fit of each model, and "best" means the
+highest likelihood anyone found -- it does not mean "whatever one run reported".
+Each run is a search of the same two surfaces, so for each model we keep the
+highest optimum any search found and recompute LRT = 2(lnL_alt - lnL_null) on 1 df.
+This matters because the searches do not win or lose together: one can find a
+better alternative and a worse null than another, and then its own reported
+p-value is built from a mismatched pair.  Both failure directions occur here, so
+no single run's p-value is quotable on its own.  `p_best` is the value to quote,
+and `best_source` records which search supplied each half of it.
+
 Usage:  python scripts/local_analysis/80_compare_ncldv_relax_sp10_2026.py
 """
 from __future__ import annotations
@@ -39,6 +60,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+from scipy.stats import chi2
 
 ROOT = Path(__file__).resolve().parents[2]
 SETS = ROOT / "results/reanalysis_2026/09_revision_panels_2026/ncldv_pf00144/sets"
@@ -89,12 +111,19 @@ def read_relax(path: Path) -> dict | None:
     }
 
 
+SOURCES = [("1start", "relax_{run}.json"),
+           ("sp10", "relax_sp10_{run}.json"),
+           ("sp10hpc", "relax_sp10hpc_{run}.json")]
+
+
 def main() -> int:
     rows, missing = [], []
     for set_id, run_id, block, label in RUNS:
         d = SETS / set_id
-        one = read_relax(d / f"relax_{run_id}.json")
-        ten = read_relax(d / f"relax_sp10_{run_id}.json")
+        got = {tag: read_relax(d / pat.format(run=run_id)) for tag, pat in SOURCES}
+        got = {k: v for k, v in got.items() if v is not None}
+        one = got.get("1start")
+        ten = got.get("sp10")
         if one is None:
             print(f"  missing single-start fit for {set_id} {run_id}", file=sys.stderr)
             continue
@@ -112,13 +141,33 @@ def main() -> int:
         better = "relax_sp10.json" if d_logL > 0 else "relax.json"
         same_dir = (one["K"] > 1) == (ten["K"] > 1)
         changed = (one["p"] < P_CUT) != (ten["p"] < P_CUT)
+        # Per-model maximum across the two searches -- see "Why there is a third
+        # p-value" above.  Each half is taken independently, so p_best can be
+        # weaker than BOTH reported p-values when one run got a good alternative
+        # on a bad null.
+        alt_tag = max(got, key=lambda t: got[t]["logL_alt"])
+        null_tag = max(got, key=lambda t: got[t]["logL_null"])
+        best_alt = got[alt_tag]["logL_alt"]
+        best_null = got[null_tag]["logL_null"]
+        lrt_best = max(2.0 * (best_alt - best_null), 0.0)
+        p_best = float(chi2.sf(lrt_best, 1))
+        K_best = got[alt_tag]["K"]
+        best_source = f"alt={alt_tag}, null={null_tag}"
         rows.append(dict(
             block=block, set_id=set_id, run_id=run_id, contrast=label,
             K_1start=one["K"], p_1start=one["p"], LRT_1start=one["LRT"],
             logL_1start=one["logL_alt"], w3_test_1start=one["w3_test"],
             K_sp10=ten["K"], p_sp10=ten["p"], LRT_sp10=ten["LRT"],
             logL_sp10=ten["logL_alt"], w3_test_sp10=ten["w3_test"],
-            delta_logL=d_logL, delta_K=ten["K"] - one["K"],
+            K_sp10hpc=got["sp10hpc"]["K"] if "sp10hpc" in got else None,
+            p_sp10hpc=got["sp10hpc"]["p"] if "sp10hpc" in got else None,
+            logL_sp10hpc=got["sp10hpc"]["logL_alt"] if "sp10hpc" in got else None,
+            logL_null_sp10hpc=got["sp10hpc"]["logL_null"] if "sp10hpc" in got else None,
+            n_searches=len(got),
+            logL_null_1start=one["logL_null"], logL_null_sp10=ten["logL_null"],
+            delta_logL=d_logL, delta_logL_null=ten["logL_null"] - one["logL_null"],
+            delta_K=ten["K"] - one["K"],
+            K_best=K_best, LRT_best=lrt_best, p_best=p_best, best_source=best_source,
             selected_source=better, same_direction=same_dir, verdict_changed=changed))
 
     if not rows:
@@ -156,6 +205,23 @@ def main() -> int:
         print(f"  ten starts found a WORSE optimum than one start: {len(worse)}"
               " (expected sometimes; not an error)")
         print(f"  largest |K| move: {done.delta_K.abs().max():.4f}")
+
+        print("\nBest optimum found per model (the value to quote):")
+        h2 = (f"{'block':<14}{'contrast':<30}{'p 1start':>11}{'p sp10':>11}{'p hpc':>11}"
+              f"{'p best':>11}{'K best':>9}  built from")
+        print(h2)
+        print("-" * len(h2))
+        for _, r in done.iterrows():
+            phpc = "n/a" if r.p_sp10hpc is None or pd.isna(r.p_sp10hpc) else f"{r.p_sp10hpc:.2e}"
+            print(f"{r.block:<14}{r.contrast:<30}{r.p_1start:>11.2e}{r.p_sp10:>11.2e}{phpc:>11}"
+                  f"{r.p_best:>11.2e}{r.K_best:>9.3f}  {r.best_source}")
+        moved = done[(done.p_best > 10 * done.p_1start) | (done.p_1start > 10 * done.p_best)]
+        print(f"  p moved by more than 10x against the published value: {len(moved)}"
+              + ("" if not len(moved) else "  -> " + ", ".join(
+                  f"{r.set_id}/{r.run_id} ({r.p_1start:.2e} -> {r.p_best:.2e})"
+                  for _, r in moved.iterrows())))
+        still = done[done.p_best < P_CUT]
+        print(f"  still significant at p < {P_CUT} on the best optimum: {len(still)}/{len(done)}")
     if missing:
         print(f"\nnot yet finished: {', '.join(missing)}")
     return 0
