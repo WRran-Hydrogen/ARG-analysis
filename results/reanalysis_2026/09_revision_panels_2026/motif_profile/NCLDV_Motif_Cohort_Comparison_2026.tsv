@@ -1,0 +1,9 @@
+comparison	ncldv_yes	ncldv_n	ncldv_pct	bacterial_yes	bacterial_n	bacterial_pct	odds_ratio	fisher_p	note
+motif1_SxxK_intact	181	202	89.6	12802	13312	96.2	0.3434	4.655e-05	
+motif2_present_any_class	80	202	39.6	6512	13312	48.9	0.6847	0.008675	
+motif3_literal_KTG	0	202	0.0	387	13312	2.9	0.0	0.00476	
+motif2_class_SXN_PBP_vs_YAN_ClassC	52	80	65.0	2514	6503	38.7	2.9468	2.567e-06	among carriers that retain motif 2, which class it is
+bacterial_KTG_baseline_PF00144				387	13312	2.9			PF00144 is the family where the KTG model does not apply
+bacterial_KTG_baseline_PF00905				15552	16203	96.0			PF00144 is the family where the KTG model does not apply
+bacterial_KTG_baseline_PF13354				2155	3456	62.4			PF00144 is the family where the KTG model does not apply
+bacterial_KTG_baseline_PF00768				3589	3896	92.1			PF00144 is the family where the KTG model does not apply

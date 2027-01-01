@@ -1,0 +1,31 @@
+motif	hmm_col	reference_residue	is_catalytic_position	group	n_tips	n_covered	n_gap	modal_residue	modal_pct	composition	entropy_raw	entropy_rarefied_n15	rarefied_ci_lo	rarefied_ci_hi	frac_draws_above_bacterial
+Motif1_SxxK	54	S64	True	NCLDV	45	44	1	S	97.7	S:43; G:1	0.1565	0.123	-0.0	0.3534	0.348
+Motif1_SxxK	54	S64	True	Phage	30	30	0	S	100.0	S:30	-0.0	0.0	-0.0	-0.0	0.0
+Motif1_SxxK	54	S64	True	Bacterial	15	15	0	S	100.0	S:15	-0.0	0.0	-0.0	-0.0	0.0
+Motif1_SxxK	55	I65	False	NCLDV	45	44	1	I	27.3	I:12; C:12; V:7; L:4; N:3; Q:2; T:1; D:1; M:1; A:1	2.722	2.377	1.8256	2.8729	0.9975
+Motif1_SxxK	55	I65	False	Phage	30	30	0	V	30.0	V:9; I:6; M:5; C:3; Q:2; L:2; T:2; H:1	2.6934	2.4653	2.0131	2.8402	1.0
+Motif1_SxxK	55	I65	False	Bacterial	15	15	0	V	46.7	V:7; I:6; M:1; L:1	1.5628	1.5628	1.5628	1.5628	0.0
+Motif1_SxxK	56	S66	False	NCLDV	45	44	1	S	45.5	S:20; T:19; G:2; N:1; F:1; C:1	1.6151	1.427	0.971	1.9656	0.976
+Motif1_SxxK	56	S66	False	Phage	30	30	0	S	53.3	S:16; T:12; R:1; G:1	1.3396	1.2426	0.9183	1.5628	0.9335
+Motif1_SxxK	56	S66	False	Bacterial	15	15	0	T	66.7	T:10; S:5	0.9183	0.9183	0.9183	0.9183	0.0
+Motif1_SxxK	57	K67	True	NCLDV	45	44	1	K	95.5	K:42; M:1; I:1	0.3122	0.2412	-0.0	0.6998	0.564
+Motif1_SxxK	57	K67	True	Phage	30	30	0	K	100.0	K:30	-0.0	0.0	-0.0	-0.0	0.0
+Motif1_SxxK	57	K67	True	Bacterial	15	15	0	K	100.0	K:15	-0.0	0.0	-0.0	-0.0	0.0
+Motif2_YxN_SxN	144	Y150	True	NCLDV	45	45	0	Y	97.8	Y:44; F:1	0.1537	0.1163	-0.0	0.3534	0.329
+Motif2_YxN_SxN	144	Y150	True	Phage	30	30	0	Y	100.0	Y:30	-0.0	0.0	-0.0	-0.0	0.0
+Motif2_YxN_SxN	144	Y150	True	Bacterial	15	15	0	Y	100.0	Y:15	-0.0	0.0	-0.0	-0.0	0.0
+Motif2_YxN_SxN	145	A151	False	NCLDV	45	45	0	S	46.7	S:21; N:11; C:5; G:2; K:1; I:1; Y:1; A:1; T:1; Q:1	2.294	1.9664	1.2729	2.5996	0.9005
+Motif2_YxN_SxN	145	A151	False	Phage	30	30	0	S	76.7	S:23; G:3; E:1; T:1; R:1; A:1	1.2803	1.1213	0.3534	1.6923	0.158
+Motif2_YxN_SxN	145	A151	False	Bacterial	15	15	0	S	53.3	S:8; C:5; D:1; N:1	1.5329	1.5329	1.5329	1.5329	0.0
+Motif2_YxN_SxN	146	N152	True	NCLDV	45	45	0	N	55.6	N:25; G:8; D:4; P:4; S:3; H:1	1.9174	1.7193	1.053	2.2892	0.912
+Motif2_YxN_SxN	146	N152	True	Phage	30	30	0	N	60.0	N:18; G:2; R:2; T:2; S:1; A:1; M:1; L:1; H:1; D:1	2.2049	1.9072	1.0389	2.6062	0.9435
+Motif2_YxN_SxN	146	N152	True	Bacterial	15	15	0	N	73.3	N:11; S:2; A:1; T:1	1.2366	1.2366	1.2366	1.2366	0.0
+Motif3_HxG	285	K315	False	NCLDV	45	34	11	H	61.8	H:21; A:6; W:2; C:1; T:1; Y:1; N:1; K:1	1.8596	1.593	0.9056	2.2798	0.998
+Motif3_HxG	285	K315	False	Phage	30	28	2	H	71.4	H:20; W:5; K:2; A:1	1.2342	1.1392	0.5665	1.5546	0.99
+Motif3_HxG	285	K315	False	Bacterial	15	15	0	H	93.3	H:14; W:1	0.3534	0.3534	0.3534	0.3534	0.0
+Motif3_HxG	286	T316	False	NCLDV	45	34	11	S	17.6	S:6; G:5; N:4; E:3; Q:3; D:3; T:3; W:2; A:2; R:1; P:1; I:1	3.3775	2.9867	2.5736	3.3232	1.0
+Motif3_HxG	286	T316	False	Phage	30	27	3	G	37.0	G:10; S:5; N:3; T:3; D:2; A:2; Y:1; F:1	2.5942	2.3922	1.8716	2.7899	0.9885
+Motif3_HxG	286	T316	False	Bacterial	15	15	0	G	46.7	G:7; S:3; N:3; T:2	1.8295	1.8295	1.8295	1.8295	0.0
+Motif3_HxG	287	G317	True	NCLDV	45	35	10	G	91.4	G:32; A:2; S:1	0.5007	0.429	-0.0	0.9056	0.834
+Motif3_HxG	287	G317	True	Phage	30	28	2	G	100.0	G:28	-0.0	0.0	-0.0	-0.0	0.0
+Motif3_HxG	287	G317	True	Bacterial	15	15	0	G	100.0	G:15	-0.0	0.0	-0.0	-0.0	0.0

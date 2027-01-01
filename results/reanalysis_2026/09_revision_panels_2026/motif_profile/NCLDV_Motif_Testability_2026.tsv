@@ -1,0 +1,31 @@
+motif	hmm_col	reference_residue	is_catalytic_position	contrast	modal_residue	non_modal_residues	has_non_singleton_variation	tdg09_tested	tdg09_p_chi2	tdg09_p_calibrated	tdg09_q_calibrated	cfel_p	cfel_q	cfel_omega_test	cfel_omega_reference	cfel_direction
+Motif1_SxxK	54	S64	True	NcvBa	S	G:1	False	False				0.30583	0.44742	0.0039376	0.0094737	test lower
+Motif1_SxxK	54	S64	True	NcvPh	S	G:1	False	False				0.036015	0.083072	0.0043619	1.0019e-07	test higher
+Motif1_SxxK	54	S64	True	PhvBa	S	(none)	False	False				0.017015	0.22403	2.408e-07	0.0062566	test lower
+Motif1_SxxK	55	I65	False	NcvBa	I	A:1; C:12; D:1; L:5; M:2; N:3; Q:2; T:1; V:14	True	True	0.3044583	0.45431	0.7269	0.33994	0.47956	0.16947	0.34442	test lower
+Motif1_SxxK	55	I65	False	NcvPh	I	A:1; C:15; D:1; H:1; L:6; M:6; N:3; Q:4; T:3; V:16	True	True	0.0375304	0.14038	0.82612	0.0081159	0.030172	0.16136	0.50885	test lower
+Motif1_SxxK	55	I65	False	PhvBa	V	C:3; H:1; I:12; L:3; M:6; Q:2; T:2	True	True	0.7462029	0.86015	0.94617	0.5602	0.86775	0.493	0.33966	test higher
+Motif1_SxxK	56	S66	False	NcvBa	T	C:1; F:1; G:2; N:1; S:25	True	True	0.6308796	0.70801	0.85394	0.85675	0.91463	0.10118	0.11653	test lower
+Motif1_SxxK	56	S66	False	NcvPh	S	C:1; F:1; G:3; N:1; R:1; T:31	True	True	0.9354404	0.95759	0.98012	0.22882	0.31033	0.096562	0.17139	test lower
+Motif1_SxxK	56	S66	False	PhvBa	T	G:1; R:1; S:21	True	True	0.2838304	0.43128	0.93895	0.68904	0.92261	0.17768	0.14019	test higher
+Motif1_SxxK	57	K67	True	NcvBa	K	I:1; M:1	False	False				0.61966	0.72523	0.0059828	0.00057016	test higher
+Motif1_SxxK	57	K67	True	NcvPh	K	I:1; M:1	False	False				0.3865	0.46439	0.0056859	6.8735e-07	test higher
+Motif1_SxxK	57	K67	True	PhvBa	K	(none)	False	False				1	1	7.8773e-05	4.9944e-05	test higher
+Motif2_YxN_SxN	144	Y150	True	NcvBa	Y	F:1	False	False				0.71909	0.79731	0.0027855	5.0752e-07	test higher
+Motif2_YxN_SxN	144	Y150	True	NcvPh	Y	F:1	False	False				0.55466	0.62822	0.0024258	6.643e-08	test higher
+Motif2_YxN_SxN	144	Y150	True	PhvBa	Y	(none)	False	False				1	1	2.697e-05	0.00023145	test lower
+Motif2_YxN_SxN	145	A151	False	NcvBa	S	A:1; C:10; D:1; G:2; I:1; K:1; N:12; Q:1; T:1; Y:1	True	True	0.6299205	0.72653	0.85536	0.03687	0.10496	0.066359	0.22041	test lower
+Motif2_YxN_SxN	145	A151	False	NcvPh	S	A:2; C:5; E:1; G:5; I:1; K:1; N:11; Q:1; R:1; T:2; Y:1	True	True	0.0022401	0.01637	0.82612	0.00015446	0.0034864	0.064885	0.27979	test lower
+Motif2_YxN_SxN	145	A151	False	PhvBa	S	A:1; C:5; D:1; E:1; G:3; N:1; R:1; T:1	True	True	0.0080084	0.03402	0.93895	0.73627	0.93815	0.24237	0.2025	test higher
+Motif2_YxN_SxN	146	N152	True	NcvBa	N	A:1; D:4; G:8; H:1; P:4; S:5; T:1	True	True	0.7925103	0.861	0.92955	0.0050218	0.025595	0.00070866	0.0054588	test lower
+Motif2_YxN_SxN	146	N152	True	NcvPh	N	A:1; D:5; G:10; H:2; L:1; M:1; P:4; R:2; S:4; T:2	True	True	0.2068592	0.41491	0.82612	0.0015272	0.01149	0.00059585	0.0043564	test lower
+Motif2_YxN_SxN	146	N152	True	PhvBa	N	A:2; D:1; G:2; H:1; L:1; M:1; R:2; S:3; T:3	True	True	0.6172483	0.76209	0.94397	0.52412	0.85373	0.070169	0.10659	test lower
+Motif3_HxG	285	K315	False	NcvBa	H	A:6; C:1; K:1; N:1; T:1; W:3; Y:1	True	True	0.9519183	0.96374	0.96684	0.17026	0.31649	0.02374	5.4169e-10	test higher
+Motif3_HxG	285	K315	False	NcvPh	H	A:7; C:1; K:3; N:1; T:1; W:7; Y:1	True	True	0.3054545	0.47994	0.82612	0.077255	0.13638	0.022093	0.061412	test lower
+Motif3_HxG	285	K315	False	PhvBa	H	A:1; K:2; W:6	True	True	0.6449697	0.73554	0.94397	0.040459	0.33644	0.063033	1.2757e-07	test higher
+Motif3_HxG	286	T316	False	NcvBa	G	A:2; D:3; E:3; I:1; N:7; P:1; Q:3; R:1; S:9; T:5; W:2	True	True	0.6405981	0.79663	0.89729	0.30141	0.443	0.17354	0.31603	test lower
+Motif3_HxG	286	T316	False	NcvPh	G	A:4; D:5; E:3; F:1; I:1; N:7; P:1; Q:3; R:1; S:11; T:6; W:2; Y:1	True	True	0.4570392	0.65231	0.83552	0.032732	0.07777	0.16789	0.42278	test lower
+Motif3_HxG	286	T316	False	PhvBa	G	A:2; D:2; F:1; N:6; S:8; T:5; Y:1	True	True	0.6098547	0.75662	0.94397	0.68251	0.91775	0.4358	0.34346	test higher
+Motif3_HxG	287	G317	True	NcvBa	G	A:2; S:1	True	True	0.2366498	0.40017	0.70887	0.40915	0.53426	0.025935	6.1653e-11	test higher
+Motif3_HxG	287	G317	True	NcvPh	G	A:2; S:1	True	True	0.1306461	0.24262	0.82612	0.20589	0.28536	0.023272	0.00011472	test higher
+Motif3_HxG	287	G317	True	PhvBa	G	(none)	False	False				1	1	8.9599e-07	3.1244e-06	test lower
