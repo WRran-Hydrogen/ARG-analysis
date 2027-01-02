@@ -1,0 +1,4 @@
+feature	kind	n_clades_tested	clades_uniform	pct_uniform
+decay_grade_not_intact	the feature of interest	8	6	75.0
+protein_length_above_median	matched sequence-derived control	8	6	75.0
+cds_GC_above_median	matched sequence-derived control	8	5	62.5

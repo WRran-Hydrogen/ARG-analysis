@@ -1,0 +1,38 @@
+comparison	ecosystem_L3	ncldv_clusters	ncldv_total	phage_clusters	phage_total	pct_ncldv	pct_phage	odds_ratio	p_value	pct_all_imgvr_samples	pct_imgvr_samples_with_viral_PF00144	q_BH
+NCLDV vs phage clusters	Freshwater	58	94	70	284	61.7	24.6	4.876	1.3586211431914536e-10	5.57	18.05	5.026898229808378e-09
+NCLDV vs phage clusters	Unclassified	0	94	51	284	0.0	18.0	0.024	2.568974629638453e-07	50.26	14.6	4.752603064831138e-06
+NCLDV vs phage clusters	Digestive system	0	94	24	284	0.0	8.5	0.056	0.0011221557690346494	8.58	7.3	0.013839921151427343
+NCLDV vs phage clusters	Bacteria	0	94	22	284	0.0	7.7	0.062	0.00194403916436053	2.11	5.97	0.017982362270334902
+NCLDV vs phage clusters	Industrial wastewater	3	94	1	284	3.2	0.4	7.23	0.0491123742158137	0.24	0.33	0.3634315691970214
+NCLDV vs phage clusters	Anaerobic	0	94	9	284	0.0	3.2	0.153	0.11972792504356804	0.71	1.13	0.6328476038017168
+NCLDV vs phage clusters	Mixed feedstock	0	94	9	284	0.0	3.2	0.153	0.11972792504356804	0.03	0.4	0.6328476038017168
+NCLDV vs phage clusters	Roots	3	94	18	284	3.2	6.3	0.551	0.308176438528019	2.23	1.73	1.0
+NCLDV vs phage clusters	Floodplain	1	94	1	284	1.1	0.4	3.032	0.43600971187176807	0.11	0.13	1.0
+NCLDV vs phage clusters	Soil	13	94	48	284	13.8	16.9	0.808	0.5225270800130731	8.64	15.33	1.0
+NCLDV vs phage clusters	City	0	94	4	284	0.0	1.4	0.33	0.5758793033275792	0.99	0.33	1.0
+NCLDV vs phage clusters	Marine	13	94	35	284	13.8	12.3	1.164	0.721893457874935	8.09	6.57	1.0
+NCLDV vs phage clusters	Activated Sludge	1	94	6	284	1.1	2.1	0.687	1.0	0.12	0.4	1.0
+NCLDV vs phage clusters	Activated sludge	0	94	1	284	0.0	0.4	1.0	1.0	0.0	0.07	1.0
+NCLDV vs phage clusters	Composting	0	94	3	284	0.0	1.1	0.426	1.0	0.01	0.27	1.0
+NCLDV vs phage clusters	DHS reactor	0	94	2	284	0.0	0.7	0.598	1.0	0.0	0.07	1.0
+NCLDV vs phage clusters	Deep subsurface	2	94	5	284	2.1	1.8	1.373	1.0	1.03	0.4	1.0
+NCLDV vs phage clusters	Defined media	0	94	1	284	0.0	0.4	1.0	1.0	0.06	0.07	1.0
+NCLDV vs phage clusters	Denitrification	0	94	1	284	0.0	0.4	1.0	1.0	0.04	0.07	1.0
+NCLDV vs phage clusters	Grass	0	94	1	284	0.0	0.4	1.0	1.0	0.01	0.07	1.0
+NCLDV vs phage clusters	Integumentary system	0	94	2	284	0.0	0.7	0.598	1.0	1.03	0.2	1.0
+NCLDV vs phage clusters	Landfill	0	94	2	284	0.0	0.7	0.598	1.0	0.01	0.13	1.0
+NCLDV vs phage clusters	Non-marine Saline and Alkaline	1	94	3	284	1.1	1.1	1.29	1.0	0.88	0.27	1.0
+NCLDV vs phage clusters	Peat moss	0	94	2	284	0.0	0.7	0.598	1.0	0.06	0.13	1.0
+NCLDV vs phage clusters	Phyllosphere	0	94	3	284	0.0	1.1	0.426	1.0	0.53	0.2	1.0
+NCLDV vs phage clusters	Plant litter	0	94	3	284	0.0	1.1	0.426	1.0	0.27	0.13	1.0
+NCLDV vs phage clusters	Reproductive system	0	94	3	284	0.0	1.1	0.426	1.0	0.32	0.53	1.0
+NCLDV vs phage clusters	Respiratory system	0	94	3	284	0.0	1.1	0.426	1.0	2.1	23.36	1.0
+NCLDV vs phage clusters	Rock-dwelling (endoliths)	0	94	1	284	0.0	0.4	1.0	1.0	0.06	0.13	1.0
+NCLDV vs phage clusters	Rock-dwelling (subaerial biofilms)	0	94	1	284	0.0	0.4	1.0	1.0	0.04	0.53	1.0
+NCLDV vs phage clusters	SSF (Solid state fermentation)	1	94	3	284	1.1	1.1	1.29	1.0	0.1	0.2	1.0
+NCLDV vs phage clusters	Sewage	0	94	2	284	0.0	0.7	0.598	1.0	0.08	0.13	1.0
+NCLDV vs phage clusters	Simulated communities (microbial mixture)	0	94	1	284	0.0	0.4	1.0	1.0	0.08	0.07	1.0
+NCLDV vs phage clusters	Sponge	0	94	1	284	0.0	0.4	1.0	1.0	0.12	0.07	1.0
+NCLDV vs phage clusters	Thermal springs	1	94	4	284	1.1	1.4	1.0	1.0	0.69	0.33	1.0
+NCLDV vs phage clusters	Thiocyanate-remediating	0	94	2	284	0.0	0.7	0.598	1.0	0.03	0.27	1.0
+NCLDV vs phage clusters	Wastewater	0	94	1	284	0.0	0.4	1.0	1.0	0.07	0.07	1.0

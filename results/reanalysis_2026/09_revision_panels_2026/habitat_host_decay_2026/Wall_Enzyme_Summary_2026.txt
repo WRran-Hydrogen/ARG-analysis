@@ -1,0 +1,26 @@
+1776 loci with a confirmed focal ORF: NCLDV 202, phage 1574
+
+--- whole_contig, clusters carrying the panel ---
+  ANY host_wall_polysaccharide       NCLDV   5/ 94 ( 5.32%)   phage  33/283 (11.66%)   OR 0.46  p 0.112  q 0.49
+  ANY peptidoglycan                  NCLDV   0/ 94 ( 0.00%)   phage  71/283 (25.09%)   OR 0.016  p 1.38e-10  q 5.67e-09
+  ANY carbohydrate_esterase          NCLDV   2/ 94 ( 2.13%)   phage   5/283 ( 1.77%)   OR 1.369  p 1  q 1
+  individual families present beside an NCLDV copy at this scale: 5
+      PF13385 Laminin_G_3 (concanavalin-A-like lectin/glucanase)     NCLDV 3/94 clusters, phage 12/283
+      PF00704 Glyco_hydro_18 (chitinase, the PBCV-1 chitinase family) NCLDV 1/94 clusters, phage 0/283
+      PF00187 Chitin_bind_1                                          NCLDV 1/94 clusters, phage 0/283
+      PF02230 Abhydrolase_2 (phospholipase/carboxylesterase)         NCLDV 1/94 clusters, phage 0/283
+      PF00884 Sulfatase                                              NCLDV 1/94 clusters, phage 1/283
+
+--- window_5_orfs, clusters carrying the panel ---
+  ANY host_wall_polysaccharide       NCLDV   0/ 94 ( 0.00%)   phage  12/283 ( 4.24%)   OR 0.115  p 0.0428  q 0.351
+  ANY peptidoglycan                  NCLDV   0/ 94 ( 0.00%)   phage  21/283 ( 7.42%)   OR 0.065  p 0.00319  q 0.0436
+  ANY carbohydrate_esterase          NCLDV   0/ 94 ( 0.00%)   phage   1/283 ( 0.35%)   OR 0.996  p 1  q 1
+  individual families present beside an NCLDV copy at this scale: 0
+
+--- how much genome the contig scale covers ---
+  NCLDV: contig length median 17,578 bp (q25 9,808, q75 42,087), ORFs median 18
+     a Mimiviridae genome runs 0.4-1.5 Mb, so the median carrier contig is about 2.9% of a 600 kb genome: an absence on the contig is weak evidence of absence in the genome, and only the five-ORF window negative is firm
+  phage: contig length median 52,220 bp (q25 21,284, q75 62,256), ORFs median 82
+
+NCLDV: chitinase or chitin deacetylase anywhere on the carrier contig in 1 of 94 clusters
+phage: chitinase or chitin deacetylase anywhere on the carrier contig in 7 of 283 clusters

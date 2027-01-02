@@ -18,6 +18,8 @@ Scripts, in the order they run:
 | 65 | `local_analysis/65_summarize_carrier_strata_hyphy_2026.R` | one summary table for 60 and 64 |
 | 66 | `local_analysis/66_test_assembly_confound_carrier_2026.py` | whether assembly quality explains the carrier-stratum results |
 | 84 | `local_analysis/84_ncldv_genomic_neighbourhood_2026.py` | what the giant-virus copies sit next to, against the carrier's own genomes |
+| 85 | `local_analysis/85_ncldv_habitat_host_and_decay_2026.py` | where the carriers were sampled, what their families infect, and whether any copy was abandoned |
+| 86 | `local_analysis/86_wall_enzyme_context_2026.py` | whether the carrier genome holds the rest of a cell-wall-breaching toolkit |
 | 11 | `visualization/11_plot_figS_export_signal_2026.R` | `FigS_Export_Signal` |
 | 12 | `visualization/12_plot_figS_ncldv_pf00144_2026.R` | `FigS_NCLDV_PF00144` and `FigS_NCLDV_Selection` |
 | 13 | `visualization/13_plot_figS_carrier_strata_2026.R` | `FigS_Carrier_Strata` |
@@ -1542,6 +1544,243 @@ That holds for 99.0% of the giant-virus loci and 97.9% of the phage loci; the 28
 dropped and the script stops if the rate falls below 95%. A second, independent confirmation comes
 free: with the corrected numbering, the number of loci whose own ORF carries only non-SBL Pfam domains
 falls from 43 giant-virus and 192 phage to **0 and 0**.
+
+### Where they were sampled, what they are likely to infect, and whether any copy was abandoned
+
+Three questions arrived together and share a section because they share every join. Where did these
+contigs come from; what do the families they belong to infect; and — the one asked in plain words —
+have these copies been thrown away? Scripts
+[`85_ncldv_habitat_host_and_decay_2026.py`](../scripts/local_analysis/85_ncldv_habitat_host_and_decay_2026.py)
+and [`86_wall_enzyme_context_2026.py`](../scripts/local_analysis/86_wall_enzyme_context_2026.py) do the
+work; outputs are in `results/reanalysis_2026/09_revision_panels_2026/habitat_host_decay_2026/`.
+
+#### Where the copies came from, and the denominator that does not exist
+
+Every locus uid carries its IMG/VR sample id between pipes, and `Sample_Geography_2026.tsv` holds the
+GOLD ecosystem path, the free-text habitat, the climate zone and the coordinates for all 102,253
+IMG/VR samples. All 202 giant-virus loci join, to 165 distinct samples, with every one of those fields
+filled. Counted on mmseqs85 clusters, so that one sampling campaign cannot vote twice:
+
+| ecosystem (GOLD level 3) | NCLDV clusters | phage clusters | OR | q |
+|---|---|---|---|---|
+| Freshwater | 58/94 (61.7%) | 70/284 (24.6%) | 4.88 | 5.0 × 10⁻⁹ |
+| Unclassified | 0/94 | 51/284 (18.0%) | 0.02 | 4.8 × 10⁻⁶ |
+| Digestive system | 0/94 | 24/284 (8.5%) | 0.06 | 0.014 |
+| Microbial / Bacteria | 0/94 | 22/284 (7.7%) | 0.06 | 0.018 |
+
+The giant-virus arm is entirely environmental: not one cluster from a human gut, a respiratory sample
+or a microbial enrichment, against a phage arm that contains 348 human-respiratory and 205 gut loci.
+The named places are freshwater-lake time series — Wisconsin (38 loci), Lake Tanganyika (12), Lake
+Michigan (11), Stordalen Mire (10), Lake Croche, Lake Vanda in the McMurdo Dry Valleys, Lago de Yojoa.
+
+The arithmetic is sound and the reading is not, and the reason must be written down. Freshwater is
+5.6% of all IMG/VR samples and 18.1% of the samples that yielded any viral PF00144, so 61.7% is high
+against both of those denominators. Neither is the right one. The right denominator is *samples from
+which a giant-virus genome was assembled at all*, and that list is not in our data. The published
+answer runs the wrong way for us: in a twenty-year Lake Mendota time series, Imitervirales are 89.6%
+of the reconstructed giant-virus genomes, and an Arctic lake survey puts them at 92.7%. Freshwater is
+where giant-virus MAGs come from. So the habitat signal is, at minimum partly and possibly entirely,
+the habitat signal of giant-virus metagenome assembly rather than of carrying this domain. It is
+reported, and it is not used as evidence.
+
+#### What the carriers are, and what those families infect
+
+geNomad's marker-gene taxonomy resolves 139 of the 202 loci to family:
+
+| family | order | loci | clusters | dominant habitat |
+|---|---|---|---|---|
+| Mimiviridae | Imitervirales | 94 | 47 | freshwater 66, soil 15, marine 8 |
+| Phycodnaviridae | Algavirales | 45 | 23 | freshwater 41 |
+| *unresolved to family* | — | 56 | 36 | freshwater 34, marine 10, soil 7 |
+| Marseilleviridae | Pimascovirales | 2 | 2 | soil, saline |
+| Poxviridae | Chitovirales | 2 | 2 | freshwater |
+| Iridoviridae | Pimascovirales | 2 | 2 | marine, fermentation |
+| Asfarviridae | Asfuvirales | 1 | 1 | marine |
+
+The two families that carry almost everything are algal and protist viruses.
+`Host_Range_Reference_2026.tsv` sets out the published host range of each, one row per family with a
+citation and an explicit note on what the evidence is — culture isolate, or co-occurrence network. The
+short version: Mimiviridae infect amoebae, heterotrophic flagellates and haptophyte algae, none of
+which has a rigid wall on the infected stage; Phycodnaviridae infect eukaryotic algae, and its
+chloroviruses infect *Chlorella*, which does have a rigid wall with chitin-like and chitosan
+polysaccharides. No host of any of these families has peptidoglycan.
+
+That is an inference about a family, not a measurement on a contig, and three things bound it: 63 of
+202 loci are not assigned to family at all; a family's published host range comes from its cultured
+members, which are a biased sample of it; and the freshwater Imitervirales host links in the
+literature are themselves drawn from 18S co-occurrence, not from culture.
+
+#### The host field is empty, and that is not a gap we can close
+
+IMG/VR predicts a host for 753 of 1,576 phage loci and for **0 of 202 giant-virus loci** — 0 of 203 in
+the full carrier set, against 1,541 of 3,815 non-NCLDV carriers. The predictors are CRISPR spacer
+matches, tRNA matches and k-mer models trained on prokaryotic hosts; a eukaryote-infecting contig
+cannot score on any of them. No amount of re-running fixes that. Host assignment for these copies
+would need 18S co-occurrence across the source samples, which we do not have, or an isolate, which
+nobody has.
+
+#### Nothing stratifies
+
+Ninety cluster-level Fisher tests of fold class, catalytic state, catalytic competence, predicted
+localisation and export signal against habitat and against family: **none at q < 0.05**. The nearest
+miss is a trend worth naming and not claiming — freshwater clusters are less often catalytically
+competent, 36 of 58 against 11 of 36 elsewhere, OR 3.6, p = 0.0055, q = 0.12. If habitat shaped what
+these copies are, this is where it would show, and at this sample size it does not.
+
+#### Abandoned? Four footprints, and what each one can actually see
+
+| footprint | NCLDV (nr85 reps) | phage (nr85 reps) | OR | q |
+|---|---|---|---|---|
+| model coverage < 0.80 | 28/88 (31.8%) | 38/279 (13.6%) | 2.96 | **0.0011** |
+| motif 2 absent | 44/88 (50.0%) | 107/279 (38.4%) | 1.61 | 0.156 |
+| motif 1 absent | 7/88 (8.0%) | 13/279 (4.7%) | 1.82 | 0.47 |
+| nucleophile lost | 1/88 (1.1%) | 6/279 (2.2%) | 0.72 | 1.0 |
+| interrupted-gene candidate | 0/88 | 1/279 | — | 1.0 |
+
+Two of the five cannot see what they are asked to see, and saying so matters more than the numbers.
+**Premature stops: zero, and the zero is worthless.** Prodigal never calls an ORF through a stop
+codon, so a gene interrupted by one is not annotated as a pseudogene — it is annotated as two shorter
+ORFs. The absence of internal stops is a property of the gene caller. **Truncation is bounded from
+below by our own curation**, which gated the catalogue at `hmm_cov ≥ 0.65`; any copy shorter than that
+was removed before this analysis could look at it, so the deepest class of truncation is invisible by
+construction.
+
+What replaces the stop-codon test is the footprint an interrupted gene actually leaves: a second
+PF00144 hit on an ORF one or two positions away, covering a stretch of the model that the focal ORF's
+hit does not. HMM coordinates were pulled from the upstream domtbl specifically for this, since the
+stored reduction keeps only protein coordinates. Across 202 giant-virus and 1,574 phage loci there is
+**one** such candidate, and it is a phage. The seven clusters where a second PF00144 sits near a
+giant-virus copy — the residue of the neighbourhood analysis — are all redundant in HMM coverage, that
+is, tandem copies of the same domain, not halves of a broken one.
+
+What is left is real and is the one significant line in the table: within the range curation allowed,
+the giant-virus copies are systematically shorter against the model, 31.8% of representatives below
+0.80 coverage against 13.6% of phage representatives. That shortness is the gene's own. Of the 55
+coverage-short giant-virus loci, **51 are complete internal genes** by Prodigal's own `partial=00`
+flag with contig on both sides; 3 sit at a contig edge and 1 is flagged partial. So they are short
+because they are short, not because the assembly ran out.
+
+Whether "shorter against a bacterial-built HMM" means eroded or merely diverged is a different
+question, and it is the one the next two sections answer.
+
+#### Erosion is no more clustered on the tree than protein length is
+
+The obvious follow-up is whether whole acquisition lineages are decaying together. Of the eight
+acquisition clades with at least three graded tips, six are uniform — every tip eroded, or every tip
+intact — against a null mean of 1.44 under label shuffling, p = 0.0001.
+
+That p-value is retired here rather than reported. The clades are monophyletic groups of a sequence
+tree, so any sequence-derived label clusters on them by construction, and "does the motif string
+match" is as sequence-derived as a label gets. Calibrated against control features of the same kind —
+protein length above its median, CDS GC content above its median, neither with any catalytic meaning
+— the statistic does not move: 6 of 8 clades uniform for decay grade, 6 of 8 for protein length, 5 of
+8 for GC content. Clade-level uniformity of this feature is what the tree gives you for free. There is
+no evidence here that particular acquisition events are decaying as lineages.
+
+#### Selection strength, eroded against intact — fitting
+
+The discriminator between *eroded* and *merely diverged* is selection, not sequence. A copy that has
+been abandoned should show relaxed selection on its own terminal branch; a copy that is divergent but
+still doing something should not. The 45 giant-virus tips of the `PF00144_NCLDV` codon alignment split
+26 eroded / 19 intact on the grades above, and a RELAX fit with *Eroded* as test and *Intact* as
+reference is running on that partition — internal nodes deliberately left unlabelled, so the
+comparison is between terminal branches and not between reconstructed ancestors.
+
+The initial MG94 estimates are already in: ω = 0.3791 on the eroded tips against ω = 0.3799 on the
+intact ones. If the full fit holds that, K ≈ 1 and the answer is that the eroded-looking copies are
+under the same purifying constraint as the intact ones, which would make "eroded" a statement about a
+bacterial-built HMM's expectations rather than about the gene. The fit takes four to five hours on
+this alignment, on the evidence of the earlier runs on the same set (14,000–19,000 s), and this
+paragraph is replaced with K, the likelihood ratio and p when it lands.
+
+#### The rest of a wall-breaching toolkit is not beside them, and the contig is 3% of a genome
+
+If these copies helped a virus get into a cell, the rest of the apparatus should be on the same
+genome. Chloroviruses are the precedent and they are in our dominant-family set: PBCV-1 encodes two
+chitinases, a chitosanase, a β-1,3-glucanase and an alginate-lyase-like enzyme, and entry itself is
+done by the virion-packaged protein A561L, whose C-terminal domain degrades the walls of all four
+chlorovirus hosts. Script 86 fixes a Pfam panel before counting — host-wall polysaccharide enzymes,
+the peptidoglycan set, and carbohydrate esterases — and counts clusters at two scales.
+
+| panel | scale | NCLDV clusters | phage clusters | q |
+|---|---|---|---|---|
+| peptidoglycan | whole contig | 0/94 | 71/283 (25.1%) | 5.7 × 10⁻⁹ |
+| peptidoglycan | ±5 ORFs | 0/94 | 21/283 (7.4%) | 0.044 |
+| host-wall polysaccharide | whole contig | 5/94 (5.3%) | 33/283 (11.7%) | 0.49 |
+| host-wall polysaccharide | ±5 ORFs | 0/94 | 12/283 (4.2%) | 0.35 |
+| carbohydrate esterase | whole contig | 2/94 | 5/283 | 1.0 |
+
+The peptidoglycan row does double duty: it is the positive control showing the panel and the
+annotation work, and it is the direct statement that the bacterial-wall substrate is absent from these
+genomes — which it must be, since no host of any of these families has peptidoglycan. A chitinase or
+chitin deacetylase sits anywhere on the carrier contig for 1 of 94 giant-virus clusters.
+
+One bound has to go with this, and it is large. The median giant-virus carrier contig is 17,578 bp
+with 18 ORFs; a Mimiviridae genome runs 0.4–1.5 Mb. The contig is about 3% of a 600 kb genome, so an
+absence at contig scale is weak evidence of absence in the genome. Only the ±5-ORF result is firm, and
+what it says is narrow: no wall-acting enzyme is a near neighbour. The entry hypothesis is not
+refuted by this table; it is left without the genomic company it predicts, on top of already having
+no export signal to get the protein out of the cell.
+
+#### No cultured giant virus with a published proteome carries this domain
+
+The compartment question — is the protein in the virion, in the replication factory, somewhere else —
+has one clean route: intersect with a published proteome. Seven cultured giant-virus genomes chosen
+for having virion or factory proteomics were scanned with the project's own clan `CL0013` HMM:
+*Acanthamoeba polyphaga* mimivirus (NC_014649.1, 979 proteins), PBCV-1 (NC_000852.5, 802), African
+swine fever virus Georgia 2007/1 (NC_044959.2, 195), Melbournevirus (NC_025412.1, 403),
+Marseillevirus (NC_013756.1, 428), *Emiliania huxleyi* virus 86 (NC_007346.1, 472) and *Pandoravirus
+salinus* (NC_022098.1, 1,430).
+
+**Zero hits, in all seven, across 4,709 proteins**, at `--cut_ga`; and still zero when the gate is
+dropped and the threshold relaxed to E < 10⁻³, so it is not a threshold artefact. There is nothing of
+ours in any of those proteomes to intersect with. The compartment question cannot be answered from
+published data, and writing that plainly is the answer.
+
+Two specifics fall out of the same check. The one "hydrolase" among the factory-only proteins of the
+mimivirus factory proteome, L293, is annotated in RefSeq as a putative ubiquitin carboxyl-terminal
+hydrolase, and its sequence carries the papain-like Cys box (`GNSCYFGTS`) and His box (`GHYTCLVFD`) of
+the USP/UCH family — a cysteine protease, not an SxxK serine enzyme. And the Tupanvirus protein
+reported in the literature as a β-lactamase is a metallo-hydrolase with an HxHxDH zinc motif and RNase
+activity: a different clan that shares only a name. Neither puts a fold of ours in a factory.
+
+#### The replication factory, and what this evidence can and cannot say about it
+
+The factory is a reasonable place to look and the data speaks to it only obliquely. In its favour: the
+copies are predicted cytoplasmic — 80.4% cytoplasmic-globular, 19.6% with an export signal, 4.5% with
+a cleavable signal peptide against 35.8% in the phage arm — and the giant-virus replication
+compartment is cytoplasmic, so the compartments at least agree.
+
+Three things keep that from being evidence. Cytoplasm is where a protein goes by default when nothing
+targets it elsewhere, so the prediction does not single out the factory over the rest of the cytosol.
+No targeting signal addressing a giant-virus factory is known, so there is no sequence feature to test.
+And the premise of a membrane-bounded compartment is contested for exactly the family that carries
+most of our copies. Rigou et al., *Nucleocytoviricota viral factories are transient organelles made by
+phase separation* (bioRxiv 2024.09.01.610734, preprint, now at v2), report that 10% 1,6-hexanediol
+dissolves the factories of mimivirus, noumeavirus, pithovirus, pacmanvirus and mollivirus, and that
+for mimivirus "clear limiting shells are absent when imaged by electron microscopy" even though the
+factory secludes DNA and on the order of 300 proteins. On that account the giant-virus factory is a
+biomolecular condensate, not a membrane-bounded organelle — and inside a condensate there is no
+periplasm-like lumen, which is the setting a transpeptidase-like acyl-serine enzyme would want. The
+preprint applies the same treatment to vaccinia, so this is not a claim that poxviruses are the
+exception. It is a preprint and is cited as one.
+
+What would test it, and what we do not have: per-gene early/late timing, which exists cleanly for
+African swine fever virus and partially for mimivirus — neither of which carries the domain; and
+factory or virion proteomics, which exists for the seven strains above — none of which carries the
+domain. The hypothesis stays open and untested, which is a different thing from supported.
+
+#### The evidence ceiling on this route, stated once
+
+Fields that do not exist for these loci and cannot be filled by re-running anything: host prediction
+(0 of 202, and the predictors are structurally prokaryote-facing); family assignment for 63 of 202;
+any isolate, culture or 18S co-occurrence of our own; per-gene expression timing; any proteomic
+observation of the protein; and the sampling denominator that would turn the freshwater enrichment
+into a statement about carriage rather than about assembly. Fields that exist and were used: the GOLD
+ecosystem path, habitat, climate zone and coordinates for all 202; geNomad family for 139; Prodigal's
+partial flag and gene coordinates for every ORF on every carrier contig; and whole-genome Pfam for the
+same.
+
 ## What the three say together
 
 Each analysis was commissioned to close a hole, and two of them closed it with a negative. Worth

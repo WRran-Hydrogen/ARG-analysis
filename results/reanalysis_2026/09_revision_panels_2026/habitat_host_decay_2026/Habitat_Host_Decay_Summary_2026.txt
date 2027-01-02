@@ -1,0 +1,69 @@
+cohort 1822 loci: NCLDV 202, phage 1576, other 44
+  NCLDV  loci   202  nr85 reps   88  mmseqs85 clusters   94  distinct IMG/VR samples  165
+  phage  loci  1576  nr85 reps  279  mmseqs85 clusters  284  distinct IMG/VR samples 1367
+
+=== A. habitat ===
+IMG/VR host prediction absent for 202/202 NCLDV loci and 823/1576 phage loci
+  Freshwater             NCLDV 58/94 (61.7%)  phage 70/284 (24.6%)  OR 4.876  q 5.03e-09  | all IMG/VR samples 5.57%  samples with a viral PF00144 18.05%
+  Unclassified           NCLDV 0/94 (0.0%)  phage 51/284 (18.0%)  OR 0.024  q 4.75e-06  | all IMG/VR samples 50.26%  samples with a viral PF00144 14.6%
+  Digestive system       NCLDV 0/94 (0.0%)  phage 24/284 (8.5%)  OR 0.056  q 0.0138  | all IMG/VR samples 8.58%  samples with a viral PF00144 7.3%
+  Bacteria               NCLDV 0/94 (0.0%)  phage 22/284 (7.7%)  OR 0.062  q 0.018  | all IMG/VR samples 2.11%  samples with a viral PF00144 5.97%
+  Industrial wastewater  NCLDV 3/94 (3.2%)  phage 1/284 (0.4%)  OR 7.23  q 0.363  | all IMG/VR samples 0.24%  samples with a viral PF00144 0.33%
+  Anaerobic              NCLDV 0/94 (0.0%)  phage 9/284 (3.2%)  OR 0.153  q 0.633  | all IMG/VR samples 0.71%  samples with a viral PF00144 1.13%
+
+=== B. carrier taxonomy ===
+  Mimiviridae            loci   94  clusters  47   Freshwater:66; Soil:15; Marine:8; Roots:2
+  (unresolved)           loci   56  clusters  36   Freshwater:34; Marine:10; Soil:7; Industrial wastewater:2
+  Phycodnaviridae        loci   45  clusters  23   Freshwater:41; Thermal springs:2; Marine:1; Soil:1
+  Marseilleviridae       loci    2  clusters   2   Soil:1; Non-marine Saline and Alkaline:1
+  Poxviridae             loci    2  clusters   2   Freshwater:2
+  Iridoviridae           loci    2  clusters   2   Marine:1; SSF (Solid state fermentation):1
+  Asfarviridae           loci    1  clusters   1   Marine:1
+
+=== C. does fold class, catalytic state or localisation track habitat or family ===
+  90 cluster-level tests, 0 at q < 0.05
+    catalytic_state=SXXK_only                    in ecosystem_L3=Freshwater             31/58 vs 8/36  OR 3.841  p 0.00476  q 0.123
+    catalytic_competent=FALSE                        in ecosystem_L3=Freshwater             36/58 vs 11/36  OR 3.597  p 0.00545  q 0.123
+    catalytic_competent=TRUE                         in ecosystem_L3=Freshwater             22/58 vs 25/36  OR 0.278  p 0.00545  q 0.123
+    catalytic_state=SXXK_plus_one                in ecosystem_L3=Freshwater             22/58 vs 25/36  OR 0.278  p 0.00545  q 0.123
+    catalytic_state=SXXK_only                    in ecosystem_L3=Soil                   1/13 vs 38/81  OR 0.136  p 0.0126  q 0.227
+    catalytic_competent=FALSE                        in ecosystem_L3=Soil                   3/13 vs 44/81  OR 0.281  p 0.07  q 0.787
+    catalytic_competent=TRUE                         in ecosystem_L3=Soil                   10/13 vs 37/81  OR 3.56  p 0.07  q 0.787
+    catalytic_state=SXXK_plus_one                in ecosystem_L3=Soil                   10/13 vs 37/81  OR 3.56  p 0.07  q 0.787
+
+=== D. decay ===
+  premature stop codons: 0 of 1778 -- and the figure carries no weight, because Prodigal never calls an ORF through a stop; an interrupted gene is split, not flagged
+  truncation is bounded from below by curation: the catalogue was gated at hmm_cov >= 0.65, so a copy shorter than that was removed before this analysis
+  NCLDV: 202 loci, 88 nr85 reps, 94 clusters
+      intact                 loci    50 ( 24.8%)   reps   29 ( 33.0%)   clusters   32
+      motif_eroded           loci   125 ( 61.9%)   reps   44 ( 50.0%)   clusters   46
+      nucleophile_lost       loci     2 (  1.0%)   reps    1 (  1.1%)   clusters    1
+      short_or_interrupted   loci    25 ( 12.4%)   reps   14 ( 15.9%)   clusters   15
+      of 55 coverage-short loci: gene_is_complete_and_internal 51, assembly_contig_edge 3, assembly_partial_gene 1
+      interrupted-gene candidates: 0 loci, 0 clusters
+  phage: 1576 loci, 279 nr85 reps, 284 clusters
+      intact                 loci  1220 ( 77.4%)   reps  153 ( 54.8%)   clusters  156
+      motif_eroded           loci   303 ( 19.2%)   reps  107 ( 38.4%)   clusters  109
+      nucleophile_lost       loci     7 (  0.4%)   reps    6 (  2.2%)   clusters    6
+      short_or_interrupted   loci    46 (  2.9%)   reps   13 (  4.7%)   clusters   17
+      of 76 coverage-short loci: gene_is_complete_and_internal 58, assembly_contig_edge 10, assembly_partial_gene 8
+      interrupted-gene candidates: 1 loci, 1 clusters
+
+  coverage_short               NCLDV    28/88 ( 31.8%)  phage    38/279 ( 13.6%)  OR   2.955  p 0.000221  q 0.00111
+  motif2_absent                NCLDV    44/88 ( 50.0%)  phage   107/279 ( 38.4%)  OR   1.605  p 0.0624  q 0.156
+  motif1_absent                NCLDV     7/88 (  8.0%)  phage    13/279 (  4.7%)  OR   1.817  p 0.28  q 0.466
+  nucleophile_lost             NCLDV     1/88 (  1.1%)  phage     6/279 (  2.2%)  OR   0.721  p 1  q 1
+  interrupted_gene_candidate   NCLDV     0/88 (  0.0%)  phage     1/279 (  0.4%)  OR   1.049  p 1  q 1
+
+=== E. is decay clustered on the tree ===
+  45 acquisition clades graded, 8 with >= 3 graded tips
+  clades with every tip eroded: 4;  with every tip intact: 2
+  clades uniform for decay_grade_not_intact           6/8 (75.0%)   [the feature of interest]
+  clades uniform for protein_length_above_median      6/8 (75.0%)   [matched sequence-derived control]
+  clades uniform for cds_GC_above_median              5/8 (62.5%)   [matched sequence-derived control]
+  read this descriptively, not as a test: a clade is a group of similar sequences, so any sequence-derived label clusters on it. The controls show how much clustering that alone buys.
+
+=== F. selection-strength partition ===
+  of the 45 NCLDV tips in the PF00144_NCLDV codon alignment: Eroded 26, Intact 19
+  a RELAX fit on this partition is written by the companion shell step; nothing in this script fits a model
+

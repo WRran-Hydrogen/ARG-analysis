@@ -1,0 +1,6 @@
+flag	unit	ncldv	phage	pct_ncldv	pct_phage	odds_ratio	p_value	q_BH
+nucleophile_lost	nr85_rep	1/88	6/279	1.1	2.2	0.721	1.0	1.0
+motif1_absent	nr85_rep	7/88	13/279	8.0	4.7	1.817	0.27961290441345776	0.4660215073557629
+motif2_absent	nr85_rep	44/88	107/279	50.0	38.4	1.605	0.062378009025934655	0.15594502256483664
+coverage_short	nr85_rep	28/88	38/279	31.8	13.6	2.955	0.00022108041132483884	0.0011054020566241942
+interrupted_gene_candidate	nr85_rep	0/88	1/279	0.0	0.4	1.049	1.0	1.0

@@ -1,0 +1,23 @@
+gv_family	ecosystem_L3	clusters_in_family	family_total	clusters_other	other_total	odds_ratio	p_value	q_BH
+Phycodnaviridae	Freshwater	20	23	47	71	3.021	0.06660845280861444	1.0
+Phycodnaviridae	Marine	1	23	12	71	0.317	0.175677337193144	1.0
+Phycodnaviridae	Soil	1	23	12	71	0.317	0.175677337193144	1.0
+Phycodnaviridae	Thermal springs	1	23	0	71	9.533	0.2446808510638273	1.0
+Mimiviridae	Freshwater	31	47	37	47	0.535	0.24874266740243522	1.0
+Mimiviridae	Marine	6	47	9	47	0.635	0.5744550637073824	1.0
+Mimiviridae	Activated Sludge	1	47	0	47	3.065	1.0	1.0
+Mimiviridae	Deep subsurface	1	47	1	47	1.0	1.0	1.0
+Mimiviridae	Floodplain	0	47	1	47	0.326	1.0	1.0
+Mimiviridae	Industrial wastewater	1	47	2	47	0.587	1.0	1.0
+Mimiviridae	Non-marine Saline and Alkaline	0	47	1	47	0.326	1.0	1.0
+Mimiviridae	Roots	2	47	1	47	1.703	1.0	1.0
+Mimiviridae	SSF (Solid state fermentation)	0	47	1	47	0.326	1.0	1.0
+Mimiviridae	Soil	7	47	6	47	1.182	1.0	1.0
+Mimiviridae	Thermal springs	0	47	1	47	0.326	1.0	1.0
+Phycodnaviridae	Activated Sludge	0	23	1	71	1.0	1.0	1.0
+Phycodnaviridae	Deep subsurface	0	23	2	71	0.591	1.0	1.0
+Phycodnaviridae	Floodplain	0	23	1	71	1.0	1.0	1.0
+Phycodnaviridae	Industrial wastewater	0	23	3	71	0.416	1.0	1.0
+Phycodnaviridae	Non-marine Saline and Alkaline	0	23	1	71	1.0	1.0	1.0
+Phycodnaviridae	Roots	0	23	3	71	0.416	1.0	1.0
+Phycodnaviridae	SSF (Solid state fermentation)	0	23	1	71	1.0	1.0	1.0

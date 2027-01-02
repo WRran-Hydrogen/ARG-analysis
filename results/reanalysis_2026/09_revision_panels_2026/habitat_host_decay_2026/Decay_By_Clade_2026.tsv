@@ -1,0 +1,46 @@
+node	n_tips	support_SHaLRT_UFBoot	n_tips_graded	n_eroded	frac_eroded	grades	families
+n2337	12	21.5/59.0	12	12	1.0	motif_eroded:12	(unresolved):6; Mimiviridae:3; Phycodnaviridae:3
+n2076	9	100.0/100.0	9	9	1.0	motif_eroded:9	Mimiviridae:4; (unresolved):3; Phycodnaviridae:2
+n1952	5	96.8/99.0	5	5	1.0	motif_eroded:5	Mimiviridae:3; (unresolved):1; Phycodnaviridae:1
+n2024	4	63.4/55.0	4	2	0.5	intact:2; short_or_interrupted:2	Mimiviridae:2; (unresolved):2
+n3453	4	70.9/71.0	4	0	0.0	intact:4	Mimiviridae:2; (unresolved):1; Phycodnaviridae:1
+n3717	4	93.7/74.0	4	4	1.0	short_or_interrupted:4	(unresolved):3; Mimiviridae:1
+n2134	3	100.0/100.0	3	2	0.667	motif_eroded:2; intact:1	Mimiviridae:2; Phycodnaviridae:1
+n2139	3	99.1/100.0	3	0	0.0	intact:3	Poxviridae:1; Mimiviridae:1; (unresolved):1
+n2022	2	89.0/77.0	2	0	0.0	intact:2	(unresolved):1; Phycodnaviridae:1
+n2056	2	93.8/92.0	2	2	1.0	motif_eroded:2	Mimiviridae:2
+n2335	2	32.9/57.0	2	2	1.0	motif_eroded:1; nucleophile_lost:1	Iridoviridae:2
+n3114	2	100.0/100.0	2	0	0.0	intact:2	Mimiviridae:2
+n3119	2	7.3/30.0	2	0	0.0	intact:2	Marseilleviridae:1; (unresolved):1
+n3505	2	99.9/100.0	2	2	1.0	short_or_interrupted:2	Mimiviridae:2
+n3568	2	100.0/100.0	2	2	1.0	motif_eroded:2	Mimiviridae:2
+IMGVR_UViG_GVMAG-M-3300023184-81_000001|3300023184|Ga0214919_10006697_13	1		1	1	1.0	motif_eroded:1	Phycodnaviridae:1
+IMGVR_UViG_3300046170_000510|3300046170|Ga0494229_04135_12	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300037804_000411|3300037804|Ga0427872_0002250_9	1		1	1	1.0	motif_eroded:1	Mimiviridae:1
+IMGVR_UViG_3300042922_001433|3300042922|Ga0456363_0000109|8469-224561_98	1		1	0	0.0	intact:1	(unresolved):1
+IMGVR_UViG_3300009684_003387|3300009684|Ga0114958_10000768_20	1		1	1	1.0	motif_eroded:1	(unresolved):1
+IMGVR_UViG_3300009151_009548|3300009151|Ga0114962_10018181_2	1		1	1	1.0	motif_eroded:1	Mimiviridae:1
+IMGVR_UViG_3300045963_000392|3300045963|Ga0485833_0016033_4	1		1	1	1.0	motif_eroded:1	(unresolved):1
+IMGVR_UViG_3300027782_003501|3300027782|Ga0209500_10004063_14	1		1	1	1.0	motif_eroded:1	Phycodnaviridae:1
+IMGVR_UViG_3300010885_091036|3300010885|Ga0133913_10076698_9	1		1	1	1.0	motif_eroded:1	(unresolved):1
+IMGVR_UViG_3300034112_003333|3300034112|Ga0335066_0002571_14	1		1	1	1.0	motif_eroded:1	Mimiviridae:1
+IMGVR_UViG_3300006865_000006|3300006865|Ga0073934_10000189_20	1		1	1	1.0	motif_eroded:1	Phycodnaviridae:1
+IMGVR_UViG_3300029908_000756|3300029908|Ga0311341_10002846_11	1		1	1	1.0	motif_eroded:1	Mimiviridae:1
+IMGVR_UViG_3300032266_000492|3300032266|Ga0335239_1730351_4	1		1	0	0.0	intact:1	Phycodnaviridae:1
+IMGVR_UViG_3300020396_000683|3300020396|Ga0211687_10000515_32	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300010396_000483|3300010396|Ga0134126_10000333_55	1		1	0	0.0	intact:1	Marseilleviridae:1
+IMGVR_UViG_3300037483_000561|3300037483|Ga0395805_0000644_49	1		1	0	0.0	intact:1	(unresolved):1
+IMGVR_UViG_3300004463_001032|3300004463|Ga0063356_100011352_4	1		1	0	0.0	intact:1	(unresolved):1
+IMGVR_UViG_3300037466_004375|3300037466|Ga0395898_0000065_10	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300029922_000858|3300029922|Ga0311363_10000095_100	1		1	1	1.0	motif_eroded:1	(unresolved):1
+IMGVR_UViG_3300032053_013366|3300032053|Ga0315284_10078858_1	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300029922_001674|3300029922|Ga0311363_10002384_13	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300042923_001731|3300042923|Ga0456365_0000944_27	1		1	0	0.0	intact:1	Mimiviridae:1
+IMGVR_UViG_3300013131_004646|3300013131|Ga0172373_10004120_5	1		1	0	0.0	intact:1	Poxviridae:1
+IMGVR_UViG_3300046534_001516|3300046534|Ga0491194_0000027_88	1		1	1	1.0	short_or_interrupted:1	(unresolved):1
+IMGVR_UViG_3300007516_004444|3300007516|Ga0105050_10010021_6	1		1	1	1.0	short_or_interrupted:1	Phycodnaviridae:1
+IMGVR_UViG_3300034105_001753|3300034105|Ga0335035_0000272_10	1		1	1	1.0	short_or_interrupted:1	Mimiviridae:1
+IMGVR_UViG_3300009544_000365|3300009544|Ga0115006_10000275_16	1		1	1	1.0	short_or_interrupted:1	Mimiviridae:1
+IMGVR_UViG_3300002220_006362|3300002220|MLSBCLC_10142200_3	1		1	1	1.0	short_or_interrupted:1	Mimiviridae:1
+IMGVR_UViG_3300048924_000446|3300048924|Ga0496121_0000006_723	1		1	1	1.0	short_or_interrupted:1	Mimiviridae:1
+IMGVR_UViG_3300029314_000098|3300029314|Ga0239302_100340_16	1		1	0	0.0	intact:1	Mimiviridae:1

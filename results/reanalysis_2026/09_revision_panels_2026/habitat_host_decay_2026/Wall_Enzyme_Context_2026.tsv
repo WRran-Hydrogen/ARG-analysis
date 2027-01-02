@@ -1,0 +1,42 @@
+scale	category	feature	ncldv_clusters	ncldv_clusters_total	ncldv_loci	ncldv_loci_total	phage_clusters	phage_clusters_total	phage_loci	phage_loci_total	pct_ncldv_clusters	pct_phage_clusters	odds_ratio	p_value	q_BH
+whole_contig	host_wall_polysaccharide	ANY host_wall_polysaccharide	5	94	11	202	33	283	69	1574	5.32	11.66	0.46	0.111584406377837	0.49046198239604244
+whole_contig	host_wall_polysaccharide	PF00704 Glyco_hydro_18 (chitinase, the PBCV-1 chitinase family)	1	94	1	202	0	283	0	1574	1.06	0.0	9.096	0.24933687002653135	0.7863701285452142
+whole_contig	host_wall_polysaccharide	PF00182 Glyco_hydro_19 (chitinase class I)	0	94	0	202	5	283	16	1574	0.0	1.77	0.268	0.3376542690107513	0.8280544261046439
+whole_contig	host_wall_polysaccharide	PF00187 Chitin_bind_1	1	94	1	202	0	283	0	1574	1.06	0.0	9.096	0.24933687002653135	0.7863701285452142
+whole_contig	host_wall_polysaccharide	PF01522 Polysacc_deac_1 (polysaccharide deacetylase, CE4; chitin deacetylase)	0	94	0	202	2	283	9	1574	0.0	0.71	0.596	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF00933 Glyco_hydro_3	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF01055 Glyco_hydro_31_2nd	0	94	0	202	1	283	2	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF10566 Glyco_hydro_97	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF12708 Pect-lyase_RHGA_epim (pectate-lyase-like)	0	94	0	202	9	283	11	1574	0.0	3.18	0.153	0.11962487375513231	0.49046198239604244
+whole_contig	host_wall_polysaccharide	PF03283 PAE (pectinacetylesterase)	0	94	0	202	1	283	2	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF02018 CBM_4_9 (carbohydrate binding)	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	host_wall_polysaccharide	PF13385 Laminin_G_3 (concanavalin-A-like lectin/glucanase)	3	94	9	202	12	283	26	1574	3.19	4.24	0.831	0.7702927808518047	1.0
+whole_contig	peptidoglycan	ANY peptidoglycan	0	94	0	202	71	283	307	1574	0.0	25.09	0.016	1.3826895549179737e-10	5.669027175163692e-09
+whole_contig	peptidoglycan	PF00959 Phage_lysozyme	0	94	0	202	10	283	20	1574	0.0	3.53	0.138	0.07263028874379418	0.42540597692793736
+whole_contig	peptidoglycan	PF01510 Amidase_2 (N-acetylmuramoyl-L-alanine amidase)	0	94	0	202	35	283	224	1574	0.0	12.37	0.037	4.3414237808706844e-05	0.0008899918750784903
+whole_contig	peptidoglycan	PF01520 Amidase_3 (N-acetylmuramoyl-L-alanine amidase)	0	94	0	202	5	283	5	1574	0.0	1.77	0.268	0.3376542690107513	0.8280544261046439
+whole_contig	peptidoglycan	PF01183 Glyco_hydro_25 (lysozyme-like)	0	94	0	202	12	283	30	1574	0.0	4.24	0.115	0.04284811675887278	0.35135455742275684
+whole_contig	peptidoglycan	PF05838 Glyco_hydro_108	0	94	0	202	6	283	11	1574	0.0	2.12	0.226	0.3433396400921694	0.8280544261046439
+whole_contig	peptidoglycan	PF01471 PG_binding_1	0	94	0	202	10	283	27	1574	0.0	3.53	0.138	0.07263028874379418	0.42540597692793736
+whole_contig	carbohydrate_esterase	ANY carbohydrate_esterase	2	94	2	202	5	283	9	1574	2.13	1.77	1.369	1.0	1.0
+whole_contig	carbohydrate_esterase	PF03629 SASA (sialic-acid-specific acetylesterase)	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	carbohydrate_esterase	PF00756 Esterase (putative esterase)	0	94	0	202	1	283	2	1574	0.0	0.35	0.996	1.0	1.0
+whole_contig	carbohydrate_esterase	PF00135 COesterase (carboxylesterase)	0	94	0	202	2	283	5	1574	0.0	0.71	0.596	1.0	1.0
+whole_contig	carbohydrate_esterase	PF02230 Abhydrolase_2 (phospholipase/carboxylesterase)	1	94	1	202	0	283	0	1574	1.06	0.0	9.096	0.24933687002653135	0.7863701285452142
+whole_contig	carbohydrate_esterase	PF00884 Sulfatase	1	94	1	202	1	283	1	1574	1.06	0.35	3.021	0.4370026525199194	0.9953949307398163
+window_5_orfs	host_wall_polysaccharide	ANY host_wall_polysaccharide	0	94	0	202	12	283	24	1574	0.0	4.24	0.115	0.04284811675887278	0.35135455742275684
+window_5_orfs	host_wall_polysaccharide	PF00182 Glyco_hydro_19 (chitinase class I)	0	94	0	202	3	283	13	1574	0.0	1.06	0.424	0.5766259946949225	1.0
+window_5_orfs	host_wall_polysaccharide	PF01522 Polysacc_deac_1 (polysaccharide deacetylase, CE4; chitin deacetylase)	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+window_5_orfs	host_wall_polysaccharide	PF01055 Glyco_hydro_31_2nd	0	94	0	202	1	283	2	1574	0.0	0.35	0.996	1.0	1.0
+window_5_orfs	host_wall_polysaccharide	PF10566 Glyco_hydro_97	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+window_5_orfs	host_wall_polysaccharide	PF12708 Pect-lyase_RHGA_epim (pectate-lyase-like)	0	94	0	202	2	283	2	1574	0.0	0.71	0.596	1.0	1.0
+window_5_orfs	host_wall_polysaccharide	PF03283 PAE (pectinacetylesterase)	0	94	0	202	1	283	2	1574	0.0	0.35	0.996	1.0	1.0
+window_5_orfs	host_wall_polysaccharide	PF13385 Laminin_G_3 (concanavalin-A-like lectin/glucanase)	0	94	0	202	3	283	3	1574	0.0	1.06	0.424	0.5766259946949225	1.0
+window_5_orfs	peptidoglycan	ANY peptidoglycan	0	94	0	202	21	283	54	1574	0.0	7.42	0.065	0.0031904542177143783	0.04360287430876317
+window_5_orfs	peptidoglycan	PF00959 Phage_lysozyme	0	94	0	202	2	283	11	1574	0.0	0.71	0.596	1.0	1.0
+window_5_orfs	peptidoglycan	PF01510 Amidase_2 (N-acetylmuramoyl-L-alanine amidase)	0	94	0	202	9	283	16	1574	0.0	3.18	0.153	0.11962487375513231	0.49046198239604244
+window_5_orfs	peptidoglycan	PF01520 Amidase_3 (N-acetylmuramoyl-L-alanine amidase)	0	94	0	202	2	283	2	1574	0.0	0.71	0.596	1.0	1.0
+window_5_orfs	peptidoglycan	PF01183 Glyco_hydro_25 (lysozyme-like)	0	94	0	202	3	283	6	1574	0.0	1.06	0.424	0.5766259946949225	1.0
+window_5_orfs	peptidoglycan	PF01471 PG_binding_1	0	94	0	202	6	283	22	1574	0.0	2.12	0.226	0.3433396400921694	0.8280544261046439
+window_5_orfs	carbohydrate_esterase	ANY carbohydrate_esterase	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0
+window_5_orfs	carbohydrate_esterase	PF00884 Sulfatase	0	94	0	202	1	283	1	1574	0.0	0.35	0.996	1.0	1.0

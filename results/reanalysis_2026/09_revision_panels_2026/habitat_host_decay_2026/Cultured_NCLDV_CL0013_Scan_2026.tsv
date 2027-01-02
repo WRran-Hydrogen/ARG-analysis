@@ -1,0 +1,8 @@
+accession	strain	n_proteins	CL0013_hits_cut_ga	CL0013_hits_E1e-3	proteomics_resource
+NC_014649.1	Acanthamoeba polyphaga mimivirus	979	0	0	replication-factory proteome (Fridmann-Sirkis 2016 J Virol 90:10039, PRIDE PXD004203) and virion proteome
+NC_000852.5	Paramecium bursaria Chlorella virus 1	802	0	0	virion proteome, 148 proteins (Dunigan 2012 J Virol 86:8821)
+NC_044959.2	African swine fever virus Georgia 2007	195	0	0	virion proteome (Alejo 2018 J Virol 92:e01293-18) and early/late timing (Cackett 2020 J Virol 94:e00119-20)
+NC_025412.1	Melbournevirus	403	0	0	cross-linking MS of 88 viral proteins, 2025 (PRIDE PXD064933)
+NC_013756.1	Marseillevirus marseillevirus	428	0	0	virion protein list reported but not verified here
+NC_007346.1	Emiliania huxleyi virus 86	472	0	0	virion protein list reported but not verified here
+NC_022098.1	Pandoravirus salinus	1430	0	0	virion protein list reported but not verified here

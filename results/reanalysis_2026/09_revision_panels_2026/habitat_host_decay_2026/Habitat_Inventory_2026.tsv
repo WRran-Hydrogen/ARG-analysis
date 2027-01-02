@@ -1,0 +1,184 @@
+level	arm	value	n_loci	pct_loci	n_nr85_rep	n_clusters	pct_clusters	n_samples
+L2	NCLDV	Aquatic	170	84.16	70	74	78.72	140
+L2	NCLDV	Terrestrial	24	11.88	12	13	13.83	17
+L2	NCLDV	Wastewater	4	1.98	2	4	4.26	4
+L2	NCLDV	Plants	3	1.49	3	3	3.19	3
+L2	NCLDV	Bioreactor	1	0.5	1	1	1.06	1
+L2	phage	Human	462	29.31	12	16	5.63	448
+L2	phage	Aquatic	323	20.49	105	113	39.79	269
+L2	phage	Terrestrial	233	14.78	41	53	18.66	227
+L2	phage	Unclassified	213	13.52	31	43	15.14	205
+L2	phage	Mammals: Human	132	8.38	5	10	3.52	27
+L2	phage	Microbial	90	5.71	15	22	7.75	90
+L2	phage	Plants	36	2.28	19	23	8.1	29
+L2	phage	Bioreactor	34	2.16	17	18	6.34	27
+L2	phage	Solid waste	17	1.08	9	13	4.58	11
+L2	phage	Mammals	11	0.7	8	8	2.82	10
+L2	phage	Wastewater	10	0.63	7	9	3.17	9
+L2	phage	Built environment	4	0.25	3	4	1.41	4
+L2	phage	Food production	2	0.13	1	2	0.7	2
+L2	phage	Feedstock	2	0.13	0	1	0.35	2
+L2	phage	WWTP	2	0.13	2	2	0.7	2
+L2	phage	Birds	1	0.06	1	1	0.35	1
+L2	phage	Lab enrichment	1	0.06	1	1	0.35	1
+L2	phage	Modeled	1	0.06	0	1	0.35	1
+L2	phage	Arthropoda: Insects	1	0.06	1	1	0.35	1
+L2	phage	Porifera	1	0.06	1	1	0.35	1
+L3	NCLDV	Freshwater	143	70.79	53	58	61.7	113
+L3	NCLDV	Soil	24	11.88	12	13	13.83	17
+L3	NCLDV	Marine	21	10.4	13	13	13.83	21
+L3	NCLDV	Industrial wastewater	3	1.49	1	3	3.19	3
+L3	NCLDV	Roots	3	1.49	3	3	3.19	3
+L3	NCLDV	Thermal springs	2	0.99	1	1	1.06	2
+L3	NCLDV	Deep subsurface	2	0.99	1	2	2.13	2
+L3	NCLDV	Activated Sludge	1	0.5	1	1	1.06	1
+L3	NCLDV	Non-marine Saline and Alkaline	1	0.5	1	1	1.06	1
+L3	NCLDV	Floodplain	1	0.5	1	1	1.06	1
+L3	NCLDV	SSF (Solid state fermentation)	1	0.5	1	1	1.06	1
+L3	phage	Respiratory system	368	23.35	1	3	1.06	356
+L3	phage	Unclassified	231	14.66	38	51	17.96	223
+L3	phage	Freshwater	226	14.34	63	70	24.65	180
+L3	phage	Soil	218	13.83	37	48	16.9	214
+L3	phage	Digestive system	217	13.77	23	24	8.45	109
+L3	phage	Bacteria	90	5.71	15	22	7.75	90
+L3	phage	Marine	80	5.08	28	35	12.32	75
+L3	phage	Roots	30	1.9	15	18	6.34	24
+L3	phage	Anaerobic	23	1.46	9	9	3.17	17
+L3	phage	Mixed feedstock	11	0.7	6	9	3.17	6
+L3	phage	Reproductive system	8	0.51	1	3	1.06	8
+L3	phage	Rock-dwelling (subaerial biofilms)	8	0.51	0	1	0.35	8
+L3	phage	Activated Sludge	6	0.38	5	6	2.11	5
+L3	phage	Thermal springs	6	0.38	4	4	1.41	4
+L3	phage	Deep subsurface	5	0.32	5	5	1.76	4
+L3	phage	Composting	4	0.25	1	3	1.06	4
+L3	phage	Thiocyanate-remediating	4	0.25	1	2	0.7	4
+L3	phage	City	4	0.25	3	4	1.41	4
+L3	phage	Phyllosphere	4	0.25	2	3	1.06	3
+L3	phage	Integumentary system	3	0.19	0	2	0.7	3
+L3	phage	Landfill	3	0.19	2	2	0.7	2
+L3	phage	Non-marine Saline and Alkaline	3	0.19	3	3	1.06	3
+L3	phage	Plant litter	3	0.19	2	3	1.06	2
+L3	phage	SSF (Solid state fermentation)	3	0.19	3	3	1.06	3
+L3	phage	Rock-dwelling (endoliths)	3	0.19	1	1	0.35	2
+L3	phage	Sewage	2	0.13	1	2	0.7	2
+L3	phage	DHS reactor	2	0.13	2	2	0.7	1
+L3	phage	Peat moss	2	0.13	2	2	0.7	2
+L3	phage	Defined media	1	0.06	1	1	0.35	1
+L3	phage	Grass	1	0.06	0	1	0.35	1
+L3	phage	Simulated communities (microbial mixture)	1	0.06	0	1	0.35	1
+L3	phage	Activated sludge	1	0.06	1	1	0.35	1
+L3	phage	Sponge	1	0.06	1	1	0.35	1
+L3	phage	Industrial wastewater	1	0.06	0	1	0.35	1
+L3	phage	Wastewater	1	0.06	1	1	0.35	1
+L3	phage	Floodplain	1	0.06	1	1	0.35	1
+L3	phage	Denitrification	1	0.06	1	1	0.35	1
+L4	NCLDV	Lake	129	63.86	48	54	57.45	100
+L4	NCLDV	Wetlands	11	5.45	4	4	4.26	8
+L4	NCLDV	Oceanic	9	4.46	6	6	6.38	9
+L4	NCLDV	River	9	4.46	3	4	4.26	8
+L4	NCLDV	Agricultural land	8	3.96	4	5	5.32	5
+L4	NCLDV	Coastal	7	3.47	3	5	5.32	7
+L4	NCLDV	Unclassified	5	2.48	5	5	5.32	5
+L4	NCLDV	Petrochemical	3	1.49	1	3	3.19	3
+L4	NCLDV	Temperate forest	3	1.49	2	2	2.13	2
+L4	NCLDV	Lentic	3	1.49	0	2	2.13	3
+L4	NCLDV	Rhizosphere	2	0.99	2	2	2.13	2
+L4	NCLDV	Hot (42-90C)	2	0.99	1	1	1.06	2
+L4	NCLDV	Ice	1	0.5	1	1	1.06	1
+L4	NCLDV	Groundwater	1	0.5	1	1	1.06	1
+L4	NCLDV	Glacier	1	0.5	1	1	1.06	1
+L4	NCLDV	Peat	1	0.5	1	1	1.06	1
+L4	NCLDV	Saline	1	0.5	1	1	1.06	1
+L4	NCLDV	Shale gas reservoir	1	0.5	0	1	1.06	1
+L4	NCLDV	Sediment	1	0.5	1	1	1.06	1
+L4	NCLDV	Inlet	1	0.5	1	1	1.06	1
+L4	NCLDV	Intertidal zone	1	0.5	1	1	1.06	1
+L4	NCLDV	Epipelagic	1	0.5	0	1	1.06	1
+L4	NCLDV	Aerobic	1	0.5	1	1	1.06	1
+L4	phage	Unclassified	891	56.54	91	98	34.51	859
+L4	phage	Large intestine	211	13.39	17	18	6.34	103
+L4	phage	Lake	168	10.66	43	52	18.31	131
+L4	phage	Coastal	36	2.28	8	11	3.87	36
+L4	phage	Wetlands	30	1.9	14	14	4.93	29
+L4	phage	River	30	1.9	14	15	5.28	26
+L4	phage	Tropical forest	25	1.59	7	7	2.46	21
+L4	phage	Drinking water	21	1.33	1	2	0.7	16
+L4	phage	Rhizosphere	18	1.14	13	14	4.93	13
+L4	phage	Sputum/Phlegm	17	1.08	0	2	0.7	16
+L4	phage	Oceanic	15	0.95	7	8	2.82	13
+L4	phage	Composting	12	0.76	6	10	3.52	7
+L4	phage	Intertidal zone	8	0.51	0	3	1.06	8
+L4	phage	Vagina	7	0.44	0	2	0.7	7
+L4	phage	Endosphere	6	0.38	0	1	0.35	6
+L4	phage	Hot (42-90C)	6	0.38	4	4	1.41	4
+L4	phage	Temperate forest	6	0.38	5	5	1.76	6
+L4	phage	Anaerobic-Aerobic	4	0.25	1	2	0.7	4
+L4	phage	Epipelagic	4	0.25	1	3	1.06	4
+L4	phage	Digestate	4	0.25	3	3	1.06	4
+L4	phage	Subway	4	0.25	3	4	1.41	4
+L4	phage	Sediment	4	0.25	3	3	1.06	4
+L4	phage	Lentic	3	0.19	2	3	1.06	3
+L4	phage	Aerobic	3	0.19	3	3	1.06	3
+L4	phage	Shale gas reservoir	3	0.19	3	3	1.06	2
+L4	phage	Halite	3	0.19	1	1	0.35	2
+L4	phage	Oral cavity	2	0.13	2	2	0.7	2
+L4	phage	Skin	2	0.13	0	1	0.35	2
+L4	phage	Grasslands	2	0.13	2	2	0.7	2
+L4	phage	Wastewater	2	0.13	2	2	0.7	1
+L4	phage	Stomach	2	0.13	2	2	0.7	2
+L4	phage	Inlet	2	0.13	2	2	0.7	2
+L4	phage	Saline	2	0.13	2	2	0.7	2
+L4	phage	Mammary gland	1	0.06	0	1	0.35	1
+L4	phage	Sputum	1	0.06	1	1	0.35	1
+L4	phage	Lung	1	0.06	0	1	0.35	1
+L4	phage	Small intestine	1	0.06	1	1	0.35	1
+L4	phage	Rock core/Sediment	1	0.06	1	1	0.35	1
+L4	phage	Aerobic media	1	0.06	1	1	0.35	1
+L4	phage	Plant nodule	1	0.06	0	1	0.35	1
+L4	phage	Gut	1	0.06	1	1	0.35	1
+L4	phage	Lotic	1	0.06	0	1	0.35	1
+L4	phage	Soil crust	1	0.06	1	1	0.35	1
+L4	phage	Glacier	1	0.06	1	1	0.35	1
+L4	phage	Strait	1	0.06	1	1	0.35	1
+L4	phage	Hypersaline	1	0.06	1	1	0.35	1
+L4	phage	Neritic zone	1	0.06	1	1	0.35	1
+L4	phage	Groundwater	1	0.06	1	1	0.35	1
+L4	phage	Vadose zone	1	0.06	1	1	0.35	1
+L4	phage	Hydrothermal vents	1	0.06	1	1	0.35	1
+L4	phage	Leachate	1	0.06	0	1	0.35	1
+L4	phage	Carposphere	1	0.06	0	1	0.35	1
+L4	phage	Agricultural land	1	0.06	1	1	0.35	1
+L4	phage	Pond	1	0.06	1	1	0.35	1
+L4	phage	Woodchip Bioreactor (WBR)	1	0.06	1	1	0.35	1
+L4	phage	Sludge	1	0.06	1	1	0.35	1
+habitat	NCLDV	Freshwater	143	70.79	53	58	61.7	113
+habitat	NCLDV	Soil	24	11.88	12	13	13.83	17
+habitat	NCLDV	Marine	21	10.4	13	13	13.83	21
+habitat	NCLDV	Wastewater	4	1.98	2	4	4.26	4
+habitat	NCLDV	Other environmental	4	1.98	3	4	4.26	4
+habitat	NCLDV	Plants	3	1.49	3	3	3.19	3
+habitat	NCLDV	Thermal	2	0.99	1	1	1.06	2
+habitat	NCLDV	Bioreactor	1	0.5	1	1	1.06	1
+habitat	phage	Respiratory	363	23.03	1	3	1.06	351
+habitat	phage	Freshwater	226	14.34	63	70	24.65	180
+habitat	phage	Soil	218	13.83	37	48	16.9	214
+habitat	phage	Digestive	217	13.77	23	24	8.45	109
+habitat	phage	Unclassified	209	13.26	29	41	14.44	201
+habitat	phage	Microbial	90	5.71	15	22	7.75	90
+habitat	phage	Marine	82	5.2	29	36	12.68	77
+habitat	phage	Plants	36	2.28	19	23	8.1	29
+habitat	phage	Bioreactor	34	2.16	17	18	6.34	27
+habitat	phage	Other environmental	26	1.65	14	16	5.63	23
+habitat	phage	Other host-associated	23	1.46	4	7	2.46	23
+habitat	phage	Solid waste	17	1.08	9	13	4.58	11
+habitat	phage	Wastewater	12	0.76	9	11	3.87	11
+habitat	phage	Other engineered	10	0.63	5	9	3.17	10
+habitat	phage		7	0.44	1	2	0.7	7
+habitat	phage	Thermal	6	0.38	4	4	1.41	4
+climate	NCLDV	Temperate	147	72.77	62	67	71.28	124
+climate	NCLDV	Tropical	28	13.86	13	14	14.89	20
+climate	NCLDV	Polar	27	13.37	13	13	13.83	21
+climate	phage	Temperate	793	50.32	187	211	74.3	617
+climate	phage		693	43.97	57	67	23.59	668
+climate	phage	Tropical	56	3.55	22	27	9.51	50
+climate	phage	Polar	34	2.16	13	14	4.93	32
