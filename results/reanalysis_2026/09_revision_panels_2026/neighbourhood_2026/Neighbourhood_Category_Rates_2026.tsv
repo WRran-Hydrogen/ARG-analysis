@@ -1,0 +1,13 @@
+host_group	unit	category	n_loci	n_loci_with_category	pct_loci_with_category	n_annotated_neighbours	n_neighbours_in_category	pct_of_annotated_neighbours
+NCLDV	nr85_rep	virion_structure	88	4	4.5	295	4	1.36
+NCLDV	nr85_rep	lysis	88	0	0.0	295	0	0.0
+NCLDV	nr85_rep	replication_recombination	88	7	8.0	295	7	2.37
+NCLDV	all_loci	virion_structure	200	14	7.0	718	14	1.95
+NCLDV	all_loci	lysis	200	0	0.0	718	0	0.0
+NCLDV	all_loci	replication_recombination	200	10	5.0	718	10	1.39
+phage	nr85_rep	virion_structure	278	88	31.7	1100	222	20.18
+phage	nr85_rep	lysis	278	42	15.1	1100	56	5.09
+phage	nr85_rep	replication_recombination	278	36	12.9	1100	46	4.18
+phage	all_loci	virion_structure	1586	885	55.8	8807	3188	36.2
+phage	all_loci	lysis	1586	582	36.7	8807	635	7.21
+phage	all_loci	replication_recombination	1586	229	14.4	8807	240	2.73

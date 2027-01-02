@@ -1,0 +1,87 @@
+Genomic neighbourhood of the viral PF00144 copies  (window +-5 ORFs, 2000 permutations, seed 20270102)
+
+What there is to work with
+--------------------------------------------------------------------------
+  NCLDV  nr85_rep  n=88    contigs=86    clusters=88   ORFs/contig median=19   annotated neighbours median=3.0  mean=3.35  BG_contig eligible=73.9%
+  NCLDV  cluster   n=200   contigs=197   clusters=94   ORFs/contig median=18   annotated neighbours median=3.0  mean=3.59  BG_contig eligible=73.0%
+  NCLDV  all_loci  n=200   contigs=197   clusters=94   ORFs/contig median=18   annotated neighbours median=3.0  mean=3.59  BG_contig eligible=73.0%
+  phage  nr85_rep  n=278   contigs=276   clusters=278  ORFs/contig median=28   annotated neighbours median=4.0  mean=3.96  BG_contig eligible=71.2%
+  phage  cluster   n=1586  contigs=1577  clusters=287  ORFs/contig median=82   annotated neighbours median=6.0  mean=5.55  BG_contig eligible=89.7%
+  phage  all_loci  n=1586  contigs=1577  clusters=287  ORFs/contig median=82   annotated neighbours median=6.0  mean=5.55  BG_contig eligible=89.7%
+
+The three published categories, per locus and per annotated neighbour
+--------------------------------------------------------------------------
+  group  unit      category                    % of loci   % of annotated neighbours
+  NCLDV  nr85_rep  virion_structure                 4.5%                       1.36%
+  NCLDV  nr85_rep  lysis                            0.0%                       0.00%
+  NCLDV  nr85_rep  replication_recombination        8.0%                       2.37%
+  NCLDV  all_loci  virion_structure                 7.0%                       1.95%
+  NCLDV  all_loci  lysis                            0.0%                       0.00%
+  NCLDV  all_loci  replication_recombination        5.0%                       1.39%
+  phage  nr85_rep  virion_structure                31.7%                      20.18%
+  phage  nr85_rep  lysis                           15.1%                       5.09%
+  phage  nr85_rep  replication_recombination       12.9%                       4.18%
+  phage  all_loci  virion_structure                55.8%                      36.20%
+  phage  all_loci  lysis                           36.7%                       7.21%
+  phage  all_loci  replication_recombination       14.4%                       2.73%
+
+NCLDV: Pfams beside the SBL more or less often than beside an ordinary gene on the same contigs
+  (one count per mmseqs85 cluster; BH q over the features tested in this block)
+--------------------------------------------------------------------------
+  pfam       name                     clu  loci   obs     exp  ratio  q_contig  q_pooled
+  [replication_recombination: a ratio of 1.61x against BG_contig or 1.49x against BG_pooled would have been detected]
+  [virion_structure: a ratio of 1.93x against BG_contig or 1.95x against BG_pooled would have been detected]
+  replication_recombination replication_recombinat     8     8     8    9.96    0.8       1.0   0.06595
+  virion_structure virion_structure           4     4     3    3.63   0.83       1.0   0.87046
+  PF01592    NifU_N                     3     3     2    0.05   39.6     0.044     0.011
+  PF00144    Beta-lactamase             7     7     5    1.17   4.27     0.132     0.011
+  PF00004    AAA                        3     3     3    7.17   0.42   0.46178     0.011
+  PF13358    DDE_3                      6     6     4    2.04   1.96    0.6157     0.011
+  PF00271    Helicase_C                 5     5     5    8.28    0.6    0.6157   0.02514
+  PF13518    HTH_28                     3     3     2    0.77   2.61    0.6157     0.022
+  PF05725    FNIP                       5     5     4    3.13   1.28       1.0     0.022
+  (44 features tested: every Pfam beside at least 3 loci from at least 3 mmseqs85 clusters of this block, plus the three categories)
+
+phage: Pfams beside the SBL more or less often than beside an ordinary gene on the same contigs
+  (one count per mmseqs85 cluster; BH q over the features tested in this block)
+--------------------------------------------------------------------------
+  pfam       name                     clu  loci   obs     exp  ratio  q_contig  q_pooled
+  [replication_recombination: a ratio of 1.21x against BG_contig or 1.18x against BG_pooled would have been detected]
+  [virion_structure: a ratio of 1.14x against BG_contig or 1.16x against BG_pooled would have been detected]
+  [lysis: a ratio of 1.19x against BG_contig or 1.25x against BG_pooled would have been detected]
+  replication_recombination replication_recombinat    40    40    24   44.59   0.54   0.00367   0.00379
+  virion_structure virion_structure          93    93    79   71.65    1.1   0.28455   0.96092
+  lysis      lysis                     46    46    43   41.87   1.03       1.0   0.74245
+  PF38217    Phage_spike_CBM           40    40    35    3.32  10.53   0.00367   0.00379
+  PF14594    Sipho_Gp37                34    34    33   10.27   3.21   0.00367   0.05625
+  PF38215    Phage_tail_CBM            32    32    30    6.25    4.8   0.00367   0.00379
+  PF50483    DUF24836                  30    30    26    3.79   6.87   0.00367   0.00379
+  PF38239    Phage_tail_sandwich_2     26    26    26    4.68   5.55   0.00367   0.00379
+  PF21722    Gly_rich_2                25    25    21    4.48   4.69   0.00367   0.00379
+  PF23918    DUF7257                   22    22    22    5.86   3.75   0.00367   0.23035
+  PF01381    HTH_3                     18    18    14   22.94   0.61   0.00367   0.00379
+  PF00589    Phage_integrase           14    14     6   16.85   0.36   0.00367   0.00379
+  PF10910    Phage_gene29              13    13    13    5.83   2.23   0.00367   0.68749
+  PF01391    Collagen                  11    11    11     4.6   2.39   0.00367      0.01
+  PF23926    LtfC                      10    10     9    1.63   5.53   0.00367   0.00688
+  PF24243    Phage_tail_C              10    10    10    3.52   2.84   0.00367   0.62393
+  PF17289    Terminase_6C              10    10    10    3.11   3.21   0.00367   0.00379
+  PF01555    N6_N4_Mtase                9     9     3   11.29   0.27   0.00367   0.00379
+  PF23140    Gp80                       8     8     6    1.71   3.52   0.00367   0.10373
+  PF46062    DUF20548                   7     7     6    0.28  21.31   0.00367   0.00379
+  PF50495    DUF24848                   7     7     6    2.01   2.98   0.00367    0.7709
+  PF01471    PG_binding_1               6     6     6    2.52   2.38   0.00367   0.00379
+  PF46065    DUF20550                   6     6     6    0.28  21.31   0.00367   0.00379
+  PF00271    Helicase_C                 6     6     3    10.8   0.28   0.00367   0.02081
+  PF13408    Zn_ribbon_recom            6     6     2    6.63    0.3   0.00367    0.4712
+  PF34258    DUF10192                   5     5     4    0.38  10.61   0.00367   0.00379
+  PF13392    HNH_3                      4     4     4   11.88   0.34   0.00367   0.00379
+  PF04055    Radical_SAM                4     4     2    8.57   0.23   0.00367   0.00379
+  (110 features tested: every Pfam beside at least 3 loci from at least 3 mmseqs85 clusters of this block, plus the three categories)
+
+Focal-ORF audit
+--------------------------------------------------------------------------
+  loci whose own ORF carries only non-SBL Pfam domains in the whole-genome --cut_ga scan: NCLDV 0/200, phage 0/1586
+  (an empty list is the expected answer and a further check that the focal ORF is the right
+   one: the earlier, uid-numbered version of this script put 43 NCLDV loci here, each of them
+   the gene one place along from the SBL)

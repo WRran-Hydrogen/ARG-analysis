@@ -1,0 +1,7 @@
+host_group	unit	n_loci	n_contigs	n_mmseqs85_clusters	median_orfs_on_contig	median_neighbours_on_record	median_annotated_neighbours	mean_annotated_neighbours	pct_loci_with_any_annotated_neighbour	n_loci_eligible_for_BG_contig	pct_loci_eligible_for_BG_contig	mean_pfams_in_window
+NCLDV	nr85_rep	88	86	88	19	10.0	3.0	3.35	96.6	65	73.9	4.75
+NCLDV	cluster	200	197	94	18	10.0	3.0	3.59	97.5	146	73.0	4.51
+NCLDV	all_loci	200	197	94	18	10.0	3.0	3.59	97.5	146	73.0	4.51
+phage	nr85_rep	278	276	278	28	8.0	4.0	3.96	96.0	198	71.2	5.26
+phage	cluster	1586	1577	287	82	10.0	6.0	5.55	97.5	1422	89.7	7.23
+phage	all_loci	1586	1577	287	82	10.0	6.0	5.55	97.5	1422	89.7	7.23

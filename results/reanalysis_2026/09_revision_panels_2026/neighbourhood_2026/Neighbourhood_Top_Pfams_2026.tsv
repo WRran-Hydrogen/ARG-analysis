@@ -1,0 +1,927 @@
+pfam	pfam_name	description	n_NCLDV_loci	pct_NCLDV_loci	n_NCLDV_clusters	n_NCLDV_nr85_reps	n_phage_loci	pct_phage_loci	n_phage_clusters
+PF12796	Ank_2	Ankyrin repeats (3 copies)	19	9.5	15	13	8	0.5	5
+PF00075	RNase_H	RNase H	16	8.0	2	2	0	0.0	0
+PF00293	NUDIX	NUDIX domain	15	7.5	3	3	10	0.6	4
+PF07714	PK_Tyr_Ser-Thr	Protein tyrosine and serine/threonine kinase	15	7.5	5	5	6	0.4	2
+PF03372	Exo_endo_phos	Endonuclease/Exonuclease/phosphatase family	15	7.5	2	2	2	0.1	1
+PF13358	DDE_3	DDE superfamily endonuclease	14	7.0	6	4	2	0.1	2
+PF00581	Rhodanese	Rhodanese-like domain	14	7.0	1	1	1	0.1	1
+PF26935	DUF8286	Domain of unknown function (DUF8286)	14	7.0	6	4	1	0.1	1
+PF04451	Capsid_NCLDV	Large eukaryotic DNA virus major capsid protein	14	7.0	4	4	0	0.0	0
+PF13456	RVT_3	Reverse transcriptase-like	14	7.0	1	1	0	0.0	0
+PF00023	Ank	Ankyrin repeat	13	6.5	10	8	8	0.5	5
+PF00176	SNF2-rel_dom	SNF2-related domain	13	6.5	5	4	7	0.4	1
+PF13637	Ank_4	Ankyrin repeats (many copies)	13	6.5	12	11	4	0.3	3
+PF01712	dNK	Deoxynucleoside kinase	13	6.5	1	1	2	0.1	1
+PF00085	Thioredoxin	Thioredoxin	13	6.5	5	4	1	0.1	1
+PF16903	Capsid_N	Major capsid protein N-terminus	12	6.0	4	3	0	0.0	0
+PF25342	GT_PLOD	PLOD GT domain	11	5.5	1	1	0	0.0	0
+PF01844	HNH	HNH endonuclease	10	5.0	3	3	26	1.6	9
+PF05725	FNIP	FNIP Repeat	10	5.0	5	3	4	0.3	2
+PF00270	DEAD	DEAD/DEAH box helicase	9	4.5	8	7	19	1.2	7
+PF04777	Evr1_Alr	Erv1 / Alr family	9	4.5	3	2	3	0.2	1
+PF09588	YqaJ	YqaJ-like viral recombinase domain	8	4.0	1	1	131	8.3	1
+PF01391	Collagen	Collagen triple helix repeat (20 copies)	8	4.0	3	2	68	4.3	11
+PF04851	ResIII	Type III restriction enzyme, res subunit	8	4.0	7	6	44	2.8	10
+PF00069	Pkinase	Protein kinase domain	8	4.0	5	4	6	0.4	2
+PF13472	Lipase_GDSL_2	GDSL-like Lipase/Acylhydrolase family	8	4.0	2	2	3	0.2	2
+PF00316	FBPase	Fructose-1-6-bisphosphatase, N-terminal domain	8	4.0	1	1	0	0.0	0
+PF18913	FBPase_C	Fructose-1-6-bisphosphatase, C-terminal domain	8	4.0	1	1	0	0.0	0
+PF01569	PAP2	PAP2 superfamily	8	4.0	2	2	0	0.0	0
+PF00144	Beta-lactamase	Beta-lactamase	7	3.5	7	6	6	0.4	3
+PF13920	zf-C3HC4_3	Zinc finger, C3HC4 type (RING finger)	7	3.5	5	3	4	0.3	2
+PF13238	AAA_18	AAA domain	7	3.5	4	3	2	0.1	1
+PF00179	UQ_con	Ubiquitin-conjugating enzyme	7	3.5	3	2	0	0.0	0
+PF00271	Helicase_C	Helicase conserved C-terminal domain	6	3.0	5	4	39	2.5	6
+PF00004	AAA	ATPase family associated with various cellular activities (AAA)	6	3.0	3	3	7	0.4	6
+PF00657	Lipase_GDSL	GDSL-like Lipase/Acylhydrolase	6	3.0	2	2	3	0.2	2
+PF13606	Ank_3	Ankyrin repeat	6	3.0	6	6	3	0.2	2
+PF12874	zf-met	Zinc-finger of C2H2 type	6	3.0	2	2	2	0.1	1
+PF00012	HSP70	Hsp70 protein	6	3.0	2	2	1	0.1	1
+PF13857	Ank_5	Ankyrin repeats (many copies)	6	3.0	6	5	1	0.1	1
+PF19068	DUF5764	Family of unknown function (DUF5764)	6	3.0	2	2	0	0.0	0
+PF02867	Ribonuc_red_lgC	Ribonucleotide reductase, barrel domain	6	3.0	1	1	0	0.0	0
+PF01833	TIG	IPT/TIG domain	6	3.0	2	2	0	0.0	0
+PF03477	ATP-cone	ATP cone domain	6	3.0	1	1	0	0.0	0
+PF00317	Ribonuc_red_lgN	Ribonucleotide reductase, all-alpha domain	6	3.0	1	1	0	0.0	0
+PF19075	DUF5771	Family of unknown function (DUF5771)	6	3.0	1	1	0	0.0	0
+PF01193	RNA_pol_L	RNA polymerase Rpb3/Rpb11 dimerisation domain	6	3.0	2	2	0	0.0	0
+PF00574	CLP_protease	Clp protease	5	2.5	3	3	25	1.6	3
+PF13639	zf-RING_2	Ring finger domain	5	2.5	4	4	4	0.3	2
+PF13923	zf-C3HC4_2	Zinc finger, C3HC4 type (RING finger)	5	2.5	4	4	3	0.2	1
+PF04488	Gly_transf_sug	Glycosyltransferase sugar-binding region containing DXD motif   	5	2.5	3	3	3	0.2	2
+PF00097	zf-C3HC4	Zinc finger, C3HC4 type (RING finger)	5	2.5	4	4	3	0.2	1
+PF00240	ubiquitin	Ubiquitin family	5	2.5	3	2	1	0.1	1
+PF13518	HTH_28	Helix-turn-helix domain	5	2.5	3	2	1	0.1	1
+PF05000	RNA_pol_Rpb1_4	RNA polymerase Rpb1, domain 4	5	2.5	2	2	0	0.0	0
+PF06723	MreB_Mbl	MreB/Mbl protein	5	2.5	2	2	0	0.0	0
+PF08241	Methyltransf_11	Methyltransferase domain	4	2.0	2	1	4	0.3	3
+PF00112	Peptidase_C1	Papain family cysteine protease	4	2.0	3	3	1	0.1	1
+PF02201	SWIB	SWIB/MDM2 domain	4	2.0	2	2	1	0.1	1
+PF07883	Cupin_2	Cupin domain	4	2.0	2	2	1	0.1	1
+PF14447	Prok-RING_4	Prokaryotic RING finger family 4	4	2.0	3	2	1	0.1	1
+PF10544	T5orf172	T5orf172 domain	4	2.0	2	2	1	0.1	1
+PF02601	Exonuc_VII_L	Exonuclease VII, large subunit	4	2.0	2	2	0	0.0	0
+PF01331	mRNA_cap_enzyme	mRNA capping enzyme, catalytic domain	4	2.0	2	2	0	0.0	0
+PF04383	KilA-N	KilA-N domain	4	2.0	1	1	0	0.0	0
+PF00488	MutS_V	MutS domain V	4	2.0	2	2	0	0.0	0
+PF01624	MutS_I	MutS domain I	4	2.0	2	2	0	0.0	0
+PF05192	MutS_III	MutS domain III	4	2.0	2	2	0	0.0	0
+PF02311	AraC_binding	AraC-like ligand binding domain	4	2.0	2	2	0	0.0	0
+PF13445	zf-RING_UBOX	RING-type zinc-finger	4	2.0	3	3	0	0.0	0
+PF01592	NifU_N	NifU-like N terminal domain	3	1.5	3	2	35	2.2	7
+PF00535	Glycos_transf_2	Glycosyl transferase family 2	3	1.5	1	1	22	1.4	5
+PF00149	Metallophos	Calcineurin-like phosphoesterase	3	1.5	3	3	8	0.5	7
+PF10263	SprT-like	SprT-like family	3	1.5	1	1	3	0.2	2
+PF12799	LRR_4	Leucine Rich repeats (2 copies)	3	1.5	2	2	3	0.2	2
+PF13489	Methyltransf_23	Methyltransferase domain	3	1.5	2	1	3	0.2	2
+PF26128	Gad2	Gabija anti-defense 2 family protein	3	1.5	1	1	2	0.1	1
+PF13423	UCH_1	Ubiquitin carboxyl-terminal hydrolase	3	1.5	3	2	2	0.1	1
+PF00443	UCH	Ubiquitin carboxyl-terminal hydrolase	3	1.5	3	2	2	0.1	1
+PF47124	DUF21544	Domain of unknown function (DUF21544)	3	1.5	1	1	2	0.1	1
+PF01111	CKS	Cyclin-dependent kinase regulatory subunit	3	1.5	1	1	2	0.1	2
+PF08706	D5_N	D5 N terminal like	3	1.5	1	1	2	0.1	2
+PF14528	LAGLIDADG_3	LAGLIDADG-like domain	3	1.5	1	1	2	0.1	2
+PF14751	DUF4474	Domain of unknown function (DUF4474)	3	1.5	1	1	1	0.1	1
+PF03382	DUF285	Mycoplasma protein of unknown function, DUF285	3	1.5	1	0	1	0.1	1
+PF02810	SEC-C	SEC-C motif	3	1.5	1	1	1	0.1	1
+PF12171	zf-C2H2_jaz	Zinc-finger double-stranded RNA-binding	3	1.5	1	1	1	0.1	1
+PF03291	mRNA_G-N7_MeTrfase	mRNA (guanine-N(7))-methyltransferase domain	3	1.5	1	1	0	0.0	0
+PF00096	zf-C2H2	Zinc finger, C2H2 type	3	1.5	2	1	0	0.0	0
+PF04193	PQ-loop	PQ loop repeat 	3	1.5	2	2	0	0.0	0
+PF04947	Pox_VLTF3	Poxvirus Late Transcription Factor VLTF3 like 	3	1.5	3	2	0	0.0	0
+PF02747	PCNA_C	Proliferating cell nuclear antigen, C-terminal domain	3	1.5	2	2	0	0.0	0
+PF13516	LRR_6	Leucine Rich repeat	3	1.5	1	1	0	0.0	0
+PF00024	PAN_1	PAN domain	3	1.5	1	1	0	0.0	0
+PF01050	MannoseP_isomer	Mannose-6-phosphate isomerase C-terminal	3	1.5	1	1	0	0.0	0
+PF00226	DnaJ	DnaJ domain	3	1.5	1	1	0	0.0	0
+PF03713	DUF305	Domain of unknown function (DUF305)	3	1.5	1	0	0	0.0	0
+PF23162	AEP_C962R	C962R protein N-terminal AEP domain	3	1.5	1	1	0	0.0	0
+PF14311	DUF4379	Probable Treble clef zinc finger domain	3	1.5	1	1	0	0.0	0
+PF01556	DnaJ_C	DnaJ C terminal domain	3	1.5	1	1	0	0.0	0
+PF00005	ABC_tran	ABC transporter	3	1.5	3	2	0	0.0	0
+PF00705	PCNA_N	Proliferating cell nuclear antigen, N-terminal domain	3	1.5	2	2	0	0.0	0
+PF00239	Resolvase	Resolvase, N terminal domain	2	1.0	1	1	117	7.4	14
+PF01385	OrfB_IS605	Probable transposase	2	1.0	1	1	8	0.5	2
+PF13532	2OG-FeII_Oxy_2	2OG-Fe(II) oxygenase superfamily	2	1.0	2	1	4	0.3	2
+PF01370	Epimerase	NAD dependent epimerase/dehydratase family	2	1.0	2	2	4	0.3	4
+PF13649	Methyltransf_25	Methyltransferase domain	2	1.0	1	0	4	0.3	3
+PF23598	LRR_14	Leucine-rich repeat region	2	1.0	1	1	3	0.2	2
+PF00560	LRR_1	Leucine Rich Repeat	2	1.0	1	1	3	0.2	2
+PF13855	LRR_8	Leucine rich repeat	2	1.0	1	1	3	0.2	2
+PF13847	Methyltransf_31	Methyltransferase domain	2	1.0	1	0	3	0.2	3
+PF01467	CTP_transf_like	Cytidylyltransferase-like	2	1.0	1	1	2	0.1	1
+PF13229	Beta_helix	Right handed beta helix region	2	1.0	1	1	2	0.1	2
+PF03133	TTL	Tubulin-tyrosine ligase family	2	1.0	1	1	1	0.1	1
+PF12146	Hydrolase_4	Serine aminopeptidase, S33	2	1.0	2	1	1	0.1	1
+PF13640	2OG-FeII_Oxy_3	2OG-Fe(II) oxygenase superfamily	2	1.0	1	1	1	0.1	1
+PF00265	TK	Thymidine kinase	2	1.0	1	1	1	0.1	1
+PF00152	tRNA-synt_2	tRNA synthetases class II (D, K and N) 	2	1.0	1	1	1	0.1	1
+PF01928	CYTH	CYTH domain	2	1.0	1	1	1	0.1	1
+PF46324	DUF20797	Domain of unknown function (DUF20797)	2	1.0	1	0	1	0.1	1
+PF12697	Abhydrolase_6	Alpha/beta hydrolase family	2	1.0	2	1	1	0.1	1
+PF11976	Rad60-SLD	Ubiquitin-2 like Rad60 SUMO-like	2	1.0	1	1	0	0.0	0
+PF00303	Thymidylat_synt	Thymidylate synthase	2	1.0	2	1	0	0.0	0
+PF02854	MIF4G	MIF4G domain	2	1.0	1	1	0	0.0	0
+PF10021	PARG_cat_microb	Microbial-type PARG, catalytic domain	2	1.0	1	1	0	0.0	0
+PF34384	DUF10318	Domain of unknown function (DUF10318)	2	1.0	1	1	0	0.0	0
+PF00120	Gln-synt_C	Glutamine synthetase, catalytic domain	2	1.0	1	1	0	0.0	0
+PF01652	IF4E	Eukaryotic initiation factor 4E	2	1.0	1	1	0	0.0	0
+PF04998	RNA_pol_Rpb1_5	RNA polymerase Rpb1, domain 5	2	1.0	1	1	0	0.0	0
+PF04983	RNA_pol_Rpb1_3	RNA polymerase Rpb1, domain 3	2	1.0	1	1	0	0.0	0
+PF01131	Topoisom_bac	DNA topoisomerase	2	1.0	1	1	0	0.0	0
+PF13411	MerR_1	MerR HTH family regulatory protein	2	1.0	1	1	0	0.0	0
+PF23827	DUF7197	Family of unknown function (DUF7197)	2	1.0	1	1	0	0.0	0
+PF01749	IBB	Importin beta binding domain	2	1.0	1	1	0	0.0	0
+PF00623	RNA_pol_Rpb1_2	RNA polymerase Rpb1, domain 2	2	1.0	1	1	0	0.0	0
+PF13368	Toprim_C_rpt	Topoisomerase C-terminal repeat	2	1.0	1	1	0	0.0	0
+PF14560	Ubiquitin_2	Ubiquitin-like domain	2	1.0	1	1	0	0.0	0
+PF00646	F-box	F-box domain	2	1.0	1	1	0	0.0	0
+PF53695	DUF27708	Domain of unknown function (DUF27708)	2	1.0	1	1	0	0.0	0
+PF14388	DUF4419	Domain of unknown function (DUF4419)	2	1.0	1	1	0	0.0	0
+PF04997	RNA_pol_Rpb1_1	RNA polymerase Rpb1, domain 1	2	1.0	1	1	0	0.0	0
+PF00957	Synaptobrevin	Synaptobrevin	2	1.0	1	1	0	0.0	0
+PF03215	Rad17	Rad17 P-loop domain	2	1.0	1	1	0	0.0	0
+PF00733	Asn_synthase	Asparagine synthase	2	1.0	1	1	0	0.0	0
+PF46368	DUF20841	Domain of unknown function (DUF20841)	2	1.0	1	1	0	0.0	0
+PF03407	Nucleotid_trans	Nucleotide-diphospho-sugar transferase	2	1.0	1	1	0	0.0	0
+PF50867	DUF25124	Domain of unknown function (DUF25124)	2	1.0	2	1	0	0.0	0
+PF13537	GATase_7	Glutamine amidotransferase domain	2	1.0	1	1	0	0.0	0
+PF00376	MerR	MerR family regulatory protein	2	1.0	1	1	0	0.0	0
+PF03031	NIF	NLI interacting factor-like phosphatase	2	1.0	2	2	0	0.0	0
+PF04992	RNA_pol_Rpb1_6	RNA polymerase Rpb1, domain 6	2	1.0	1	1	0	0.0	0
+PF19141	DUF5824	Family of unknown function (DUF5824)	2	1.0	1	1	0	0.0	0
+PF00514	Arm	Armadillo/beta-catenin-like repeat	2	1.0	1	1	0	0.0	0
+PF03051	Peptidase_C1_2	Peptidase C1-like family	2	1.0	2	2	0	0.0	0
+PF24788	AtPDCT1_2	AtPDCT1/2	2	1.0	1	1	0	0.0	0
+PF04990	RNA_pol_Rpb1_7	RNA polymerase Rpb1, domain 7	2	1.0	1	1	0	0.0	0
+PF46301	DUF20774	Domain of unknown function (DUF20774)	2	1.0	1	1	0	0.0	0
+PF13522	GATase_6	Glutamine amidotransferase domain	2	1.0	1	1	0	0.0	0
+PF16186	Arm_3	Atypical Arm repeat 	2	1.0	1	1	0	0.0	0
+PF13245	AAA_19	AAA domain	1	0.5	1	1	44	2.8	1
+PF00583	Acetyltransf_1	Acetyltransferase (GNAT) family	1	0.5	1	0	26	1.6	9
+PF01541	GIY-YIG	GIY-YIG catalytic domain	1	0.5	1	1	7	0.4	6
+PF00521	DNA_topoisoIV	DNA gyrase/topoisomerase IV, subunit A	1	0.5	1	1	7	0.4	2
+PF01751	Toprim	Toprim domain	1	0.5	1	0	5	0.3	1
+PF04055	Radical_SAM	Radical SAM superfamily	1	0.5	1	0	4	0.3	4
+PF00204	DNA_gyraseB	DNA gyrase B	1	0.5	1	1	4	0.3	2
+PF13450	NAD_binding_8	NAD(P)-binding Rossmann-like domain	1	0.5	1	1	3	0.2	3
+PF12850	Metallophos_2	Calcineurin-like phosphoesterase superfamily domain	1	0.5	1	1	3	0.2	2
+PF28386	BfoA_C	BfoA family C-terminal domain	1	0.5	1	0	3	0.2	1
+PF38277	Helicase_C_5	Helicase C-terminal domain	1	0.5	1	1	3	0.2	1
+PF00300	His_Phos_1	Histidine phosphatase superfamily (branch 1)	1	0.5	1	1	2	0.1	2
+PF04321	RmlD_sub_bind	RmlD substrate binding domain	1	0.5	1	1	2	0.1	2
+PF54198	DUF28211	Repeat of unknown function (DUF28211)	1	0.5	1	0	2	0.1	2
+PF13476	AAA_23	AAA domain	1	0.5	1	1	1	0.1	1
+PF04565	RNA_pol_Rpb2_3	RNA polymerase Rpb2, domain 3	1	0.5	1	1	1	0.1	1
+PF04563	RNA_pol_Rpb2_1	RNA polymerase beta subunit	1	0.5	1	1	1	0.1	1
+PF03167	UDG	Uracil DNA glycosylase superfamily	1	0.5	1	1	1	0.1	1
+PF04566	RNA_pol_Rpb2_4	RNA polymerase Rpb2, domain 4	1	0.5	1	1	1	0.1	1
+PF05649	Peptidase_M13_N	Peptidase family M13	1	0.5	1	1	1	0.1	1
+PF04567	RNA_pol_Rpb2_5	RNA polymerase Rpb2, domain 5	1	0.5	1	1	1	0.1	1
+PF01593	Amino_oxidase	Flavin containing amine oxidoreductase	1	0.5	1	1	1	0.1	1
+PF07669	Eco57I	Eco57I restriction-modification methylase	1	0.5	1	1	1	0.1	1
+PF07885	Ion_trans_2	Ion channel	1	0.5	1	1	1	0.1	1
+PF16898	TOPRIM_C	C-terminal associated domain of TOPRIM	1	0.5	1	1	1	0.1	1
+PF07661	MORN_2	MORN repeat variant	1	0.5	1	1	1	0.1	1
+PF04561	RNA_pol_Rpb2_2	RNA polymerase Rpb2, domain 2	1	0.5	1	1	1	0.1	1
+PF26055	Mtase_EDM2	EDM2 methyltransferase-like domain	1	0.5	1	1	0	0.0	0
+PF50398	DUF24752	Domain of unknown function (DUF24752)	1	0.5	1	1	0	0.0	0
+PF17900	Peptidase_M1_N	Peptidase M1 N-terminal domain	1	0.5	1	1	0	0.0	0
+PF00893	Multi_Drug_Res	Small Multidrug Resistance protein	1	0.5	1	1	0	0.0	0
+PF12906	RINGv	RING-variant domain	1	0.5	1	1	0	0.0	0
+PF01734	Patatin	Patatin-like phospholipase	1	0.5	1	1	0	0.0	0
+PF00186	DHFR_1	Dihydrofolate reductase	1	0.5	1	1	0	0.0	0
+PF00202	Aminotran_3	Aminotransferase class-III	1	0.5	1	1	0	0.0	0
+PF02940	mRNA_triPase	mRNA capping enzyme, beta chain	1	0.5	1	1	0	0.0	0
+PF03083	MtN3_slv	Sugar efflux transporter for intercellular exchange	1	0.5	1	1	0	0.0	0
+PF00612	IQ	IQ calmodulin-binding motif	1	0.5	1	1	0	0.0	0
+PF03104	DNA_pol_B_exo1	DNA polymerase family B, exonuclease domain	1	0.5	1	1	0	0.0	0
+PF19114	EsV_1_7_cys	EsV-1-7 cysteine-rich motif	1	0.5	1	0	0	0.0	0
+PF08719	NADAR	NADAR domain	1	0.5	1	1	0	0.0	0
+PF02698	DUF218	DUF218 domain	1	0.5	1	1	0	0.0	0
+PF50311	DUF24668	Domain of unknown function (DUF24668)	1	0.5	1	0	0	0.0	0
+PF07728	AAA_5	AAA domain (dynein-related subfamily)	1	0.5	1	1	0	0.0	0
+PF00076	RRM_1	RNA recognition motif	1	0.5	1	0	0	0.0	0
+PF06839	Zn_ribbon_GRF	GRF zinc finger	1	0.5	1	1	0	0.0	0
+PF00013	KH_1	KH domain	1	0.5	1	1	0	0.0	0
+PF46379	DUF20852	Domain of unknown function (DUF20852)	1	0.5	1	1	0	0.0	0
+PF19058	DUF5754	Family of unknown function (DUF5754)	1	0.5	1	1	0	0.0	0
+PF13692	Glyco_trans_1_4	Glycosyl transferases group 1	1	0.5	1	1	0	0.0	0
+PF09445	Methyltransf_15	RNA cap guanine-N2 methyltransferase	1	0.5	1	1	0	0.0	0
+PF00400	WD40	WD domain, G-beta repeat	1	0.5	1	0	0	0.0	0
+PF05705	DUF829	Eukaryotic protein of unknown function (DUF829)	1	0.5	1	1	0	0.0	0
+PF00664	ABC_membrane	ABC transporter transmembrane region	1	0.5	1	1	0	0.0	0
+PF00136	DNA_pol_B	DNA polymerase family B	1	0.5	1	1	0	0.0	0
+PF11443	DUF2828	Domain of unknown function (DUF2828)	1	0.5	1	1	0	0.0	0
+PF01336	tRNA_anti-codon	OB-fold nucleic acid binding domain	1	0.5	1	1	0	0.0	0
+PF05995	CDO_I	Cysteine dioxygenase type I	1	0.5	1	1	0	0.0	0
+PF19065	P8_CR	Minor capsid protein P8 central region	1	0.5	1	1	0	0.0	0
+PF01066	CDP-OH_P_transf	CDP-alcohol phosphatidyltransferase	1	0.5	1	1	0	0.0	0
+PF04991	LicD	LicD/FKTN/FKRP, nucleotidyltransferase domain	1	0.5	1	1	0	0.0	0
+PF33470	DUF9440	Domain of unknown function (DUF9440)	1	0.5	1	1	0	0.0	0
+PF00478	IMPDH	IMP dehydrogenase / GMP reductase domain	1	0.5	1	1	0	0.0	0
+PF44890	DUF19452	Domain of unknown function (DUF19452)	1	0.5	1	1	0	0.0	0
+PF01743	PolyA_pol	Poly A polymerase head domain	1	0.5	1	1	0	0.0	0
+PF00230	MIP	Major intrinsic protein	1	0.5	1	1	0	0.0	0
+PF00534	Glycos_transf_1	Glycosyl transferases group 1	1	0.5	1	1	0	0.0	0
+PF08484	Methyltransf_14	C-methyltransferase C-terminal domain	1	0.5	1	1	0	0.0	0
+PF03109	ABC1	ABC1 atypical kinase-like domain	1	0.5	1	1	0	0.0	0
+PF01753	zf-MYND	MYND finger	1	0.5	1	0	0	0.0	0
+PF04480	DUF559	Protein of unknown function (DUF559)	1	0.5	1	0	0	0.0	0
+PF01433	Peptidase_M1	Peptidase family M1 domain	1	0.5	1	1	0	0.0	0
+PF00984	UDPG_MGDP_dh	UDP-glucose/GDP-mannose dehydrogenase family, central domain	1	0.5	1	1	0	0.0	0
+PF12678	zf-rbx1	RING-H2 zinc finger domain	1	0.5	1	1	0	0.0	0
+PF13475	DUF4116	Domain of unknown function (DUF4116)	1	0.5	1	1	0	0.0	0
+PF53038	DUF27132	Domain of unknown function (DUF27132)	1	0.5	1	1	0	0.0	0
+PF03159	XRN_N	XRN 5'-3' exonuclease N-terminus	1	0.5	1	1	0	0.0	0
+PF09945	DUF2177	Predicted membrane protein (DUF2177)	1	0.5	1	1	0	0.0	0
+PF00035	dsrm	Double-stranded RNA binding motif	1	0.5	1	1	0	0.0	0
+PF50962	DUF25160	Domain of unknown function (DUF25160)	1	0.5	1	1	0	0.0	0
+PF47108	DUF21528	Domain of unknown function (DUF21528)	1	0.5	1	1	0	0.0	0
+PF00782	DSPc	Dual specificity phosphatase, catalytic domain	1	0.5	1	1	0	0.0	0
+PF00656	Peptidase_C14	Caspase domain	1	0.5	1	1	0	0.0	0
+PF01871	AMMECR1	AMMECR1	1	0.5	1	1	0	0.0	0
+PF04230	PS_pyruv_trans	Polysaccharide pyruvyl transferase	1	0.5	1	1	0	0.0	0
+PF12239	DUF3605	Protein of unknown function (DUF3605)	1	0.5	1	1	0	0.0	0
+PF31181	Pept_C14_Metacaspase	Metacaspase, peptidase C14 domain	1	0.5	1	1	0	0.0	0
+PF02212	GED	Dynamin GTPase effector domain	1	0.5	1	1	0	0.0	0
+PF25043	DUF7788	Domain of unknown function (DUF7788)	1	0.5	1	1	0	0.0	0
+PF15227	zf-C3HC4_4	zinc finger of C3HC4-type, RING	1	0.5	1	1	0	0.0	0
+PF10391	DNA_pol_lambd_f	Fingers domain of DNA polymerase lambda	1	0.5	1	1	0	0.0	0
+PF17846	XRN_M	Xrn1 helical domain	1	0.5	1	1	0	0.0	0
+PF13688	Reprolysin_5	Metallo-peptidase family M12	1	0.5	1	0	0	0.0	0
+PF14792	DNA_pol_B_palm	DNA polymerase beta palm 	1	0.5	1	1	0	0.0	0
+PF09159	Ydc2-catalyt	Mitochondrial resolvase Ydc2 / RNA splicing MRS1	1	0.5	1	1	0	0.0	0
+PF47353	DUF21773	Domain of unknown function (DUF21773)	1	0.5	1	0	0	0.0	0
+PF46387	DUF20860	Domain of unknown function (DUF20860)	1	0.5	1	1	0	0.0	0
+PF00578	AhpC-TSA	AhpC/TSA family	1	0.5	1	1	0	0.0	0
+PF14791	DNA_pol_B_thumb	DNA polymerase beta thumb 	1	0.5	1	1	0	0.0	0
+PF50306	DUF24663	Domain of unknown function (DUF24663)	1	0.5	1	1	0	0.0	0
+PF09992	NAGPA	Phosphodiester glycosidase	1	0.5	1	1	0	0.0	0
+PF00350	Dynamin_N	Dynamin family	1	0.5	1	1	0	0.0	0
+PF02338	OTU	OTU-like cysteine protease	1	0.5	1	1	0	0.0	0
+PF14890	Intein_splicing	Intein splicing domain	1	0.5	1	1	0	0.0	0
+PF46390	DUF20863	Domain of unknown function (DUF20863)	1	0.5	1	1	0	0.0	0
+PF00102	Y_phosphatase	Protein-tyrosine phosphatase	1	0.5	1	1	0	0.0	0
+PF04560	RNA_pol_Rpb2_7	RNA polymerase Rpb2, domain 7	1	0.5	1	1	0	0.0	0
+PF03013	Pyr_excise	Pyrimidine dimer DNA glycosylase	1	0.5	1	1	0	0.0	0
+PF08421	Methyltransf_13	Putative zinc binding domain	1	0.5	1	1	0	0.0	0
+PF00562	RNA_pol_Rpb2_6	RNA polymerase Rpb2, domain 6	1	0.5	1	1	0	0.0	0
+PF24805	EIF3I	EIF3I	1	0.5	1	0	0	0.0	0
+PF00580	UvrD-helicase	UvrD/REP helicase N-terminal domain	1	0.5	1	1	0	0.0	0
+PF03721	UDPG_MGDP_dh_N	UDP-glucose/GDP-mannose dehydrogenase family, NAD binding domain	1	0.5	1	1	0	0.0	0
+PF00383	dCMP_cyt_deam_1	Cytidine and deoxycytidylate deaminase zinc-binding region	1	0.5	1	1	0	0.0	0
+PF13742	tRNA_anti_2	OB-fold nucleic acid binding domain	1	0.5	1	1	0	0.0	0
+PF01031	Dynamin_M	Dynamin central region	1	0.5	1	1	0	0.0	0
+PF14594	Sipho_Gp37	Siphovirus ReqiPepy6 Gp37-like protein	0	0.0	0	0	727	45.8	34
+PF38239	Phage_tail_sandwich_2	Mycobacteriophage tail protein C-terminal domain	0	0.0	0	0	608	38.3	26
+PF50483	DUF24836	Domain of unknown function (DUF24836)	0	0.0	0	0	572	36.1	30
+PF38291	MXAN_0510_C	MXAN_0510 C-terminal domain	0	0.0	0	0	452	28.5	8
+PF10145	PhageMin_Tail	Phage-related minor tail protein	0	0.0	0	0	414	26.1	9
+PF10910	Phage_gene29	Phage gene 29 protein family	0	0.0	0	0	411	25.9	13
+PF31067	Endolysin_A	Endolysin A	0	0.0	0	0	355	22.4	4
+PF38217	Phage_spike_CBM	Phage tail spike carbohydrate-binding domain	0	0.0	0	0	334	21.1	40
+PF23918	DUF7257	Domain of unknown function (DUF7257)	0	0.0	0	0	328	20.7	22
+PF26571	VldE	VldE, C-terminal domain	0	0.0	0	0	284	17.9	9
+PF38215	Phage_tail_CBM	Phage tail carbohydrate-binding domain	0	0.0	0	0	253	16.0	32
+PF21722	Gly_rich_2	Glycine-rich domain	0	0.0	0	0	240	15.1	25
+PF24243	Phage_tail_C	Phage tail tip domain	0	0.0	0	0	178	11.2	10
+PF47141	DUF21561	Domain of unknown function (DUF21561)	0	0.0	0	0	158	10.0	1
+PF47142	DUF21562	Domain of unknown function (DUF21562)	0	0.0	0	0	158	10.0	1
+PF47138	DUF21558	Domain of unknown function (DUF21558)	0	0.0	0	0	158	10.0	1
+PF13539	Peptidase_M15_4	D-alanyl-D-alanine carboxypeptidase	0	0.0	0	0	141	8.9	11
+PF23140	Gp80	Podophage GP4 fiber I protein gp80	0	0.0	0	0	141	8.9	8
+PF50495	DUF24848	Family of unknown function (DUF24848)	0	0.0	0	0	140	8.8	7
+PF20155	TMP_3	Tape measure protein	0	0.0	0	0	133	8.4	9
+PF08378	NERD	Nuclease-related domain	0	0.0	0	0	130	8.2	1
+PF05709	Sipho_tail	Phage tail protein RIFT-related domain	0	0.0	0	0	130	8.2	1
+PF38234	Phage_TAC_20	Putative phage tail assembly chaperone	0	0.0	0	0	127	8.0	2
+PF07508	Recombinase	Recombinase	0	0.0	0	0	111	7.0	10
+PF25673	Terminase_7	Phage terminase small subunit	0	0.0	0	0	59	3.7	5
+PF23926	LtfC	LtfC-like, beta-sandwich domain	0	0.0	0	0	55	3.5	10
+PF37486	GH184_muramid	GH184 muramidase domain	0	0.0	0	0	50	3.2	4
+PF01443	Viral_helicase1	Viral superfamily 1 RNA helicase core domain	0	0.0	0	0	44	2.8	1
+PF13538	UvrD_C_2	UvrD-like helicase C-terminal domain	0	0.0	0	0	44	2.8	1
+PF13604	AAA_30	AAA domain	0	0.0	0	0	44	2.8	1
+PF14490	HHH_RecD2	ATP-dependent RecD2 DNA helicase HHH domain	0	0.0	0	0	44	2.8	1
+PF12789	PTR	Phage tail repeat like	0	0.0	0	0	43	2.7	4
+PF16081	Phage_holin_7_1	Mycobacterial 2 TMS Phage Holin (M2 Hol) Family	0	0.0	0	0	29	1.8	5
+PF02592	Vut_1	Putative vitamin uptake transporter	0	0.0	0	0	25	1.6	1
+PF01981	PTH2	Peptidyl-tRNA hydrolase PTH2	0	0.0	0	0	22	1.4	1
+PF01471	PG_binding_1	Putative peptidoglycan binding domain	0	0.0	0	0	22	1.4	6
+PF00589	Phage_integrase	Phage integrase family	0	0.0	0	0	22	1.4	14
+PF14279	HNH_5	HNH endonuclease	0	0.0	0	0	21	1.3	5
+PF05105	Phage_holin_4_1	Bacteriophage holin family 	0	0.0	0	0	21	1.3	7
+PF01381	HTH_3	Helix-turn-helix	0	0.0	0	0	21	1.3	18
+PF05048	NosD	Periplasmic copper-binding protein (NosD)	0	0.0	0	0	20	1.3	2
+PF37865	Gp27_C	Gp27 C-terminal domain	0	0.0	0	0	20	1.3	8
+PF14090	HTH_39	Winged helix-turn-helix domain	0	0.0	0	0	18	1.1	2
+PF05050	Methyltransf_21	Methyltransferase FkbM domain	0	0.0	0	0	18	1.1	1
+PF02675	AdoMet_dc	S-adenosylmethionine decarboxylase	0	0.0	0	0	18	1.1	2
+PF01555	N6_N4_Mtase	DNA methylase	0	0.0	0	0	18	1.1	9
+PF23814	DUF7185	Family of unknown function (DUF7185)	0	0.0	0	0	17	1.1	1
+PF01068	DNA_ligase_A_M	ATP dependent DNA ligase domain	0	0.0	0	0	17	1.1	2
+PF00768	Peptidase_S11	D-alanyl-D-alanine carboxypeptidase	0	0.0	0	0	16	1.0	5
+PF01510	Amidase_2	N-acetylmuramoyl-L-alanine amidase	0	0.0	0	0	16	1.0	9
+PF35189	DUF11120	Domain of unknown function (DUF11120)	0	0.0	0	0	16	1.0	1
+PF13354	Beta-lactamase2	Beta-lactamase enzyme family	0	0.0	0	0	15	0.9	5
+PF06737	Transglycosylas	Transglycosylase-like domain	0	0.0	0	0	15	0.9	4
+PF50677	DUF24973	Domain of unknown function (DUF24973)	0	0.0	0	0	13	0.8	1
+PF09693	Phage_XkdX	Phage uncharacterised protein (Phage_XkdX)	0	0.0	0	0	13	0.8	2
+PF00182	Glyco_hydro_19	Chitinase class I	0	0.0	0	0	13	0.8	3
+PF03237	Terminase_6N	Terminase large subunit, T4likevirus-type, N-terminal	0	0.0	0	0	13	0.8	12
+PF01521	Fe-S_biosyn	Iron-sulphur cluster biosynthesis	0	0.0	0	0	13	0.8	4
+PF05257	CHAP	CHAP domain	0	0.0	0	0	12	0.8	1
+PF06199	Phage_tail_2	Phage tail tube protein	0	0.0	0	0	12	0.8	3
+PF19889	DUF6362	Domain of unknown function (DUF6362)	0	0.0	0	0	12	0.8	2
+PF31820	DUF8956	Family of unknown function (DUF8956)	0	0.0	0	0	12	0.8	2
+PF02086	MethyltransfD12	D12 class N6 adenine-specific DNA methyltransferase	0	0.0	0	0	12	0.8	5
+PF05345	He_PIG	Putative Ig domain	0	0.0	0	0	12	0.8	2
+PF46062	DUF20548	Domain of unknown function (DUF20548)	0	0.0	0	0	11	0.7	7
+PF04860	Phage_portal	Phage portal protein	0	0.0	0	0	11	0.7	10
+PF17289	Terminase_6C	Terminase RNaseH-like domain	0	0.0	0	0	11	0.7	10
+PF11367	Tail_completion_gp17	Tail completion protein gp17	0	0.0	0	0	11	0.7	3
+PF03572	Peptidase_S41	Peptidase family S41	0	0.0	0	0	11	0.7	3
+PF12637	TSCPD	TSCPD domain	0	0.0	0	0	11	0.7	1
+PF02195	ParB_N	ParB N-terminal domain	0	0.0	0	0	11	0.7	5
+PF24191	Mycobacteriophage_TM	Mycobacteriophage protein with transmembrane helix	0	0.0	0	0	11	0.7	5
+PF24175	SU10_adaptor	SU10 adaptor protein	0	0.0	0	0	11	0.7	2
+PF01636	APH	Phosphotransferase enzyme family	0	0.0	0	0	11	0.7	1
+PF51265	DUF25363	Domain of unknown function (DUF25363)	0	0.0	0	0	10	0.6	1
+PF30409	HTH_ParB_Mtase	ParB-methyltransferase HTH domain	0	0.0	0	0	10	0.6	5
+PF12728	HTH_17	Helix-turn-helix domain	0	0.0	0	0	10	0.6	3
+PF00959	Phage_lysozyme	Phage lysozyme	0	0.0	0	0	10	0.6	1
+PF11836	Phage_TAC_11	Phage tail tube protein, GTA-gp10	0	0.0	0	0	10	0.6	2
+PF13408	Zn_ribbon_recom	Recombinase zinc beta ribbon domain	0	0.0	0	0	10	0.6	6
+PF54300	DUF28310	Domain of unknown function (DUF28310)	0	0.0	0	0	10	0.6	1
+PF46065	DUF20550	Domain of unknown function (DUF20550)	0	0.0	0	0	10	0.6	6
+PF17236	SU10_MCP	SU10 major capsid protein	0	0.0	0	0	10	0.6	1
+PF09343	DUF2460	Conserved hypothetical protein 2217 (DUF2460)	0	0.0	0	0	9	0.6	1
+PF13560	HTH_31	Helix-turn-helix domain	0	0.0	0	0	9	0.6	9
+PF00877	NLPC_P60	NlpC/P60 family	0	0.0	0	0	9	0.6	1
+PF14743	DNA_ligase_OB_2	DNA ligase OB-like domain	0	0.0	0	0	9	0.6	1
+PF09931	Phage_phiJL001_Gp84_N	Baseplate hub protein, N-terminal attachment domain	0	0.0	0	0	9	0.6	1
+PF07690	MFS_1	Major Facilitator Superfamily	0	0.0	0	0	9	0.6	2
+PF00395	SLH	S-layer homology domain	0	0.0	0	0	9	0.6	2
+PF09356	Phage_BR0599	Phage conserved hypothetical protein BR0599	0	0.0	0	0	9	0.6	1
+PF50318	DUF24675	Domain of unknown function (DUF24675)	0	0.0	0	0	9	0.6	2
+PF23666	Rcc01698_C	Rcc01698-like, C-terminal	0	0.0	0	0	8	0.5	1
+PF33526	DUF9482	Domain of unknown function (DUF9482)	0	0.0	0	0	8	0.5	1
+PF13550	Phage-tail_3	Putative phage tail protein	0	0.0	0	0	8	0.5	1
+PF13547	GTA_TIM	GTA TIM-barrel-like domain	0	0.0	0	0	8	0.5	1
+PF13443	HTH_26	Cro/C1-type HTH DNA-binding domain	0	0.0	0	0	8	0.5	8
+PF12844	HTH_19	Helix-turn-helix domain	0	0.0	0	0	8	0.5	8
+PF13392	HNH_3	HNH endonuclease	0	0.0	0	0	7	0.4	4
+PF05118	Asp_Arg_Hydrox	Aspartyl/Asparaginyl beta-hydroxylase	0	0.0	0	0	7	0.4	2
+PF38714	ResIII_cons	ResIII conserved domain	0	0.0	0	0	7	0.4	1
+PF24119	DUF7393	Domain of unknown function (DUF7393)	0	0.0	0	0	7	0.4	4
+PF34258	DUF10192	Domain of unknown function (DUF10192)	0	0.0	0	0	7	0.4	5
+PF00817	IMS	impB/mucB/samB family	0	0.0	0	0	7	0.4	1
+PF00487	FA_desaturase	Fatty acid desaturase	0	0.0	0	0	7	0.4	3
+PF45311	ResIII_M	ResIII middle domain	0	0.0	0	0	7	0.4	1
+PF13362	Toprim_3	Toprim domain	0	0.0	0	0	7	0.4	2
+PF47631	ResIII_mid	Type III restriction enzyme Res subunit central domain	0	0.0	0	0	7	0.4	1
+PF38716	ResIII_2nd	ResIII second domain	0	0.0	0	0	7	0.4	1
+PF54299	DUF28309	Domain of unknown function (DUF28309)	0	0.0	0	0	7	0.4	1
+PF11799	IMS_C	impB/mucB/samB family C-terminal domain	0	0.0	0	0	7	0.4	1
+PF01156	IU_nuc_hydro	Inosine-uridine preferring nucleoside hydrolase	0	0.0	0	0	7	0.4	1
+PF23809	Phage_holin_9	Bacteriophage holin	0	0.0	0	0	6	0.4	4
+PF18273	T3RM_EcoP15I_C	Type III R-M EcoP15I C-terminal domain	0	0.0	0	0	6	0.4	1
+PF21241	UvsW_N	DNA helicase UvsW, N-terminal	0	0.0	0	0	6	0.4	4
+PF04586	Peptidase_S78	Caudovirus prohead serine protease 	0	0.0	0	0	6	0.4	4
+PF03989	DNA_gyraseA_C	DNA gyrase C-terminal domain, beta-propeller	0	0.0	0	0	6	0.4	1
+PF06048	DUF927	Domain of unknown function (DUF927)	0	0.0	0	0	6	0.4	1
+PF03009	GDPD	Glycerophosphoryl diester phosphodiesterase family	0	0.0	0	0	6	0.4	1
+PF01183	Glyco_hydro_25	Glycosyl hydrolases family 25	0	0.0	0	0	6	0.4	3
+PF06508	QueC	Queuosine biosynthesis protein QueC	0	0.0	0	0	6	0.4	1
+PF00717	Peptidase_S24	Peptidase S24-like	0	0.0	0	0	6	0.4	4
+PF02903	Alpha-amylase_N	Alpha amylase, N-terminal ig-like domain	0	0.0	0	0	6	0.4	1
+PF23639	DUF7146	Domain of unknown function (DUF7146)	0	0.0	0	0	6	0.4	2
+PF11994	DUF3489	Protein of unknown function (DUF3489)	0	0.0	0	0	6	0.4	3
+PF13356	Arm-DNA-bind_3	Arm DNA-binding domain	0	0.0	0	0	5	0.3	5
+PF00986	DNA_gyraseB_C	DNA gyrase B subunit, carboxyl terminus	0	0.0	0	0	5	0.3	1
+PF13884	Peptidase_S74	Chaperone of endosialidase	0	0.0	0	0	5	0.3	1
+PF31568	WHD_4	Winged helix domain	0	0.0	0	0	5	0.3	3
+PF00128	Alpha-amylase	Alpha amylase, catalytic domain	0	0.0	0	0	5	0.3	1
+PF31327	Prim_ZBD_like	Primase zinc-binding domain-like	0	0.0	0	0	5	0.3	2
+PF02668	TauD	Taurine catabolism dioxygenase TauD, TfdA family	0	0.0	0	0	5	0.3	1
+PF19622	DUF6127	Family of unknown function (DUF6127)	0	0.0	0	0	5	0.3	4
+PF18766	SWI2_SNF2	SWI2/SNF2 ATPase	0	0.0	0	0	5	0.3	4
+PF19263	DUF5906	Family of unknown function (DUF5906)	0	0.0	0	0	5	0.3	5
+PF06074	Portal_Mu	Portal protein of Mu bacteriophage	0	0.0	0	0	5	0.3	2
+PF01527	HTH_Tnp_1	Transposase	0	0.0	0	0	5	0.3	3
+PF05133	SPP1_portal	Phage portal protein, SPP1 Gp6-like	0	0.0	0	0	5	0.3	1
+PF07460	NUMOD3	NUMOD3 motif	0	0.0	0	0	5	0.3	3
+PF18335	SH3_13	ATP-dependent RecD-like DNA helicase SH3 domain	0	0.0	0	0	4	0.3	1
+PF08281	Sigma70_r4_2	Sigma-70, region 4	0	0.0	0	0	4	0.3	2
+PF25186	Tad4	Type I Thoeris inhibitor Tad4	0	0.0	0	0	4	0.3	1
+PF04545	Sigma70_r4	Sigma-70, region 4	0	0.0	0	0	4	0.3	2
+PF30803	HNH_assoc_N	HNH endonuclease-associated, N-terminal domain	0	0.0	0	0	4	0.3	3
+PF50951	DUF25151	Family of unknown function (DUF25151)	0	0.0	0	0	4	0.3	2
+PF13290	CHB_HEX_C_1	Chitobiase/beta-hexosaminidase C-terminal domain	0	0.0	0	0	4	0.3	1
+PF10123	Mu-like_Pro_N	Mu-like prophage I protein, N-terminal domain	0	0.0	0	0	4	0.3	1
+PF38267	Phage_tail_N_4	Phage tail tip N-terminal domain	0	0.0	0	0	4	0.3	1
+PF46057	DUF20544	Domain of unknown function (DUF20544)	0	0.0	0	0	4	0.3	1
+PF02074	Peptidase_M32	Carboxypeptidase Taq (M32) metallopeptidase	0	0.0	0	0	4	0.3	1
+PF13287	Fn3_assoc	Fn3 associated	0	0.0	0	0	4	0.3	1
+PF13529	Peptidase_C39_2	Peptidase_C39 like family	0	0.0	0	0	3	0.2	3
+PF13481	AAA_25	AAA domain	0	0.0	0	0	3	0.2	3
+PF02796	HTH_7	Helix-turn-helix domain of resolvase	0	0.0	0	0	3	0.2	2
+PF05065	Phage_capsid	Phage capsid family 	0	0.0	0	0	3	0.2	3
+PF13384	HTH_23	Homeodomain-like domain	0	0.0	0	0	3	0.2	3
+PF10668	Phage_terminase	Phage terminase small subunit	0	0.0	0	0	3	0.2	2
+PF01476	LysM	LysM domain	0	0.0	0	0	3	0.2	1
+PF16363	GDP_Man_Dehyd	GDP-mannose 4,6 dehydratase	0	0.0	0	0	3	0.2	3
+PF50562	DUF24874	Domain of unknown function (DUF24874)	0	0.0	0	0	3	0.2	1
+PF33105	YqaS_C	YqaS, C-terminal domain	0	0.0	0	0	3	0.2	2
+PF04326	SLFN_AlbA_2	Schlafen, AlbA_2	0	0.0	0	0	3	0.2	2
+PF27910	Small_Trp_rich	Small Trp-rich protein	0	0.0	0	0	3	0.2	1
+PF13385	Laminin_G_3	Concanavalin A-like lectin/glucanases superfamily	0	0.0	0	0	3	0.2	3
+PF51755	DUF25849	Domain of unknown function (DUF25849)	0	0.0	0	0	3	0.2	1
+PF02384	N6_Mtase	N-6 DNA Methylase	0	0.0	0	0	3	0.2	3
+PF00206	Lyase_1	Lyase	0	0.0	0	0	3	0.2	1
+PF24716	WapI	Immunity protein WapI-like family	0	0.0	0	0	3	0.2	1
+PF05069	Phage_tail_S	Phage virion morphogenesis family 	0	0.0	0	0	3	0.2	2
+PF00644	PARP	Poly(ADP-ribose) polymerase catalytic domain	0	0.0	0	0	3	0.2	1
+PF10779	XhlA	Haemolysin XhlA	0	0.0	0	0	3	0.2	2
+PF18760	ART-PolyVal	ADP-Ribosyltransferase in polyvalent proteins	0	0.0	0	0	3	0.2	1
+PF00665	rve	Integrase core domain	0	0.0	0	0	3	0.2	3
+PF12833	HTH_18	Helix-turn-helix domain	0	0.0	0	0	3	0.2	2
+PF19064	DUF5760	Family of unknown function (DUF5760)	0	0.0	0	0	3	0.2	1
+PF33774	DUF9715	Domain of unknown function (DUF9715)	0	0.0	0	0	3	0.2	2
+PF03118	RNA_pol_A_CTD	Bacterial RNA polymerase, alpha chain C terminal domain	0	0.0	0	0	3	0.2	1
+PF04434	SWIM	SWIM zinc finger	0	0.0	0	0	3	0.2	1
+PF06056	Terminase_5	Putative ATPase subunit of terminase (gpP-like)	0	0.0	0	0	3	0.2	3
+PF34673	DUF10607	Domain of unknown function (DUF10607)	0	0.0	0	0	3	0.2	2
+PF22022	Phage_int_M	Phage integrase central domain	0	0.0	0	0	3	0.2	3
+PF05704	Caps_synth	Capsular polysaccharide synthesis protein	0	0.0	0	0	3	0.2	2
+PF08328	ASL_C	Adenylosuccinate lyase C-terminal	0	0.0	0	0	3	0.2	1
+PF05305	DUF732	Protein of unknown function (DUF732)	0	0.0	0	0	3	0.2	2
+PF13508	Acetyltransf_7	Acetyltransferase (GNAT) domain	0	0.0	0	0	3	0.2	3
+PF11363	DUF3164	Protein of unknown function (DUF3164)	0	0.0	0	0	3	0.2	1
+PF13673	Acetyltransf_10	Acetyltransferase (GNAT) domain	0	0.0	0	0	3	0.2	3
+PF31264	Lys-1	Lysozyme-like protein 1	0	0.0	0	0	3	0.2	1
+PF38274	DUF13790	Domain of unknown function (DUF13790)	0	0.0	0	0	2	0.1	1
+PF50258	DUF24619	Domain of unknown function (DUF24619)	0	0.0	0	0	2	0.1	1
+PF02981	FokI_D1	FokI, recognition domain, subdomain 1	0	0.0	0	0	2	0.1	1
+PF05930	Phage_AlpA	Prophage CP4-57 regulatory protein (AlpA)	0	0.0	0	0	2	0.1	2
+PF01757	Acyl_transf_3	Acyltransferase domain	0	0.0	0	0	2	0.1	2
+PF08924	Rv2525c_GlyHyd-like	Rv2525c-like, glycoside hydrolase-like domain	0	0.0	0	0	2	0.1	1
+PF46484	Lp_2404_N	Lp_2404 N-terminal domain	0	0.0	0	0	2	0.1	1
+PF14412	AHH	A nuclease family of the HNH/ENDO VII superfamily with conserved AHH	0	0.0	0	0	2	0.1	1
+PF02980	FokI_dom_2	FokI, recognition domain, subdomain 2	0	0.0	0	0	2	0.1	1
+PF01209	Ubie_methyltran	UbiE/COQ5 methyltransferase Domain	0	0.0	0	0	2	0.1	2
+PF13091	PLDc_2	Cardiolipin synthase, PLD-like domain	0	0.0	0	0	2	0.1	2
+PF09250	Prim-Pol	Bifunctional DNA primase/polymerase, N-terminal	0	0.0	0	0	2	0.1	2
+PF00908	dTDP_sugar_isom	dTDP-4-dehydrorhamnose 3,5-epimerase	0	0.0	0	0	2	0.1	1
+PF42064	DUF16978	Family of unknown function (DUF16978)	0	0.0	0	0	2	0.1	1
+PF13802	Gal_mutarotas_2	Glycosyl hydrolase 31 N-terminal galactose mutarotase-like domain	0	0.0	0	0	2	0.1	1
+PF11246	Phage_gp53	Base plate wedge protein 53	0	0.0	0	0	2	0.1	1
+PF38349	DUF13819	Domain of unknown function (DUF13819)	0	0.0	0	0	2	0.1	1
+PF40757	DUF15862	Family of unknown function (DUF15862)	0	0.0	0	0	2	0.1	1
+PF13177	DNA_pol3_delta2	DNA polymerase III, delta subunit	0	0.0	0	0	2	0.1	1
+PF47232	DUF21652	Domain of unknown function (DUF21652)	0	0.0	0	0	2	0.1	1
+PF54322	DUF28331	Domain of unknown function (DUF28331)	0	0.0	0	0	2	0.1	1
+PF00227	Proteasome	Proteasome subunit	0	0.0	0	0	2	0.1	1
+PF47464	DUF21884	Domain of unknown function (DUF21884)	0	0.0	0	0	2	0.1	1
+PF02661	Fic	Fic/DOC family	0	0.0	0	0	2	0.1	2
+PF08707	PriCT_2	Primase C terminal 2 (PriCT-2)   	0	0.0	0	0	2	0.1	2
+PF13936	HTH_38	Helix-turn-helix domain	0	0.0	0	0	2	0.1	2
+PF00533	BRCT	BRCA1 C Terminus (BRCT) domain	0	0.0	0	0	2	0.1	1
+PF01551	Peptidase_M23	Peptidase family M23	0	0.0	0	0	2	0.1	2
+PF10152	CCDC53	Subunit CCDC53 of WASH complex	0	0.0	0	0	2	0.1	1
+PF01055	Glyco_hydro_31_2nd	Glycosyl hydrolases family 31 TIM-barrel domain	0	0.0	0	0	2	0.1	1
+PF50531	BPSL0761	BPSL0761 domain	0	0.0	0	0	2	0.1	1
+PF01473	Choline_bind_1	Putative cell wall binding repeat	0	0.0	0	0	2	0.1	2
+PF13148	DUF3987	Protein of unknown function (DUF3987)	0	0.0	0	0	2	0.1	2
+PF54266	DUF28278	Domain of unknown function (DUF28278)	0	0.0	0	0	2	0.1	1
+PF28589	GH172_dom	GH172 domain-like	0	0.0	0	0	2	0.1	1
+PF21365	Glyco_hydro_31_3rd	Glycosyl hydrolase family 31 C-terminal domain	0	0.0	0	0	2	0.1	1
+PF12625	Arabinose_bd	Arabinose-binding domain of AraC transcription regulator, N-term	0	0.0	0	0	2	0.1	1
+PF16902	FokI_D3	FokI, D3 domain	0	0.0	0	0	2	0.1	1
+PF07993	NAD_binding_4	Male sterility protein	0	0.0	0	0	2	0.1	2
+PF50282	DUF24639	Domain of unknown function (DUF24639)	0	0.0	0	0	2	0.1	1
+PF40941	DUF16046	Domain of unknown function (DUF16046)	0	0.0	0	0	2	0.1	1
+PF13302	Acetyltransf_3	Acetyltransferase (GNAT) domain	0	0.0	0	0	2	0.1	2
+PF08237	PE-PPE	PE-PPE domain	0	0.0	0	0	2	0.1	1
+PF49979	DUF24340	Domain of unknown function (DUF24340)	0	0.0	0	0	2	0.1	2
+PF03175	DNA_pol_B_2	DNA polymerase type B, organellar and viral	0	0.0	0	0	2	0.1	1
+PF07432	Hc1	Histone H1-like protein Hc1	0	0.0	0	0	2	0.1	2
+PF27611	YopE-YndK	YopE-YndK two-helix transmembrane domain	0	0.0	0	0	2	0.1	1
+PF13181	TPR_8	Tetratricopeptide repeat	0	0.0	0	0	2	0.1	2
+PF12708	Pect-lyase_RHGA_epim	Rhamnogalacturonase A/epimerase, pectate lyase-like	0	0.0	0	0	2	0.1	2
+PF25681	Phage_TTP_17	Phage tail tube protein	0	0.0	0	0	2	0.1	1
+PF07261	DnaB_2	Replication initiation and membrane attachment	0	0.0	0	0	2	0.1	1
+PF14659	Phage_int_SAM_3	Phage integrase, N-terminal SAM-like domain	0	0.0	0	0	2	0.1	2
+PF00413	Peptidase_M10	Matrixin	0	0.0	0	0	2	0.1	2
+PF13166	AAA_13	AAA domain	0	0.0	0	0	2	0.1	2
+PF00875	DNA_photolyase	DNA photolyase	0	0.0	0	0	2	0.1	1
+PF01073	3Beta_HSD	3-beta hydroxysteroid dehydrogenase/isomerase family	0	0.0	0	0	2	0.1	2
+PF16841	CBM60	Ca-dependent carbohydrate-binding module xylan-binding	0	0.0	0	0	2	0.1	1
+PF06114	Peptidase_M78	IrrE N-terminal-like domain	0	0.0	0	0	2	0.1	2
+PF23792	CD1375-like	CD1375-like protein	0	0.0	0	0	2	0.1	1
+PF01075	Glyco_transf_9	Glycosyltransferase family 9 (heptosyltransferase)	0	0.0	0	0	2	0.1	2
+PF08722	Tn7_TnsA-like_N	TnsA-like endonuclease N terminal	0	0.0	0	0	2	0.1	1
+PF26182	Ig_NUP210_5th	NUP210 Ig-like domain 5	0	0.0	0	0	2	0.1	1
+PF05272	VapE-like_dom	Virulence-associated protein E-like domain	0	0.0	0	0	2	0.1	2
+PF06791	TMP_2	Prophage tail length tape measure protein	0	0.0	0	0	2	0.1	1
+PF09254	FokI_cleav_dom	FokI, cleavage domain	0	0.0	0	0	2	0.1	1
+PF08242	Methyltransf_12	Methyltransferase domain	0	0.0	0	0	2	0.1	2
+PF20454	GpA_nuclease	Terminase large subunit gpA, endonuclease domain	0	0.0	0	0	2	0.1	2
+PF07505	DUF5131	Protein of unknown function (DUF5131)	0	0.0	0	0	2	0.1	1
+PF18454	Mtd_N	Major tropism determinant N-terminal domain	0	0.0	0	0	2	0.1	2
+PF27131	Rv3766_C	Rv3766 C-terminal domain	0	0.0	0	0	2	0.1	2
+PF19127	Choline_bind_3	Choline-binding repeat	0	0.0	0	0	2	0.1	2
+PF01520	Amidase_3	N-acetylmuramoyl-L-alanine amidase	0	0.0	0	0	2	0.1	2
+PF00565	SNase	Staphylococcal nuclease homologue	0	0.0	0	0	2	0.1	2
+PF01223	Endonuclease_NS	DNA/RNA non-specific endonuclease	0	0.0	0	0	2	0.1	1
+PF09550	Phage_TAC_6	Phage tail assembly chaperone protein, TAC	0	0.0	0	0	2	0.1	1
+PF01170	UPF0020	RMKL-like, methyltransferase domain	0	0.0	0	0	2	0.1	2
+PF08230	CW_7	CW_7 repeat	0	0.0	0	0	2	0.1	1
+PF07670	Gate	Nucleoside recognition	0	0.0	0	0	2	0.1	1
+PF13391	HNH_2	HNH endonuclease	0	0.0	0	0	2	0.1	2
+PF14253	AbiH	Bacteriophage abortive infection AbiH	0	0.0	0	0	2	0.1	1
+PF03592	Terminase_2	Terminase small subunit 	0	0.0	0	0	2	0.1	2
+PF20336	DUF6631	Family of unknown function (DUF6631)	0	0.0	0	0	2	0.1	1
+PF34434	DUF10368	Domain of unknown function (DUF10368)	0	0.0	0	0	2	0.1	1
+PF03283	PAE	Pectinacetylesterase	0	0.0	0	0	2	0.1	1
+PF07664	FeoB_C	Ferrous iron transport protein B C terminus	0	0.0	0	0	2	0.1	1
+PF19698	DUF6197	Family of unknown function (DUF6197)	0	0.0	0	0	2	0.1	1
+PF16473	Rv2179c-like	3'-5' exoribonuclease Rv2179c-like domain	0	0.0	0	0	2	0.1	1
+PF11740	KfrA_N	Plasmid replication region DNA-binding N-term	0	0.0	0	0	2	0.1	1
+PF11175	GH172_2nd	GH172 second beta-sandwich domain	0	0.0	0	0	2	0.1	1
+PF03441	FAD_binding_7	FAD binding domain of DNA photolyase	0	0.0	0	0	2	0.1	1
+PF05929	Phage_GPO_N	GPO serine peptidase, N-terminal domain	0	0.0	0	0	2	0.1	2
+PF01972	SDH_protease	ClpP-like SDH-type serine proteinase	0	0.0	0	0	2	0.1	1
+PF00196	GerE	Bacterial regulatory proteins, luxR family	0	0.0	0	0	2	0.1	2
+PF34438	DUF10372	Domain of unknown function (DUF10372)	0	0.0	0	0	2	0.1	1
+PF01653	DNA_ligase_aden	NAD-dependent DNA ligase adenylation domain	0	0.0	0	0	2	0.1	1
+PF28588	GH172_1st	GH172 first beta-sandwich domain	0	0.0	0	0	2	0.1	1
+PF07463	NUMOD4	NUMOD4 motif	0	0.0	0	0	2	0.1	1
+PF00872	Transposase_mut	Transposase, Mutator family	0	0.0	0	0	2	0.1	1
+PF12161	HsdM_N	HsdM N-terminal domain	0	0.0	0	0	2	0.1	2
+PF47098	DUF21518	Domain of unknown function (DUF21518)	0	0.0	0	0	2	0.1	1
+PF34302	DUF10236	Domain of unknown function (DUF10236)	0	0.0	0	0	2	0.1	1
+PF02368	Big_2	Bacterial Ig-like domain (group 2)	0	0.0	0	0	2	0.1	1
+PF19778	RE_endonuc	Endonuclease domain	0	0.0	0	0	2	0.1	1
+PF06841	Phage_T4_gp19	T4-like virus tail tube protein gp19	0	0.0	0	0	1	0.1	1
+PF34391	DUF10325	Domain of unknown function (DUF10325)	0	0.0	0	0	1	0.1	1
+PF13614	AAA_31	AAA domain	0	0.0	0	0	1	0.1	1
+PF07969	Amidohydro_3	Amidohydrolase family	0	0.0	0	0	1	0.1	1
+PF02353	CMAS	Mycolic acid cyclopropane synthetase	0	0.0	0	0	1	0.1	1
+PF03796	DnaB_C	DnaB-like helicase C terminal domain	0	0.0	0	0	1	0.1	1
+PF36708	DUF12519	Domain of unknown function (DUF12519)	0	0.0	0	0	1	0.1	1
+PF13286	HD_assoc	Phosphohydrolase-associated domain	0	0.0	0	0	1	0.1	1
+PF11149	DUF2924	Protein of unknown function (DUF2924)	0	0.0	0	0	1	0.1	1
+PF05144	Phage_CRI	Replication-associated protein G2P N-terminal	0	0.0	0	0	1	0.1	1
+PF24163	HCP	Head completion protein	0	0.0	0	0	1	0.1	1
+PF01661	Macro	Macro domain	0	0.0	0	0	1	0.1	1
+PF03352	Adenine_glyco	Methyladenine glycosylase	0	0.0	0	0	1	0.1	1
+PF13420	Acetyltransf_4	Acetyltransferase (GNAT) domain	0	0.0	0	0	1	0.1	1
+PF19626	DUF6131	Family of unknown function (DUF6131)	0	0.0	0	0	1	0.1	1
+PF04577	Glyco_transf_61	Glycosyltransferase 61	0	0.0	0	0	1	0.1	1
+PF08212	Lipocalin_2	Lipocalin-like domain	0	0.0	0	0	1	0.1	1
+PF00109	ketoacyl-synt	Beta-ketoacyl synthase, N-terminal domain	0	0.0	0	0	1	0.1	1
+PF52196	DUF26290	Domain of unknown function (DUF26290)	0	0.0	0	0	1	0.1	1
+PF22091	DUF6941	Family of unknown function (DUF6941)	0	0.0	0	0	1	0.1	1
+PF41477	DUF16550	Family of unknown function (DUF16550)	0	0.0	0	0	1	0.1	1
+PF13749	HATPase_c_4	Putative ATP-dependent DNA helicase recG C-terminal	0	0.0	0	0	1	0.1	1
+PF43653	DUF18352	Domain of unknown function (DUF18352)	0	0.0	0	0	1	0.1	1
+PF14657	Arm-DNA-bind_4	Arm DNA-binding domain	0	0.0	0	0	1	0.1	1
+PF05735	TSP_C	Thrombospondin C-terminal region	0	0.0	0	0	1	0.1	1
+PF18887	MBG_3	MBG domain	0	0.0	0	0	1	0.1	1
+PF42014	DUF16928	Domain of unknown function (DUF16928)	0	0.0	0	0	1	0.1	1
+PF22530	Terminase-T7_RNaseH-like	Terminase Bacteriophage T7, Ribonuclease H-like domain	0	0.0	0	0	1	0.1	1
+PF35937	DUF11867	Domain of unknown function (DUF11867)	0	0.0	0	0	1	0.1	1
+PF15919	HicB_lk_antitox	HicB_like antitoxin of bacterial toxin-antitoxin system	0	0.0	0	0	1	0.1	1
+PF39122	DUF14320	Family of unknown function (DUF14320)	0	0.0	0	0	1	0.1	1
+PF02719	Polysacc_synt_2	Polysaccharide biosynthesis protein	0	0.0	0	0	1	0.1	1
+PF00550	PP-binding	Phosphopantetheine attachment site	0	0.0	0	0	1	0.1	1
+PF00884	Sulfatase	Sulfatase	0	0.0	0	0	1	0.1	1
+PF32944	HTH_IS1161_2nd	IS1161 transposase-like, second helix-turn-helix domain	0	0.0	0	0	1	0.1	1
+PF31220	PknI_sensor	PknI serine/threonine-protein kinase sensor domain	0	0.0	0	0	1	0.1	1
+PF46337	DUF20810	Domain of unknown function (DUF20810)	0	0.0	0	0	1	0.1	1
+PF41156	DUF16259	Domain of unknown function (DUF16259)	0	0.0	0	0	1	0.1	1
+PF11407	RestrictionMunI	Type II restriction enzyme MunI	0	0.0	0	0	1	0.1	1
+PF44566	DUF19128	Domain of unknown function (DUF19128)	0	0.0	0	0	1	0.1	1
+PF01494	FAD_binding_3	FAD binding domain	0	0.0	0	0	1	0.1	1
+PF03764	EFG_IV	Elongation factor G, domain IV	0	0.0	0	0	1	0.1	1
+PF01245	Ribosomal_L19	Ribosomal protein L19	0	0.0	0	0	1	0.1	1
+PF00001	7tm_1	7 transmembrane receptor (rhodopsin family)	0	0.0	0	0	1	0.1	1
+PF06745	ATPase	KaiC	0	0.0	0	0	1	0.1	1
+PF01547	SBP_bac_1	Bacterial extracellular solute-binding protein	0	0.0	0	0	1	0.1	1
+PF02308	MgtC	MgtC family	0	0.0	0	0	1	0.1	1
+PF13744	HTH_37	Helix-turn-helix domain	0	0.0	0	0	1	0.1	1
+PF13401	AAA_22	AAA domain	0	0.0	0	0	1	0.1	1
+PF19264	DUF5907	Repeat of unknown function (DUF5907)	0	0.0	0	0	1	0.1	1
+PF11929	DUF3447	Domain of unknown function (DUF3447)	0	0.0	0	0	1	0.1	1
+PF27405	Lin0124_C	Lin0124 C-terminal coiled-coil domain	0	0.0	0	0	1	0.1	1
+PF02421	FeoB_N	Ferrous iron transport protein B	0	0.0	0	0	1	0.1	1
+PF13641	Glyco_tranf_2_3	Glycosyltransferase like family 2	0	0.0	0	0	1	0.1	1
+PF14506	CppA_N	CppA N-terminal	0	0.0	0	0	1	0.1	1
+PF01909	NTP_transf_2	Nucleotidyltransferase domain	0	0.0	0	0	1	0.1	1
+PF22769	DCD	dCTP deaminase-like	0	0.0	0	0	1	0.1	1
+PF39013	DUF14211	Domain of unknown function (DUF14211)	0	0.0	0	0	1	0.1	1
+PF01728	FtsJ	FtsJ-like methyltransferase	0	0.0	0	0	1	0.1	1
+PF18858	LPD39	Large polyvalent protein associated domain 39	0	0.0	0	0	1	0.1	1
+PF19087	DUF5776	Domain of unknown function (DUF5776)	0	0.0	0	0	1	0.1	1
+PF18994	Prophage_tailD1	Prophage endopeptidase tail N-terminal domain	0	0.0	0	0	1	0.1	1
+PF38232	Phage_tail_sandwich	Phage tail protein C-terminal beta sandwich domain	0	0.0	0	0	1	0.1	1
+PF07646	Kelch_2	Kelch motif	0	0.0	0	0	1	0.1	1
+PF49872	DUF24233	Domain of unknown function (DUF24233)	0	0.0	0	0	1	0.1	1
+PF04116	FA_hydroxylase	Fatty acid hydroxylase	0	0.0	0	0	1	0.1	1
+PF02223	Thymidylate_kin	Thymidylate kinase	0	0.0	0	0	1	0.1	1
+PF04984	Phage_sheath_1	Phage tail sheath protein central domain	0	0.0	0	0	1	0.1	1
+PF35252	DUF11182	Domain of unknown function (DUF11182)	0	0.0	0	0	1	0.1	1
+PF09393	DUF2001	Phage tail tube protein	0	0.0	0	0	1	0.1	1
+PF24238	CDGP	CDGP domain	0	0.0	0	0	1	0.1	1
+PF22679	T1R_D3-like	Type I restriction enzyme subunit R domain 3	0	0.0	0	0	1	0.1	1
+PF14492	EFG_III	Elongation Factor G, domain III	0	0.0	0	0	1	0.1	1
+PF10386	DUF2441	Protein of unknown function (DUF2441)	0	0.0	0	0	1	0.1	1
+PF02016	Peptidase_S66	LD-carboxypeptidase N-terminal domain	0	0.0	0	0	1	0.1	1
+PF02801	Ketoacyl-synt_C	Beta-ketoacyl synthase, C-terminal domain	0	0.0	0	0	1	0.1	1
+PF40241	DUF15351	Domain of unknown function (DUF15351)	0	0.0	0	0	1	0.1	1
+PF08238	Sel1	Sel1 repeat	0	0.0	0	0	1	0.1	1
+PF11185	DUF2971	Protein of unknown function (DUF2971)	0	0.0	0	0	1	0.1	1
+PF14205	Cys_rich_KTR	Cysteine-rich KTR	0	0.0	0	0	1	0.1	1
+PF07022	Phage_CI_repr	Bacteriophage CI repressor helix-turn-helix domain	0	0.0	0	0	1	0.1	1
+PF33532	DUF9488	Domain of unknown function (DUF9488)	0	0.0	0	0	1	0.1	1
+PF46381	DUF20854	Domain of unknown function (DUF20854)	0	0.0	0	0	1	0.1	1
+PF24729	Acb2_Tad1_hairpin	Acb2/Tad1, hairpin domain	0	0.0	0	0	1	0.1	1
+PF14509	GH97_C	Glycosyl-hydrolase 97 C-terminal, oligomerisation	0	0.0	0	0	1	0.1	1
+PF05356	Phage_Coat_B	Inovirus Coat protein B	0	0.0	0	0	1	0.1	1
+PF04542	Sigma70_r2	Sigma-70 region 2 	0	0.0	0	0	1	0.1	1
+PF14690	Zn_ribbon_ISL3	zinc-finger of transposase IS204/IS1001/IS1096/IS1165	0	0.0	0	0	1	0.1	1
+PF18406	FDX_Api92	Api92-like, ferredoxin-like domain	0	0.0	0	0	1	0.1	1
+PF13738	Pyr_redox_3	Pyridine nucleotide-disulphide oxidoreductase	0	0.0	0	0	1	0.1	1
+PF00008	EGF	EGF-like domain	0	0.0	0	0	1	0.1	1
+PF27245	AF_0692	Uncharacterized membrane protein AF_0692 family	0	0.0	0	0	1	0.1	1
+PF34045	DUF9981	Domain of unknown function (DUF9981)	0	0.0	0	0	1	0.1	1
+PF43755	DUF18411	Domain of unknown function (DUF18411)	0	0.0	0	0	1	0.1	1
+PF24981	Beta-prop_ATRN-LZTR1	Attractin/LZTR1 beta-propeller	0	0.0	0	0	1	0.1	1
+PF14198	TnpV	Transposon-encoded protein TnpV	0	0.0	0	0	1	0.1	1
+PF00061	Lipocalin	Lipocalin / cytosolic fatty-acid binding protein family	0	0.0	0	0	1	0.1	1
+PF50718	DUF25014	Domain of unknown function (DUF25014)	0	0.0	0	0	1	0.1	1
+PF19835	SegE_GIY-YIG	Putative endonuclease segE, GIY-YIG domain	0	0.0	0	0	1	0.1	1
+PF31769	DUF8926	Domain of unknown function (DUF8926)	0	0.0	0	0	1	0.1	1
+PF49746	DUF24110	Domain of unknown function (DUF24110)	0	0.0	0	0	1	0.1	1
+PF13712	Glyco_tranf_2_5	Glycosyltransferase like family	0	0.0	0	0	1	0.1	1
+PF37629	DUF13387	Domain of unknown function (DUF13387)	0	0.0	0	0	1	0.1	1
+PF27889	PLP_IMCC1989	Putative PLP-dependent aminotransferase	0	0.0	0	0	1	0.1	1
+PF02257	RFX_DNA_binding	RFX DNA-binding domain	0	0.0	0	0	1	0.1	1
+PF11876	TsiV	Type VI immunity for VRR-NUC	0	0.0	0	0	1	0.1	1
+PF23441	SDR	SDR-like rossmann domain	0	0.0	0	0	1	0.1	1
+PF11123	DNA_Packaging_2	DNA packaging protein 	0	0.0	0	0	1	0.1	1
+PF01545	Cation_efflux	Cation efflux transmembrane domain	0	0.0	0	0	1	0.1	1
+PF10609	ParA	NUBPL iron-transfer P-loop NTPase	0	0.0	0	0	1	0.1	1
+PF21957	Zn_ribbon_16	Zinc beta-ribbon finger, putative	0	0.0	0	0	1	0.1	1
+PF42024	DUF16938	Family of unknown function (DUF16938)	0	0.0	0	0	1	0.1	1
+PF02515	CoA_transf_3	CoA-transferase family III	0	0.0	0	0	1	0.1	1
+PF08757	CotH	CotH kinase protein	0	0.0	0	0	1	0.1	1
+PF06067	DUF932	Domain of unknown function (DUF932)	0	0.0	0	0	1	0.1	1
+PF52433	DUF26527	Domain of unknown function (DUF26527)	0	0.0	0	0	1	0.1	1
+PF10651	BppU_N	BppU N-terminal domain	0	0.0	0	0	1	0.1	1
+PF05125	Phage_cap_P2	Phage major capsid protein, P2 family 	0	0.0	0	0	1	0.1	1
+PF13479	AAA_24	AAA domain	0	0.0	0	0	1	0.1	1
+PF46096	DUF20571	Domain of unknown function (DUF20571)	0	0.0	0	0	1	0.1	1
+PF00132	Hexapep	Bacterial transferase hexapeptide (six repeats)	0	0.0	0	0	1	0.1	1
+PF05119	Terminase_4	Phage terminase, small subunit	0	0.0	0	0	1	0.1	1
+PF16403	Bact_surface_Ig-like	Bacterial surface protein, Ig-like domain	0	0.0	0	0	1	0.1	1
+PF46374	DUF20847	Domain of unknown function (DUF20847)	0	0.0	0	0	1	0.1	1
+PF05489	Phage_tail_X	Phage Tail Protein X	0	0.0	0	0	1	0.1	1
+PF24517	CBM96	Carbohydrate-binding module family 96	0	0.0	0	0	1	0.1	1
+PF21088	MS_channel_1st	Mechanosensitive ion channel, transmembrane helices 2/3	0	0.0	0	0	1	0.1	1
+PF00571	CBS	CBS domain	0	0.0	0	0	1	0.1	1
+PF27114	Phage_tail_beta	Phage tail protein small four-stranded beta-sheet domain	0	0.0	0	0	1	0.1	1
+PF12224	Amidoligase_2	Putative amidoligase enzyme	0	0.0	0	0	1	0.1	1
+PF13814	Replic_Relax	Replication-relaxation	0	0.0	0	0	1	0.1	1
+PF37717	DUF13472	Domain of unknown function (DUF13472)	0	0.0	0	0	1	0.1	1
+PF20459	DUF6712	Family of unknown function (DUF6712)	0	0.0	0	0	1	0.1	1
+PF02374	ArsA_ATPase	Anion-transporting ATPase	0	0.0	0	0	1	0.1	1
+PF22116	DUF6944	Family of unknown function (DUF6944)	0	0.0	0	0	1	0.1	1
+PF51511	DUF25605	Domain of unknown function (DUF25605)	0	0.0	0	0	1	0.1	1
+PF39919	DUF15038	Domain of unknown function (DUF15038)	0	0.0	0	0	1	0.1	1
+PF04754	Transposase_31	Putative transposase, YhgA-like	0	0.0	0	0	1	0.1	1
+PF43597	DUF18315	Domain of unknown function (DUF18315)	0	0.0	0	0	1	0.1	1
+PF14730	DUF4468	Domain of unknown function (DUF4468) with TBP-like fold	0	0.0	0	0	1	0.1	1
+PF07105	DUF1367	Protein of unknown function (DUF1367)	0	0.0	0	0	1	0.1	1
+PF11056	UvsY	Recombination, repair and ssDNA binding protein UvsY	0	0.0	0	0	1	0.1	1
+PF03781	FGE-sulfatase	Sulfatase-modifying factor enzyme 1-like domain	0	0.0	0	0	1	0.1	1
+PF06605	Prophage_tail	Prophage endopeptidase tail	0	0.0	0	0	1	0.1	1
+PF49635	DUF23999	Domain of unknown function (DUF23999)	0	0.0	0	0	1	0.1	1
+PF40964	DUF16069	Domain of unknown function (DUF16069)	0	0.0	0	0	1	0.1	1
+PF19898	DUF6371	Domain of unknown function (DUF6371)	0	0.0	0	0	1	0.1	1
+PF01966	HD	HD domain	0	0.0	0	0	1	0.1	1
+PF00730	HhH-GPD	HhH-GPD superfamily base excision DNA repair protein	0	0.0	0	0	1	0.1	1
+PF05135	Phage_connect_1	Phage gp6-like head-tail connector protein	0	0.0	0	0	1	0.1	1
+PF30383	IQM_M	IQ motif-containing protein middle domain	0	0.0	0	0	1	0.1	1
+PF50548	DUF24868	Family of unknown function (DUF24868)	0	0.0	0	0	1	0.1	1
+PF01609	DDE_Tnp_1	Transposase DDE domain	0	0.0	0	0	1	0.1	1
+PF22327	Nudt16-like	U8 snoRNA-decapping enzyme-like	0	0.0	0	0	1	0.1	1
+PF01522	Polysacc_deac_1	Polysaccharide deacetylase	0	0.0	0	0	1	0.1	1
+PF01769	MgtE	Divalent cation transporter	0	0.0	0	0	1	0.1	1
+PF26209	Phage_phiTE_241_C	Putative phage tail fibre C-terminal domain	0	0.0	0	0	1	0.1	1
+PF22751	DUF488-N3a	Active DUF488-N3 subclade	0	0.0	0	0	1	0.1	1
+PF00440	TetR_N	Bacterial regulatory proteins, tetR family	0	0.0	0	0	1	0.1	1
+PF02272	DHHA1	DHHA1 domain	0	0.0	0	0	1	0.1	1
+PF09723	Zn_ribbon_8	Zinc ribbon domain	0	0.0	0	0	1	0.1	1
+PF46389	DUF20862	Domain of unknown function (DUF20862)	0	0.0	0	0	1	0.1	1
+PF51104	DUF25260	Domain of unknown function (DUF25260)	0	0.0	0	0	1	0.1	1
+PF03144	GTP_EFTU_D2	Elongation factor Tu domain 2	0	0.0	0	0	1	0.1	1
+PF32901	DUF9225	Domain of unknown function (DUF9225)	0	0.0	0	0	1	0.1	1
+PF01656	CbiA	CobQ/CobB/MinD/ParA nucleotide binding domain	0	0.0	0	0	1	0.1	1
+PF02586	SRAP	SOS response associated peptidase (SRAP)	0	0.0	0	0	1	0.1	1
+PF01171	ATP_bind_3	PP-loop domain	0	0.0	0	0	1	0.1	1
+PF00679	EFG_C	Elongation factor G C-terminus	0	0.0	0	0	1	0.1	1
+PF05222	AlaDh_PNT_N	Alanine dehydrogenase/PNT, N-terminal domain	0	0.0	0	0	1	0.1	1
+PF00313	CSD	'Cold-shock' DNA-binding domain	0	0.0	0	0	1	0.1	1
+PF31735	WHD_5	Winged helix domain	0	0.0	0	0	1	0.1	1
+PF16461	Phage_TTP_12	Lambda phage tail tube protein, TTP	0	0.0	0	0	1	0.1	1
+PF16754	Pesticin	Bacterial toxin homologue of phage lysozyme, C-term	0	0.0	0	0	1	0.1	1
+PF17282	DUF5347	Family of unknown function (DUF5347)	0	0.0	0	0	1	0.1	1
+PF15956	DUF4760	Domain of unknown function (DUF4760)	0	0.0	0	0	1	0.1	1
+PF13578	Methyltransf_24	Methyltransferase domain	0	0.0	0	0	1	0.1	1
+PF09339	HTH_IclR	IclR helix-turn-helix domain	0	0.0	0	0	1	0.1	1
+PF20612	SHOCT_2	SHOCT domain	0	0.0	0	0	1	0.1	1
+PF49483	DUF23863	Domain of unknown function (DUF23863)	0	0.0	0	0	1	0.1	1
+PF05016	ParE_toxin	ParE toxin of type II toxin-antitoxin system, parDE	0	0.0	0	0	1	0.1	1
+PF05521	Phage_HCP	Phage head completion protein	0	0.0	0	0	1	0.1	1
+PF09299	Mu-transpos_C	Mu transposase, C-terminal	0	0.0	0	0	1	0.1	1
+PF02604	PhdYeFM_antitox	Antitoxin Phd_YefM, type II toxin-antitoxin system	0	0.0	0	0	1	0.1	1
+PF17676	Peptidase_S66C	LD-carboxypeptidase C-terminal domain	0	0.0	0	0	1	0.1	1
+PF08445	FR47	FR47-like protein	0	0.0	0	0	1	0.1	1
+PF00154	RecA_N	RecA N-terminal domain	0	0.0	0	0	1	0.1	1
+PF07992	Pyr_redox_2	Pyridine nucleotide-disulphide oxidoreductase	0	0.0	0	0	1	0.1	1
+PF49871	DUF24232	Domain of unknown function (DUF24232)	0	0.0	0	0	1	0.1	1
+PF41387	DUF16487	Family of unknown function (DUF16487)	0	0.0	0	0	1	0.1	1
+PF02316	HTH_Tnp_Mu_1	Mu DNA-binding domain	0	0.0	0	0	1	0.1	1
+PF13751	DDE_Tnp_1_6	Transposase DDE domain	0	0.0	0	0	1	0.1	1
+PF15970	HicB-like_2	HicB_like antitoxin of bacterial toxin-antitoxin system	0	0.0	0	0	1	0.1	1
+PF43693	DUF18379	Domain of unknown function (DUF18379)	0	0.0	0	0	1	0.1	1
+PF50070	DUF24431	Domain of unknown function (DUF24431)	0	0.0	0	0	1	0.1	1
+PF13434	Lys_Orn_oxgnase	L-lysine 6-monooxygenase/L-ornithine 5-monooxygenase	0	0.0	0	0	1	0.1	1
+PF03457	HA	Helicase associated domain	0	0.0	0	0	1	0.1	1
+PF14216	DUF4326	Domain of unknown function (DUF4326)	0	0.0	0	0	1	0.1	1
+PF13610	DDE_Tnp_IS240	DDE domain	0	0.0	0	0	1	0.1	1
+PF08845	SymE_toxin	Toxin SymE, type I toxin-antitoxin system	0	0.0	0	0	1	0.1	1
+PF00520	Ion_trans	Ion transport protein	0	0.0	0	0	1	0.1	1
+PF05534	HicB	HicB family	0	0.0	0	0	1	0.1	1
+PF49563	DUF23938	Family of unknown function (DUF23938)	0	0.0	0	0	1	0.1	1
+PF50815	DUF25097	Domain of unknown function (DUF25097)	0	0.0	0	0	1	0.1	1
+PF04183	IucA_IucC	IucA / IucC family	0	0.0	0	0	1	0.1	1
+PF50551	DUF24869	Domain of unknown function (DUF24869)	0	0.0	0	0	1	0.1	1
+PF22548	AEP-TOTE	TOTE conflict system, Archaeo-Eukaryotic Primase domain 	0	0.0	0	0	1	0.1	1
+PF17481	Phage_sheath_domII	Phage tail sheath protein beta-sandwich domain	0	0.0	0	0	1	0.1	1
+PF01139	RtcB	tRNA-splicing ligase RtcB	0	0.0	0	0	1	0.1	1
+PF47204	DUF21624	Domain of unknown function (DUF21624)	0	0.0	0	0	1	0.1	1
+PF13353	Fer4_12	4Fe-4S single cluster domain	0	0.0	0	0	1	0.1	1
+PF13561	adh_short_C2	Enoyl-(Acyl carrier protein) reductase	0	0.0	0	0	1	0.1	1
+PF13313	DUF4082	Domain of unknown function (DUF4082)	0	0.0	0	0	1	0.1	1
+PF00919	UPF0004	tRNA methylthiotransferase MiaB, N-terminal	0	0.0	0	0	1	0.1	1
+PF00268	Ribonuc_red_sm	Ribonucleotide reductase, small chain	0	0.0	0	0	1	0.1	1
+PF00142	Fer4_NifH	4Fe-4S iron sulfur cluster binding proteins, NifH/frxC family	0	0.0	0	0	1	0.1	1
+PF13156	Mrr_cat_2	Restriction endonuclease	0	0.0	0	0	1	0.1	1
+PF17293	Arm-DNA-bind_5	Arm DNA-binding domain	0	0.0	0	0	1	0.1	1
+PF00041	fn3	Fibronectin type III domain	0	0.0	0	0	1	0.1	1
+PF12008	EcoR124_C	Type I restriction and modification enzyme - subunit R C terminal	0	0.0	0	0	1	0.1	1
+PF09820	AAA-ATPase_like	Predicted AAA-ATPase	0	0.0	0	0	1	0.1	1
+PF12989	DUF3873	Domain of unknown function, B. Theta Gene description (DUF3873)	0	0.0	0	0	1	0.1	1
+PF19150	DUF5832	Family of unknown function (DUF5832)	0	0.0	0	0	1	0.1	1
+PF50765	DUF25056	Domain of unknown function (DUF25056)	0	0.0	0	0	1	0.1	1
+PF05155	G2P_X_C	Replication-associated protein G2P C-terminal	0	0.0	0	0	1	0.1	1
+PF23899	SU10_portal	Phage SU10 portal protein	0	0.0	0	0	1	0.1	1
+PF01641	SelR	SelR domain	0	0.0	0	0	1	0.1	1
+PF01564	Spermine_synth	Spermine/spermidine synthase domain	0	0.0	0	0	1	0.1	1
+PF01938	TRAM	TRAM domain	0	0.0	0	0	1	0.1	1
+PF45193	DUF19755	Domain of unknown function (DUF19755)	0	0.0	0	0	1	0.1	1
+PF09140	MipZ	ATPase MipZ	0	0.0	0	0	1	0.1	1
+PF01192	RNA_pol_Rpb6	RNA polymerase Rpb6 	0	0.0	0	0	1	0.1	1
+PF50373	DUF24727	Domain of unknown function (DUF24727)	0	0.0	0	0	1	0.1	1
+PF22557	DuOB	Dual OB-containing domain	0	0.0	0	0	1	0.1	1
+PF18847	LPD29	Large polyvalent protein associated domain 29	0	0.0	0	0	1	0.1	1
+PF50342	DUF24699	Domain of unknown function (DUF24699)	0	0.0	0	0	1	0.1	1
+PF00856	SET	SET domain	0	0.0	0	0	1	0.1	1
+PF32987	Phage_GPA_2nd	Phage replication gene A protein second domain	0	0.0	0	0	1	0.1	1
+PF03448	MgtE_N	MgtE intracellular N domain	0	0.0	0	0	1	0.1	1
+PF14240	YHYH	YHYH protein	0	0.0	0	0	1	0.1	1
+PF45938	GPA_N	GPA replication endonuclease N-terminal helical domain	0	0.0	0	0	1	0.1	1
+PF06233	Usg	Usg-like family	0	0.0	0	0	1	0.1	1
+PF01431	Peptidase_M13	Peptidase family M13	0	0.0	0	0	1	0.1	1
+PF04343	DUF488	Domain of unknown function DUF488	0	0.0	0	0	1	0.1	1
+PF05840	Phage_GPA	Bacteriophage replication gene A protein (GPA)	0	0.0	0	0	1	0.1	1
+PF13693	HTH_35	Winged helix-turn-helix DNA-binding	0	0.0	0	0	1	0.1	1
+PF06356	DUF1064	Protein of unknown function (DUF1064)	0	0.0	0	0	1	0.1	1
+PF16079	Phage_holin_5_2	Phage holin family Hol44, in holin superfamily V	0	0.0	0	0	1	0.1	1
+PF47073	DUF21493	Domain of unknown function (DUF21493)	0	0.0	0	0	1	0.1	1
+PF11962	Peptidase_G2	Peptidase_G2, IMC autoproteolytic cleavage domain	0	0.0	0	0	1	0.1	1
+PF00692	dUTPase	dUTPase	0	0.0	0	0	1	0.1	1
+PF06559	DCD_N	2'-deoxycytidine 5'-triphosphate deaminase (DCD) N-terminal domain	0	0.0	0	0	1	0.1	1
+PF41339	DUF16439	Family of unknown function (DUF16439)	0	0.0	0	0	1	0.1	1
+PF32558	DUF9107	Domain of unknown function (DUF9107)	0	0.0	0	0	1	0.1	1
+PF23858	DUF7220	Family of unknown function (DUF7220)	0	0.0	0	0	1	0.1	1
+PF22565	mSLOG	Minimal SLOG domain	0	0.0	0	0	1	0.1	1
+PF05901	Excalibur	Excalibur calcium-binding domain	0	0.0	0	0	1	0.1	1
+PF04446	Thg1	tRNAHis guanylyltransferase	0	0.0	0	0	1	0.1	1
+PF13395	HNH_4	HNH endonuclease	0	0.0	0	0	1	0.1	1
+PF14246	TetR_C_7	AefR-like transcriptional repressor, C-terminal domain	0	0.0	0	0	1	0.1	1
+PF13432	TPR_16	Tetratricopeptide repeat	0	0.0	0	0	1	0.1	1
+PF11019	DUF2608	Protein of unknown function (DUF2608)	0	0.0	0	0	1	0.1	1
+PF13416	SBP_bac_8	Bacterial extracellular solute-binding protein	0	0.0	0	0	1	0.1	1
+PF20037	DUF6440	Family of unknown function (DUF6440)	0	0.0	0	0	1	0.1	1
+PF52421	DUF26515	Family of unknown function (DUF26515)	0	0.0	0	0	1	0.1	1
+PF07471	Phage_Nu1	Phage DNA packaging protein Nu1	0	0.0	0	0	1	0.1	1
+PF01266	DAO	FAD dependent oxidoreductase	0	0.0	0	0	1	0.1	1
+PF06325	PrmA	Ribosomal protein L11 methyltransferase (PrmA)	0	0.0	0	0	1	0.1	1
+PF16778	Phage_tail_APC	Phage tail assembly chaperone protein	0	0.0	0	0	1	0.1	1
+PF02467	Whib	Transcription factor WhiB	0	0.0	0	0	1	0.1	1
+PF00145	DNA_methylase	C-5 cytosine-specific DNA methylase	0	0.0	0	0	1	0.1	1
+PF46279	DUF20752	Domain of unknown function (DUF20752)	0	0.0	0	0	1	0.1	1
+PF08011	PDDEXK_9	PD-(D/E)XK nuclease superfamily	0	0.0	0	0	1	0.1	1
+PF08000	bPH_1	Bacterial PH domain	0	0.0	0	0	1	0.1	1
+PF03245	Phage_lysis	Bacteriophage Rz lysis protein	0	0.0	0	0	1	0.1	1
+PF13441	Gly-zipper_YMGG	YMGG-like Gly-zipper	0	0.0	0	0	1	0.1	1
+PF01420	Methylase_S	Type I restriction modification DNA specificity domain	0	0.0	0	0	1	0.1	1
+PF00326	Peptidase_S9	Prolyl oligopeptidase family	0	0.0	0	0	1	0.1	1
+PF10809	DUF2732	Protein of unknown function (DUF2732)	0	0.0	0	0	1	0.1	1
+PF45105	DUF19667	Domain of unknown function (DUF19667)	0	0.0	0	0	1	0.1	1
+PF03288	Pox_D5	Poxvirus D5 protein-like	0	0.0	0	0	1	0.1	1
+PF03143	GTP_EFTU_D3	Elongation factor Tu C-terminal domain	0	0.0	0	0	1	0.1	1
+PF08659	KR	KR domain	0	0.0	0	0	1	0.1	1
+PF01464	SLT	Transglycosylase SLT domain	0	0.0	0	0	1	0.1	1
+PF08800	BT4734-like_N	BT4734-like, N-terminal domain	0	0.0	0	0	1	0.1	1
+PF16347	SGSH_C	N-sulphoglucosamine sulphohydrolase, C-terminal	0	0.0	0	0	1	0.1	1
+PF01212	Beta_elim_lyase	Beta-eliminating lyase	0	0.0	0	0	1	0.1	1
+PF07498	Rho_N	Rho termination factor, N-terminal domain	0	0.0	0	0	1	0.1	1
+PF00155	Aminotran_1_2	Aminotransferase class I and II	0	0.0	0	0	1	0.1	1
+PF16085	Phage_holin_3_5	Bacteriophage holin Hol, superfamily III	0	0.0	0	0	1	0.1	1
+PF45034	DUF19596	Domain of unknown function (DUF19596)	0	0.0	0	0	1	0.1	1
+PF06891	P2_Phage_GpR	P2 phage tail completion protein R (GpR)	0	0.0	0	0	1	0.1	1
+PF05772	NinB	NinB protein	0	0.0	0	0	1	0.1	1
+PF17482	Phage_sheath_1C	Phage tail sheath C-terminal domain	0	0.0	0	0	1	0.1	1
+PF01926	MMR_HSR1	50S ribosome-binding GTPase	0	0.0	0	0	1	0.1	1
+PF13558	SbcC_Walker_B	SbcC/RAD50-like, Walker B motif	0	0.0	0	0	1	0.1	1
+PF02899	Phage_int_SAM_1	Phage integrase, N-terminal SAM-like domain	0	0.0	0	0	1	0.1	1
+PF04313	HSDR_N	Type I restriction enzyme R protein N terminus (HSDR_N)	0	0.0	0	0	1	0.1	1
+PF05154	TM2	TM2 domain	0	0.0	0	0	1	0.1	1
+PF00903	Glyoxalase	Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily	0	0.0	0	0	1	0.1	1
+PF00924	MS_channel_2nd	Mechanosensitive ion channel, beta-domain	0	0.0	0	0	1	0.1	1
+PF37343	DUF13138	Domain of unknown function (DUF13138)	0	0.0	0	0	1	0.1	1
+PF50453	DUF24807	Domain of unknown function (DUF24807)	0	0.0	0	0	1	0.1	1
+PF23780	S-AdoMet_lyase	S-Adenosylmethionine lyase family	0	0.0	0	0	1	0.1	1
+PF14020	DUF4236	Protein of unknown function (DUF4236)	0	0.0	0	0	1	0.1	1
+PF30648	GtrB_C	GtrB C-terminal hairpin	0	0.0	0	0	1	0.1	1
+PF00353	HemolysinCabind	RTX calcium-binding nonapeptide repeat (4 copies)	0	0.0	0	0	1	0.1	1
+PF35917	DUF11847	Domain of unknown function (DUF11847)	0	0.0	0	0	1	0.1	1
+PF17910	FeoB_Cyto	FeoB cytosolic helical domain	0	0.0	0	0	1	0.1	1
+PF50312	DUF24669	Domain of unknown function (DUF24669)	0	0.0	0	0	1	0.1	1
+PF05876	GpA_ATPase	Phage terminase large subunit gpA, ATPase domain	0	0.0	0	0	1	0.1	1
+PF25223	DUF7841	Domain of unknown function (DUF7841)	0	0.0	0	0	1	0.1	1
+PF20901	Sf6_terminase	Bacteriophage Sf6, terminase small subunit-like	0	0.0	0	0	1	0.1	1
+PF03217	SlpA	Surface layer protein A domain	0	0.0	0	0	1	0.1	1
+PF32808	DUF9211	Domain of unknown function (DUF9211)	0	0.0	0	0	1	0.1	1
+PF39045	DUF14243	Family of unknown function (DUF14243)	0	0.0	0	0	1	0.1	1
+PF10566	Glyco_hydro_97	Glycoside hydrolase 97  	0	0.0	0	0	1	0.1	1
+PF13730	HTH_36	Helix-turn-helix domain	0	0.0	0	0	1	0.1	1
+PF02872	5_nucleotid_C	5'-nucleotidase, C-terminal domain	0	0.0	0	0	1	0.1	1
+PF41327	DUF16427	Domain of unknown function (DUF16427)	0	0.0	0	0	1	0.1	1
+PF13523	Acetyltransf_8	Acetyltransferase (GNAT) domain	0	0.0	0	0	1	0.1	1
+PF01610	DDE_Tnp_ISL3	Transposase	0	0.0	0	0	1	0.1	1
+PF04883	HK97-gp10_like	Bacteriophage HK97-gp10, putative tail-component	0	0.0	0	0	1	0.1	1
+PF01041	DegT_DnrJ_EryC1	DegT/DnrJ/EryC1/StrS aminotransferase family	0	0.0	0	0	1	0.1	1
+PF49882	DUF24243	Domain of unknown function (DUF24243)	0	0.0	0	0	1	0.1	1
+PF02945	Endonuclease_7	Recombination endonuclease VII	0	0.0	0	0	1	0.1	1
+PF11645	PDDEXK_5	PD-(D/E)XK endonuclease	0	0.0	0	0	1	0.1	1
+PF14507	CppA_C	CppA C-terminal	0	0.0	0	0	1	0.1	1
+PF00009	GTP_EFTU	Elongation factor Tu GTP binding domain	0	0.0	0	0	1	0.1	1
+PF09643	YopX	YopX protein	0	0.0	0	0	1	0.1	1
+PF00743	FMO-like	Flavin-binding monooxygenase-like	0	0.0	0	0	1	0.1	1
+PF14508	GH97_N	Glycosyl-hydrolase 97 N-terminal	0	0.0	0	0	1	0.1	1
+PF23781	Phage_TAC_16	Phage tail assembly chaperone protein	0	0.0	0	0	1	0.1	1
+PF00753	Lactamase_B	Metallo-beta-lactamase superfamily	0	0.0	0	0	1	0.1	1
+PF07833	Cu_amine_oxidN1	Copper amine oxidase N-terminal domain	0	0.0	0	0	1	0.1	1
+PF46336	DUF20809	Domain of unknown function (DUF20809)	0	0.0	0	0	1	0.1	1
+PF01344	Kelch_1	Kelch motif	0	0.0	0	0	1	0.1	1
+PF50364	DUF24718	Domain of unknown function (DUF24718)	0	0.0	0	0	1	0.1	1
+PF36485	DUF12298	Domain of unknown function (DUF12298)	0	0.0	0	0	1	0.1	1
+PF50628	DUF24926	Domain of unknown function (DUF24926)	0	0.0	0	0	1	0.1	1
+PF21082	MS_channel_3rd	Mechanosensitive ion channel MscS, C-terminal	0	0.0	0	0	1	0.1	1
+PF07927	HicA_toxin	HicA toxin of bacterial toxin-antitoxin,	0	0.0	0	0	1	0.1	1
+PF11351	GTA_holin_3TM	Holin of 3TMs, for gene-transfer release	0	0.0	0	0	1	0.1	1
+PF24681	Kelch_KLHDC2_KLHL20_DRC7	KLHDC2/KLHL20/DRC7 Kelch-repeats domain	0	0.0	0	0	1	0.1	1
+PF35554	DUF11484	Domain of unknown function (DUF11484)	0	0.0	0	0	1	0.1	1
+PF05532	CsbD	CsbD-like	0	0.0	0	0	1	0.1	1
+PF41906	DUF16825	Domain of unknown function (DUF16825)	0	0.0	0	0	1	0.1	1
+PF06222	Phage_TAC_1	Phage tail assembly chaperone	0	0.0	0	0	1	0.1	1
+PF00772	DnaB	DnaB-like helicase N terminal domain	0	0.0	0	0	1	0.1	1
+PF00266	Aminotran_5	Aminotransferase class-V	0	0.0	0	0	1	0.1	1
+PF13102	Phage_int_SAM_5	Phage integrase SAM-like domain	0	0.0	0	0	1	0.1	1
+PF34276	DUF10210	Domain of unknown function (DUF10210)	0	0.0	0	0	1	0.1	1
+PF21748	UPF0150	UPF0150-like	0	0.0	0	0	1	0.1	1
+PF16080	Phage_holin_2_3	Bacteriophage holin family HP1	0	0.0	0	0	1	0.1	1
+PF21882	Gp53-like_C	Putative tail fiber protein gp53-like, C-terminal	0	0.0	0	0	1	0.1	1
+PF32719	DUF9166	Family of unknown function (DUF9166)	0	0.0	0	0	1	0.1	1
+PF22042	EF-G_D2	Elongation factor G domain 2	0	0.0	0	0	1	0.1	1
+PF49873	DUF24234	Domain of unknown function (DUF24234)	0	0.0	0	0	1	0.1	1
+PF52466	DUF26560	Domain of unknown function (DUF26560)	0	0.0	0	0	1	0.1	1
+PF00106	adh_short	short chain dehydrogenase	0	0.0	0	0	1	0.1	1

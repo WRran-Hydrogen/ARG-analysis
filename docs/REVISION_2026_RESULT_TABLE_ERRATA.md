@@ -1,4 +1,4 @@
-# Errata: seven things to check before quoting the 2026 result tables
+# Errata: eight things to check before quoting the 2026 result tables
 
 Written 2026-12-31, while tracing candidate figure panels back to their sources.
 
@@ -319,6 +319,75 @@ a long N-terminal extension with no hydrophobic stretch anywhere in it, so there
 room for a signal peptide and there is none. The truncation check was run on the NCLDV
 arm only, but that asymmetry is conservative for this comparison: truncated phage
 sequences would lose signals and shrink the gap, not create it.
+
+---
+
+## 8. A uid's trailing number is not the ORF's number on the contig
+
+*Added 2027-01-02, from the genomic-neighbourhood analysis. Unlike items 1–7 this one did
+lead to a code change, but only inside the new script that hit it; no existing script,
+table or figure was touched.*
+
+A viral SBL uid ends in the source's own gene number — `IMGVR_UViG_3300003393_000875|3300003393|JGI25909J50240_1000092_13`
+ends in `_13`. The whole-genome Prodigal annotation that the pipeline ran numbers the ORFs
+of the same contig `<uvig>_1 … <uvig>_n`. The obvious move, when you need to know which ORF
+a locus is, is to take the trailing integer. **It names a different gene for 490 of the 1,786
+loci of the NCLDV-vs-phage cohort** — 91 of 202 giant-virus loci and about 355 of the phage
+ones, almost always off by one.
+
+Nothing published is wrong because of this. `Phase2_Viral_Genomic_Neighborhoods_Full.tsv`
+was built by mapping each locus to its ORF by coordinate, and its `upstream_5_orfs` /
+`downstream_5_orfs` columns are right. The hazard is entirely for new analysis that
+re-derives the focal ORF from the uid.
+
+### Why it produces a confident wrong answer rather than noise
+
+A window centred one ORF early still covers nine of the ten neighbours, so nothing looks
+broken — but it now contains the SBL gene itself. The SBL's own Pfam family therefore turns
+up "beside" the SBL, at offset +1, over and over. The first run of
+`84_ncldv_genomic_neighbourhood_2026.py` reported exactly that, and it read as a finding:
+PF00144 beside 39 of 88 giant-virus representatives, 9.8× the within-contig expectation,
+q = 0.03 against both permutation nulls, 39 distinct mmseqs85 clusters behind it. A tandem
+β-lactamase-fold pair in giant-virus genomes is a publishable sentence. It was the gene
+looking at itself.
+
+### The check that does not catch it
+
+Re-deriving the published neighbourhood columns from the same annotation and comparing, Pfam
+set by Pfam set: 15,012 identical, 1,187 nested (the published columns merge Pfam with
+eggNOG and geNomad, this reduction is Pfam only), **zero disagreeing**. That looks like
+complete agreement and it is — on the wrong question. The comparison reads each ORF index
+*off the published column* and asks what Pfams that ORF carries, so it validates the
+annotation map and is structurally blind to a wrong focal index.
+
+### What catches it
+
+Two things, both cheap:
+
+- **The offset histogram of whatever you think you have found.** 31 of 41 partner genes at
+  offset +1, and in nearly every one of those the focal ORF carrying no β-lactamase domain
+  while the +1 ORF carried a near-full-length one at `1e-40`. A real tandem pair is not
+  that one-sided.
+- **Protein length.** The catalogue's `seq_len` is the Prodigal length less the stop codon,
+  so `tlen(focal) == seq_len + 1` is an exact test of which ORF the locus is. Read off the
+  uid it matched for 0 of 202 giant-virus loci. Read off the published window
+  (`max(upstream) + 1`, equivalently `min(downstream) - 1`, which never disagree) it matches
+  for 99.0% of giant-virus and 97.9% of phage loci.
+
+`84_ncldv_genomic_neighbourhood_2026.py` now derives the index that way, confirms every one
+by length, drops the 28 that fail and stops if the confirmation rate falls below 95%. With
+the corrected numbering the signal collapses to 7 clusters at 4.3× (q = 0.13 within-contig,
+0.011 pooled) — a minority observation, not a context — and a second check falls into place
+for free: the count of loci whose own ORF carries only non-SBL Pfam domains goes from 43
+giant-virus and 192 phage to **0 and 0**.
+
+### Where else this could bite
+
+Any future analysis that needs the focal ORF's index or its neighbours: take it from the
+published window, not from the uid, and confirm it by length. The same caution applies to
+the 42 giant-virus "SBL domain only" loci that the first run flagged as carrying a second
+Pfam domain — FBPase, MutS, `GT_PLOD` — which would have contradicted the architecture class
+for a fifth of the giant-virus arm. Every one of them was the neighbouring gene.
 
 ---
 

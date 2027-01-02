@@ -17,6 +17,7 @@ Scripts, in the order they run:
 | 64 | `local_analysis/64_run_ncldv_hyphy_2026.sh` | RELAX and Contrast-FEL on those sets |
 | 65 | `local_analysis/65_summarize_carrier_strata_hyphy_2026.R` | one summary table for 60 and 64 |
 | 66 | `local_analysis/66_test_assembly_confound_carrier_2026.py` | whether assembly quality explains the carrier-stratum results |
+| 84 | `local_analysis/84_ncldv_genomic_neighbourhood_2026.py` | what the giant-virus copies sit next to, against the carrier's own genomes |
 | 11 | `visualization/11_plot_figS_export_signal_2026.R` | `FigS_Export_Signal` |
 | 12 | `visualization/12_plot_figS_ncldv_pf00144_2026.R` | `FigS_NCLDV_PF00144` and `FigS_NCLDV_Selection` |
 | 13 | `visualization/13_plot_figS_carrier_strata_2026.R` | `FigS_Carrier_Strata` |
@@ -1390,6 +1391,157 @@ catalytic serine and reaches zero at the pocket** — while the physicochemical 
 group prefers is unchanged everywhere, pocket included, down to a shift of about half the median.
 The one dimension recorded in this document as unmeasured is now measured, and it is flat.
 
+
+### Where they sit in the genome, and what sits next to them
+
+The question behind this subsection is the plainest one that can be asked about a captured gene:
+what is it next to, and is it next to the same kind of thing every time? The published neighbourhood
+panel (`Architecture_Class_Genomic_Context_2026.tsv`) never asked it of the giant-virus arm. It
+compared the architecture classes with one another, through three phage-shaped categories, and the
+giant-virus copies are nearly all one class. `84_ncldv_genomic_neighbourhood_2026.py` asks it
+directly, of the 200 giant-virus and 1,586 phage PF00144 loci whose focal ORF could be confirmed.
+
+#### Two ways to get this wrong, and the controls for each
+
+**Annotation depth.** A giant-virus locus carries a median of 3 annotated neighbours within five ORFs
+on each side; a phage locus carries 6, and 63.0% of the giant-virus neighbour ORFs have no Pfam hit
+at all against 45.9% of the phage ones. Counting "loci with a category gene nearby" therefore scores
+the giant viruses lower on every category at once, because there is less annotation to hit. Every
+rate below is given twice, per locus and per *annotated neighbour*, which puts the depth in the
+denominator.
+
+**Gene repertoire.** PF04451 (`Capsid_NCLDV`) sits beside 14 giant-virus loci and 0 phage loci. That
+is not a fact about the SBL — phage do not encode that gene anywhere. A giant-virus-versus-phage
+contrast on a lineage-specific Pfam is confounded by the entire repertoire, so it is reported here
+and is not the test. The test is against the carrier's own genome: **does Pfam X sit within five ORFs
+of the SBL more often than it sits within five ORFs of an ordinary gene on the same contigs?** Two
+permutation nulls, 2,000 replicates each:
+
+| null | how the decoy is drawn | controls | cost |
+|---|---|---|---|
+| `BG_contig` | an ORF on the **same contig**, at least six ORFs away so the windows cannot overlap | contig and window size | needs a contig with ≥ 13 ORFs, so it drops 27% of the giant-virus loci |
+| `BG_pooled` | any ORF on any contig of that host group, outside every focal window | repertoire | not position within a genome |
+
+#### Near-identical copies are not observations
+
+PF04451 again: those 14 loci are **4 mmseqs85 clusters**. Counted as 14 against a null built for 14
+independent draws it clears the threshold comfortably (ratio 3.2, q = 0.006); counted as the 4
+independent copies it is, it lands exactly on the background (ratio 0.93, q = 1.0). The whole
+apparent signal was one gene family copied. Three units are therefore reported, and the two that
+count independent copies are the ones quoted:
+
+- `nr85_rep` — the nr85 representatives only (88 giant-virus, 278 phage), already one per cluster
+- `cluster` — every locus, but a cluster counts once however many copies it holds: all the data, independent counting
+- `all_loci` — every locus counted separately; kept as a sensitivity, and anticonservative in exact proportion to how few clusters a Pfam's loci come from
+
+A Pfam enters the test only if it is beside ≥ 3 loci from ≥ 3 distinct clusters. The cluster floor is
+the part that matters: PF13456 (`RVT_3`) sits beside 15 giant-virus loci that are **one** cluster, and
+without the floor it would take a third of the BH budget and report q = 0.004.
+
+#### The positive control
+
+The phage arm is the control, because the answer there is known. It comes back, at the cluster unit,
+against both nulls:
+
+| Pfam | name | clusters | obs | exp | ratio | q `BG_contig` | q `BG_pooled` |
+|---|---|---|---|---|---|---|---|
+| PF38217 | `Phage_spike_CBM` | 40 | 35 | 3.32 | **10.5×** | 0.0037 | 0.0041 |
+| PF38215 | `Phage_tail_CBM` | 32 | 30 | 6.25 | **4.8×** | 0.0037 | 0.0041 |
+| PF38239 | `Phage_tail_sandwich_2` | 26 | 26 | 4.68 | **5.6×** | 0.0037 | 0.0041 |
+| PF14594 | `Sipho_Gp37` | 34 | 33 | 10.27 | 3.2× | 0.0037 | 0.065 |
+| PF23926 | `LtfC` | 10 | 9 | 1.63 | **5.5×** | 0.0037 | 0.0097 |
+| PF17289 | `Terminase_6C` | 10 | 10 | 3.11 | 3.2× | 0.0037 | 0.0041 |
+| PF01471 | `PG_binding_1` | 6 | 6 | 2.52 | 2.4× | 0.0037 | 0.0097 |
+| PF00589 | `Phage_integrase` | 14 | 6 | 16.85 | **0.36×** | 0.0037 | 0.0041 |
+| — | `replication_recombination` | 40 | 24 | 44.59 | **0.54×** | 0.0037 | 0.0041 |
+
+Twenty-one Pfams enriched and sixteen depleted, and the split between them is not "structure against
+the rest". What is enriched is the **tail and receptor-binding** apparatus — spike and tail
+carbohydrate-binding modules, tail sandwich, `Sipho_Gp37`, `LtfC`, `Gp80`, `Phage_tail_C`, collagen
+repeats — together with terminase and, on the lysis side, `PG_binding_1` and `Phage_holin_9`. What is
+depleted is the replication and lysogeny module (integrase 0.36×, `Recombinase` 0.56×,
+`Zn_ribbon_recom` 0.30×, `Helicase_C` 0.28×, `N6_N4_Mtase` 0.27×, `Radical_SAM` 0.23×) **and the head**
+— `Phage_capsid` 0.19× and `Tail_completion_gp17` 0.31×. So the phage-borne PF00144 genes sit
+specifically among the fibres that touch the host surface, not merely "in the structural region", and
+away from both the capsid and the replication machinery. That is sharper than the published panel's
+"virion structure" statement and points the same way. A method that recovers it is worth trusting on
+the other arm.
+
+One thing the control also shows: the broad `virion_structure` *category* is **not** significant at
+the cluster unit (79 observed against 71.65 expected, ratio 1.1, q = 0.28), because on a phage contig
+roughly three quarters of random windows already contain something the category matches (71.65
+expected of 93). The category is saturated and has no power; the individual Pfams have plenty, and
+they disagree with each other inside the category. Read the accessions, not the category.
+
+#### The giant-virus answer
+
+Nothing. Of 44 features tested at the cluster unit, exactly one clears q < 0.05 against both nulls —
+PF01592 (`NifU_N`), on 3 clusters with 2 observed against 0.05 expected. At that count it is a lead,
+not a result. Six further features reach q < 0.05 against `BG_pooled` alone, three of them depletions;
+`BG_pooled` does not control for position within a genome, so a hit on that null alone is the weaker
+of the two and is not counted here. Everything the eye is drawn to sits on the background:
+
+| feature | clusters | obs | exp (`BG_contig`) | ratio | q | ratio (`BG_pooled`) | q |
+|---|---|---|---|---|---|---|---|
+| `virion_structure` | 4 | 3 | 3.63 | 0.83× | 1.0 | 0.65× | 0.87 |
+| `replication_recombination` | 8 | 8 | 9.96 | 0.80× | 1.0 | 0.48× | 0.066 |
+| `lysis` | **0** | — | — | — | — | — | — |
+| PF04451 `Capsid_NCLDV` | 4 | 3 | 3.24 | 0.93× | 1.0 | 0.95× | 1.0 |
+| PF16903 `Capsid_N` | 4 | 3 | 3.14 | 0.96× | 1.0 | 0.96× | 1.0 |
+| PF12796 `Ank_2` | 15 | 13 | 8.78 | 1.48× | 0.46 | 0.77× | 0.78 |
+| PF00144 `Beta-lactamase` | 7 | 5 | 1.17 | 4.27× | 0.13 | 22.9× | 0.011 |
+
+**The negative has a floor.** A 1.93-fold enrichment of virion-structure genes, or a 1.61-fold
+enrichment of replication / recombination genes, would have been detected against `BG_contig` at a
+nominal two-sided 0.05; the observed ratios are 0.83 and 0.80. This is not "we looked and the sample
+was too small" — it is flat where a moderate effect would have shown.
+
+And the absolute rates do not close under the annotation-depth control either. Virion-structure genes
+are beside 4.5% of the giant-virus representatives and 1.36% of their annotated neighbours, against
+31.7% and 20.18% for phage. A **lysis gene appears within five ORFs of not one** of the 94
+giant-virus clusters, against 46 of the 287 phage clusters.
+
+#### What the copies are beside, since that was the question
+
+Descriptively, and with no claim that any of it is enriched: 63.0% of the neighbouring ORFs have no
+Pfam hit at all. Of the rest, the commonest families by independent cluster count are ankyrin repeats
+(`Ank_2` 15 clusters, `Ank_4` 12, `Ank` 10, `Ank_3` and `Ank_5` 6 each), then DEAD-box helicases (8),
+type III restriction subunits (7), another β-lactamase-fold gene (7), DDE transposases (6) and
+`DUF8286` (6). Ankyrin repeats are the commonest giant-virus accessory family in general, which is
+exactly why the background test puts them at 1.48× and 0.77× — finding them nearby carries no
+information.
+
+The one row worth a second look is PF00144 itself: a **second** β-lactamase-fold gene within five
+ORFs of the first, in 7 independent clusters, 4.3× the within-contig expectation (q = 0.13) and 23×
+the pooled one (q = 0.011). The earlier version of this analysis reported that at 39 of 88
+representatives and 9.8× — see the focal-index trap below, which is where that number came from. What
+survives the corrected numbering is a minority observation in 7 clusters, which is a tandem pair worth
+describing and not a genomic context.
+
+#### Which ORF is the focal gene
+
+This is the trap that nearly produced a headline. A uid ends in the source's own gene number
+(`.../Ga0063356_100011352_4`); the Prodigal ORFs of the whole-genome annotation are numbered
+`<uvig>_<n>`. The two agree for about half the giant-virus loci and differ, almost always by one, for
+the rest — **490 of the 1,786 loci**. A window centred one ORF early contains the SBL gene itself, so
+the SBL's own family turns up "next to" the SBL at offset +1 again and again, and the analysis reports
+a tandem duplication of the gene it is actually looking at. The first run of this script did exactly
+that: PF00144 beside 39 of 88 representatives, 9.8× chance, q = 0.03, with 31 of 41 partners at offset
++1 and the focal ORF carrying no β-lactamase domain in almost all of them.
+
+What did not catch it: re-deriving the published `upstream_5_orfs` / `downstream_5_orfs` columns from
+the same annotation and finding 15,012 neighbour Pfam sets identical and **zero** disagreeing. That
+check reads the ORF index *off the published column*, so it validates the annotation and is blind to a
+wrong focal index. It is still printed, and it is still labelled as what it is.
+
+What caught it: the offset histogram of the partner genes, and then the protein length. The focal ORF
+is now read off the published window — the pipeline mapped each locus to its ORF by coordinate, so
+`max(upstream) + 1` and `min(downstream) − 1` both name it and never disagree — and each one is
+confirmed against the catalogue's own `seq_len`, which is the Prodigal length less the stop codon.
+That holds for 99.0% of the giant-virus loci and 97.9% of the phage loci; the 28 that fail are
+dropped and the script stops if the rate falls below 95%. A second, independent confirmation comes
+free: with the corrected numbering, the number of loci whose own ORF carries only non-SBL Pfam domains
+falls from 43 giant-virus and 192 phage to **0 and 0**.
 ## What the three say together
 
 Each analysis was commissioned to close a hole, and two of them closed it with a negative. Worth
